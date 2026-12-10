@@ -915,3 +915,26 @@ select:hover {
     display: inline-block;
   }
 }
+
+@media (max-width: 900px) {
+  .masthead {
+    position: static;
+    padding: 0.6rem 0.85rem 0.5rem;
+  }
+
+  .masthead-emblem {
+    height: 46px;
+  }
+
+  .brand-name {
+    font-size: 1.45rem;
+  }
+
+  .broadsheet-shell {
+    padding: 0.75rem;
+  }
+
+  .main-column {
+    padding: 0.9rem;
+  }
+}
