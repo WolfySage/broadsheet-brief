@@ -19,6 +19,21 @@ from src.pipeline.cluster.embedder import STOPWORDS, clean_html
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 TAXONOMY_PATH = PROJECT_ROOT / "config" / "taxonomy.yaml"
 
+HI_DOMAIN_LABELS = {
+    "Policy & Elections": "नीति और चुनाव",
+    "History & Culture": "इतिहास और संस्कृति",
+    "Geopolitics": "भू-राजनीति",
+    "War & Peace": "युद्ध और शांति",
+    "Economy & Markets": "अर्थव्यवस्था",
+    "Science & Tech": "विज्ञान और तकनीक",
+    "Environment & Climate": "पर्यावरण और जलवायु",
+    "Sports": "खेल",
+    "Entertainment": "मनोरंजन",
+    "Health": "स्वास्थ्य",
+    "Economy": "अर्थव्यवस्था",  
+    "Judiciary": "न्यायपालिका",
+}
+
 EN_ENTITY_RE = re.compile(
     r"\b(?:[A-Z]{2,5}(?:-[0-9]+)?|[A-Z][a-z]+(?:'s)?(?:\s+[A-Z][a-z]+){0,2})\b"
 )
@@ -75,7 +90,10 @@ def extract_smart_keywords(
 
     for domain, triggers in taxonomy.get("inferred_domains", {}).items():
         if any(_has_term(combined_lower, t) for t in triggers):
-            _add(domain)
+            label = HI_DOMAIN_LABELS.get(domain, domain) if lang == "hi" else domain
+            if lang == "hi" and label == domain and domain.isascii():
+                continue  # Never leak unmapped English domain tags into Hindi
+            _add(label)
 
     if lang == "en":
         ignored = set(taxonomy.get("ignored_proper_nouns", [])) | EXTRA_IGNORED

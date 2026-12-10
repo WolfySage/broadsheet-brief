@@ -258,6 +258,7 @@ Return ONLY a JSON object with these exact keys:
   * Normalize standalone nationality adjectives to their country noun (e.g. "German" -> "Germany", "Pakistani" -> "Pakistan").
 - "consensus_brief": list of 1-3 objects with "text", "supporting_source_ids", and "quotes" ([{{"source_id", "verbatim_quote"}}])
 - "divergences": list of 0-2 objects with "topic", "description", "outlets_involved" (>=2)
+- keywords: Return 3–5 concise named entities or multi-word phrases in the target language (e.g., in Hindi: "कॉफी विद करण", "दिल्ली नगर निगम", "सेल्फ सर्विस रिपेयर"). NEVER split a proper noun or title into separate single words, NEVER include generic verbs/stopwords, and NEVER output English words in Hindi shards.
 - "source_summaries": object mapping each source_id to {{"focus_summary", "unique_detail"}}
 
 CRITICAL RULE: Every "verbatim_quote" MUST be copied verbatim from the source text below.
@@ -412,10 +413,11 @@ def main() -> None:
         verified_cards: list[dict] = []
         rejected = 0
 
+        llm_limit = 50 if lang_code != "en" else 20
         for idx, cluster in enumerate(chosen):
             dossier_id = _match_pinned_dossier(cluster, dossiers)
             try:
-                if api_key and idx < 20:
+                if api_key and idx < llm_limit:
                     draft_card, raw_corpus = _synthesize_with_llm(
                         cluster, lang_code, meta["name"], api_key, model, dossier_id
                     )
