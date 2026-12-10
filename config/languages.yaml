@@ -1,0 +1,90 @@
+# config/languages.yaml
+# Toggle `enabled: true` to activate a language pack without modifying pipeline code.
+
+default_language: "en"
+fallback_badge_enabled: true
+
+languages:
+  # --- Phase 1: Launch Pack (Active) ---
+  en:
+    name: "English"
+    native_name: "English"
+    direction: "ltr"
+    region_focus: ["in", "global"]
+    enabled: true
+    synthesis_mode: "native_first"
+
+  hi:
+    name: "Hindi"
+    native_name: "हिन्दी"
+    direction: "ltr"
+    region_focus: ["in"]
+    enabled: true
+    synthesis_mode: "native_first"
+    fallback_notice: "अंग्रेज़ी/क्षेत्रीय स्रोतों से संकलित"
+
+  # --- Phase 2: Indian Regional Expansion ---
+  mr:
+    name: "Marathi"
+    native_name: "मराठी"
+    direction: "ltr"
+    region_focus: ["in"]
+    enabled: false
+    synthesis_mode: "native_first"
+
+  bn:
+    name: "Bengali"
+    native_name: "বাংলা"
+    direction: "ltr"
+    region_focus: ["in", "bd"]
+    enabled: false
+    synthesis_mode: "native_first"
+
+  ta:
+    name: "Tamil"
+    native_name: "தமிழ்"
+    direction: "ltr"
+    region_focus: ["in"]
+    enabled: false
+    synthesis_mode: "native_first"
+
+  te:
+    name: "Telugu"
+    native_name: "తెలుగు"
+    direction: "ltr"
+    region_focus: ["in"]
+    enabled: false
+    synthesis_mode: "native_first"
+
+  ur:
+    name: "Urdu"
+    native_name: "اردو"
+    direction: "rtl"
+    region_focus: ["in", "global"]
+    enabled: false
+    synthesis_mode: "native_first"
+
+  # --- Phase 3: International Expansion ---
+  es:
+    name: "Spanish"
+    native_name: "Español"
+    direction: "ltr"
+    region_focus: ["global"]
+    enabled: false
+    synthesis_mode: "native_first"
+
+  fr:
+    name: "French"
+    native_name: "Français"
+    direction: "ltr"
+    region_focus: ["global"]
+    enabled: false
+    synthesis_mode: "native_first"
+
+  ar:
+    name: "Arabic"
+    native_name: "العربية"
+    direction: "rtl"
+    region_focus: ["global"]
+    enabled: false
+    synthesis_mode: "native_first"

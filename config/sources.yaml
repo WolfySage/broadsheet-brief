@@ -1,0 +1,786 @@
+# config/sources.yaml
+# Master Broadsheet Brief source registry (v2.4)
+
+default_source_priority:
+  # --- General & Multi-Desk (English) ---
+  - "the_hindu_nat"
+  - "bbc_india"
+  - "scroll_in"
+  - "the_wire"
+  - "newslaundry"
+  - "livemint_nat"
+  - "guardian_world"
+  - "dw_en"
+  - "france24_en"
+  - "bbc_world"
+  - "aljazeera_en"
+  - "npr_news"
+  - "abc_au_world"
+  - "global_voices"
+  # --- Weekly Editorial ---
+  - "the_hindu_ed"
+  # --- General & Multi-Desk (Hindi - 5 Native Outlets) ---
+  - "bbc_hindi"
+  - "dw_hindi"
+  - "dainik_bhaskar_hi"
+  - "jansatta_hi"
+  - "amar_ujala_hi"
+  - "amar_ujala_world_hi"
+  - "amar_ujala_sport_hi"
+  - "amar_ujala_ent_hi"
+  - "amar_ujala_tech_hi"
+  # --- Sports ---
+  - "the_hindu_sport"
+  - "espncricinfo"
+  - "bbc_sport"
+  - "espn_news"
+  # --- Entertainment ---
+  - "the_hindu_ent"
+  - "bbc_ent"
+  - "variety_ent"
+  # --- Culture ---
+  - "the_hindu_culture"
+  - "guardian_culture"
+  - "aeon_culture"
+  - "smithsonian_culture"
+  # --- Science & Tech ---
+  - "the_hindu_scitech"
+  - "bbc_tech"
+  - "guardian_science"
+  - "nasa_iotd"
+  - "nasa_breaking"
+  - "sciencedaily_tech"
+  - "ars_technica"
+  # --- Environment & Climate ---
+  - "mongabay_env"
+  - "guardian_env"
+  - "bbc_sci_env"
+  - "downtoearth_env"
+  - "sciencedaily_env"
+  # --- Misc ---
+  - "sciencedaily_misc"
+  # --- Opt-In Outlets (Muted by default until enabled by user) ---
+  - "ndtv_optin"
+  - "toi_optin"
+  - "ht_optin"
+  - "indiatoday_optin"
+  - "skynews_optin"
+  - "cbc_optin"
+  # --- Aggregator ---
+  - "world_news_in_hi"
+  - "world_news_in_en"
+
+excluded_domains: []
+
+direct_feeds:
+  # =========================================================
+  # GENERAL & MULTI-DESK (ENGLISH — Auto-routed to all desks)
+  # =========================================================
+  - id: "the_hindu_nat"
+    name: "The Hindu"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "national"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.thehindu.com/news/national/feeder/default.rss"
+    enabled: true
+
+  - id: "bbc_india"
+    name: "BBC News India"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "national"
+    is_curated_default: true
+    allow_images: false
+    url: "https://feeds.bbci.co.uk/news/world/asia/india/rss.xml"
+    enabled: true
+
+  - id: "scroll_in"
+    name: "Scroll.in"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "national"
+    is_curated_default: true
+    allow_images: false
+    url: "https://feeds.feedburner.com/ScrollinArticles.rss"
+    enabled: true
+
+  - id: "the_wire"
+    name: "The Wire"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "national"
+    is_curated_default: true
+    allow_images: false
+    url: "https://thewire.in/rss"
+    enabled: true
+
+  - id: "newslaundry"
+    name: "Newslaundry"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "national"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.newslaundry.com/stories.rss?time-period=last-7-days&exclude-section-ids=15848,15817"
+    enabled: true
+
+  - id: "livemint_nat"
+    name: "LiveMint"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "national"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.livemint.com/rss/news"
+    enabled: true
+
+  - id: "guardian_world"
+    name: "The Guardian"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "international"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.theguardian.com/world/rss"
+    enabled: true
+
+  - id: "dw_en"
+    name: "DW (Deutsche Welle)"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "international"
+    is_curated_default: true
+    allow_images: false
+    url: "https://rss.dw.com/rdf/rss-en-all"
+    enabled: true
+
+  - id: "france24_en"
+    name: "France 24"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "international"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.france24.com/en/rss"
+    enabled: true
+
+  - id: "bbc_world"
+    name: "BBC News World"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "international"
+    is_curated_default: true
+    allow_images: false
+    url: "https://feeds.bbci.co.uk/news/world/rss.xml"
+    enabled: true
+
+  - id: "aljazeera_en"
+    name: "Al Jazeera English"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "international"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.aljazeera.com/xml/rss/all.xml"
+    enabled: true
+
+  - id: "npr_news"
+    name: "NPR"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "international"
+    is_curated_default: true
+    allow_images: false
+    url: "https://feeds.npr.org/1001/rss.xml"
+    enabled: true
+
+  - id: "abc_au_world"
+    name: "ABC News (Australia)"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "international"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.abc.net.au/news/feed/51120/rss.xml"
+    enabled: true
+
+  - id: "global_voices"
+    name: "Global Voices"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "international"
+    is_curated_default: true
+    allow_images: true
+    url: "https://globalvoices.org/feed/"
+    enabled: true
+
+  # =========================================================
+  # WEEKLY EDITORIAL
+  # =========================================================
+  - id: "the_hindu_ed"
+    name: "The Hindu Editorial"
+    source_category: "Weekly Editorial"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "weekly_editorial"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.thehindu.com/opinion/editorial/feeder/default.rss"
+    enabled: true
+
+  # =========================================================
+  # GENERAL & MULTI-DESK (HINDI — 5 Native Outlets)
+  # =========================================================
+  - id: "bbc_hindi"
+    name: "BBC News Hindi"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "hi"
+    region: "in"
+    section: "national"
+    is_curated_default: true
+    allow_images: false
+    url: "https://feeds.bbci.co.uk/hindi/rss.xml"
+    enabled: true
+
+  - id: "dw_hindi"
+    name: "DW Hindi"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "hi"
+    region: "global"
+    section: "international"
+    is_curated_default: true
+    allow_images: false
+    url: "https://rss.dw.com/rdf/rss-hin-all"
+    enabled: true
+
+  - id: "dainik_bhaskar_hi"
+    name: "Dainik Bhaskar"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "hi"
+    region: "in"
+    section: "national"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.bhaskar.com/rss-feed/1061/"
+    enabled: true
+
+  - id: "jansatta_hi"
+    name: "Jansatta"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "hi"
+    region: "in"
+    section: "national"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.jansatta.com/feed/"
+    enabled: true
+
+  - id: "amar_ujala_hi"
+    name: "Amar Ujala"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "hi"
+    region: "in"
+    section: "national"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.amarujala.com/rss/breaking-news.xml"
+    enabled: true
+
+  - id: "amar_ujala_world_hi"
+    name: "Amar Ujala World"
+    source_category: "General & Multi-Desk"
+    type: "rss"
+    language: "hi"
+    region: "global"
+    section: "international"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.amarujala.com/rss/world.xml"
+    enabled: true
+
+  # =========================================================
+  # SPORTS (India + Global)
+  # =========================================================
+  - id: "the_hindu_sport"
+    name: "The Hindu Sport"
+    source_category: "Sports"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "sports"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.thehindu.com/sport/feeder/default.rss"
+    enabled: true
+
+  - id: "espncricinfo"
+    name: "ESPNcricinfo"
+    source_category: "Sports"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "sports"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.espncricinfo.com/rss/content/story/feeds/0.xml"
+    enabled: true
+
+  - id: "bbc_sport"
+    name: "BBC Sport"
+    source_category: "Sports"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "sports"
+    is_curated_default: true
+    allow_images: false
+    url: "https://feeds.bbci.co.uk/sport/rss.xml"
+    enabled: true
+
+  - id: "espn_news"
+    name: "ESPN"
+    source_category: "Sports"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "sports"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.espn.com/espn/rss/news"
+    enabled: true
+
+  # =========================================================
+  # SPORTS (India + Global) Hindi
+  # =========================================================
+  - id: "amar_ujala_sport_hi"
+    name: "Amar Ujala Sports"
+    source_category: "Sports"
+    type: "rss"
+    language: "hi"
+    region: "in"
+    section: "sports"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.amarujala.com/rss/sports.xml"
+    enabled: true
+
+  # =========================================================
+  # ENTERTAINMENT (India + Global)
+  # =========================================================
+  - id: "the_hindu_ent"
+    name: "The Hindu Entertainment"
+    source_category: "Entertainment"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "entertainment"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.thehindu.com/entertainment/feeder/default.rss"
+    enabled: true
+
+  - id: "bbc_ent"
+    name: "BBC Entertainment & Arts"
+    source_category: "Entertainment"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "entertainment"
+    is_curated_default: true
+    allow_images: false
+    url: "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"
+    enabled: true
+
+  - id: "variety_ent"
+    name: "Variety"
+    source_category: "Entertainment"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "entertainment"
+    is_curated_default: true
+    allow_images: false
+    url: "https://variety.com/feed/"
+    enabled: true
+
+  # =========================================================
+  # ENTERTAINMENT (India + Global) Hindi
+  # =========================================================
+
+  - id: "amar_ujala_ent_hi"
+    name: "Amar Ujala Entertainment"
+    source_category: "Entertainment"
+    type: "rss"
+    language: "hi"
+    region: "in"
+    section: "entertainment"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.amarujala.com/rss/entertainment.xml"
+    enabled: true
+
+  # =========================================================
+  # CULTURE, HERITAGE & ARTS (India + Global)
+  # =========================================================
+  - id: "the_hindu_culture"
+    name: "The Hindu Culture & Life"
+    source_category: "Culture"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "culture"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.thehindu.com/life-and-style/feeder/default.rss"
+    enabled: true
+
+  - id: "guardian_culture"
+    name: "The Guardian Culture"
+    source_category: "Culture"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "culture"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.theguardian.com/culture/rss"
+    enabled: true
+
+  - id: "aeon_culture"
+    name: "Aeon Essays"
+    source_category: "Culture"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "culture"
+    is_curated_default: true
+    allow_images: false
+    url: "https://aeon.co/feed.rss"
+    enabled: true
+
+  - id: "smithsonian_culture"
+    name: "Smithsonian Magazine"
+    source_category: "Culture"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "culture"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.smithsonianmag.com/rss/history/"
+    enabled: true
+
+  # =========================================================
+  # SCIENCE & TECH (Traditional + Specialist)
+  # =========================================================
+  - id: "the_hindu_scitech"
+    name: "The Hindu Sci-Tech"
+    source_category: "Science & Tech"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "sci_tech"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.thehindu.com/sci-tech/feeder/default.rss"
+    enabled: true
+
+  - id: "bbc_tech"
+    name: "BBC Technology"
+    source_category: "Science & Tech"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "sci_tech"
+    is_curated_default: true
+    allow_images: false
+    url: "https://feeds.bbci.co.uk/news/technology/rss.xml"
+    enabled: true
+
+  - id: "guardian_science"
+    name: "The Guardian Science"
+    source_category: "Science & Tech"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "sci_tech"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.theguardian.com/science/rss"
+    enabled: true
+
+  - id: "nasa_iotd"
+    name: "NASA Image of the Day"
+    source_category: "Science & Tech"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "sci_tech"
+    is_curated_default: true
+    allow_images: true
+    url: "https://www.nasa.gov/feeds/iotd-feed/"
+    enabled: true
+
+  - id: "nasa_breaking"
+    name: "NASA"
+    source_category: "Science & Tech"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "sci_tech"
+    is_curated_default: true
+    allow_images: true
+    url: "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+    enabled: true
+
+  - id: "sciencedaily_tech"
+    name: "ScienceDaily Tech"
+    source_category: "Science & Tech"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "sci_tech"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.sciencedaily.com/rss/top/technology.xml"
+    enabled: true
+
+  - id: "ars_technica"
+    name: "Ars Technica"
+    source_category: "Science & Tech"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "sci_tech"
+    is_curated_default: true
+    allow_images: false
+    url: "https://feeds.arstechnica.com/arstechnica/index"
+    enabled: true
+
+
+  # =========================================================
+  # SCIENCE & TECH (Hindi)
+  # =========================================================
+  - id: "amar_ujala_tech_hi"
+    name: "Amar Ujala Technology"
+    source_category: "Science & Tech"
+    type: "rss"
+    language: "hi"
+    region: "in"
+    section: "sci_tech"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.amarujala.com/rss/technology.xml"
+    enabled: true
+
+  # =========================================================
+  # ENVIRONMENT & CLIMATE (Traditional + Specialist)
+  # =========================================================
+  - id: "mongabay_env"
+    name: "Mongabay"
+    source_category: "Environment & Climate"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "environment_climate"
+    is_curated_default: true
+    allow_images: true
+    url: "https://news.mongabay.com/feed/"
+    enabled: true
+
+  - id: "guardian_env"
+    name: "The Guardian Environment"
+    source_category: "Environment & Climate"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "environment_climate"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.theguardian.com/uk/environment/rss"
+    enabled: true
+
+  - id: "bbc_sci_env"
+    name: "BBC Science & Environment"
+    source_category: "Environment & Climate"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "environment_climate"
+    is_curated_default: true
+    allow_images: false
+    url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+    enabled: true
+
+  - id: "downtoearth_env"
+    name: "Down To Earth (India)"
+    source_category: "Environment & Climate"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "environment_climate"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.downtoearth.org.in/rss/news"
+    enabled: true
+
+  - id: "sciencedaily_env"
+    name: "ScienceDaily Environment"
+    source_category: "Environment & Climate"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "environment_climate"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.sciencedaily.com/rss/top/environment.xml"
+    enabled: true
+
+  # =========================================================
+  # MISC & CURIOSITIES
+  # =========================================================
+  - id: "sciencedaily_misc"
+    name: "ScienceDaily Offbeat"
+    source_category: "Misc"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "misc"
+    is_curated_default: true
+    allow_images: false
+    url: "https://www.sciencedaily.com/rss/strange_offbeat.xml"
+    enabled: true
+
+  # =========================================================
+  # OPT-IN OUTLETS (Disabled by default — User enables in Sources)
+  # =========================================================
+  - id: "ndtv_optin"
+    name: "NDTV (Opt-In)"
+    source_category: "Opt-In Networks"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "national"
+    is_curated_default: false
+    allow_images: false
+    url: "https://feeds.feedburner.com/ndtvnews-top-stories"
+    enabled: true
+
+  - id: "toi_optin"
+    name: "Times of India (Opt-In)"
+    source_category: "Opt-In Networks"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "national"
+    is_curated_default: false
+    allow_images: false
+    url: "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+    enabled: true
+
+  - id: "ht_optin"
+    name: "Hindustan Times (Opt-In)"
+    source_category: "Opt-In Networks"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "national"
+    is_curated_default: false
+    allow_images: false
+    url: "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"
+    enabled: true
+
+  - id: "indiatoday_optin"
+    name: "India Today (Opt-In)"
+    source_category: "Opt-In Networks"
+    type: "rss"
+    language: "en"
+    region: "in"
+    section: "national"
+    is_curated_default: false
+    allow_images: false
+    url: "https://www.indiatoday.in/rss/home"
+    enabled: true
+
+  - id: "skynews_optin"
+    name: "Sky News World (Opt-In)"
+    source_category: "Opt-In Networks"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "international"
+    is_curated_default: false
+    allow_images: false
+    url: "https://feeds.skynews.com/feeds/rss/world.xml"
+    enabled: true
+
+  - id: "cbc_optin"
+    name: "CBC News World (Opt-In)"
+    source_category: "Opt-In Networks"
+    type: "rss"
+    language: "en"
+    region: "global"
+    section: "international"
+    is_curated_default: false
+    allow_images: false
+    url: "https://www.cbc.ca/webfeed/rss/rss-world"
+    enabled: true
+
+aggregator_apis:
+  world_news_api:
+    endpoint: "https://api.worldnewsapi.com/search-news"
+    daily_point_budget: 45
+    queries:
+      - id: "world_news_in_hi"
+        name: "India Regional (Hindi)"
+        source_category: "General & Multi-Desk"
+        source_country: "in"
+        language: "hi"
+        section: "national"
+        number: 15
+        enabled: true
+
+      - id: "world_news_in_en"
+        name: "India Regional (English)"
+        source_category: "General & Multi-Desk"
+        source_country: "in"
+        language: "en"
+        section: "national"
+        number: 15
+        enabled: true

@@ -1,0 +1,19 @@
+# config/editorial_overrides.yaml
+# Manual editorial control switch. Changes take effect on the next pipeline build.
+
+# Instantly purge any misjudged or controversial cluster by its event_id
+block_event_ids: []
+
+# Permanently drop specific article URLs at ingestion
+block_urls: []
+
+# Pin long-running stories as dedicated dossier banners at the top of a section
+pinned_dossiers:
+  - id: "dossier_winter_parliament_2026"
+    title: "Winter Parliamentary Session 2026"
+    section: "national_politics"
+    match_keywords: ["Parliament", "Delimitation", "Lok Sabha", "परिसीमन", "लोकसभा"]
+    active: true
+
+# Optional hand-written StoryCards injected directly into a section
+manual_stories: []

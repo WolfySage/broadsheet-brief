@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="parchment">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Broadsheet Brief — The news, cross-examined.</title>
+  <!-- Concept 02: Crisp "BB" Colophon Seal Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f6f2e8' stroke='%230f4c5c' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%239a6b2f' stroke-width='1.5'/%3E%3Ctext x='18' y='37' font-family='Georgia,serif' font-weight='700' font-size='26' fill='%230f4c5c'%3EB%3C/text%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-weight='700' font-size='26' fill='%230f4c5c'%3EB%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&family=Quicksand:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css?v=2.4" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-block">
+        <div class="brand-lockup">
+          <img src="./assets/broadsheet-logo.png" alt="Broadsheet Brief" class="masthead-emblem" />
+          <div>
+            <h1 class="brand-name">Broadsheet Brief</h1>
+            <p class="brand-tagline">The news, cross-examined.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <select id="themeSelect" aria-label="Reading Theme">
+          <option value="parchment">Parchment (Default)</option>
+          <option value="midnight">Midnight (Dark)</option>
+          <option value="pastel">Anime Pastel</option>
+        </select>
+
+        <select id="languageSelect" aria-label="Default Language"></select>
+
+        <button id="priorityToggleBtn" class="btn-secondary" type="button">
+          Sources
+        </button>
+      </div>
+    </div>
+
+    <div class="dateline-bar">
+      <div class="dateline-left">
+        <span id="liveClock">Loading time...</span>
+        <span class="dot-sep">•</span>
+        <span id="liveWeather">Delhi —</span>
+        <span class="dot-sep">•</span>
+        <span id="lastUpdated">Edition loading...</span>
+      </div>
+      <div id="dailyQuoteBar" class="dateline-quote"></div>
+    </div>
+
+    <nav class="section-nav" aria-label="News Sections">
+      <div id="sectionTabs" class="section-tabs" role="tablist"></div>
+    </nav>
+
+    <div class="search-bar-row">
+      <input
+        id="searchInput"
+        type="search"
+        placeholder="Filter by person, country, headline, or outlet..."
+        autocomplete="off"
+      />
+      <button id="toggleRailMobileBtn" class="btn-ghost mobile-only" type="button">
+        Hide Side Panels
+      </button>
+    </div>
+  </header>
+
+  <!-- Fixed Centered Modal for Sources (Works from any scroll depth) -->
+  <div id="sourcesModalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Source Priority Settings">
+    <div class="modal-box">
+      <div class="drawer-header">
+        <div>
+          <h2>Sources &amp; Priority Order</h2>
+          <p id="sourcesModalSubtitle" class="meta-text">
+            Showing outlets for your selected language. Saved locally in your browser.
+          </p>
+        </div>
+        <div class="drawer-actions">
+          <button id="resetPriorityBtn" class="btn-ghost" type="button">Reset Defaults</button>
+          <button id="closeDrawerBtn" class="btn-secondary" type="button">Done</button>
+        </div>
+      </div>
+      <input
+        id="sourceSearchInput"
+        type="search"
+        class="source-search"
+        placeholder="Search outlets or categories..."
+        autocomplete="off"
+      />
+      <div id="priorityList" class="priority-groups"></div>
+    </div>
+  </div>
+
+  <div id="broadsheetShell" class="broadsheet-shell">
+    <!-- Left Full-Height Rail: Live Google Trends & Desk Entities -->
+    <aside id="leftRail" class="side-rail left-rail" aria-label="Live Trends and Topics">
+      <div id="leftRailContent" class="rail-inner"></div>
+    </aside>
+
+    <!-- Center Paper-Textured Reading Column -->
+    <main class="main-column">
+      <section id="inFocusStrip" class="in-focus-strip hidden"></section>
+      <section id="archiveHeader" class="archive-month-header hidden"></section>
+      <section id="archiveKeywordsBar" class="keyword-bar hidden"></section>
+      <div id="statusBanner" class="status-banner hidden"></div>
+      <section id="storyFeed" class="story-feed" aria-live="polite"></section>
+      <section id="aboutPage" class="about-page hidden"></section>
+    </main>
+
+    <!-- Right Full-Height Rail: Rotating Sports Scoreboards & Visual Spotlight -->
+    <aside id="rightRail" class="side-rail right-rail" aria-label="Live Scores and Visuals">
+      <div id="rightRailContent" class="rail-inner"></div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="meta-text">Broadsheet Brief • Zero-tracking static edition • Verified quote guardrail active</span>
+      <span class="byline">
+        <span>by</span>
+        <img
+          src="./assets/atrangilabs-logo.png"
+          alt="AtrangiLabs"
+          class="brand-logo"
+          onerror="this.style.display='none'"
+        />
+        <strong>AtrangiLabs</strong>
+      </span>
+    </div>
+  </footer>
+
+  <script src="./js/app.js?v=2.4" defer></script>
+</body>
+</html>
