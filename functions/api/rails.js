@@ -50,10 +50,7 @@ async function fetchTrends(geo) {
 
       const traffic = trafficMatch ? decodeXml(trafficMatch[1]) : "";
       const directNewsUrl = newsUrlMatch ? decodeXml(newsUrlMatch[1]) : "";
-      const safeUrl =
-        directNewsUrl && directNewsUrl.startsWith("http")
-          ? directNewsUrl
-          : `https://www.google.com/search?q=${encodeURIComponent(title)}&tbm=nws`;
+      const safeUrl = `https://www.google.com/search?q=${encodeURIComponent(title)}&tbm=nws`;
 
       items.push({ title, traffic, url: safeUrl });
     }

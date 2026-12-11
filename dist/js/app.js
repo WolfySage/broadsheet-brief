@@ -644,6 +644,14 @@ function renderRightRail(filteredStories) {
   `;
 }
 
+function getStoryShareUrl(story) {
+  return `${window.location.origin}/s/${state.lang}/${encodeURIComponent(story.event_id)}`;
+}
+
+function closeAllShareMenus() {
+  document.querySelectorAll(".share-dropdown-menu").forEach((m) => m.classList.add("hidden"));
+}
+
 function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
   const words = String(text || "").split(/\s+/);
   let line = "";
@@ -671,115 +679,91 @@ function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
   return y;
 }
 
-async function generateAndShareStoryCard(eventId, btnEl) {
+async function downloadPortraitShareCard(eventId, itemEl) {
   const story = state.stories.find((s) => s.event_id === eventId);
   if (!story) return;
 
-  const originalLabel = btnEl.textContent;
-  btnEl.textContent = "Creating card...";
-  btnEl.disabled = true;
+  const original = itemEl.textContent;
+  itemEl.textContent = "Generating 4:5 PNG...";
 
   try {
     const canvas = document.createElement("canvas");
     canvas.width = 1080;
-    canvas.height = 1080;
+    canvas.height = 1350; // 4:5 mobile-friendly portrait ratio (Instagram / Reddit / WhatsApp)
     const ctx = canvas.getContext("2d");
 
-    // Parchment background & border
     ctx.fillStyle = "#f7f3e8";
-    ctx.fillRect(0, 0, 1080, 1080);
+    ctx.fillRect(0, 0, 1080, 1350);
     ctx.strokeStyle = "#2c241b";
     ctx.lineWidth = 10;
-    ctx.strokeRect(36, 36, 1008, 1008);
+    ctx.strokeRect(36, 36, 1008, 1278);
 
-    // Masthead
     ctx.fillStyle = "#1b365d";
-    ctx.font = "bold 36px Georgia, serif";
-    ctx.fillText("BROADSHEET BRIEF", 80, 110);
+    ctx.font = "bold 40px Georgia, serif";
+    ctx.fillText("BROADSHEET BRIEF", 80, 118);
     ctx.fillStyle = "#6c6255";
-    ctx.font = "italic 24px Georgia, serif";
-    ctx.fillText("The news, cross-examined.", 80, 146);
+    ctx.font = "italic 25px Georgia, serif";
+    ctx.fillText("The news, cross-examined.", 80, 156);
 
-    // Divider
     ctx.strokeStyle = "#c9bfa8";
     ctx.lineWidth = 2;
     ctx.beginPath();
-    ctx.moveTo(80, 175);
-    ctx.lineTo(1000, 175);
+    ctx.moveTo(80, 188);
+    ctx.lineTo(1000, 188);
     ctx.stroke();
 
-    // Status & source count badge
     const badgeText = `${story.status_flag.replace(/_/g, " ")}  •  ${(story.sources || []).length} SOURCES`;
     ctx.fillStyle = "#8b2635";
-    ctx.font = "bold 22px system-ui, sans-serif";
-    ctx.fillText(badgeText, 80, 225);
+    ctx.font = "bold 24px system-ui, sans-serif";
+    ctx.fillText(badgeText, 80, 242);
 
-    // Headline
     ctx.fillStyle = "#1a1612";
-    ctx.font = "bold 46px Georgia, serif";
-    let y = wrapCanvasText(ctx, story.headline, 80, 295, 920, 58, 4);
+    ctx.font = "bold 50px Georgia, serif";
+    let y = wrapCanvasText(ctx, story.headline, 80, 316, 920, 62, 5);
 
-    // Consensus bullets
-    y += 26;
+    y += 32;
     ctx.fillStyle = "#6c6255";
-    ctx.font = "bold 20px system-ui, sans-serif";
+    ctx.font = "bold 22px system-ui, sans-serif";
     ctx.fillText("CONSENSUS BRIEF", 80, y);
-    y += 42;
+    y += 46;
 
     ctx.fillStyle = "#2c241b";
-    ctx.font = "28px system-ui, sans-serif";
-    const points = (story.consensus_brief || []).slice(0, 2);
+    ctx.font = "30px system-ui, sans-serif";
+    const points = (story.consensus_brief || []).slice(0, 3);
     for (const pt of points) {
-      y = wrapCanvasText(ctx, `• ${pt.text}`, 80, y, 920, 40, 4);
-      y += 18;
+      if (y > 1130) break;
+      y = wrapCanvasText(ctx, `• ${pt.text}`, 80, y, 920, 44, 4);
+      y += 22;
     }
 
-    // Footer watermark
     ctx.strokeStyle = "#c9bfa8";
     ctx.beginPath();
-    ctx.moveTo(80, 945);
-    ctx.lineTo(1000, 945);
+    ctx.moveTo(80, 1210);
+    ctx.lineTo(1000, 1210);
     ctx.stroke();
 
     ctx.fillStyle = "#1b365d";
-    ctx.font = "bold 26px system-ui, sans-serif";
-    ctx.fillText("broadsheetbrief.in", 80, 998);
+    ctx.font = "bold 28px system-ui, sans-serif";
+    ctx.fillText("broadsheetbrief.in", 80, 1266);
     ctx.fillStyle = "#6c6255";
-    ctx.font = "22px system-ui, sans-serif";
+    ctx.font = "23px system-ui, sans-serif";
     ctx.textAlign = "right";
-    ctx.fillText("Read full verified coverage & quotes →", 1000, 998);
-
-    const shareUrl = `${window.location.origin}/#story-${encodeURIComponent(story.event_id)}`;
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText(shareUrl).catch(() => {});
-    }
+    ctx.fillText("Read full verified coverage & quotes →", 1000, 1266);
 
     const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
-    const file = new File([blob], `broadsheet-${story.event_id}.png`, { type: "image/png" });
-
-    if (navigator.canShare && navigator.canShare({ files: [file] })) {
-      await navigator.share({
-        title: story.headline,
-        text: `${story.headline}\nRead verified multi-source coverage:`,
-        url: shareUrl,
-        files: [file],
-      });
-      btnEl.textContent = "Shared ✓";
-    } else {
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = `broadsheet-${story.event_id}.png`;
-      a.click();
-      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
-      btnEl.textContent = "Card Saved + Link Copied ✓";
-    }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `broadsheet-${story.event_id}.png`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    itemEl.textContent = "Card Downloaded ✓";
   } catch {
-    btnEl.textContent = "Link Copied ✓";
+    itemEl.textContent = "Download failed";
   } finally {
-    btnEl.disabled = false;
     setTimeout(() => {
-      btnEl.textContent = originalLabel;
-    }, 2500);
+      itemEl.textContent = original;
+      closeAllShareMenus();
+    }, 1500);
   }
 }
 
@@ -899,6 +883,12 @@ function renderStoryCard(story) {
     .map((kw) => `<button type="button" class="tag-chip" data-card-kw="${escapeHtml(kw)}">${escapeHtml(kw)}</button>`)
     .join("");
 
+  const shareUrl = getStoryShareUrl(story);
+  const encUrl = encodeURIComponent(shareUrl);
+  const encText = encodeURIComponent(`${story.headline} — Broadsheet Brief`);
+  const menuItemStyle =
+    "display:block;width:100%;text-align:left;padding:0.42rem 0.7rem;background:none;border:none;color:var(--ink);font-size:0.84rem;text-decoration:none;cursor:pointer;border-radius:4px;";
+
   return `
     <article class="story-card" id="story-${escapeHtml(story.event_id)}">
       <div class="card-badges" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;">
@@ -908,9 +898,21 @@ function renderStoryCard(story) {
           ${sportBadge}
           ${fallbackBadge}
         </div>
-        <button type="button" class="rail-mini-btn" data-share-id="${escapeHtml(story.event_id)}" title="Download social share card & copy link">
-          ↗ Share Card
-        </button>
+        <div class="share-menu-wrap" style="position:relative;">
+          <button type="button" class="rail-mini-btn" data-share-toggle="${escapeHtml(story.event_id)}" title="Share story">
+            ↗ Share
+          </button>
+          <div class="share-dropdown-menu hidden" data-share-menu="${escapeHtml(story.event_id)}" style="position:absolute;right:0;top:calc(100% + 4px);min-width:175px;background:var(--surface);border:1px solid var(--border);border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.16);padding:0.35rem;z-index:50;">
+            <button type="button" style="${menuItemStyle}" data-share-copy="${escapeHtml(shareUrl)}">🔗 Copy link</button>
+            <a style="${menuItemStyle}" href="https://wa.me/?text=${encText}%20${encUrl}" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
+            <a style="${menuItemStyle}" href="https://twitter.com/intent/tweet?text=${encText}&url=${encUrl}" target="_blank" rel="noopener noreferrer">𝕏 Post on X</a>
+            <a style="${menuItemStyle}" href="https://www.reddit.com/submit?url=${encUrl}&title=${encText}" target="_blank" rel="noopener noreferrer">🟠 Reddit</a>
+            <a style="${menuItemStyle}" href="https://t.me/share/url?url=${encUrl}&text=${encText}" target="_blank" rel="noopener noreferrer">✈️ Telegram</a>
+            <a style="${menuItemStyle}" href="https://www.linkedin.com/sharing/share-offsite/?url=${encUrl}" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
+            <div style="border-top:1px solid var(--border);margin:0.25rem 0;"></div>
+            <button type="button" style="${menuItemStyle}font-weight:600;" data-share-png="${escapeHtml(story.event_id)}">🖼️ Download Card (4:5)</button>
+          </div>
+        </div>
       </div>
       <h2>${escapeHtml(story.headline)}</h2>
       ${mediaHtml}
@@ -1006,7 +1008,6 @@ async function loadCurrentShard() {
 
     renderFeed();
 
-    // Scroll to deep-linked story if URL has #story-<event_id>
     if (window.location.hash.startsWith("#story-")) {
       const target = document.getElementById(window.location.hash.slice(1));
       if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -1052,6 +1053,10 @@ function mountBackToTopButton() {
 }
 
 function bindEvents() {
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest(".share-menu-wrap")) closeAllShareMenus();
+  });
+
   document.getElementById("themeSelect").addEventListener("change", (e) => {
     state.theme = e.target.value;
     savePreferences();
@@ -1149,11 +1154,34 @@ function bindEvents() {
   });
 
   document.getElementById("storyFeed").addEventListener("click", (e) => {
-    const shareBtn = e.target.closest("button[data-share-id]");
-    if (shareBtn) {
-      generateAndShareStoryCard(shareBtn.dataset.shareId, shareBtn);
+    const toggleBtn = e.target.closest("button[data-share-toggle]");
+    if (toggleBtn) {
+      e.stopPropagation();
+      const menu = toggleBtn.parentElement.querySelector(".share-dropdown-menu");
+      const wasHidden = menu.classList.contains("hidden");
+      closeAllShareMenus();
+      if (wasHidden) menu.classList.remove("hidden");
       return;
     }
+
+    const copyBtn = e.target.closest("button[data-share-copy]");
+    if (copyBtn) {
+      const url = copyBtn.dataset.shareCopy;
+      if (navigator.clipboard) navigator.clipboard.writeText(url).catch(() => {});
+      copyBtn.textContent = "✓ Link Copied";
+      setTimeout(() => {
+        copyBtn.textContent = "🔗 Copy link";
+        closeAllShareMenus();
+      }, 1200);
+      return;
+    }
+
+    const pngBtn = e.target.closest("button[data-share-png]");
+    if (pngBtn) {
+      downloadPortraitShareCard(pngBtn.dataset.sharePng, pngBtn);
+      return;
+    }
+
     const kwBtn = e.target.closest("button[data-card-kw]");
     if (kwBtn) {
       state.activeKeyword = kwBtn.dataset.cardKw;
@@ -1181,7 +1209,10 @@ function bindEvents() {
     if (e.target === modal) closeModal();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeModal();
+    if (e.key === "Escape") {
+      closeModal();
+      closeAllShareMenus();
+    }
   });
 
   document.getElementById("sourceSearchInput").addEventListener("input", (e) => {
