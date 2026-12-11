@@ -26,11 +26,12 @@ export async function onRequestGet(context) {
       const data = await resp.json();
       const story = (data.stories || []).find((s) => s.event_id === id);
       if (story) {
-        title = `${story.headline} | Broadsheet Brief`;
+        title = story.headline;
         const firstPoint = story.consensus_brief?.[0]?.text || "";
+        const srcCount = (story.sources || []).length;
         description = firstPoint
-          ? `${firstPoint} (${(story.sources || []).length} sources verified)`
-          : description;
+          ? `${firstPoint.slice(0, 140)}${firstPoint.length > 140 ? "…" : ""} (${srcCount} sources)`
+          : `${srcCount} sources verified on Broadsheet Brief.`;
         if (story.image_url && story.image_url.startsWith("http")) {
           image = story.image_url;
         }

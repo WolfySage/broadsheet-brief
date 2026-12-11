@@ -468,23 +468,27 @@ function renderAboutPage() {
       </p>
     </div>
 
-    <div class="about-card">
-      <h3>Support Independent Publishing (Tip Jar)</h3>
-      <p class="meta-text">
-        Broadsheet Brief is free with unlocked features for everyone. If it saves you time each day, voluntary contributions help keep our feeds and servers running:
-      </p>
-      <div class="support-grid">
-        <div class="support-box">
-          <strong>International / Card Tip Jar</strong>
-          <p class="meta-text">Voluntary one-time contribution via Dodo Payments.</p>
-          <a class="btn-secondary" href="${DODO_TIP_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block;text-decoration:none;margin-top:0.35rem;">
-            Support via Card / Dodo →
-          </a>
+    <div class="support-grid">
+        <div class="support-box" style="display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:1rem;">
+          <div>
+            <strong>Support Our Work</strong>
+            <p class="meta-text" style="margin-top:0.35rem;">
+              Help keep Broadsheet Brief independent, ad-free, and open to everyone.
+            </p>
+          </div>
+          <div style="margin-top:0.85rem;">
+            <a class="btn-secondary" href="${DODO_TIP_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block;text-decoration:none;padding:0.5rem 1rem;">
+              ☕ Buy Us a Coffee →
+            </a>
+            <div class="meta-text" style="margin-top:0.5rem;font-size:0.75rem;">
+              Cards • Apple Pay • Google Pay via Dodo
+            </div>
+          </div>
         </div>
-        <div class="support-box">
+        <div class="support-box" style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:1rem;">
           <strong>UPI Support (India)</strong>
-          <p class="meta-text">Scan with Paytm, GPay, PhonePe, or any UPI app.</p>
-          <img src="./assets/upi-qr.jpg" alt="UPI QR Code" style="max-width:145px;border-radius:6px;margin-top:0.35rem;border:1px solid var(--border);" onerror="this.style.display='none'" />
+          <p class="meta-text" style="margin-top:0.35rem;">Scan with Paytm, GPay, PhonePe, or any UPI app.</p>
+          <img src="./assets/upi-qr.jpg" alt="UPI QR Code" style="max-width:145px;border-radius:6px;margin:0.5rem auto 0;display:block;border:1px solid var(--border);" onerror="this.style.display='none'" />
         </div>
       </div>
     </div>
@@ -1160,7 +1164,17 @@ function bindEvents() {
       const menu = toggleBtn.parentElement.querySelector(".share-dropdown-menu");
       const wasHidden = menu.classList.contains("hidden");
       closeAllShareMenus();
-      if (wasHidden) menu.classList.remove("hidden");
+      if (wasHidden) {
+        const rect = toggleBtn.getBoundingClientRect();
+        if (rect.left < window.innerWidth / 2) {
+          menu.style.left = "0";
+          menu.style.right = "auto";
+        } else {
+          menu.style.right = "0";
+          menu.style.left = "auto";
+        }
+        menu.classList.remove("hidden");
+      }
       return;
     }
 
