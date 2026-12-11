@@ -468,6 +468,12 @@ function renderAboutPage() {
       </p>
     </div>
 
+    <div class="about-card">
+      <h3>Support Independent Publishing (Tip Jar)</h3>
+      <p class="meta-text">
+        Broadsheet Brief is free with unlocked features for everyone. If it saves you time each day, voluntary contributions help keep our feeds and servers running:
+      </p>
+      
     <div class="support-grid">
         <div class="support-box" style="display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:1rem;">
           <div>
