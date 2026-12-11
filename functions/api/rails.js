@@ -1,48 +1,61 @@
-// functions/api/rails.js — Cloudflare Pages Edge Function (60s live cache)
+// functions/api/rails.js
+// Cloudflare Pages Edge Function: 60s live sports scoreboards, Google Trends, and edge geo.
 
-const TOURNAMENTS = [
-  ["epl", "Premier League", "soccer/eng.1", false],
-  ["ucl", "UEFA Champions League", "soccer/uefa.champions", false],
-  ["uel", "UEFA Europa League", "soccer/uefa.europa", false],
-  ["uecl", "UEFA Conference League", "soccer/uefa.europa.conf", false],
-  ["laliga", "La Liga", "soccer/esp.1", false],
-  ["bundesliga", "Bundesliga", "soccer/ger.1", false],
-  ["seriea", "Serie A", "soccer/ita.1", false],
-  ["ligue1", "Ligue 1", "soccer/fra.1", false],
-  ["nba", "NBA", "basketball/nba", false],
-  ["nhl", "NHL", "hockey/nhl", false],
-  ["atp", "ATP Tennis", "tennis/atp", false],
-  ["wta", "WTA Tennis", "tennis/wta", false],
-  ["f1", "Formula 1", "racing/f1", false],
-  ["ufc", "UFC / MMA", "mma/ufc", false],
-  ["fifa", "FIFA International", "soccer/fifa.world", true],
-  ["euro", "UEFA Euro", "soccer/uefa.euro", true],
-  ["copa", "Copa América", "soccer/conmebol.america", true],
-  ["cricket_int", "International Cricket", "cricket/8039", true],
-  ["ipl", "IPL Cricket", "cricket/8048", true],
-  ["t20wc", "ICC T20 World Cup", "cricket/8604", true],
-  ["olympics", "Olympic Games", "olympics/summer", true],
+const ESPN_LEAGUES = [
+  { key: "uel", label: "UEFA Europa League", path: "soccer/uefa.europa" },
+  { key: "uecl", label: "UEFA Conference League", path: "soccer/uefa.europa.conf" },
+  { key: "ucl", label: "UEFA Champions League", path: "soccer/uefa.champions" },
+  { key: "epl", label: "Premier League", path: "soccer/eng.1" },
+  { key: "laliga", label: "La Liga", path: "soccer/esp.1" },
+  { key: "bundesliga", label: "Bundesliga", path: "soccer/ger.1" },
+  { key: "seriea", label: "Serie A", path: "soccer/ita.1" },
+  { key: "ligue1", label: "Ligue 1", path: "soccer/fra.1" },
+  { key: "nba", label: "NBA", path: "basketball/nba" },
+  { key: "nhl", label: "NHL", path: "hockey/nhl" },
+  { key: "atp", label: "ATP Tennis", path: "tennis/atp" },
 ];
 
-function yyyymmdd(offsetDays = 0) {
-  const d = new Date(Date.now() + offsetDays * 86400000);
-  return d.toISOString().slice(0, 10).replace(/-/g, "");
+const STATE_ORDER = { in: 0, pre: 1, post: 2 };
+
+function decodeXml(str = "") {
+  return str
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .trim();
 }
 
 async function fetchTrends(geo) {
   try {
-    const resp = await fetch(`https://trends.google.com/trending/rss?geo=${geo}`, {
-      headers: { "User-Agent": "BroadsheetBrief/2.4" },
+    const res = await fetch(`https://trends.google.com/trending/rss?geo=${geo}`, {
+      headers: { "User-Agent": "Mozilla/5.0 (compatible; BroadsheetBrief/2.4)" },
     });
-    if (!resp.ok) return [];
-    const xml = await resp.text();
+    if (!res.ok) return [];
+    const xml = await res.text();
     const items = [];
-    const blocks = xml.split("<item>").slice(1, 11);
-    for (const block of blocks) {
-      const title = (block.match(/<title>(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?<\/title>/) || [])[1] || "";
-      const traffic = (block.match(/<ht:approx_traffic>(.*?)<\/ht:approx_traffic>/) || [])[1] || "";
-      const url = (block.match(/<link>(.*?)<\/link>/) || [])[1] || "https://trends.google.com/trending";
-      if (title.trim()) items.push({ title: title.trim(), traffic: traffic.trim(), url: url.trim() });
+    const itemRegex = /<item>([\s\S]*?)<\/item>/g;
+    let match;
+
+    while ((match = itemRegex.exec(xml)) !== null && items.length < 10) {
+      const block = match[1];
+      const titleMatch = block.match(/<title>([\s\S]*?)<\/title>/);
+      const trafficMatch = block.match(/<ht:approx_traffic>([\s\S]*?)<\/ht:approx_traffic>/);
+      const newsUrlMatch = block.match(/<ht:news_item_url>([\s\S]*?)<\/ht:news_item_url>/);
+
+      const title = titleMatch ? decodeXml(titleMatch[1]) : "";
+      if (!title) continue;
+
+      const traffic = trafficMatch ? decodeXml(trafficMatch[1]) : "";
+      const directNewsUrl = newsUrlMatch ? decodeXml(newsUrlMatch[1]) : "";
+      const safeUrl =
+        directNewsUrl && directNewsUrl.startsWith("http")
+          ? directNewsUrl
+          : `https://www.google.com/search?q=${encodeURIComponent(title)}&tbm=nws`;
+
+      items.push({ title, traffic, url: safeUrl });
     }
     return items;
   } catch {
@@ -50,98 +63,100 @@ async function fetchTrends(geo) {
   }
 }
 
-async function fetchLeague([code, label, path, isPeriodic], dates) {
-  const eventsById = new Map();
-  for (const day of dates) {
-    try {
-      const resp = await fetch(
-        `https://site.api.espn.com/apis/site/v2/sports/${path}/scoreboard?dates=${day}`,
-        { headers: { "User-Agent": "BroadsheetBrief/2.4" } }
-      );
-      if (!resp.ok) continue;
-      const data = await resp.json();
-      for (const ev of data.events || []) {
-        eventsById.set(String(ev.id || ev.name), ev);
-      }
-    } catch {
-      continue;
-    }
-  }
+async function fetchLeague(league) {
+  try {
+    const res = await fetch(
+      `https://site.api.espn.com/apis/site/v2/sports/${league.path}/scoreboard`,
+      { headers: { "User-Agent": "BroadsheetBrief/2.4" } }
+    );
+    if (!res.ok) return null;
+    const data = await res.json();
+    const events = data.events || [];
+    if (!events.length) return null;
 
-  const rawEvents = [...eventsById.values()];
-  if (rawEvents.length === 0) return null;
+    const matches = events.map((ev) => {
+      const comp = (ev.competitions && ev.competitions[0]) || {};
+      const competitors = comp.competitors || [];
+      const home = competitors.find((c) => c.homeAway === "home") || competitors[0] || {};
+      const away = competitors.find((c) => c.homeAway === "away") || competitors[1] || {};
+      const statusObj = ev.status || {};
+      const typeObj = statusObj.type || {};
+      const state = typeObj.state || "pre"; // "in" | "pre" | "post"
 
-  let liveCount = 0;
-  let upcomingCount = 0;
-  const matches = rawEvents.slice(0, 10).map((ev) => {
-    const st = ev?.status?.type || {};
-    const state = st.state || "pre";
-    const status = st.shortDetail || st.description || "Scheduled";
-    if (state === "in") liveCount += 1;
-    else if (state === "pre") upcomingCount += 1;
-
-    const comps = ev?.competitions?.[0]?.competitors || [];
-    if (comps.length >= 2) {
-      const [t1, t2] = comps;
       return {
         name: ev.shortName || ev.name || "",
-        home: t1?.team?.abbreviation || t1?.team?.displayName || "",
-        home_score: t1?.score || "",
-        away: t2?.team?.abbreviation || t2?.team?.displayName || "",
-        away_score: t2?.score || "",
-        status,
+        home: home.team?.abbreviation || home.team?.shortDisplayName || "",
+        away: away.team?.abbreviation || away.team?.shortDisplayName || "",
+        home_score: home.score ?? "0",
+        away_score: away.score ?? "0",
+        status: typeObj.shortDetail || typeObj.detail || "Scheduled",
         state,
         date: ev.date || "",
       };
-    }
-    return { name: ev.name || "", home: "", home_score: "", away: "", away_score: "", status, state, date: ev.date || "" };
-  });
+    });
 
-  const rank = { in: 0, pre: 1, post: 2 };
-  matches.sort((a, b) => (rank[a.state] ?? 3) - (rank[b.state] ?? 3) || a.date.localeCompare(b.date));
+    // Sort strictly: LIVE ("in") -> Upcoming ("pre") -> Completed ("post"), then by start time
+    matches.sort((a, b) => {
+      const sDiff = (STATE_ORDER[a.state] ?? 3) - (STATE_ORDER[b.state] ?? 3);
+      if (sDiff !== 0) return sDiff;
+      return (a.date || "").localeCompare(b.date || "");
+    });
 
-  let score = liveCount * 100 + upcomingCount * 20 + matches.length;
-  if (isPeriodic && (liveCount > 0 || upcomingCount > 0)) score += 50;
+    const liveCount = matches.filter((m) => m.state === "in").length;
+    const upcomingCount = matches.filter((m) => m.state === "pre").length;
 
-  return {
-    score,
-    code,
-    board: {
-      label,
-      is_live: liveCount > 0,
-      live_count: liveCount,
-      upcoming_count: upcomingCount,
-      is_periodic: isPeriodic,
-      matches: matches.slice(0, 6),
-    },
-  };
+    return {
+      key: league.key,
+      payload: {
+        label: league.label,
+        is_live: liveCount > 0,
+        live_count: liveCount,
+        upcoming_count: upcomingCount,
+        is_periodic: false,
+        matches, // Uncapped: returns all active, overlapping, and recent matches
+      },
+    };
+  } catch {
+    return null;
+  }
 }
 
-export async function onRequestGet() {
-  const dates = [yyyymmdd(0), yyyymmdd(1)];
-  const [trendsIN, trendsUS, leagueResults] = await Promise.all([
+export async function onRequestGet(context) {
+  const cf = context.request.cf || {};
+  const geo = {
+    city: cf.city || "Delhi",
+    country: cf.country || "IN",
+    lat: cf.latitude ? Number(cf.latitude) : 28.6139,
+    lon: cf.longitude ? Number(cf.longitude) : 77.209,
+    timezone: cf.timezone || "Asia/Kolkata",
+  };
+
+  const [inTrends, usTrends, ...leagueResults] = await Promise.all([
     fetchTrends("IN"),
     fetchTrends("US"),
-    Promise.all(TOURNAMENTS.map((t) => fetchLeague(t, dates))),
+    ...ESPN_LEAGUES.map(fetchLeague),
   ]);
 
-  const active = leagueResults.filter(Boolean).sort((a, b) => b.score - a.score);
   const sports_scoreboards = {};
-  for (const item of active) {
-    sports_scoreboards[item.code] = item.board;
+  for (const item of leagueResults) {
+    if (item && item.payload.matches.length > 0) {
+      sports_scoreboards[item.key] = item.payload;
+    }
   }
 
-  return new Response(
-    JSON.stringify({
-      generated_at: new Date().toISOString(),
-      trends: { IN: trendsIN, US: trendsUS },
-      sports_scoreboards,
-    }),
-    {
-      headers: {
-        "Content-Type": "application/json; charset=utf-8",
-        "Cache-Control": "public, s-maxage=60, stale-while-revalidate=120",
-      },
-    }
-  );
+  const body = {
+    generated_at: new Date().toISOString(),
+    geo,
+    trends: { IN: inTrends, US: usTrends },
+    sports_scoreboards,
+  };
+
+  return new Response(JSON.stringify(body), {
+    status: 200,
+    headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      // Browsers always revalidate; Cloudflare Edge caches for 60 seconds
+      "Cache-Control": "public, max-age=0, s-maxage=60",
+    },
+  });
 }

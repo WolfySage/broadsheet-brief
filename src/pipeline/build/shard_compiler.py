@@ -1,7 +1,8 @@
 """
 src/pipeline/build/shard_compiler.py
 
-Stage 4A (v2.3): Compiles verified StoryCards into per-language static JSON shards
+Stage 4A (v2.5): Compiles verified StoryCards into per-language static JSON shards
+with a 48–72h rolling recency window (no empty desks, developing stories stay bumped),
 and emits dist/data/meta.json with finalized sections, dynamic In Focus events,
 language-scoped source metadata, and the tone-matched daily quote.
 
@@ -12,7 +13,8 @@ from __future__ import annotations
 
 import json
 import os
-from datetime import datetime, timezone
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -28,6 +30,11 @@ QUOTES_PATH = PROJECT_ROOT / "config" / "quotes_bank.json"
 DATA_DIR = PROJECT_ROOT / "data"
 DIST_DATA_DIR = PROJECT_ROOT / "dist" / "data"
 
+FAST_DESKS = {"national", "international", "sports", "war_peace"}
+FAST_WINDOW_HOURS = 48
+SLOW_WINDOW_HOURS = 72
+MAX_PER_SECTION = 16
+
 BROADSHEET_SECTIONS = [
     {"id": "all", "label": "All"},
     {"id": "national", "label": "National"},
@@ -41,6 +48,76 @@ BROADSHEET_SECTIONS = [
     {"id": "misc", "label": "Misc"},
     {"id": "weekly_editorial", "label": "Weekly Editorial"},
 ]
+
+
+def _parse_iso(ts: str | None) -> datetime | None:
+    if not ts:
+        return None
+    try:
+        dt = datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+        return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+    except ValueError:
+        return None
+
+
+def _card_recency(card: StoryCard, fallback: datetime) -> datetime:
+    timestamps: list[datetime] = []
+    for s in card.sources:
+        dt = _parse_iso(s.published_at)
+        if dt:
+            timestamps.append(dt)
+    for u in card.timeline_updates:
+        dt = _parse_iso(u.timestamp)
+        if dt:
+            timestamps.append(dt)
+    return max(timestamps) if timestamps else fallback
+
+
+def _merge_rolling_window(
+    new_stories: list[StoryCard],
+    prev_path: Path,
+    now: datetime,
+) -> list[StoryCard]:
+    """Carry forward active stories within their 48h/72h desk window and bump updated ones."""
+    merged_by_id: dict[str, tuple[StoryCard, datetime]] = {}
+
+    if prev_path.exists():
+        try:
+            prev_data = json.loads(prev_path.read_text(encoding="utf-8"))
+            for raw in prev_data.get("stories", []):
+                try:
+                    card = StoryCard.model_validate(raw)
+                except Exception:
+                    continue
+                recency = _card_recency(card, now - timedelta(hours=12))
+                window_h = FAST_WINDOW_HOURS if card.section in FAST_DESKS else SLOW_WINDOW_HOURS
+                if now - recency <= timedelta(hours=window_h):
+                    merged_by_id[card.event_id] = (card, recency)
+        except Exception as exc:
+            print(f"  [rolling] Could not read previous shard {prev_path.name}: {exc}")
+
+    # Freshly synthesized stories always overwrite older versions and get current recency
+    for card in new_stories:
+        merged_by_id[card.event_id] = (card, max(_card_recency(card, now), now - timedelta(minutes=5)))
+
+    # Group by section, sort newest/breaking first, and cap per desk to keep shard lean
+    by_section: dict[str, list[tuple[StoryCard, datetime]]] = defaultdict(list)
+    for card, recency in merged_by_id.values():
+        by_section[card.section].append((card, recency))
+
+    final_items: list[tuple[StoryCard, datetime]] = []
+    for sec, items in by_section.items():
+        items.sort(
+            key=lambda pair: (pair[0].status_flag == "BREAKING", pair[1]),
+            reverse=True,
+        )
+        final_items.extend(items[:MAX_PER_SECTION])
+
+    final_items.sort(
+        key=lambda pair: (pair[0].status_flag == "BREAKING", pair[1]),
+        reverse=True,
+    )
+    return [card for card, _ in final_items]
 
 
 def _collect_source_metadata(
@@ -149,7 +226,12 @@ def main() -> None:
         with in_path.open("r", encoding="utf-8") as f:
             raw_cards = json.load(f)
 
-        stories = [StoryCard.model_validate(card) for card in raw_cards]
+        new_stories = [StoryCard.model_validate(card) for card in raw_cards]
+        lang_dir = DIST_DATA_DIR / lang_code
+        lang_dir.mkdir(parents=True, exist_ok=True)
+        out_path = lang_dir / "latest.json"
+
+        stories = _merge_rolling_window(new_stories, out_path, now)
         top_headlines_by_lang[lang_code] = [s.headline for s in stories[:4]]
 
         shard = LanguageShard(
@@ -159,13 +241,8 @@ def main() -> None:
             story_count=len(stories),
             stories=stories,
         )
-
-        lang_dir = DIST_DATA_DIR / lang_code
-        lang_dir.mkdir(parents=True, exist_ok=True)
-        out_path = lang_dir / "latest.json"
         out_path.write_text(shard.model_dump_json(indent=2), encoding="utf-8")
 
-        # Dynamic "In Focus" events: auto-promote any story with >= 3 distinct sources
         in_focus_by_lang[lang_code] = [
             {
                 "event_id": s.event_id,
@@ -188,8 +265,8 @@ def main() -> None:
             }
         )
         print(
-            f"  [{lang_code}] Compiled {len(stories)} stories "
-            f"(In Focus: {len(in_focus_by_lang[lang_code])}) -> "
+            f"  [{lang_code}] Compiled {len(stories)} active stories "
+            f"(+{len(new_stories)} fresh | In Focus: {len(in_focus_by_lang[lang_code])}) -> "
             f"{out_path.relative_to(PROJECT_ROOT)}"
         )
 
