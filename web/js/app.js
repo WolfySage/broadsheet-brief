@@ -473,7 +473,7 @@ function renderAboutPage() {
       <p class="meta-text">
         Broadsheet Brief is free with unlocked features for everyone. If it saves you time each day, voluntary contributions help keep our feeds and servers running:
       </p>
-      
+
     <div class="support-grid">
         <div class="support-box" style="display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:1rem;">
           <div>
@@ -708,12 +708,25 @@ async function downloadPortraitShareCard(eventId, itemEl) {
     ctx.lineWidth = 10;
     ctx.strokeRect(36, 36, 1008, 1278);
 
+    const logoImg = await new Promise((resolve) => {
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = () => resolve(null);
+      img.src = "./assets/broadsheet-logo.png";
+    });
+
+    let mastheadX = 80;
+    if (logoImg) {
+      ctx.drawImage(logoImg, 80, 74, 84, 84);
+      mastheadX = 182;
+    }
+
     ctx.fillStyle = "#1b365d";
     ctx.font = "bold 40px Georgia, serif";
-    ctx.fillText("BROADSHEET BRIEF", 80, 118);
+    ctx.fillText("BROADSHEET BRIEF", mastheadX, 116);
     ctx.fillStyle = "#6c6255";
     ctx.font = "italic 25px Georgia, serif";
-    ctx.fillText("The news, cross-examined.", 80, 156);
+    ctx.fillText("The news, cross-examined.", mastheadX, 152);
 
     ctx.strokeStyle = "#c9bfa8";
     ctx.lineWidth = 2;
