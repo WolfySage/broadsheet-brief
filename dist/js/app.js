@@ -1,4 +1,6 @@
-/* web/js/app.js — Broadsheet Brief (v2.4) by AtrangiLabs */
+/* web/js/app.js — Broadsheet Brief (v2.5) by Atrangi Media & AtrangiLabs */
+
+const DODO_TIP_URL = "https://checkout.dodopayments.com/buy/pdt_0NtriXzwnnTEp7aXek8kh?quantity=1";
 
 const STORAGE_KEYS = {
   theme: "broadsheet_theme",
@@ -7,33 +9,33 @@ const STORAGE_KEYS = {
   muted: "broadsheet_muted_sources",
   hideRail: "broadsheet_hide_mobile_rail",
   trendGeo: "broadsheet_trend_geo",
-  selectedLeagues: "broadsheet_selected_leagues",
 };
 
 const ATRANGI_PRODUCTS = [
   {
-    name: "ZeroRepeat",
-    tagline: "Stop YouTube repeats & declutter Google Search with local-first session memory.",
+    name: "AtrangiLabs Utilities (Live Beta)",
+    tagline: "Free, unlimited, zero-paywall browser tools: Exam Form Kit Builder (UPSC/SSC/CGL presets), PDF & Image resizers, and Age/CGPA calculators.",
+    url: "https://atrangilabs.com",
+    cta: "Open AtrangiLabs.com →",
+  },
+  {
+    name: "ZeroRepeat Extension",
+    tagline: "Stop YouTube repeats & declutter Google Search with local session memory — free for Chrome and Firefox.",
     url: "https://wolfysage.github.io/zerorepeat/",
-    cta: "Visit ZeroRepeat →",
+    cta: "Get ZeroRepeat →",
   },
   {
     name: "Broadsheet Brief",
-    tagline: "Multi-source verified news with zero tracking, zero paywalls, and custom source priority.",
-    url: "#",
+    tagline: "Multi-source verified news by Atrangi Media with zero paywalls, verified quotes, and custom outlet priority.",
+    url: "https://broadsheetbrief.in",
     cta: "You are reading it",
-  },
-  {
-    name: "Vacancy Brief (Coming Soon)",
-    tagline: "Clean, automated static tracker for UPSC, State PSCs, SSC, PSU, and University notifications.",
-    url: "https://github.com/wolfysage",
-    cta: "Follow AtrangiLabs on GitHub →",
   },
 ];
 
 const state = {
   meta: null,
   rails: null,
+  weatherCity: "",
   theme: "parchment",
   lang: "en",
   activeSection: "all",
@@ -49,7 +51,6 @@ const state = {
   mutedSources: new Set(),
   hideRailMobile: false,
   trendGeo: "IN",
-  selectedLeagues: ["epl", "ucl", "nba", "f1", "atp", "nhl"],
   activeLeagueIndex: 0,
   promoSlideIndex: 0,
 };
@@ -75,7 +76,7 @@ function normalizeTz(str) {
 
 function formatLocalMatchTime(isoDate, fallbackStatus, matchState) {
   if (matchState === "in") {
-    return `<span class="live-pill">● LIVE</span>${escapeHtml(fallbackStatus || "In Progress")}`;
+    return `<span class="live-pill">● LIVE</span> ${escapeHtml(fallbackStatus || "In Progress")}`;
   }
   if (matchState === "post") {
     return escapeHtml(fallbackStatus || "FT");
@@ -127,21 +128,53 @@ function describeWeatherCode(code) {
   return "🌤️ Fair";
 }
 
-async function loadLocalWeather() {
+async function loadLocalWeather(geo) {
   const el = document.getElementById("liveWeather");
+  const city = geo?.city || "Delhi";
+  const lat = geo?.lat ?? 28.6139;
+  const lon = geo?.lon ?? 77.209;
+
   try {
     const resp = await fetch(
-      "https://api.open-meteo.com/v1/forecast?latitude=28.6139&longitude=77.2090&current=temperature_2m,weather_code&timezone=auto"
+      `https://api.open-meteo.com/v1/forecast?latitude=${encodeURIComponent(lat)}&longitude=${encodeURIComponent(lon)}&current=temperature_2m,weather_code&timezone=auto`,
+      { cache: "no-store" }
     );
     if (!resp.ok) return;
     const data = await resp.json();
     const temp = Math.round(data?.current?.temperature_2m);
     const cond = describeWeatherCode(data?.current?.weather_code);
     if (!Number.isNaN(temp)) {
-      el.textContent = `Delhi ${temp}°C ${cond}`;
+      el.textContent = `${city} ${temp}°C ${cond}`;
+      state.weatherCity = city;
     }
   } catch {
-    el.textContent = "Delhi";
+    el.textContent = city;
+  }
+}
+
+async function fetchLiveRails(isInitial = false) {
+  try {
+    let resp = await fetch(`/api/rails?t=${Date.now()}`, { cache: "no-store" }).catch(() => null);
+    if (!resp || !resp.ok) {
+      resp = await fetch(`./data/rails.json?t=${Date.now()}`, { cache: "no-store" }).catch(() => null);
+    }
+    if (!resp || !resp.ok) return;
+    const fresh = await resp.json();
+    state.rails = fresh;
+
+    if (fresh.geo && (isInitial || fresh.geo.city !== state.weatherCity)) {
+      loadLocalWeather(fresh.geo);
+    } else if (isInitial && !state.weatherCity) {
+      loadLocalWeather(null);
+    }
+
+    if (!isInitial && state.activeSection !== "about") {
+      const filtered = getFilteredStories();
+      renderLeftRail(filtered);
+      renderRightRail(filtered);
+    }
+  } catch {
+    if (isInitial && !state.weatherCity) loadLocalWeather(null);
   }
 }
 
@@ -425,32 +458,33 @@ function renderAboutPage() {
     <div class="about-card">
       <h2>About Broadsheet Brief</h2>
       <p>
-        <strong>Broadsheet Brief</strong> is an independent, zero-tracking digital broadsheet built to cut through
-        headline noise. Every multi-source story surfaces corroborated facts backed by verbatim quotes verified
-        through a deterministic guardrail—and lets you reorder or mute any outlet locally in your browser.
+        <strong>Broadsheet Brief</strong> is an independent digital broadsheet published by <strong>Atrangi Media</strong>
+        and engineered by <strong>AtrangiLabs</strong>. Every multi-source story surfaces corroborated facts backed by
+        verbatim quotes verified through a deterministic guardrail—and lets you reorder or mute any outlet locally in your browser.
       </p>
       <p class="meta-text">
-        No accounts. No algorithms tracking your clicks. Refreshing every morning at 5:30 AM IST and throughout the day.
+        Editorial tips &amp; corrections: <a href="mailto:editor@broadsheetbrief.in">editor@broadsheetbrief.in</a> •
+        General inquiries: <a href="mailto:contact@broadsheetbrief.in">contact@broadsheetbrief.in</a>
       </p>
     </div>
 
     <div class="about-card">
-      <h3>Support Independent Tools (Tip Jar)</h3>
+      <h3>Support Independent Publishing (Tip Jar)</h3>
       <p class="meta-text">
-        Broadsheet Brief is free with unlocked features for everyone. If it saves you time each morning, you can support ongoing development:
+        Broadsheet Brief is free with unlocked features for everyone. If it saves you time each day, voluntary contributions help keep our feeds and servers running:
       </p>
       <div class="support-grid">
         <div class="support-box">
           <strong>International / Card Tip Jar</strong>
           <p class="meta-text">Voluntary one-time contribution via Dodo Payments.</p>
-          <a class="btn-secondary" href="https://wolfysage.github.io/zerorepeat/" target="_blank" rel="noopener noreferrer" style="display:inline-block;text-decoration:none;margin-top:0.35rem;">
-            Support via Tip Jar →
+          <a class="btn-secondary" href="${DODO_TIP_URL}" target="_blank" rel="noopener noreferrer" style="display:inline-block;text-decoration:none;margin-top:0.35rem;">
+            Support via Card / Dodo →
           </a>
         </div>
         <div class="support-box">
           <strong>UPI Support (India)</strong>
-          <p class="meta-text">Scan QR or copy UPI ID (drop your QR image at <code>web/assets/upi-qr.png</code>).</p>
-          <img src="./assets/upi-qr.png" alt="UPI QR Code" style="max-width:130px;border-radius:6px;margin-top:0.35rem;" onerror="this.style.display='none'" />
+          <p class="meta-text">Scan with Paytm, GPay, PhonePe, or any UPI app.</p>
+          <img src="./assets/upi-qr.jpg" alt="UPI QR Code" style="max-width:145px;border-radius:6px;margin-top:0.35rem;border:1px solid var(--border);" onerror="this.style.display='none'" />
         </div>
       </div>
     </div>
@@ -484,7 +518,7 @@ function renderLeftRail(filteredStories) {
         `
         )
         .join("")}</ul>`
-    : `<p class="meta-text">Live trends refresh automatically with each edition.</p>`;
+    : `<p class="meta-text">Live trends refresh every 60 seconds.</p>`;
 
   const entityCounts = new Map();
   for (const s of filteredStories) {
@@ -524,6 +558,16 @@ function renderLeftRail(filteredStories) {
         }
       </div>
       <div class="rail-chip-grid">${entitiesHtml || '<span class="meta-text">No topics in view.</span>'}</div>
+    </div>
+
+    <div class="rail-section" style="border-top:1px dashed var(--border);padding-top:0.75rem;">
+      <h3 class="rail-title">Free Tools by AtrangiLabs</h3>
+      <p class="meta-text" style="margin:0.35rem 0 0.5rem;">
+        Exam Form Kit Builder (UPSC/SSC/CGL), PDF &amp; Image tools, and ZeroRepeat — free, unlimited, no paywalls.
+      </p>
+      <a class="source-link" href="https://atrangilabs.com" target="_blank" rel="noopener noreferrer">
+        Visit AtrangiLabs.com →
+      </a>
     </div>
   `;
 }
@@ -591,13 +635,152 @@ function renderRightRail(filteredStories) {
       <div class="league-pills">${leagueSelectorHtml}</div>
       ${
         currentBoard
-          ? `<div class="meta-text" style="margin-bottom:0.45rem;font-weight:700;">${escapeHtml(currentBoard.label)}</div>`
+          ? `<div class="meta-text" style="margin-bottom:0.45rem;font-weight:700;">${escapeHtml(currentBoard.label)} (${currentBoard.matches.length})</div>`
           : ""
       }
       ${scoresHtml}
     </div>
     ${visualHtml}
   `;
+}
+
+function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
+  const words = String(text || "").split(/\s+/);
+  let line = "";
+  let linesDrawn = 0;
+
+  for (let n = 0; n < words.length; n++) {
+    const testLine = line ? `${line} ${words[n]}` : words[n];
+    if (ctx.measureText(testLine).width > maxWidth && line) {
+      linesDrawn += 1;
+      if (linesDrawn >= maxLines) {
+        ctx.fillText(line.slice(0, -1) + "…", x, y);
+        return y + lineHeight;
+      }
+      ctx.fillText(line, x, y);
+      line = words[n];
+      y += lineHeight;
+    } else {
+      line = testLine;
+    }
+  }
+  if (line) {
+    ctx.fillText(line, x, y);
+    y += lineHeight;
+  }
+  return y;
+}
+
+async function generateAndShareStoryCard(eventId, btnEl) {
+  const story = state.stories.find((s) => s.event_id === eventId);
+  if (!story) return;
+
+  const originalLabel = btnEl.textContent;
+  btnEl.textContent = "Creating card...";
+  btnEl.disabled = true;
+
+  try {
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 1080;
+    const ctx = canvas.getContext("2d");
+
+    // Parchment background & border
+    ctx.fillStyle = "#f7f3e8";
+    ctx.fillRect(0, 0, 1080, 1080);
+    ctx.strokeStyle = "#2c241b";
+    ctx.lineWidth = 10;
+    ctx.strokeRect(36, 36, 1008, 1008);
+
+    // Masthead
+    ctx.fillStyle = "#1b365d";
+    ctx.font = "bold 36px Georgia, serif";
+    ctx.fillText("BROADSHEET BRIEF", 80, 110);
+    ctx.fillStyle = "#6c6255";
+    ctx.font = "italic 24px Georgia, serif";
+    ctx.fillText("The news, cross-examined.", 80, 146);
+
+    // Divider
+    ctx.strokeStyle = "#c9bfa8";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(80, 175);
+    ctx.lineTo(1000, 175);
+    ctx.stroke();
+
+    // Status & source count badge
+    const badgeText = `${story.status_flag.replace(/_/g, " ")}  •  ${(story.sources || []).length} SOURCES`;
+    ctx.fillStyle = "#8b2635";
+    ctx.font = "bold 22px system-ui, sans-serif";
+    ctx.fillText(badgeText, 80, 225);
+
+    // Headline
+    ctx.fillStyle = "#1a1612";
+    ctx.font = "bold 46px Georgia, serif";
+    let y = wrapCanvasText(ctx, story.headline, 80, 295, 920, 58, 4);
+
+    // Consensus bullets
+    y += 26;
+    ctx.fillStyle = "#6c6255";
+    ctx.font = "bold 20px system-ui, sans-serif";
+    ctx.fillText("CONSENSUS BRIEF", 80, y);
+    y += 42;
+
+    ctx.fillStyle = "#2c241b";
+    ctx.font = "28px system-ui, sans-serif";
+    const points = (story.consensus_brief || []).slice(0, 2);
+    for (const pt of points) {
+      y = wrapCanvasText(ctx, `• ${pt.text}`, 80, y, 920, 40, 4);
+      y += 18;
+    }
+
+    // Footer watermark
+    ctx.strokeStyle = "#c9bfa8";
+    ctx.beginPath();
+    ctx.moveTo(80, 945);
+    ctx.lineTo(1000, 945);
+    ctx.stroke();
+
+    ctx.fillStyle = "#1b365d";
+    ctx.font = "bold 26px system-ui, sans-serif";
+    ctx.fillText("broadsheetbrief.in", 80, 998);
+    ctx.fillStyle = "#6c6255";
+    ctx.font = "22px system-ui, sans-serif";
+    ctx.textAlign = "right";
+    ctx.fillText("Read full verified coverage & quotes →", 1000, 998);
+
+    const shareUrl = `${window.location.origin}/#story-${encodeURIComponent(story.event_id)}`;
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(shareUrl).catch(() => {});
+    }
+
+    const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
+    const file = new File([blob], `broadsheet-${story.event_id}.png`, { type: "image/png" });
+
+    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+      await navigator.share({
+        title: story.headline,
+        text: `${story.headline}\nRead verified multi-source coverage:`,
+        url: shareUrl,
+        files: [file],
+      });
+      btnEl.textContent = "Shared ✓";
+    } else {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `broadsheet-${story.event_id}.png`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+      btnEl.textContent = "Card Saved + Link Copied ✓";
+    }
+  } catch {
+    btnEl.textContent = "Link Copied ✓";
+  } finally {
+    btnEl.disabled = false;
+    setTimeout(() => {
+      btnEl.textContent = originalLabel;
+    }, 2500);
+  }
 }
 
 function renderStoryCard(story) {
@@ -717,12 +900,17 @@ function renderStoryCard(story) {
     .join("");
 
   return `
-    <article class="story-card">
-      <div class="card-badges">
-        <span class="badge ${statusClass}">${escapeHtml(statusLabel)}</span>
-        <span class="badge">${visibleSources.length} ${visibleSources.length === 1 ? "source" : "sources"}</span>
-        ${sportBadge}
-        ${fallbackBadge}
+    <article class="story-card" id="story-${escapeHtml(story.event_id)}">
+      <div class="card-badges" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.4rem;">
+        <div style="display:flex;flex-wrap:wrap;gap:0.4rem;align-items:center;">
+          <span class="badge ${statusClass}">${escapeHtml(statusLabel)}</span>
+          <span class="badge">${visibleSources.length} ${visibleSources.length === 1 ? "source" : "sources"}</span>
+          ${sportBadge}
+          ${fallbackBadge}
+        </div>
+        <button type="button" class="rail-mini-btn" data-share-id="${escapeHtml(story.event_id)}" title="Download social share card & copy link">
+          ↗ Share Card
+        </button>
       </div>
       <h2>${escapeHtml(story.headline)}</h2>
       ${mediaHtml}
@@ -817,11 +1005,50 @@ async function loadCurrentShard() {
     }
 
     renderFeed();
+
+    // Scroll to deep-linked story if URL has #story-<event_id>
+    if (window.location.hash.startsWith("#story-")) {
+      const target = document.getElementById(window.location.hash.slice(1));
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   } catch (err) {
     document.getElementById("storyFeed").innerHTML = "";
     bannerEl.textContent = `Could not load ${endpoint} (${err.message}).`;
     bannerEl.classList.remove("hidden");
   }
+}
+
+function mountBackToTopButton() {
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.textContent = "↑ Top";
+  btn.setAttribute("aria-label", "Back to top");
+  Object.assign(btn.style, {
+    position: "fixed",
+    right: "16px",
+    bottom: "18px",
+    zIndex: "999",
+    padding: "0.45rem 0.75rem",
+    borderRadius: "999px",
+    border: "1px solid var(--border)",
+    background: "var(--surface)",
+    color: "var(--ink)",
+    fontWeight: "700",
+    fontSize: "0.82rem",
+    boxShadow: "0 4px 12px rgba(0,0,0,0.14)",
+    cursor: "pointer",
+    display: "none",
+  });
+  btn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  document.body.appendChild(btn);
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      btn.style.display = window.scrollY > 500 ? "block" : "none";
+    },
+    { passive: true }
+  );
 }
 
 function bindEvents() {
@@ -922,10 +1149,16 @@ function bindEvents() {
   });
 
   document.getElementById("storyFeed").addEventListener("click", (e) => {
-    const btn = e.target.closest("button[data-card-kw]");
-    if (!btn) return;
-    state.activeKeyword = btn.dataset.cardKw;
-    renderFeed();
+    const shareBtn = e.target.closest("button[data-share-id]");
+    if (shareBtn) {
+      generateAndShareStoryCard(shareBtn.dataset.shareId, shareBtn);
+      return;
+    }
+    const kwBtn = e.target.closest("button[data-card-kw]");
+    if (kwBtn) {
+      state.activeKeyword = kwBtn.dataset.cardKw;
+      renderFeed();
+    }
   });
 
   document.getElementById("aboutPage").addEventListener("click", (e) => {
@@ -996,6 +1229,10 @@ function bindEvents() {
     renderFeed();
   });
 
+  // Independent 60-second live poll for scores, trends, and edge geo
+  setInterval(() => fetchLiveRails(false), 60000);
+
+  // Rotate leagues every 25s
   setInterval(() => {
     if (state.rails?.sports_scoreboards && state.activeSection !== "about") {
       state.activeLeagueIndex += 1;
@@ -1003,6 +1240,7 @@ function bindEvents() {
     }
   }, 25000);
 
+  // Rotate AtrangiLabs promo card on About tab
   setInterval(() => {
     if (state.activeSection === "about") {
       state.promoSlideIndex += 1;
@@ -1013,17 +1251,14 @@ function bindEvents() {
 
 async function init() {
   startLiveClock();
-  loadLocalWeather();
+  mountBackToTopButton();
 
-  const [metaResp, railsResp] = await Promise.all([
+  const [metaResp] = await Promise.all([
     fetch("./data/meta.json", { cache: "no-store" }),
-    fetch("./data/rails.json", { cache: "no-store" }).catch(() => null),
+    fetchLiveRails(true),
   ]);
 
   state.meta = await metaResp.json();
-  if (railsResp && railsResp.ok) {
-    state.rails = await railsResp.json();
-  }
 
   const updated = new Date(state.meta.generated_at).toLocaleTimeString([], {
     hour: "numeric",
