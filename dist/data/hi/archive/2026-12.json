@@ -1,20 +1,23 @@
 {
   "month": "2026-12",
   "language": "hi",
-  "generated_at": "2026-12-13T00:47:34.307326Z",
+  "generated_at": "2026-12-13T03:47:42.217012Z",
   "top_keywords": [
     {
       "keyword": "भारत",
-      "mention_count": 37,
+      "mention_count": 40,
       "event_ids": [
         "evt_34aa20c62d",
-        "evt_940f1a1786",
-        "evt_83647500b1",
+        "evt_559f5edff0",
+        "evt_7357302af3",
+        "evt_b122c3328b",
         "evt_d192aef55e",
         "evt_0471138a7b",
+        "evt_d4b0405b7b",
+        "evt_940f1a1786",
+        "evt_83647500b1",
         "evt_509f9bbe7e",
         "evt_6880882686",
-        "evt_d4b0405b7b",
         "evt_9b6838847e",
         "evt_340b47bf7b",
         "evt_7a34319cd9",
@@ -48,8 +51,9 @@
     },
     {
       "keyword": "पीएम",
-      "mention_count": 16,
+      "mention_count": 17,
       "event_ids": [
+        "evt_5d0c8f2e55",
         "evt_940f1a1786",
         "evt_9b6838847e",
         "evt_221589b139",
@@ -70,9 +74,11 @@
     },
     {
       "keyword": "अमेरिका",
-      "mention_count": 14,
+      "mention_count": 16,
       "event_ids": [
         "evt_5a557a1a9c",
+        "evt_559f5edff0",
+        "evt_7357302af3",
         "evt_83647500b1",
         "evt_47fd238b20",
         "evt_d46332f54f",
@@ -90,8 +96,9 @@
     },
     {
       "keyword": "मोदी",
-      "mention_count": 14,
+      "mention_count": 15,
       "event_ids": [
+        "evt_5d0c8f2e55",
         "evt_940f1a1786",
         "evt_9b6838847e",
         "evt_221589b139",
@@ -110,8 +117,12 @@
     },
     {
       "keyword": "कनाडा",
-      "mention_count": 10,
+      "mention_count": 14,
       "event_ids": [
+        "evt_217b3c5aa3",
+        "evt_b122c3328b",
+        "evt_5d0c8f2e55",
+        "evt_e74da1153a",
         "evt_940f1a1786",
         "evt_7a34319cd9",
         "evt_221589b139",
@@ -126,10 +137,12 @@
     },
     {
       "keyword": "भू-राजनीति",
-      "mention_count": 10,
+      "mention_count": 12,
       "event_ids": [
-        "evt_83647500b1",
+        "evt_559f5edff0",
+        "evt_7357302af3",
         "evt_d192aef55e",
+        "evt_83647500b1",
         "evt_47fd238b20",
         "evt_ae977a5a02",
         "evt_80cce065ee",
@@ -151,6 +164,18 @@
         "evt_cb4a3dbf19",
         "evt_f9aa15a896",
         "evt_6158f94e90"
+      ]
+    },
+    {
+      "keyword": "नीति और चुनाव",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_5698e63a87",
+        "evt_8197bf4f6d",
+        "evt_8d9b6030d3",
+        "evt_ca8fbdfc87",
+        "evt_c45a42dcb0",
+        "evt_0825cfe8cd"
       ]
     },
     {
@@ -178,14 +203,14 @@
       ]
     },
     {
-      "keyword": "नीति और चुनाव",
+      "keyword": "परिसीमन",
       "mention_count": 5,
       "event_ids": [
+        "evt_5698e63a87",
         "evt_8197bf4f6d",
         "evt_8d9b6030d3",
-        "evt_ca8fbdfc87",
-        "evt_c45a42dcb0",
-        "evt_0825cfe8cd"
+        "evt_0825cfe8cd",
+        "evt_4972472028"
       ]
     },
     {
@@ -200,6 +225,17 @@
       ]
     },
     {
+      "keyword": "फोन",
+      "mention_count": 5,
+      "event_ids": [
+        "evt_5543f03dee",
+        "evt_7aa9e2a0a3",
+        "evt_e2601723a1",
+        "evt_e48717567d",
+        "evt_1324c5fc1b"
+      ]
+    },
+    {
       "keyword": "बोले",
       "mention_count": 5,
       "event_ids": [
@@ -208,6 +244,38 @@
         "evt_221589b139",
         "evt_c45a42dcb0",
         "evt_35c3f0f25d"
+      ]
+    },
+    {
+      "keyword": "महिला",
+      "mention_count": 5,
+      "event_ids": [
+        "evt_217b3c5aa3",
+        "evt_0471138a7b",
+        "evt_8d9b6030d3",
+        "evt_0825cfe8cd",
+        "evt_4972472028"
+      ]
+    },
+    {
+      "keyword": "हुआ",
+      "mention_count": 5,
+      "event_ids": [
+        "evt_5a557a1a9c",
+        "evt_8f0d92db22",
+        "evt_0d568396f7",
+        "evt_cb4a3dbf19",
+        "evt_f9a933691f"
+      ]
+    },
+    {
+      "keyword": "आगे",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_5698e63a87",
+        "evt_8468d5e9a8",
+        "evt_774cc27d35",
+        "evt_0a371d7254"
       ]
     },
     {
@@ -311,16 +379,6 @@
       ]
     },
     {
-      "keyword": "परिसीमन",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_8197bf4f6d",
-        "evt_8d9b6030d3",
-        "evt_0825cfe8cd",
-        "evt_4972472028"
-      ]
-    },
-    {
       "keyword": "प्रधानमंत्री",
       "mention_count": 4,
       "event_ids": [
@@ -328,16 +386,6 @@
         "evt_9df93ced7d",
         "evt_0971324229",
         "evt_2785615370"
-      ]
-    },
-    {
-      "keyword": "फोन",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_7aa9e2a0a3",
-        "evt_e2601723a1",
-        "evt_e48717567d",
-        "evt_1324c5fc1b"
       ]
     },
     {
@@ -361,16 +409,6 @@
       ]
     },
     {
-      "keyword": "महिला",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_0471138a7b",
-        "evt_8d9b6030d3",
-        "evt_0825cfe8cd",
-        "evt_4972472028"
-      ]
-    },
-    {
       "keyword": "मार्क",
       "mention_count": 4,
       "event_ids": [
@@ -378,6 +416,16 @@
         "evt_221589b139",
         "evt_3a26d61d45",
         "evt_8c9d1752e8"
+      ]
+    },
+    {
+      "keyword": "मौत",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_217b3c5aa3",
+        "evt_b8a63b3a55",
+        "evt_adc68925a2",
+        "evt_06d77b10ba"
       ]
     },
     {
@@ -404,18 +452,28 @@
       "keyword": "वर्ल्ड",
       "mention_count": 4,
       "event_ids": [
-        "evt_de25052f97",
         "evt_d4b0405b7b",
+        "evt_de25052f97",
         "evt_057dd5eea1",
         "evt_4a1ccc41e2"
+      ]
+    },
+    {
+      "keyword": "समझौता",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_559f5edff0",
+        "evt_47fd238b20",
+        "evt_cb4a3dbf19",
+        "evt_4bf3275c87"
       ]
     },
     {
       "keyword": "साइबर",
       "mention_count": 4,
       "event_ids": [
-        "evt_167da7c057",
         "evt_5a557a1a9c",
+        "evt_167da7c057",
         "evt_ac08578300",
         "evt_76ef7ca209"
       ]
@@ -428,16 +486,6 @@
         "evt_3077824715",
         "evt_adc68925a2",
         "evt_f9aa15a896"
-      ]
-    },
-    {
-      "keyword": "हुआ",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_5a557a1a9c",
-        "evt_0d568396f7",
-        "evt_cb4a3dbf19",
-        "evt_f9a933691f"
       ]
     },
     {
@@ -468,15 +516,6 @@
       ]
     },
     {
-      "keyword": "आगे",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_8468d5e9a8",
-        "evt_774cc27d35",
-        "evt_0a371d7254"
-      ]
-    },
-    {
       "keyword": "आरक्षण",
       "mention_count": 3,
       "event_ids": [
@@ -498,8 +537,8 @@
       "keyword": "इंस्टाग्राम",
       "mention_count": 3,
       "event_ids": [
-        "evt_46483b8734",
         "evt_c63ecff8a9",
+        "evt_46483b8734",
         "evt_36aadbf64c"
       ]
     },
@@ -513,12 +552,30 @@
       ]
     },
     {
+      "keyword": "एक्सप्लेनर",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_5698e63a87",
+        "evt_f2d3c42772",
+        "evt_b18dd8e146"
+      ]
+    },
+    {
       "keyword": "एपल",
       "mention_count": 3,
       "event_ids": [
         "evt_6d3cd7ff96",
         "evt_2e90d66110",
         "evt_bfd306216e"
+      ]
+    },
+    {
+      "keyword": "कानून",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_5698e63a87",
+        "evt_0b53acaf3e",
+        "evt_8d9b6030d3"
       ]
     },
     {
@@ -621,6 +678,24 @@
       ]
     },
     {
+      "keyword": "फिल्म",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_f445895c37",
+        "evt_4782381d98",
+        "evt_c45edecc95"
+      ]
+    },
+    {
+      "keyword": "फैंस",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_4782381d98",
+        "evt_6808d04569",
+        "evt_de24762284"
+      ]
+    },
+    {
       "keyword": "फोगाट",
       "mention_count": 3,
       "event_ids": [
@@ -657,12 +732,39 @@
       ]
     },
     {
+      "keyword": "बिग",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_8f0d92db22",
+        "evt_77a8c0d09e",
+        "evt_7f8df29bf8"
+      ]
+    },
+    {
       "keyword": "बिल",
       "mention_count": 3,
       "event_ids": [
         "evt_8197bf4f6d",
         "evt_8d9b6030d3",
         "evt_0825cfe8cd"
+      ]
+    },
+    {
+      "keyword": "बीच",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_3f5cad3e87",
+        "evt_7357302af3",
+        "evt_de24762284"
+      ]
+    },
+    {
+      "keyword": "बॉस",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_8f0d92db22",
+        "evt_77a8c0d09e",
+        "evt_7f8df29bf8"
       ]
     },
     {
@@ -684,12 +786,12 @@
       ]
     },
     {
-      "keyword": "मौत",
+      "keyword": "मुंबई",
       "mention_count": 3,
       "event_ids": [
-        "evt_b8a63b3a55",
-        "evt_adc68925a2",
-        "evt_06d77b10ba"
+        "evt_15cb960f60",
+        "evt_7249f99403",
+        "evt_f9a933691f"
       ]
     },
     {
@@ -720,6 +822,15 @@
       ]
     },
     {
+      "keyword": "व्यापार",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_559f5edff0",
+        "evt_47fd238b20",
+        "evt_4bf3275c87"
+      ]
+    },
+    {
       "keyword": "श्रद्धा",
       "mention_count": 3,
       "event_ids": [
@@ -738,15 +849,6 @@
       ]
     },
     {
-      "keyword": "समझौता",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_47fd238b20",
-        "evt_cb4a3dbf19",
-        "evt_4bf3275c87"
-      ]
-    },
-    {
       "keyword": "सरकार",
       "mention_count": 3,
       "event_ids": [
@@ -756,21 +858,21 @@
       ]
     },
     {
+      "keyword": "सलमान",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_8f0d92db22",
+        "evt_e2601723a1",
+        "evt_0a371d7254"
+      ]
+    },
+    {
       "keyword": "सलमान खान",
       "mention_count": 3,
       "event_ids": [
         "evt_cf58f129e4",
         "evt_cb389f995f",
         "evt_1ce20b9218"
-      ]
-    },
-    {
-      "keyword": "सिनेमाघर",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_4782381d98",
-        "evt_f4ca4a5c76",
-        "evt_32dedf493c"
       ]
     },
     {
@@ -842,8 +944,8 @@
       "keyword": "आपका",
       "mention_count": 2,
       "event_ids": [
-        "evt_46483b8734",
-        "evt_662c6d58bb"
+        "evt_662c6d58bb",
+        "evt_46483b8734"
       ]
     },
     {
@@ -852,6 +954,14 @@
       "event_ids": [
         "evt_46483b8734",
         "evt_bc99a29278"
+      ]
+    },
+    {
+      "keyword": "आरती",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_33d912a51a",
+        "evt_6880882686"
       ]
     },
     {
@@ -876,14 +986,6 @@
       "event_ids": [
         "evt_70702a59ec",
         "evt_3205438758"
-      ]
-    },
-    {
-      "keyword": "एक्सप्लेनर",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_f2d3c42772",
-        "evt_b18dd8e146"
       ]
     },
     {
@@ -925,81 +1027,425 @@
         "evt_3edbd3ddef",
         "evt_2228ca54b7"
       ]
-    },
-    {
-      "keyword": "कहानी",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_509f9bbe7e",
-        "evt_8085a4f177"
-      ]
-    },
-    {
-      "keyword": "कांग्रेस",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_dd52dc3c1f",
-        "evt_5f3454e4e7"
-      ]
-    },
-    {
-      "keyword": "कानून",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_0b53acaf3e",
-        "evt_8d9b6030d3"
-      ]
-    },
-    {
-      "keyword": "कार",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_03d8f6b83a",
-        "evt_f72a1381d0"
-      ]
-    },
-    {
-      "keyword": "कार्नी",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_3a26d61d45",
-        "evt_8c9d1752e8"
-      ]
-    },
-    {
-      "keyword": "कोर्ट",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_d46332f54f",
-        "evt_d521df8905"
-      ]
-    },
-    {
-      "keyword": "कौन",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_34aa20c62d",
-        "evt_36e873898d"
-      ]
-    },
-    {
-      "keyword": "खबर",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_089a882fbb",
-        "evt_fba790283e"
-      ]
-    },
-    {
-      "keyword": "गंगा",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_80cce065ee",
-        "evt_cb4a3dbf19"
-      ]
     }
   ],
   "archived_stories": [
+    {
+      "event_id": "evt_33d912a51a",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "काशी विश्वनाथ मंदिर पहुंचीं आरती सिंह: बाबा के दर्शन के बाद घाट पर की नाव की सवारी, मलइयो और चाट का लिया जायका",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "काशी",
+        "विश्वनाथ",
+        "मंदिर",
+        "पहुंचीं",
+        "आरती",
+        "सिंह"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अभिनेत्री आरती सिंह हाल ही में वाराणसी घूमने गईं। उन्होंने बाबा काशी विश्वनाथ के दर्शन किए और गंगा घाट पर नाव की सवारी का लुत्फ उठाया। अभिनेत्री महादेव के दर्शन करके अभिभूत हो गईं। उन्होंने पोस्ट के जरिए अपनी भावनाएं जाहिर की हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "काशी विश्वनाथ मंदिर पहुंचीं आरती सिंह: बाबा के दर्शन के बाद घाट पर की नाव की सवारी, मलइयो और चाट का लिया जायका. अभिनेत्री आरती सिंह हाल ही में वाराणसी घूमने गईं। उन्होंने बाबा काशी विश्वनाथ के दर्शन किए और गंगा घाट पर ना",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "काशी विश्वनाथ मंदिर पहुंचीं आरती सिंह: बाबा के दर्शन के बाद घाट पर की नाव की सवारी, मलइयो और चाट का लिया जायका",
+          "canonical_url": "https://www.amarujala.com/entertainment/arti-singh-visit-kashi-vishwanath-temple-at-varanasi-and-shares-photos-says-my-god-knows-everything-2026-12-12",
+          "published_at": "2026-12-12T00:39:51Z",
+          "focus_summary": "अभिनेत्री आरती सिंह हाल ही में वाराणसी घूमने गईं। उन्होंने बाबा काशी विश्वनाथ के दर्शन किए और गंगा घाट पर नाव की सवारी का लुत्फ उठाया। अभिनेत्री महादेव के दर्शन करके अभिभूत हो गईं। उन्होंने पोस्ट के जरिए अपनी भावनाएं जाहिर की हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:41.694656Z"
+    },
+    {
+      "event_id": "evt_c9e6e92f84",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "पवन कल्याण: क्या साई दुर्गा तेज की शादी में पूर्व पत्नी संग पहुंचे एक्टर? वायरल वीडियो देख उत्साहित हुए फैंस",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "पवन",
+        "कल्याण",
+        "साई",
+        "दुर्गा",
+        "तेज",
+        "शादी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हाल ही में साई दुर्गा तेज और किरण गुट्टिकोंडा की भव्य शादी हुई है। इस शुभ मौके पर पवन कल्याण भी शामिल हुए थे। मगर उनके पीछे कांजीवरम साड़ी में एक महिला भी दिखाई दीं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "पवन कल्याण: क्या साई दुर्गा तेज की शादी में पूर्व पत्नी संग पहुंचे एक्टर? वायरल वीडियो देख उत्साहित हुए फैंस. हाल ही में साई दुर्गा तेज और किरण गुट्टिकोंडा की भव्य शादी हुई है। इस शुभ मौके पर पवन कल्याण भी शामिल हुए थे।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "पवन कल्याण: क्या साई दुर्गा तेज की शादी में पूर्व पत्नी संग पहुंचे एक्टर? वायरल वीडियो देख उत्साहित हुए फैंस",
+          "canonical_url": "https://www.amarujala.com/entertainment/south-cinema/pawan-kalyan-and-estranged-wife-anna-lezhneva-at-sai-durgha-tej-s-wedding-clip-viral-2026-12-12",
+          "published_at": "2026-12-12T03:34:48Z",
+          "focus_summary": "हाल ही में साई दुर्गा तेज और किरण गुट्टिकोंडा की भव्य शादी हुई है। इस शुभ मौके पर पवन कल्याण भी शामिल हुए थे। मगर उनके पीछे कांजीवरम साड़ी में एक महिला भी दिखाई दीं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:41.615855Z"
+    },
+    {
+      "event_id": "evt_ba7966b2a7",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "मोहित रैना: 'रामायण 2' में भगवान शिव का रोल अदा करेंगे अभिनेता? अटकलों पर तोड़ी चुप्पी, कहा- चौंक जाओगे",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मोहित",
+        "रैना",
+        "रामायण",
+        "भगवान",
+        "शिव",
+        "रोल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "फिल्म 'रामायण' को दर्शकों ने खूब पसंद किया है। अब इसके दूसरे पार्ट को लेकर दर्शक उत्साहित हैं। 'रामायण 2' की रिलीज से पहले ऐसी अटकलें लग रही हैं कि अभिेनता मोहित रैना फिल्म का हिस्सा बन सकते हैं। वे भगवान शिव का रोल अदा कर सकते हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "मोहित रैना: 'रामायण 2' में भगवान शिव का रोल अदा करेंगे अभिनेता? अटकलों पर तोड़ी चुप्पी, कहा- चौंक जाओगे. फिल्म 'रामायण' को दर्शकों ने खूब पसंद किया है। अब इसके दूसरे पार्ट को लेकर दर्शक उत्साहित हैं। 'रामायण 2' की रिलीज",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "मोहित रैना: 'रामायण 2' में भगवान शिव का रोल अदा करेंगे अभिनेता? अटकलों पर तोड़ी चुप्पी, कहा- चौंक जाओगे",
+          "canonical_url": "https://www.amarujala.com/entertainment/mohit-raina-reaction-on-playing-lord-shiva-in-nitesh-tiwari-ramayana-2-says-just-come-and-wait-for-part-two-2026-12-12",
+          "published_at": "2026-12-12T01:25:28Z",
+          "focus_summary": "फिल्म 'रामायण' को दर्शकों ने खूब पसंद किया है। अब इसके दूसरे पार्ट को लेकर दर्शक उत्साहित हैं। 'रामायण 2' की रिलीज से पहले ऐसी अटकलें लग रही हैं कि अभिेनता मोहित रैना फिल्म का हिस्सा बन सकते हैं। वे भगवान शिव का रोल अदा कर सकते हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:41.531639Z"
+    },
+    {
+      "event_id": "evt_f445895c37",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "सूर्या की अगली फिल्म की घोषणा: किस अवतार में दिखेंगे अभिनेता? अनिरुद्ध देंगे म्यूजिक, जानें कौन होगा निर्देशक",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सूर्या",
+        "अगली",
+        "फिल्म",
+        "घोषणा",
+        "किस",
+        "अवतार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "साल 2026 में अभिनेता सूर्या की चौथी फिल्म की घोषणा भी कर दी गई है। ‘सूर्या 49’ (फिलहाल नाम) में एक्टर जल्द दमदार एक्शन करते नजर आ सकते हैं। फिल्म का पहला पोस्टर मेकर्स ने जारी कर दिया है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "सूर्या की अगली फिल्म की घोषणा: किस अवतार में दिखेंगे अभिनेता? अनिरुद्ध देंगे म्यूजिक, जानें कौन होगा निर्देशक. साल 2026 में अभिनेता सूर्या की चौथी फिल्म की घोषणा भी कर दी गई है। ‘सूर्या 49’ (फिलहाल नाम) में एक्टर जल्द दम",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "सूर्या की अगली फिल्म की घोषणा: किस अवतार में दिखेंगे अभिनेता? अनिरुद्ध देंगे म्यूजिक, जानें कौन होगा निर्देशक",
+          "canonical_url": "https://www.amarujala.com/entertainment/south-cinema/suriya-is-set-to-star-in-suriya-49-directed-by-arun-matheshwaran-and-music-by-anirudh-ravichander-2026-12-12",
+          "published_at": "2026-12-12T03:20:07Z",
+          "focus_summary": "साल 2026 में अभिनेता सूर्या की चौथी फिल्म की घोषणा भी कर दी गई है। ‘सूर्या 49’ (फिलहाल नाम) में एक्टर जल्द दमदार एक्शन करते नजर आ सकते हैं। फिल्म का पहला पोस्टर मेकर्स ने जारी कर दिया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:41.449471Z"
+    },
+    {
+      "event_id": "evt_f83d67a09e",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "बॉक्स ऑफिस कलेक्शन: 'रामायण' का जलवा बरकरार, ‘ईठा’ की कमाई में दिखी बढ़त, जानें कैसा है ‘मातृभूमि’ का हाल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बॉक्स",
+        "ऑफिस",
+        "कलेक्शन",
+        "रामायण",
+        "जलवा",
+        "बरकरार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "फिल्म ‘ईठा’ सिनेमाघरों में दर्शकों को लुभा रही है। इस फिल्म में अभिनेत्री श्रद्धा कपूर ने ईठा बाई का किरदार निभाया है। वहीं दूसरी तरफ सलमान खान की फिल्म मातृभूमि का कलेक्शन लाखों में सिमटने लगा है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "बॉक्स ऑफिस कलेक्शन: 'रामायण' का जलवा बरकरार, ‘ईठा’ की कमाई में दिखी बढ़त, जानें कैसा है ‘मातृभूमि’ का हाल. फिल्म ‘ईठा’ सिनेमाघरों में दर्शकों को लुभा रही है। इस फिल्म में अभिनेत्री श्रद्धा कपूर ने ईठा बाई का किरदार निभाय",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "बॉक्स ऑफिस कलेक्शन: 'रामायण' का जलवा बरकरार, ‘ईठा’ की कमाई में दिखी बढ़त, जानें कैसा है ‘मातृभूमि’ का हाल",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/film-eetha-and-maatrubhumi-8th-day-box-office-collection-with-ramayana-37th-day-collection-2026-12-12",
+          "published_at": "2026-12-12T04:00:03Z",
+          "focus_summary": "फिल्म ‘ईठा’ सिनेमाघरों में दर्शकों को लुभा रही है। इस फिल्म में अभिनेत्री श्रद्धा कपूर ने ईठा बाई का किरदार निभाया है। वहीं दूसरी तरफ सलमान खान की फिल्म मातृभूमि का कलेक्शन लाखों में सिमटने लगा है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:41.377669Z"
+    },
+    {
+      "event_id": "evt_4782381d98",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "एवेंजर्स डूम्सडे: हैदराबाद में फैंस पर छाई फिल्म की दीवानगी, रिलीज के लिए हैं बेताब, बोले- सात साल से इंतजार",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "एवेंजर्स",
+        "डूम्सडे",
+        "हैदराबाद",
+        "फैंस",
+        "छाई",
+        "फिल्म"
+      ],
+      "consensus_brief": [
+        {
+          "text": "‘एवेंजर्स डूम्सडे’ 17 दिसंबर 2026 को सिनेमाघरों में रिलीज होने वाली है। फिल्म की एडवांस बुकिंग का जलवा पहले ही छाया हुआ है। हैदराबाद में एक फैन ने बातचीत में फिल्म को लेकर अपना प्यार जताते हुए काफी कुछ कहा।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "एवेंजर्स डूम्सडे: हैदराबाद में फैंस पर छाई फिल्म की दीवानगी, रिलीज के लिए हैं बेताब, बोले- सात साल से इंतजार. ‘एवेंजर्स डूम्सडे’ 17 दिसंबर 2026 को सिनेमाघरों में रिलीज होने वाली है। फिल्म की एडवांस बुकिंग का जलवा पहले ही",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "एवेंजर्स डूम्सडे: हैदराबाद में फैंस पर छाई फिल्म की दीवानगी, रिलीज के लिए हैं बेताब, बोले- सात साल से इंतजार",
+          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-fans-crazy-about-its-release-in-hyderabad-2026-12-12",
+          "published_at": "2026-12-12T04:57:20Z",
+          "focus_summary": "‘एवेंजर्स डूम्सडे’ 17 दिसंबर 2026 को सिनेमाघरों में रिलीज होने वाली है। फिल्म की एडवांस बुकिंग का जलवा पहले ही छाया हुआ है। हैदराबाद में एक फैन ने बातचीत में फिल्म को लेकर अपना प्यार जताते हुए काफी कुछ कहा।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:41.314532Z"
+    },
+    {
+      "event_id": "evt_1d08c495ff",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "टाइम100 नेक्स्ट गाला: पार्टी में नीता अंबानी के साथ पहुंची एंजेलिना जोली; विक्की-आलिया समेत कई सेलेब्स आए नजर",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "टाइम",
+        "नेक्स्ट",
+        "गाला",
+        "पार्टी",
+        "नीता",
+        "अंबानी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "टाइम100 नेक्स्ट इंडिया गाला का आज पहली बार आयोजित हुआ। इस खास मौके पर हॉलीवुड से लेकर बॉलीवुड तक से सितारे पोज देते हुए दिखाई दिये। वहीं इन फिल्मी हस्तियों के लुक ने भी",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "टाइम100 नेक्स्ट गाला: पार्टी में नीता अंबानी के साथ पहुंची एंजेलिना जोली; विक्की-आलिया समेत कई सेलेब्स आए नजर. टाइम100 नेक्स्ट इंडिया गाला का आज पहली बार आयोजित हुआ। इस खास मौके पर हॉलीवुड से लेकर बॉलीवुड तक से सितारे पो",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "टाइम100 नेक्स्ट गाला: पार्टी में नीता अंबानी के साथ पहुंची एंजेलिना जोली; विक्की-आलिया समेत कई सेलेब्स आए नजर",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/time100-next-gala-angelina-jolie-steal-spotlight-alia-bhatt-and-vicky-kaushal-joins-at-star-studded-event-2026-12-12",
+          "published_at": "2026-12-12T06:18:46Z",
+          "focus_summary": "टाइम100 नेक्स्ट इंडिया गाला का आज पहली बार आयोजित हुआ। इस खास मौके पर हॉलीवुड से लेकर बॉलीवुड तक से सितारे पोज देते हुए दिखाई दिये। वहीं इन फिल्मी हस्तियों के लुक ने भी",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:41.225583Z"
+    },
+    {
+      "event_id": "evt_15cb960f60",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "मुंबई पुलिस पर भड़कीं मॉडल रिया अहीर: ऑनलाइन मिल रही धमकियों पर FIR दर्ज न करने का लगाया आरोप, जानिए क्या कहा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मुंबई",
+        "पुलिस",
+        "भड़कीं",
+        "मॉडल",
+        "रिया",
+        "अहीर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "जुलाई 2026 में छात्र प्रदर्शन के दौरान पुलिस वैन रोककर चर्चा में आईं रिया अहीर ने मुंबई पुलिस पर नाराजगी जाहिर की है। उन्होंने ऑनलाइन मिल रही कथित धमकियों के बीच आरोप लगाया है कि मामले में अभी तक एफआईआर दर्ज नहीं की गई है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "मुंबई पुलिस पर भड़कीं मॉडल रिया अहीर: ऑनलाइन मिल रही धमकियों पर FIR दर्ज न करने का लगाया आरोप, जानिए क्या कहा?. जुलाई 2026 में छात्र प्रदर्शन के दौरान पुलिस वैन रोककर चर्चा में आईं रिया अहीर ने मुंबई पुलिस पर नाराजगी जाह",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "मुंबई पुलिस पर भड़कीं मॉडल रिया अहीर: ऑनलाइन मिल रही धमकियों पर FIR दर्ज न करने का लगाया आरोप, जानिए क्या कहा?",
+          "canonical_url": "https://www.amarujala.com/entertainment/model-rhiya-yadav-ahir-alleges-police-inaction-over-online-threats-says-there-has-been-no-update-so-far-2026-12-13",
+          "published_at": "2026-12-13T03:38:56Z",
+          "focus_summary": "जुलाई 2026 में छात्र प्रदर्शन के दौरान पुलिस वैन रोककर चर्चा में आईं रिया अहीर ने मुंबई पुलिस पर नाराजगी जाहिर की है। उन्होंने ऑनलाइन मिल रही कथित धमकियों के बीच आरोप लगाया है कि मामले में अभी तक एफआईआर दर्ज नहीं की गई है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:41.142945Z"
+    },
     {
       "event_id": "evt_3f5cad3e87",
       "language": "hi",
@@ -1050,7 +1496,1638 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:33.679991Z"
+      "updated_at": "2026-12-13T03:47:41.057294Z"
+    },
+    {
+      "event_id": "evt_662c6d58bb",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "कंपनियां नहीं संभाल पा रहीं आपका डेटा: खुद अपने हाथ में रख सकेंगे निजी जानकारी, क्या है सोलिड पोड्स तकनीक?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कंपनियां",
+        "संभाल",
+        "रहीं",
+        "आपका",
+        "डेटा",
+        "खुद"
+      ],
+      "consensus_brief": [
+        {
+          "text": "साइबर हमलों के बीच निजी डेटा की सुरक्षा के लिए नई तकनीक की चर्चा तेज हुई है। सोलिड पोड्स की मदद से लोग अपने डेटा पर खुद नियंत्रण रख सकेंगे। कंपनियों को जरूरत के मुताबिक ही यूजर की जानकारी देखने की अनुमति मिलेगी।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "कंपनियां नहीं संभाल पा रहीं आपका डेटा: खुद अपने हाथ में रख सकेंगे निजी जानकारी, क्या है सोलिड पोड्स तकनीक?. साइबर हमलों के बीच निजी डेटा की सुरक्षा के लिए नई तकनीक की चर्चा तेज हुई है। सोलिड पोड्स की मदद से लोग अपने डेटा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "कंपनियां नहीं संभाल पा रहीं आपका डेटा: खुद अपने हाथ में रख सकेंगे निजी जानकारी, क्या है सोलिड पोड्स तकनीक?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/solid-pods-how-this-technology-could-give-users-control-over-personal-data-2026-12-12",
+          "published_at": "2026-12-11T22:17:46Z",
+          "focus_summary": "साइबर हमलों के बीच निजी डेटा की सुरक्षा के लिए नई तकनीक की चर्चा तेज हुई है। सोलिड पोड्स की मदद से लोग अपने डेटा पर खुद नियंत्रण रख सकेंगे। कंपनियों को जरूरत के मुताबिक ही यूजर की जानकारी देखने की अनुमति मिलेगी।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.988441Z"
+    },
+    {
+      "event_id": "evt_59c3c4bf95",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "बिना थर्ड-पार्टी एप के ब्लॉक करें स्पैम कॉल: एंड्रॉयड-आईफोन की इस सीक्रेट सेटिंग का कैसे करे यूज? जानें तरीका",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बिना",
+        "थर्ड",
+        "पार्टी",
+        "ब्लॉक",
+        "करें",
+        "स्पैम"
+      ],
+      "consensus_brief": [
+        {
+          "text": "स्पैम कॉल से परेशान हैं स्मार्टफोन यूजर्स। एंड्रॉयड में इनबिल्ट है स्पैम प्रोटेक्शन फीचर। आईफोन पर अनजान कॉल कर सकते हैं साइलेंस। जरूरी नंबर पहले कॉन्टैक्ट्स में सेव करें।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "बिना थर्ड-पार्टी एप के ब्लॉक करें स्पैम कॉल: एंड्रॉयड-आईफोन की इस सीक्रेट सेटिंग का कैसे करे यूज? जानें तरीका. स्पैम कॉल से परेशान हैं स्मार्टफोन यूजर्स। एंड्रॉयड में इनबिल्ट है स्पैम प्रोटेक्शन फीचर। आईफोन पर अनजान कॉल",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "बिना थर्ड-पार्टी एप के ब्लॉक करें स्पैम कॉल: एंड्रॉयड-आईफोन की इस सीक्रेट सेटिंग का कैसे करे यूज? जानें तरीका",
+          "canonical_url": "https://www.amarujala.com/technology/tip-of-the-day/stop-spam-calls-without-extra-apps-hidden-android-iphone-settings-you-should-know-2026-12-12",
+          "published_at": "2026-12-13T01:35:03Z",
+          "focus_summary": "स्पैम कॉल से परेशान हैं स्मार्टफोन यूजर्स। एंड्रॉयड में इनबिल्ट है स्पैम प्रोटेक्शन फीचर। आईफोन पर अनजान कॉल कर सकते हैं साइलेंस। जरूरी नंबर पहले कॉन्टैक्ट्स में सेव करें।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.909507Z"
+    },
+    {
+      "event_id": "evt_3bf67bb142",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "साईबर ठग कर रहे वॉइस क्लोनिंग का इस्तेमाल: एसबीआई ने जारी की चेतावनी, पैसे भेजने से पहले क्या करें?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "साईबर",
+        "वॉइस",
+        "क्लोनिंग",
+        "इस्तेमाल",
+        "एसबीआई",
+        "जारी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एसबीआई ने एआई से आवाज की नकल करने वाली ठगी पर ग्राहकों को चेताया। ठग अपनों की आवाज बनाकर तुरंत पैसे मांगते हैं। वे ओटीपी, पिन और पासवर्ड भी मांग सकते हैं। पैसे भेजने से पहले अपने जाने-पहचाने नंबर पर जांच लें।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "साईबर ठग कर रहे वॉइस क्लोनिंग का इस्तेमाल: एसबीआई ने जारी की चेतावनी, पैसे भेजने से पहले क्या करें?. एसबीआई ने एआई से आवाज की नकल करने वाली ठगी पर ग्राहकों को चेताया। ठग अपनों की आवाज बनाकर तुरंत पैसे मांगते हैं। वे ओटीप",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "साईबर ठग कर रहे वॉइस क्लोनिंग का इस्तेमाल: एसबीआई ने जारी की चेतावनी, पैसे भेजने से पहले क्या करें?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/sbi-warns-of-ai-voice-cloning-fraud-verify-before-you-pay-2026-12-12",
+          "published_at": "2026-12-11T23:08:57Z",
+          "focus_summary": "एसबीआई ने एआई से आवाज की नकल करने वाली ठगी पर ग्राहकों को चेताया। ठग अपनों की आवाज बनाकर तुरंत पैसे मांगते हैं। वे ओटीपी, पिन और पासवर्ड भी मांग सकते हैं। पैसे भेजने से पहले अपने जाने-पहचाने नंबर पर जांच लें।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.827405Z"
+    },
+    {
+      "event_id": "evt_c63ecff8a9",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "इंस्टाग्राम ने रोकी वायनाड लिटरेचर फेस्ट की पोस्ट: वक्ताओं में था प्रियंका गांधी का नाम, आयोजकों ने मांगा जबाव",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "इंस्टाग्राम",
+        "रोकी",
+        "वायनाड",
+        "लिटरेचर",
+        "फेस्ट",
+        "पोस्ट"
+      ],
+      "consensus_brief": [
+        {
+          "text": "इंस्टाग्राम ने प्रियंका गांधी समेत कई वक्ताओं वाली WLF की पोस्ट भारत में रोक दी। आयोजकों को आईटी नियमों के तहत कार्रवाई का नोटिस मिला। पोस्ट में आपत्तिजनक क्या था, इसकी जानकारी नहीं दी गई।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "इंस्टाग्राम ने रोकी वायनाड लिटरेचर फेस्ट की पोस्ट: वक्ताओं में था प्रियंका गांधी का नाम, आयोजकों ने मांगा जबाव. इंस्टाग्राम ने प्रियंका गांधी समेत कई वक्ताओं वाली WLF की पोस्ट भारत में रोक दी। आयोजकों को आईटी नियमों के त",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "इंस्टाग्राम ने रोकी वायनाड लिटरेचर फेस्ट की पोस्ट: वक्ताओं में था प्रियंका गांधी का नाम, आयोजकों ने मांगा जबाव",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/instagram-blocks-wayanad-literature-festival-post-featuring-priyanka-gandhi-in-india-2026-12-12",
+          "published_at": "2026-12-11T23:55:45Z",
+          "focus_summary": "इंस्टाग्राम ने प्रियंका गांधी समेत कई वक्ताओं वाली WLF की पोस्ट भारत में रोक दी। आयोजकों को आईटी नियमों के तहत कार्रवाई का नोटिस मिला। पोस्ट में आपत्तिजनक क्या था, इसकी जानकारी नहीं दी गई।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.745114Z"
+    },
+    {
+      "event_id": "evt_34aa20c62d",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "स्मार्टफोन का कौन-सा पार्ट बनाना है सबसे मुश्किल?: भारत ने कैसे पार की चुनौती, अश्विनी वैष्णव ने बताया",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "स्मार्टफोन",
+        "कौन",
+        "पार्ट",
+        "बनाना",
+        "मुश्किल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "स्मार्टफोन की मेटल बॉडी यानी चेसिस बनाना सबसे जटिल प्रक्रियाओं में से एक है। फॉक्सकॉन के चेयरमैन यंग लियू ने 2021 में मैकेनिकल पार्ट्स को सबसे मुश्किल बताया था। भारत में अब 2 माइक्रोन की सटीकता वाली 5-एक्सिस CNC मशीन भी बनाई जा रही है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "स्मार्टफोन का कौन-सा पार्ट बनाना है सबसे मुश्किल?: भारत ने कैसे पार की चुनौती, अश्विनी वैष्णव ने बताया. स्मार्टफोन की मेटल बॉडी यानी चेसिस बनाना सबसे जटिल प्रक्रियाओं में से एक है। फॉक्सकॉन के चेयरमैन यंग लियू ने 2021 मे",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "स्मार्टफोन का कौन-सा पार्ट बनाना है सबसे मुश्किल?: भारत ने कैसे पार की चुनौती, अश्विनी वैष्णव ने बताया",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/which-smartphone-part-is-the-hardest-to-make-how-india-is-overcoming-the-challenge-2026-12-12",
+          "published_at": "2026-12-12T00:49:16Z",
+          "focus_summary": "स्मार्टफोन की मेटल बॉडी यानी चेसिस बनाना सबसे जटिल प्रक्रियाओं में से एक है। फॉक्सकॉन के चेयरमैन यंग लियू ने 2021 में मैकेनिकल पार्ट्स को सबसे मुश्किल बताया था। भारत में अब 2 माइक्रोन की सटीकता वाली 5-एक्सिस CNC मशीन भी बनाई जा रही है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.658226Z"
+    },
+    {
+      "event_id": "evt_5a557a1a9c",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "अमेरिका में साइबर संकट: मैरीलैंड में घोषित हुआ आपातकाल, कैसे 17 राज्यों के सिस्टम पर मंडरा रहा खतरा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "साइबर",
+        "संकट",
+        "मैरीलैंड",
+        "घोषित",
+        "हुआ"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका के मैरीलैंड में साइबर सुरक्षा घटनाओं के बाद आपातकाल घोषित। बेरोजगारी भत्ते से जुड़ा ऑनलाइन पोर्टल अस्थायी रूप से बंद। पिछले छह दिनों में कम से कम 17 राज्यों के सिस्टम प्रभावित होने की खबर।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "अमेरिका में साइबर संकट: मैरीलैंड में घोषित हुआ आपातकाल, कैसे 17 राज्यों के सिस्टम पर मंडरा रहा खतरा?. अमेरिका के मैरीलैंड में साइबर सुरक्षा घटनाओं के बाद आपातकाल घोषित। बेरोजगारी भत्ते से जुड़ा ऑनलाइन पोर्टल अस्थायी रूप",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "अमेरिका में साइबर संकट: मैरीलैंड में घोषित हुआ आपातकाल, कैसे 17 राज्यों के सिस्टम पर मंडरा रहा खतरा?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/ai-cyber-attacks-maryland-declares-emergency-as-us-states-face-security-threats-2026-12-12",
+          "published_at": "2026-12-12T01:20:46Z",
+          "focus_summary": "अमेरिका के मैरीलैंड में साइबर सुरक्षा घटनाओं के बाद आपातकाल घोषित। बेरोजगारी भत्ते से जुड़ा ऑनलाइन पोर्टल अस्थायी रूप से बंद। पिछले छह दिनों में कम से कम 17 राज्यों के सिस्टम प्रभावित होने की खबर।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.575172Z"
+    },
+    {
+      "event_id": "evt_5543f03dee",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "टिप्स: फोन-लैपटॉप की स्क्रीन का रंग अचानक बदल गया? घबराएं नहीं, इन आसान तरीकों से मिनटों में ठीक करें समस्या",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "टिप्स",
+        "फोन",
+        "लैपटॉप",
+        "स्क्रीन",
+        "रंग",
+        "अचानक"
+      ],
+      "consensus_brief": [
+        {
+          "text": "स्क्रीन का रंग बदलने के कई कारण होते हैं। नाइट मोड से पीली दिखती स्क्रीन। ओलेड स्क्रीन में हो सकता है बर्न-इन। लगातार दिक्कत पर डिस्प्ले की जांच कराएं।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "टिप्स: फोन-लैपटॉप की स्क्रीन का रंग अचानक बदल गया? घबराएं नहीं, इन आसान तरीकों से मिनटों में ठीक करें समस्या. स्क्रीन का रंग बदलने के कई कारण होते हैं। नाइट मोड से पीली दिखती स्क्रीन। ओलेड स्क्रीन में हो सकता है बर्न-इन।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "टिप्स: फोन-लैपटॉप की स्क्रीन का रंग अचानक बदल गया? घबराएं नहीं, इन आसान तरीकों से मिनटों में ठीक करें समस्या",
+          "canonical_url": "https://www.amarujala.com/technology/tip-of-the-day/screen-color-changed-suddenly-7-easy-ways-fix-your-phone-laptop-display-2026-12-13",
+          "published_at": "2026-12-13T03:27:14Z",
+          "focus_summary": "स्क्रीन का रंग बदलने के कई कारण होते हैं। नाइट मोड से पीली दिखती स्क्रीन। ओलेड स्क्रीन में हो सकता है बर्न-इन। लगातार दिक्कत पर डिस्प्ले की जांच कराएं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.485578Z"
+    },
+    {
+      "event_id": "evt_8a287bb078",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "विज्ञान और तकनीक",
+        "बड़े",
+        "खतरे",
+        "सेकंड",
+        "पहले",
+        "भांप"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा. बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा",
+          "canonical_url": "https://www.amarujala.com/world/brain-detects-danger-0-7-seconds-early-but-why-does-the-body-fail-to-react-2026-12-13",
+          "published_at": "2026-12-13T00:19:46Z",
+          "focus_summary": "बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.404087Z"
+    },
+    {
+      "event_id": "evt_5698e63a87",
+      "language": "hi",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "एक्सप्लेनर: परिसीमन कानून लागू होने के बाद आगे क्या? महिला आरक्षण से 2029 के चुनाव तक, सात सवालों में समझिए",
+      "status_flag": "DEVELOPING",
+      "parent_topic": "dossier_winter_parliament_2026",
+      "image_url": null,
+      "keywords": [
+        "नीति और चुनाव",
+        "एक्सप्लेनर",
+        "परिसीमन",
+        "कानून",
+        "लागू",
+        "आगे"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Explainer: What's next after delimitation law is implemented? understand in 7 questions, women reservation - एक्सप्लेनर: परिसीमन कानून लागू होने के बाद आगे क्या? महिला आरक्षण से 2029 के चुनाव तक, सात सवालों में समझिए",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "एक्सप्लेनर: परिसीमन कानून लागू होने के बाद आगे क्या? महिला आरक्षण से 2029 के चुनाव तक, सात सवालों में समझिए. Explainer: What's next after delimitation law is implemented? understand in 7 questions, women reservation - एक",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "एक्सप्लेनर: परिसीमन कानून लागू होने के बाद आगे क्या? महिला आरक्षण से 2029 के चुनाव तक, सात सवालों में समझिए",
+          "canonical_url": "https://www.amarujala.com/india-news/explainer-what-s-next-after-delimitation-law-is-implemented-understand-in-7-questions-women-reservation-2026-12-13",
+          "published_at": "2026-12-12T23:53:54Z",
+          "focus_summary": "Explainer: What's next after delimitation law is implemented? understand in 7 questions, women reservation - एक्सप्लेनर: परिसीमन कानून लागू होने के बाद आगे क्या? महिला आरक्षण से 2029 के चुनाव तक, सात सवालों में समझिए",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.321337Z"
+    },
+    {
+      "event_id": "evt_edabab92b0",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "हों",
+        "किताबों",
+        "महक",
+        "बदल",
+        "मूड",
+        "काम"
+      ],
+      "consensus_brief": [
+        {
+          "text": "किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव. किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव",
+          "canonical_url": "https://www.amarujala.com/world/how-the-smell-of-books-can-boost-your-mood-and-relieve-mental-stress-2026-12-13",
+          "published_at": "2026-12-13T00:34:37Z",
+          "focus_summary": "किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.242839Z"
+    },
+    {
+      "event_id": "evt_217b3c5aa3",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "कनाडा : मौत के मुहाने से लौटी महिला, बताई दूसरी दुनिया की अद्भुत कहानी; क्या था वो अनुभव?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कनाडा",
+        "मौत",
+        "मुहाने",
+        "लौटी",
+        "महिला",
+        "बताई"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कनाडा : मौत के मुहाने से लौटी महिला, बताई दूसरी दुनिया की अद्भुत कहानी; क्या था वो अनुभव?",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "कनाडा : मौत के मुहाने से लौटी महिला, बताई दूसरी दुनिया की अद्भुत कहानी; क्या था वो अनुभव?. कनाडा : मौत के मुहाने से लौटी महिला, बताई दूसरी दुनिया की अद्भुत कहानी; क्या था वो अनुभव?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "कनाडा : मौत के मुहाने से लौटी महिला, बताई दूसरी दुनिया की अद्भुत कहानी; क्या था वो अनुभव?",
+          "canonical_url": "https://www.amarujala.com/world/canada-woman-returns-from-the-brink-of-death-and-shares-her-extraordinary-near-death-experience-2026-12-13",
+          "published_at": "2026-12-13T00:46:44Z",
+          "focus_summary": "कनाडा : मौत के मुहाने से लौटी महिला, बताई दूसरी दुनिया की अद्भुत कहानी; क्या था वो अनुभव?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.158281Z"
+    },
+    {
+      "event_id": "evt_559f5edff0",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "भारत-अमेरिका व्यापार समझौता: मियामी में एलान संभव, क्वात्रा ने क्या कहा? थानेदार बोले- डेमोक्रेट लाएंगे बदलाव",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "अमेरिका",
+        "भू-राजनीति",
+        "व्यापार",
+        "समझौता",
+        "मियामी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत-अमेरिका व्यापार समझौता: मियामी में एलान संभव, क्वात्रा ने क्या कहा? थानेदार बोले- डेमोक्रेट लाएंगे बदलाव- India-US trade deal to be sealed soon Announcement expected in Miami what did Ambassador Kwatra say",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "भारत-अमेरिका व्यापार समझौता: मियामी में एलान संभव, क्वात्रा ने क्या कहा? थानेदार बोले- डेमोक्रेट लाएंगे बदलाव. भारत-अमेरिका व्यापार समझौता: मियामी में एलान संभव, क्वात्रा ने क्या कहा? थानेदार बोले- डेमोक्रेट लाएंगे बदलाव",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "भारत-अमेरिका व्यापार समझौता: मियामी में एलान संभव, क्वात्रा ने क्या कहा? थानेदार बोले- डेमोक्रेट लाएंगे बदलाव",
+          "canonical_url": "https://www.amarujala.com/world/india-us-trade-deal-to-be-sealed-soon-announcement-expected-in-miami-what-did-ambassador-kwatra-say-2026-12-13",
+          "published_at": "2026-12-13T02:23:26Z",
+          "focus_summary": "भारत-अमेरिका व्यापार समझौता: मियामी में एलान संभव, क्वात्रा ने क्या कहा? थानेदार बोले- डेमोक्रेट लाएंगे बदलाव- India-US trade deal to be sealed soon Announcement expected in Miami what did Ambassador Kwatra say",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:40.068646Z"
+    },
+    {
+      "event_id": "evt_7357302af3",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "आज के दिन: भारत-श्रीलंका के बीच पहला वनडे; कनाडा दौरा पूरा कर जी20 समिट के लिए अमेरिका रवाना होंगे पीएम मोदी",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "अमेरिका",
+        "भू-राजनीति",
+        "श्रीलंका",
+        "बीच",
+        "पहला"
+      ],
+      "consensus_brief": [
+        {
+          "text": "13 december 2026 Major events",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "आज के दिन: भारत-श्रीलंका के बीच पहला वनडे; कनाडा दौरा पूरा कर जी20 समिट के लिए अमेरिका रवाना होंगे पीएम मोदी. 13 december 2026 Major events",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "आज के दिन: भारत-श्रीलंका के बीच पहला वनडे; कनाडा दौरा पूरा कर जी20 समिट के लिए अमेरिका रवाना होंगे पीएम मोदी",
+          "canonical_url": "https://www.amarujala.com/india-news/13-december-2026-major-events-2026-12-12",
+          "published_at": "2026-12-13T00:47:41Z",
+          "focus_summary": "13 december 2026 Major events",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:39.992644Z"
+    },
+    {
+      "event_id": "evt_b122c3328b",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "भारत-कनाडा ट्रेड डील पर लगी मुहर: भारतीय सामानों को मिलेगी जीरो ड्यूटी एंट्री, किसानों और उद्योगों को फायदा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "कनाडा",
+        "ट्रेड",
+        "डील",
+        "लगी",
+        "मुहर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत-कनाडा ट्रेड डील पर लगी मुहर: भारतीय सामानों को मिलेगी जीरो ड्यूटी एंट्री, किसानों और उद्योगों को फायदा---India-Canada Trade Deal: Zero Duty Access for Indian Exports, Boost for Farmers and Industries",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "भारत-कनाडा ट्रेड डील पर लगी मुहर: भारतीय सामानों को मिलेगी जीरो ड्यूटी एंट्री, किसानों और उद्योगों को फायदा. भारत-कनाडा ट्रेड डील पर लगी मुहर: भारतीय सामानों को मिलेगी जीरो ड्यूटी एंट्री, किसानों और उद्योगों को फायदा---I",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "भारत-कनाडा ट्रेड डील पर लगी मुहर: भारतीय सामानों को मिलेगी जीरो ड्यूटी एंट्री, किसानों और उद्योगों को फायदा",
+          "canonical_url": "https://www.amarujala.com/business/business-diary/india-canada-trade-deal-zero-duty-access-for-indian-exports-boost-for-farmers-and-industries-2026-12-13",
+          "published_at": "2026-12-13T02:20:44Z",
+          "focus_summary": "भारत-कनाडा ट्रेड डील पर लगी मुहर: भारतीय सामानों को मिलेगी जीरो ड्यूटी एंट्री, किसानों और उद्योगों को फायदा---India-Canada Trade Deal: Zero Duty Access for Indian Exports, Boost for Farmers and Industries",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:39.902164Z"
+    },
+    {
+      "event_id": "evt_089a882fbb",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "खबर हटके- 600 गुब्बारों से उड़ा ले गए मकान:रोबोट डैडी ने कबाड़ से बनाए 63 रोबोट; 8.7 इंच लंबे बांह के बाल, बना वर्ल्ड रिकॉर्ड",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "रोबोट",
+        "खबर",
+        "हटके",
+        "गुब्बारों",
+        "उड़ा",
+        "मकान"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका में 600 गुब्बारों के सहारे एक मकान 8 घंटे तक उड़ता रहा। वहीं, चीन के एक किसान ने कबाड़ से 63 रोबोट बना डाले, जिसके चलते उन्हें ‘रोबोट डैडी’ कहा जाने लगा। उधर, एक अमेरिकी शख्स ने 8.7 इंच लंबे बांह के बालों से वर्ल्ड रिकॉर्ड बना दिया। ब्रिटेन के एक शख्स को डस्टबिन देखने...",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "खबर हटके- 600 गुब्बारों से उड़ा ले गए मकान:रोबोट डैडी ने कबाड़ से बनाए 63 रोबोट; 8.7 इंच लंबे बांह के बाल, बना वर्ल्ड रिकॉर्ड. अमेरिका में 600 गुब्बारों के सहारे एक मकान 8 घंटे तक उड़ता रहा। वहीं, चीन के एक किसान ने कबाड",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "खबर हटके- 600 गुब्बारों से उड़ा ले गए मकान:रोबोट डैडी ने कबाड़ से बनाए 63 रोबोट; 8.7 इंच लंबे बांह के बाल, बना वर्ल्ड रिकॉर्ड",
+          "canonical_url": "https://www.bhaskar.com/national/news/khabar-hatke-house-flies-with-600-balloons-robot-dad-builds-63-robots-longest-arm-hair-world-record-viral-news-139968357.html",
+          "published_at": "2026-12-12T23:35:00Z",
+          "focus_summary": "अमेरिका में 600 गुब्बारों के सहारे एक मकान 8 घंटे तक उड़ता रहा। वहीं, चीन के एक किसान ने कबाड़ से 63 रोबोट बना डाले, जिसके चलते उन्हें ‘रोबोट डैडी’ कहा जाने लगा। उधर, एक अमेरिकी शख्स ने 8.7 इंच लंबे बांह के बालों से वर्ल्ड रिकॉर्ड बना दिया। ब्रिटेन के एक शख...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:39.806635Z"
+    },
+    {
+      "event_id": "evt_d192aef55e",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "भारत में दाख़िल हुई बांग्लादेशी लड़की से रेप का आरोप, जेल में बीमार हुई तो बताई आपबीती",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "बांग्लादेश",
+        "भू-राजनीति",
+        "हुई",
+        "दाख़िल",
+        "बांग्लादेशी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "यौन हिंसा का शिकार होने के बावजूद डरी हुई इस लड़की ने पहले किसी को कुछ नहीं बताया. जेल में बीमार पड़ने के बाद ही उसके साथ हुई यौन हिंसा की बात सामने आई.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "भारत में दाख़िल हुई बांग्लादेशी लड़की से रेप का आरोप, जेल में बीमार हुई तो बताई आपबीती. यौन हिंसा का शिकार होने के बावजूद डरी हुई इस लड़की ने पहले किसी को कुछ नहीं बताया. जेल में बीमार पड़ने के बाद ही उसके साथ हुई यौन हिंस",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "भारत में दाख़िल हुई बांग्लादेशी लड़की से रेप का आरोप, जेल में बीमार हुई तो बताई आपबीती",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c9rkg5zv6k27o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T13:15:54Z",
+          "focus_summary": "यौन हिंसा का शिकार होने के बावजूद डरी हुई इस लड़की ने पहले किसी को कुछ नहीं बताया. जेल में बीमार पड़ने के बाद ही उसके साथ हुई यौन हिंसा की बात सामने आई.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:39.736403Z"
+    },
+    {
+      "event_id": "evt_69db1334b3",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "tennis",
+      "headline": "टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "टेनिस",
+        "ज्वेरेव",
+        "रयबाकिना",
+        "हासिल",
+        "बड़ा",
+        "सम्मान"
+      ],
+      "consensus_brief": [
+        {
+          "text": "टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन. टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
+          "canonical_url": "https://www.amarujala.com/sports/zverev-and-rybakina-named-world-tennis-champions-of-the-year-2026-12-11",
+          "published_at": "2026-12-11T01:55:38Z",
+          "focus_summary": "टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:39.654508Z"
+    },
+    {
+      "event_id": "evt_e6f3c4e13a",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "एंथनी जोशुआ तीसरी बार बने हेवीवेट चैंपियन: चिर प्रतिद्वंद्वी टायसन फ्यूरी को हराया, करीबी रहा मुकाबला",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "एंथनी",
+        "जोशुआ",
+        "तीसरी",
+        "बने",
+        "हेवीवेट",
+        "चैंपियन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "दिग्गज मुक्केबाज एंथनी जोशुआ ने दर्शकों की हूटिंग के बीच अपनी एकाग्रता बनाए रखकर अपने चिर प्रतिद्वंद्वी टायसन फ्यूरी को हराकर तीसरी बार हैवीवेट चैंपियन बनने का गौरव हासिल किया।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "एंथनी जोशुआ तीसरी बार बने हेवीवेट चैंपियन: चिर प्रतिद्वंद्वी टायसन फ्यूरी को हराया, करीबी रहा मुकाबला. दिग्गज मुक्केबाज एंथनी जोशुआ ने दर्शकों की हूटिंग के बीच अपनी एकाग्रता बनाए रखकर अपने चिर प्रतिद्वंद्वी टायसन फ्यूरी",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "एंथनी जोशुआ तीसरी बार बने हेवीवेट चैंपियन: चिर प्रतिद्वंद्वी टायसन फ्यूरी को हराया, करीबी रहा मुकाबला",
+          "canonical_url": "https://www.amarujala.com/sports/anthony-joshua-beat-tyson-fury-become-a-three-time-heavyweight-champion-match-highlights-2026-12-12",
+          "published_at": "2026-12-12T05:55:59Z",
+          "focus_summary": "दिग्गज मुक्केबाज एंथनी जोशुआ ने दर्शकों की हूटिंग के बीच अपनी एकाग्रता बनाए रखकर अपने चिर प्रतिद्वंद्वी टायसन फ्यूरी को हराकर तीसरी बार हैवीवेट चैंपियन बनने का गौरव हासिल किया।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:39.568360Z"
+    },
+    {
+      "event_id": "evt_0471138a7b",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "hockey",
+      "headline": "हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "इतिहास और संस्कृति",
+        "हॉकी",
+        "भारतीय",
+        "युवा",
+        "महिला"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब. हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब",
+          "canonical_url": "https://www.amarujala.com/sports/hockey/india-women-beat-ukraine-to-win-fih-hockey5s-world-cup-2026-2026-12-12",
+          "published_at": "2026-12-12T04:29:33Z",
+          "focus_summary": "हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:39.480952Z"
+    },
+    {
+      "event_id": "evt_014894ed45",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "सक़लैन मुश्ताक़: 150 रुपये महीने में ट्यूशन पढ़ाने वाले क्रिकेटर ने कैसे ईजाद किया 'दूसरा'?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सक़लैन",
+        "मुश्ताक़",
+        "रुपये",
+        "महीने",
+        "ट्यूशन",
+        "पढ़ाने"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हर ऑफ़ स्पिनर 'दूसरा' नहीं फेंक पाता. सक़लैन ने न सिर्फ़ इस गेंद को अपनी पहचान बनाया, बल्कि उस पर ऐसी पकड़ बनाई कि बड़े से बड़े बल्लेबाज़ों के लिए उसे खेलना मुश्किल हो गया.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "सक़लैन मुश्ताक़: 150 रुपये महीने में ट्यूशन पढ़ाने वाले क्रिकेटर ने कैसे ईजाद किया 'दूसरा'?. हर ऑफ़ स्पिनर 'दूसरा' नहीं फेंक पाता. सक़लैन ने न सिर्फ़ इस गेंद को अपनी पहचान बनाया, बल्कि उस पर ऐसी पकड़ बनाई कि बड़े से बड़े",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "सक़लैन मुश्ताक़: 150 रुपये महीने में ट्यूशन पढ़ाने वाले क्रिकेटर ने कैसे ईजाद किया 'दूसरा'?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cm9d72znj5nzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T04:05:02Z",
+          "focus_summary": "हर ऑफ़ स्पिनर 'दूसरा' नहीं फेंक पाता. सक़लैन ने न सिर्फ़ इस गेंद को अपनी पहचान बनाया, बल्कि उस पर ऐसी पकड़ बनाई कि बड़े से बड़े बल्लेबाज़ों के लिए उसे खेलना मुश्किल हो गया.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:39.398652Z"
+    },
+    {
+      "event_id": "evt_a342c2fec9",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "योगी का तीन करोड़ महिलाओं को 20 हज़ार रुपये देने का वादा, यूपी के ख़ज़ाने पर कितना बढ़ेगा बोझ?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "योगी",
+        "तीन",
+        "करोड़",
+        "महिलाओं",
+        "हज़ार",
+        "रुपये"
+      ],
+      "consensus_brief": [
+        {
+          "text": "सवाल सिर्फ़ महिलाओं के फ़ायदे का नहीं है, बल्कि यह भी है कि क़रीब नौ लाख करोड़ रुपये के बजट वाले उत्तर प्रदेश में इस पर कितना ख़र्च आएगा और सरकार इसके लिए संसाधन कहां से जुटाएगी?",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "योगी का तीन करोड़ महिलाओं को 20 हज़ार रुपये देने का वादा, यूपी के ख़ज़ाने पर कितना बढ़ेगा बोझ?. सवाल सिर्फ़ महिलाओं के फ़ायदे का नहीं है, बल्कि यह भी है कि क़रीब नौ लाख करोड़ रुपये के बजट वाले उत्तर प्रदेश में इस पर कितन",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "योगी का तीन करोड़ महिलाओं को 20 हज़ार रुपये देने का वादा, यूपी के ख़ज़ाने पर कितना बढ़ेगा बोझ?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/ck98728j7jv2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T10:58:19Z",
+          "focus_summary": "सवाल सिर्फ़ महिलाओं के फ़ायदे का नहीं है, बल्कि यह भी है कि क़रीब नौ लाख करोड़ रुपये के बजट वाले उत्तर प्रदेश में इस पर कितना ख़र्च आएगा और सरकार इसके लिए संसाधन कहां से जुटाएगी?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:39.308585Z"
+    },
+    {
+      "event_id": "evt_00669b1393",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "प्रधानमंत्री नरेंद्र मोदी के अमेरिकी दौरे से पहले उपराष्ट्रपति जेडी वेंस ने एच-1बी वीज़ा स्पॉन्सरशिप बंद करने की अपील की",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "प्रधानमंत्री मोदी",
+        "अमेरिकी उपराष्ट्रपति",
+        "एच-1बी वीज़ा",
+        "जी20 शिखर सम्मेलन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "प्रधानमंत्री नरेंद्र मोदी के अमेरिका दौरे और जी20 शिखर सम्मेलन से पहले अमेरिकी उपराष्ट्रपति जेडी वेंस ने कंपनियों से एच-1बी वीज़ा स्पॉन्सरशिप बंद करने की अपील की है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "पीएम मोदी के दौरे से पहले अमेरिकी उपराष्ट्रपति ने कंपनियों से एच-1बी वीज़ा स्पॉन्सरशिप बंद करने की अपील की.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "पीएम मोदी के दौरे से पहले अमेरिकी उपराष्ट्रपति ने कंपनियों से एच-1बी वीज़ा स्पॉन्सरशिप बंद करने की अपील की",
+          "canonical_url": "https://www.bbc.co.uk/hindi/live/cwdd1jj78q21t?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T03:46:22.723676Z",
+          "focus_summary": "पीएम मोदी के अमेरिकी दौरे और जी20 शिखर सम्मेलन से ठीक पहले उपराष्ट्रपति जेडी वेंस द्वारा एच-1बी वीज़ा स्पॉन्सरशिप बंद करने की अपील का विवरण।",
+          "unique_detail": "उपराष्ट्रपति जेडी वेंस ने कंपनियों से एच-1बी वीज़ा स्पॉन्सरशिप बंद करने को कहा है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:34.451880Z"
+    },
+    {
+      "event_id": "evt_5d0c8f2e55",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "पीएम मोदी की कनाडा यात्रा से कितनी उम्मीदें, क्या फिर पटरी पर लौटेंगे रिश्ते? - द लेंस",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "पीएम",
+        "मोदी",
+        "कनाडा",
+        "यात्रा",
+        "कितनी",
+        "उम्मीदें"
+      ],
+      "consensus_brief": [
+        {
+          "text": "क्या कनाडा से बेहतर होते रिश्ते बीजेपी के लिए पंजाब में राजनीतिक अवसर बन सकते हैं? कांग्रेस और आम आदमी पार्टी इस मुद्दे को किस नज़रिए से देखेंगी? प्रधानमंत्री नरेंद्र मोदी की आधिकारिक कनाडा यात्रा कितनी अहम है?",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "पीएम मोदी की कनाडा यात्रा से कितनी उम्मीदें, क्या फिर पटरी पर लौटेंगे रिश्ते? - द लेंस. क्या कनाडा से बेहतर होते रिश्ते बीजेपी के लिए पंजाब में राजनीतिक अवसर बन सकते हैं? कांग्रेस और आम आदमी पार्टी इस मुद्दे को किस नज़रि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "पीएम मोदी की कनाडा यात्रा से कितनी उम्मीदें, क्या फिर पटरी पर लौटेंगे रिश्ते? - द लेंस",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmde1wgnwypeo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T01:47:28Z",
+          "focus_summary": "क्या कनाडा से बेहतर होते रिश्ते बीजेपी के लिए पंजाब में राजनीतिक अवसर बन सकते हैं? कांग्रेस और आम आदमी पार्टी इस मुद्दे को किस नज़रिए से देखेंगी? प्रधानमंत्री नरेंद्र मोदी की आधिकारिक कनाडा यात्रा कितनी अहम है?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:33.287325Z"
+    },
+    {
+      "event_id": "evt_e74da1153a",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "पीएम मोदी और कनाडा के प्रधानमंत्री मार्क कार्नी की संयुक्त वार्ता, आपसी संबंधों को लेकर ठोस नतीजों का समय",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "प्रधानमंत्री मोदी",
+        "कनाडा",
+        "मार्क कार्नी",
+        "संयुक्त वार्ता"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पीएम मोदी ने कनाडा के प्रधानमंत्री मार्क कार्नी के साथ संयुक्त वार्ता में भारत-कनाडा का विजन साझा किया और कहा कि अब ठोस नतीजों का समय है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "पीएम मोदी ने बताया भारत-कनाडा का विजन: मार्क कार्नी के साथ संयुक्त वार्ता में बोले- अब ठोस नतीजों का समय",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "पीएम मोदी ने बताया भारत-कनाडा का विजन: मार्क कार्नी के साथ संयुक्त वार्ता में बोले- अब ठोस नतीजों का समय",
+          "canonical_url": "https://www.amarujala.com/world/pm-modi-and-canadian-pm-mark-carney-deliver-joint-statement-after-ottawa-talks-india-canada-cepa-trade-ties-2026-12-13",
+          "published_at": "2026-12-12T23:03:06Z",
+          "focus_summary": "प्रधानमंत्री मोदी ने कनाडा के पीएम मार्क कार्नी के साथ संयुक्त वार्ता की और द्विपक्षीय संबंधों पर विजन प्रस्तुत किया।",
+          "unique_detail": "मार्क कार्नी के साथ संयुक्त वार्ता में भारत-कनाडा संबंधों के लिए ठोस नतीजों का समय बताया गया।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:32.402834Z"
+    },
+    {
+      "event_id": "evt_d4b0405b7b",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "वर्ल्ड",
+        "टूर",
+        "फाइनल्स",
+        "सेमीफाइनल",
+        "लक्ष्य"
+      ],
+      "consensus_brief": [
+        {
+          "text": "वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त. वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
+          "canonical_url": "https://www.amarujala.com/sports/lakshya-sen-storms-into-bwf-world-tour-finals-semifinals-defeats-world-champion-alex-lanier-2026-12-11",
+          "published_at": "2026-12-11T00:29:51Z",
+          "focus_summary": "वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:31.338850Z"
+    },
+    {
+      "event_id": "evt_8197bf4f6d",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "मॉर्निंग न्यूज ब्रीफ:परिसीमन बिल को राष्ट्रपति की मंजूरी; एक ही दिन में ममता-अभिषेक दोनों पर हमला; श्रीलंका के खिलाफ पहले वनडे में श्रेयस ड्रॉप, किशन इन",
+      "status_flag": "DEVELOPING",
+      "parent_topic": "dossier_winter_parliament_2026",
+      "image_url": null,
+      "keywords": [
+        "नीति और चुनाव",
+        "परिसीमन",
+        "बिल",
+        "राष्ट्रपति",
+        "मंजूरी",
+        "मॉर्निंग"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नमस्कार, परिसीमन और महिला आरक्षण से जुड़े बिल अब कानून बन गए हैं। कोलकाता में पूर्व मुख्यमंत्री ममता बनर्जी पर हमला हुआ। श्रीलंका के खिलाफ पहले वनडे में ईशान किशन चौथे नंबर पर बल्लेबाजी करेंगे। ⏰आज के प्रमुख इवेंट्स… 📰 कल की बड़ी खबरें… 1. परिसीमन-महिला आरक्षण बिल कानून बना, र...",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "मॉर्निंग न्यूज ब्रीफ:परिसीमन बिल को राष्ट्रपति की मंजूरी; एक ही दिन में ममता-अभिषेक दोनों पर हमला; श्रीलंका के खिलाफ पहले वनडे में श्रेयस ड्रॉप, किशन इन. नमस्कार, परिसीमन और महिला आरक्षण से जुड़े बिल अब कानून बन गए हैं।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "मॉर्निंग न्यूज ब्रीफ:परिसीमन बिल को राष्ट्रपति की मंजूरी; एक ही दिन में ममता-अभिषेक दोनों पर हमला; श्रीलंका के खिलाफ पहले वनडे में श्रेयस ड्रॉप, किशन इन",
+          "canonical_url": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-brief-delimitation-bill-mamata-banerjee-attack-kolkata-shreyas-ishan-kishan-139968334.html",
+          "published_at": "2026-12-12T23:10:00Z",
+          "focus_summary": "नमस्कार, परिसीमन और महिला आरक्षण से जुड़े बिल अब कानून बन गए हैं। कोलकाता में पूर्व मुख्यमंत्री ममता बनर्जी पर हमला हुआ। श्रीलंका के खिलाफ पहले वनडे में ईशान किशन चौथे नंबर पर बल्लेबाजी करेंगे। ⏰आज के प्रमुख इवेंट्स… 📰 कल की बड़ी खबरें… 1. परिसीमन-महिला आरक...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:31.255205Z"
+    },
+    {
+      "event_id": "evt_b3142d9e15",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "भास्कर अपडेट्स:गुजरात में गुरुद्वारा गिराने के मामले में सस्पेंड नगर निकाय अधिकारी ने सिख समुदाय से माफी मांगी",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "गुरुद्वारा",
+        "अधिकारी",
+        "मांगी",
+        "माफी",
+        "मेहसाणा",
+        "विवाद"
+      ],
+      "consensus_brief": [
+        {
+          "text": "गुजरात के मेहसाणा जिले के विसनगर में एक गुरुद्वारा गिराए जाने के मामले में सस्पेंड किए गए नगर निकाय अधिकारी ने शनिवार को सिख समुदाय से माफी मांगी। पार्थकुमार के. त्रिवेदी ने कहा कि प्रशासन को इस बात की जानकारी नहीं थी कि जिस ढांचे को 8 दिसंबर को अतिक्रमण विरोधी अभियान के दौरान...",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "भास्कर अपडेट्स:गुजरात में गुरुद्वारा गिराने के मामले में सस्पेंड नगर निकाय अधिकारी ने सिख समुदाय से माफी मांगी. गुजरात के मेहसाणा जिले के विसनगर में एक गुरुद्वारा गिराए जाने के मामले में सस्पेंड किए गए नगर निकाय अधिकारी",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "भास्कर अपडेट्स:गुजरात में गुरुद्वारा गिराने के मामले में सस्पेंड नगर निकाय अधिकारी ने सिख समुदाय से माफी मांगी",
+          "canonical_url": "https://www.bhaskar.com/g/national/news/telangana-nipah-virus-health-alert-monitoring-update-139960706.html",
+          "published_at": "2026-12-11T21:09:13Z",
+          "focus_summary": "गुजरात के मेहसाणा जिले के विसनगर में एक गुरुद्वारा गिराए जाने के मामले में सस्पेंड किए गए नगर निकाय अधिकारी ने शनिवार को सिख समुदाय से माफी मांगी। पार्थकुमार के. त्रिवेदी ने कहा कि प्रशासन को इस बात की जानकारी नहीं थी कि जिस ढांचे को 8 दिसंबर को अतिक्रमण वि...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:31.169515Z"
+    },
+    {
+      "event_id": "evt_8e2e113784",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "tennis",
+      "headline": "टेबल टेनिस स्टार मनिका बत्रा ने रचाई शादी: सोशल मीडिया पर पोस्ट शेयर कर फैंस को दी खुशखबरी, देखें तस्वीरें",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "टेबल",
+        "टेनिस",
+        "मनिका",
+        "बत्रा",
+        "शादी",
+        "स्टार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "टेबल टेनिस स्टार मनिका बत्रा ने रचाई शादी: सोशल मीडिया पर पोस्ट शेयर कर फैंस को दी खुशखबरी, देखें तस्वीरें",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "टेबल टेनिस स्टार मनिका बत्रा ने रचाई शादी: सोशल मीडिया पर पोस्ट शेयर कर फैंस को दी खुशखबरी, देखें तस्वीरें. टेबल टेनिस स्टार मनिका बत्रा ने रचाई शादी: सोशल मीडिया पर पोस्ट शेयर कर फैंस को दी खुशखबरी, देखें तस्वीरें",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "‘प्यार का पंचनामा 2’ में नजर आए अभिनेता प्रखर शुक्ला ने शनिवार को अचानक शादी की तस्वीरें साझा कर अपने फैंस को चौंका दिया। प्रखर ने अपने इंस्टाग्राम अकाउंट पर एक पोस्ट शेयर कर फैंस को यह खुशखबरी थी।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "कौन हैं प्रखर शुक्ला?: टेबल टेनिस ओलंपियन मनिका बत्रा से की शादी, 'प्यार का पंचनामा 2' में आए थे नजर. ‘प्यार का पंचनामा 2’ में नजर आए अभिनेता प्रखर शुक्ला ने शनिवार को अचानक शादी की तस्वीरें साझा कर अपने फैंस को चौंका दि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "टेबल टेनिस स्टार मनिका बत्रा ने रचाई शादी: सोशल मीडिया पर पोस्ट शेयर कर फैंस को दी खुशखबरी, देखें तस्वीरें",
+          "canonical_url": "https://www.amarujala.com/sports/manika-batra-gets-married-table-tennis-star-shares-wedding-news-2026-12-12",
+          "published_at": "2026-12-12T00:53:18Z",
+          "focus_summary": "टेबल टेनिस स्टार मनिका बत्रा ने रचाई शादी: सोशल मीडिया पर पोस्ट शेयर कर फैंस को दी खुशखबरी, देखें तस्वीरें",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "कौन हैं प्रखर शुक्ला?: टेबल टेनिस ओलंपियन मनिका बत्रा से की शादी, 'प्यार का पंचनामा 2' में आए थे नजर",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/who-is-actor-prakhar-shukla-married-to-3-times-table-tennis-olympian-manika-batra-2026-12-12",
+          "published_at": "2026-12-12T02:06:53Z",
+          "focus_summary": "‘प्यार का पंचनामा 2’ में नजर आए अभिनेता प्रखर शुक्ला ने शनिवार को अचानक शादी की तस्वीरें साझा कर अपने फैंस को चौंका दिया। प्रखर ने अपने इंस्टाग्राम अकाउंट पर एक पोस्ट शेयर कर फैंस को यह खुशखबरी थी।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:31.070832Z"
+    },
+    {
+      "event_id": "evt_1d55abe51b",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "भास्कर अपडेट्स:विनेश के निलंबन पर रोक के मामले में दिल्ली हाईकोर्ट में सुनवाई आज, WFI ने लगाया है 6 महीने का बैन",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "न्यायपालिका",
+        "विनेश",
+        "निलंबन",
+        "रोक",
+        "डब्ल्यूएफआई",
+        "दिल्ली"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पहलवान विनेश फोगाट के 6 महीने के निलंबन पर रोक लगाने की मांग वाली याचिका पर दिल्ली हाई कोर्ट 13 दिसंबर को सुनवाई करेगा। जस्टिस अमित महाजन की पीठ मामले की सुनवाई करेगी। भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) ने उन्हें 9 दिसंबर से अगले साल 9 मई तक निलंबित किया है। विनेश ने अंतरिम आव...",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "भास्कर अपडेट्स:विनेश के निलंबन पर रोक के मामले में दिल्ली हाईकोर्ट में सुनवाई आज, WFI ने लगाया है 6 महीने का बैन. पहलवान विनेश फोगाट के 6 महीने के निलंबन पर रोक लगाने की मांग वाली याचिका पर दिल्ली हाई कोर्ट 13 दिसंबर को",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "पहलवान विनेश फोगाट की याचिका पर दिल्ली हाई कोर्ट में सोमवार को सुनवाई होगी। विनेश ने भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) के निलंबन के खिलाफ कोर्ट में याचिका दर्ज की है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "डब्ल्यूएफआई: विनेश फोगाट की याचिका पर दिल्ली हाई कोर्ट में कब होगी सुनवाई? निलंबन पर रोक लगाने की है मांग. पहलवान विनेश फोगाट की याचिका पर दिल्ली हाई कोर्ट में सोमवार को सुनवाई होगी। विनेश ने भारतीय कुश्ती महासंघ (डब्ल्य",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "भास्कर अपडेट्स:विनेश के निलंबन पर रोक के मामले में दिल्ली हाईकोर्ट में सुनवाई आज, WFI ने लगाया है 6 महीने का बैन",
+          "canonical_url": "https://www.bhaskar.com/g/national/news/breaking-news-live-updates-headlines-13-december-mp-rajasthan-cg-delhi-uttar-pradesh-maharashtra-mumbai-139969931.html",
+          "published_at": "2026-12-12T19:20:01Z",
+          "focus_summary": "पहलवान विनेश फोगाट के 6 महीने के निलंबन पर रोक लगाने की मांग वाली याचिका पर दिल्ली हाई कोर्ट 13 दिसंबर को सुनवाई करेगा। जस्टिस अमित महाजन की पीठ मामले की सुनवाई करेगी। भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) ने उन्हें 9 दिसंबर से अगले साल 9 मई तक निलंबित किया है...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "डब्ल्यूएफआई: विनेश फोगाट की याचिका पर दिल्ली हाई कोर्ट में कब होगी सुनवाई? निलंबन पर रोक लगाने की है मांग",
+          "canonical_url": "https://www.amarujala.com/sports/delhi-high-court-will-hear-wrestler-vinesh-phogat-s-plea-to-stay-suspension-dec-14-know-all-details-2026-12-12",
+          "published_at": "2026-12-12T06:41:07Z",
+          "focus_summary": "पहलवान विनेश फोगाट की याचिका पर दिल्ली हाई कोर्ट में सोमवार को सुनवाई होगी। विनेश ने भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) के निलंबन के खिलाफ कोर्ट में याचिका दर्ज की है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:30.971574Z"
+    },
+    {
+      "event_id": "evt_8f0d92db22",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "बिग बॉस 20: 'कोई रोता हुआ बाहर आया, कोई गलियां बकते हुए', 'मातृभूमि' के पब्लिक रिएक्शन पर क्या बोले सलमान?",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बिग",
+        "बॉस",
+        "कोई",
+        "सलमान",
+        "रोता",
+        "हुआ"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अभिनेता सलमान खान इन दिनों अपनी फिल्म मातृभूमि को लेकर सुर्खियों में हैं। 04 दिसंबर को रिलीज हुई यह फिल्म बॉक्स ऑफिस पर कमजोर साबित हुई है। बिग बॉस के वीकेंड का वार एपीसोड में सलमान ने फिल्म की खराब परफॉर्मेंस पर बात की।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "बिग बॉस 20: 'कोई रोता हुआ बाहर आया, कोई गलियां बकते हुए', 'मातृभूमि' के पब्लिक रिएक्शन पर क्या बोले सलमान?. अभिनेता सलमान खान इन दिनों अपनी फिल्म मातृभूमि को लेकर सुर्खियों में हैं। 04 दिसंबर को रिलीज हुई यह फिल्म बॉक्स",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "बिग बॉस 20 का यह वीकेंड का वार कई मायनाें में खास रहा। शनिवार को कनिका मान के बेघर होने के बाद अब घर में मात्र छह प्रतिभागी बचे हुए है। इस वीकेंड सलमान ने कनिका और गुल्लू के अलावा आम्रपाली की भी क्लास लगाई।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "बिग बॉस 20: फिनाले से पहले बड़ा उलटफेर, घर से बेघर हुईं कनिका मान; सलमान ने आम्रपाली को किस बात पर फटकारा?. बिग बॉस 20 का यह वीकेंड का वार कई मायनाें में खास रहा। शनिवार को कनिका मान के बेघर होने के बाद अब घर में मात्र छ",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "बिग बॉस 20: 'कोई रोता हुआ बाहर आया, कोई गलियां बकते हुए', 'मातृभूमि' के पब्लिक रिएक्शन पर क्या बोले सलमान?",
+          "canonical_url": "https://www.amarujala.com/entertainment/salman-khan-break-silence-on-his-film-maatrubhumi-disappointing-box-office-performance-in-bigg-boss-20-2026-12-13",
+          "published_at": "2026-12-13T02:50:15Z",
+          "focus_summary": "अभिनेता सलमान खान इन दिनों अपनी फिल्म मातृभूमि को लेकर सुर्खियों में हैं। 04 दिसंबर को रिलीज हुई यह फिल्म बॉक्स ऑफिस पर कमजोर साबित हुई है। बिग बॉस के वीकेंड का वार एपीसोड में सलमान ने फिल्म की खराब परफॉर्मेंस पर बात की।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "बिग बॉस 20: फिनाले से पहले बड़ा उलटफेर, घर से बेघर हुईं कनिका मान; सलमान ने आम्रपाली को किस बात पर फटकारा?",
+          "canonical_url": "https://www.amarujala.com/entertainment/kanika-mann-evicted-from-bigg-boss-20-salman-scolds-amrapali-and-yung-dsa-in-weekend-ka-vaar-2026-12-13",
+          "published_at": "2026-12-13T02:01:27Z",
+          "focus_summary": "बिग बॉस 20 का यह वीकेंड का वार कई मायनाें में खास रहा। शनिवार को कनिका मान के बेघर होने के बाद अब घर में मात्र छह प्रतिभागी बचे हुए है। इस वीकेंड सलमान ने कनिका और गुल्लू के अलावा आम्रपाली की भी क्लास लगाई।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T03:47:30.864176Z"
     },
     {
       "event_id": "evt_167da7c057",
@@ -1155,318 +3232,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-13T00:47:33.512936Z"
-    },
-    {
-      "event_id": "evt_662c6d58bb",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "कंपनियां नहीं संभाल पा रहीं आपका डेटा: खुद अपने हाथ में रख सकेंगे निजी जानकारी, क्या है सोलिड पोड्स तकनीक?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कंपनियां",
-        "संभाल",
-        "रहीं",
-        "आपका",
-        "डेटा",
-        "खुद"
-      ],
-      "consensus_brief": [
-        {
-          "text": "साइबर हमलों के बीच निजी डेटा की सुरक्षा के लिए नई तकनीक की चर्चा तेज हुई है। सोलिड पोड्स की मदद से लोग अपने डेटा पर खुद नियंत्रण रख सकेंगे। कंपनियों को जरूरत के मुताबिक ही यूजर की जानकारी देखने की अनुमति मिलेगी।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "कंपनियां नहीं संभाल पा रहीं आपका डेटा: खुद अपने हाथ में रख सकेंगे निजी जानकारी, क्या है सोलिड पोड्स तकनीक?. साइबर हमलों के बीच निजी डेटा की सुरक्षा के लिए नई तकनीक की चर्चा तेज हुई है। सोलिड पोड्स की मदद से लोग अपने डेटा",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "कंपनियां नहीं संभाल पा रहीं आपका डेटा: खुद अपने हाथ में रख सकेंगे निजी जानकारी, क्या है सोलिड पोड्स तकनीक?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/solid-pods-how-this-technology-could-give-users-control-over-personal-data-2026-12-12",
-          "published_at": "2026-12-11T22:17:46Z",
-          "focus_summary": "साइबर हमलों के बीच निजी डेटा की सुरक्षा के लिए नई तकनीक की चर्चा तेज हुई है। सोलिड पोड्स की मदद से लोग अपने डेटा पर खुद नियंत्रण रख सकेंगे। कंपनियों को जरूरत के मुताबिक ही यूजर की जानकारी देखने की अनुमति मिलेगी।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:33.427236Z"
-    },
-    {
-      "event_id": "evt_3bf67bb142",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "साईबर ठग कर रहे वॉइस क्लोनिंग का इस्तेमाल: एसबीआई ने जारी की चेतावनी, पैसे भेजने से पहले क्या करें?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "साईबर",
-        "वॉइस",
-        "क्लोनिंग",
-        "इस्तेमाल",
-        "एसबीआई",
-        "जारी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "एसबीआई ने एआई से आवाज की नकल करने वाली ठगी पर ग्राहकों को चेताया। ठग अपनों की आवाज बनाकर तुरंत पैसे मांगते हैं। वे ओटीपी, पिन और पासवर्ड भी मांग सकते हैं। पैसे भेजने से पहले अपने जाने-पहचाने नंबर पर जांच लें।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "साईबर ठग कर रहे वॉइस क्लोनिंग का इस्तेमाल: एसबीआई ने जारी की चेतावनी, पैसे भेजने से पहले क्या करें?. एसबीआई ने एआई से आवाज की नकल करने वाली ठगी पर ग्राहकों को चेताया। ठग अपनों की आवाज बनाकर तुरंत पैसे मांगते हैं। वे ओटीप",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "साईबर ठग कर रहे वॉइस क्लोनिंग का इस्तेमाल: एसबीआई ने जारी की चेतावनी, पैसे भेजने से पहले क्या करें?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/sbi-warns-of-ai-voice-cloning-fraud-verify-before-you-pay-2026-12-12",
-          "published_at": "2026-12-11T23:08:57Z",
-          "focus_summary": "एसबीआई ने एआई से आवाज की नकल करने वाली ठगी पर ग्राहकों को चेताया। ठग अपनों की आवाज बनाकर तुरंत पैसे मांगते हैं। वे ओटीपी, पिन और पासवर्ड भी मांग सकते हैं। पैसे भेजने से पहले अपने जाने-पहचाने नंबर पर जांच लें।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:33.345016Z"
-    },
-    {
-      "event_id": "evt_c63ecff8a9",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "इंस्टाग्राम ने रोकी वायनाड लिटरेचर फेस्ट की पोस्ट: वक्ताओं में था प्रियंका गांधी का नाम, आयोजकों ने मांगा जबाव",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "इंस्टाग्राम",
-        "रोकी",
-        "वायनाड",
-        "लिटरेचर",
-        "फेस्ट",
-        "पोस्ट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "इंस्टाग्राम ने प्रियंका गांधी समेत कई वक्ताओं वाली WLF की पोस्ट भारत में रोक दी। आयोजकों को आईटी नियमों के तहत कार्रवाई का नोटिस मिला। पोस्ट में आपत्तिजनक क्या था, इसकी जानकारी नहीं दी गई।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "इंस्टाग्राम ने रोकी वायनाड लिटरेचर फेस्ट की पोस्ट: वक्ताओं में था प्रियंका गांधी का नाम, आयोजकों ने मांगा जबाव. इंस्टाग्राम ने प्रियंका गांधी समेत कई वक्ताओं वाली WLF की पोस्ट भारत में रोक दी। आयोजकों को आईटी नियमों के त",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "इंस्टाग्राम ने रोकी वायनाड लिटरेचर फेस्ट की पोस्ट: वक्ताओं में था प्रियंका गांधी का नाम, आयोजकों ने मांगा जबाव",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/instagram-blocks-wayanad-literature-festival-post-featuring-priyanka-gandhi-in-india-2026-12-12",
-          "published_at": "2026-12-11T23:55:45Z",
-          "focus_summary": "इंस्टाग्राम ने प्रियंका गांधी समेत कई वक्ताओं वाली WLF की पोस्ट भारत में रोक दी। आयोजकों को आईटी नियमों के तहत कार्रवाई का नोटिस मिला। पोस्ट में आपत्तिजनक क्या था, इसकी जानकारी नहीं दी गई।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:33.256034Z"
-    },
-    {
-      "event_id": "evt_34aa20c62d",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "स्मार्टफोन का कौन-सा पार्ट बनाना है सबसे मुश्किल?: भारत ने कैसे पार की चुनौती, अश्विनी वैष्णव ने बताया",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "स्मार्टफोन",
-        "कौन",
-        "पार्ट",
-        "बनाना",
-        "मुश्किल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "स्मार्टफोन की मेटल बॉडी यानी चेसिस बनाना सबसे जटिल प्रक्रियाओं में से एक है। फॉक्सकॉन के चेयरमैन यंग लियू ने 2021 में मैकेनिकल पार्ट्स को सबसे मुश्किल बताया था। भारत में अब 2 माइक्रोन की सटीकता वाली 5-एक्सिस CNC मशीन भी बनाई जा रही है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "स्मार्टफोन का कौन-सा पार्ट बनाना है सबसे मुश्किल?: भारत ने कैसे पार की चुनौती, अश्विनी वैष्णव ने बताया. स्मार्टफोन की मेटल बॉडी यानी चेसिस बनाना सबसे जटिल प्रक्रियाओं में से एक है। फॉक्सकॉन के चेयरमैन यंग लियू ने 2021 मे",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "स्मार्टफोन का कौन-सा पार्ट बनाना है सबसे मुश्किल?: भारत ने कैसे पार की चुनौती, अश्विनी वैष्णव ने बताया",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/which-smartphone-part-is-the-hardest-to-make-how-india-is-overcoming-the-challenge-2026-12-12",
-          "published_at": "2026-12-12T00:49:16Z",
-          "focus_summary": "स्मार्टफोन की मेटल बॉडी यानी चेसिस बनाना सबसे जटिल प्रक्रियाओं में से एक है। फॉक्सकॉन के चेयरमैन यंग लियू ने 2021 में मैकेनिकल पार्ट्स को सबसे मुश्किल बताया था। भारत में अब 2 माइक्रोन की सटीकता वाली 5-एक्सिस CNC मशीन भी बनाई जा रही है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:33.191202Z"
-    },
-    {
-      "event_id": "evt_5a557a1a9c",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "अमेरिका में साइबर संकट: मैरीलैंड में घोषित हुआ आपातकाल, कैसे 17 राज्यों के सिस्टम पर मंडरा रहा खतरा?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमेरिका",
-        "साइबर",
-        "संकट",
-        "मैरीलैंड",
-        "घोषित",
-        "हुआ"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिका के मैरीलैंड में साइबर सुरक्षा घटनाओं के बाद आपातकाल घोषित। बेरोजगारी भत्ते से जुड़ा ऑनलाइन पोर्टल अस्थायी रूप से बंद। पिछले छह दिनों में कम से कम 17 राज्यों के सिस्टम प्रभावित होने की खबर।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "अमेरिका में साइबर संकट: मैरीलैंड में घोषित हुआ आपातकाल, कैसे 17 राज्यों के सिस्टम पर मंडरा रहा खतरा?. अमेरिका के मैरीलैंड में साइबर सुरक्षा घटनाओं के बाद आपातकाल घोषित। बेरोजगारी भत्ते से जुड़ा ऑनलाइन पोर्टल अस्थायी रूप",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "अमेरिका में साइबर संकट: मैरीलैंड में घोषित हुआ आपातकाल, कैसे 17 राज्यों के सिस्टम पर मंडरा रहा खतरा?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/ai-cyber-attacks-maryland-declares-emergency-as-us-states-face-security-threats-2026-12-12",
-          "published_at": "2026-12-12T01:20:46Z",
-          "focus_summary": "अमेरिका के मैरीलैंड में साइबर सुरक्षा घटनाओं के बाद आपातकाल घोषित। बेरोजगारी भत्ते से जुड़ा ऑनलाइन पोर्टल अस्थायी रूप से बंद। पिछले छह दिनों में कम से कम 17 राज्यों के सिस्टम प्रभावित होने की खबर।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:33.071382Z"
-    },
-    {
-      "event_id": "evt_8a287bb078",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "विज्ञान और तकनीक",
-        "बड़े",
-        "खतरे",
-        "सेकंड",
-        "पहले",
-        "भांप"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा. बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा",
-          "canonical_url": "https://www.amarujala.com/world/brain-detects-danger-0-7-seconds-early-but-why-does-the-body-fail-to-react-2026-12-13",
-          "published_at": "2026-12-13T00:19:46Z",
-          "focus_summary": "बड़े खतरे को 0.7 सेकंड पहले भांप लेता है मस्तिष्क: फिर क्यों बेबस रह जाता है शरीर? वैज्ञानिकों ने किया खुलासा",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:32.977187Z"
     },
     {
       "event_id": "evt_36e873898d",
@@ -1625,58 +3390,6 @@
       "updated_at": "2026-12-13T00:47:32.732363Z"
     },
     {
-      "event_id": "evt_edabab92b0",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "हों",
-        "किताबों",
-        "महक",
-        "बदल",
-        "मूड",
-        "काम"
-      ],
-      "consensus_brief": [
-        {
-          "text": "किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव. किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव",
-          "canonical_url": "https://www.amarujala.com/world/how-the-smell-of-books-can-boost-your-mood-and-relieve-mental-stress-2026-12-13",
-          "published_at": "2026-12-13T00:34:37Z",
-          "focus_summary": "किताबों की महक बदल सकती है मूड: थक गए हों या ऊब रहे हों, बस अपने मन का काम करें; चुटकियों में दूर होगा तनाव",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:32.642079Z"
-    },
-    {
       "event_id": "evt_83647500b1",
       "language": "hi",
       "section": "international",
@@ -1727,110 +3440,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-13T00:47:32.562608Z"
-    },
-    {
-      "event_id": "evt_089a882fbb",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "खबर हटके- 600 गुब्बारों से उड़ा ले गए मकान:रोबोट डैडी ने कबाड़ से बनाए 63 रोबोट; 8.7 इंच लंबे बांह के बाल, बना वर्ल्ड रिकॉर्ड",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "रोबोट",
-        "खबर",
-        "हटके",
-        "गुब्बारों",
-        "उड़ा",
-        "मकान"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिका में 600 गुब्बारों के सहारे एक मकान 8 घंटे तक उड़ता रहा। वहीं, चीन के एक किसान ने कबाड़ से 63 रोबोट बना डाले, जिसके चलते उन्हें ‘रोबोट डैडी’ कहा जाने लगा। उधर, एक अमेरिकी शख्स ने 8.7 इंच लंबे बांह के बालों से वर्ल्ड रिकॉर्ड बना दिया। ब्रिटेन के एक शख्स को डस्टबिन देखने...",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "खबर हटके- 600 गुब्बारों से उड़ा ले गए मकान:रोबोट डैडी ने कबाड़ से बनाए 63 रोबोट; 8.7 इंच लंबे बांह के बाल, बना वर्ल्ड रिकॉर्ड. अमेरिका में 600 गुब्बारों के सहारे एक मकान 8 घंटे तक उड़ता रहा। वहीं, चीन के एक किसान ने कबाड",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "खबर हटके- 600 गुब्बारों से उड़ा ले गए मकान:रोबोट डैडी ने कबाड़ से बनाए 63 रोबोट; 8.7 इंच लंबे बांह के बाल, बना वर्ल्ड रिकॉर्ड",
-          "canonical_url": "https://www.bhaskar.com/national/news/khabar-hatke-house-flies-with-600-balloons-robot-dad-builds-63-robots-longest-arm-hair-world-record-viral-news-139968357.html",
-          "published_at": "2026-12-12T23:35:00Z",
-          "focus_summary": "अमेरिका में 600 गुब्बारों के सहारे एक मकान 8 घंटे तक उड़ता रहा। वहीं, चीन के एक किसान ने कबाड़ से 63 रोबोट बना डाले, जिसके चलते उन्हें ‘रोबोट डैडी’ कहा जाने लगा। उधर, एक अमेरिकी शख्स ने 8.7 इंच लंबे बांह के बालों से वर्ल्ड रिकॉर्ड बना दिया। ब्रिटेन के एक शख...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:32.470274Z"
-    },
-    {
-      "event_id": "evt_d192aef55e",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "भारत में दाख़िल हुई बांग्लादेशी लड़की से रेप का आरोप, जेल में बीमार हुई तो बताई आपबीती",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "बांग्लादेश",
-        "भू-राजनीति",
-        "हुई",
-        "दाख़िल",
-        "बांग्लादेशी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "यौन हिंसा का शिकार होने के बावजूद डरी हुई इस लड़की ने पहले किसी को कुछ नहीं बताया. जेल में बीमार पड़ने के बाद ही उसके साथ हुई यौन हिंसा की बात सामने आई.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "भारत में दाख़िल हुई बांग्लादेशी लड़की से रेप का आरोप, जेल में बीमार हुई तो बताई आपबीती. यौन हिंसा का शिकार होने के बावजूद डरी हुई इस लड़की ने पहले किसी को कुछ नहीं बताया. जेल में बीमार पड़ने के बाद ही उसके साथ हुई यौन हिंस",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "भारत में दाख़िल हुई बांग्लादेशी लड़की से रेप का आरोप, जेल में बीमार हुई तो बताई आपबीती",
-          "canonical_url": "https://www.bbc.com/hindi/articles/c9rkg5zv6k27o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-12T13:15:54Z",
-          "focus_summary": "यौन हिंसा का शिकार होने के बावजूद डरी हुई इस लड़की ने पहले किसी को कुछ नहीं बताया. जेल में बीमार पड़ने के बाद ही उसके साथ हुई यौन हिंसा की बात सामने आई.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:32.393140Z"
     },
     {
       "event_id": "evt_6d79b49620",
@@ -1885,472 +3494,6 @@
       "updated_at": "2026-12-13T00:47:32.300668Z"
     },
     {
-      "event_id": "evt_c9e6e92f84",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "पवन कल्याण: क्या साई दुर्गा तेज की शादी में पूर्व पत्नी संग पहुंचे एक्टर? वायरल वीडियो देख उत्साहित हुए फैंस",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "पवन",
-        "कल्याण",
-        "साई",
-        "दुर्गा",
-        "तेज",
-        "शादी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "हाल ही में साई दुर्गा तेज और किरण गुट्टिकोंडा की भव्य शादी हुई है। इस शुभ मौके पर पवन कल्याण भी शामिल हुए थे। मगर उनके पीछे कांजीवरम साड़ी में एक महिला भी दिखाई दीं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "पवन कल्याण: क्या साई दुर्गा तेज की शादी में पूर्व पत्नी संग पहुंचे एक्टर? वायरल वीडियो देख उत्साहित हुए फैंस. हाल ही में साई दुर्गा तेज और किरण गुट्टिकोंडा की भव्य शादी हुई है। इस शुभ मौके पर पवन कल्याण भी शामिल हुए थे।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "पवन कल्याण: क्या साई दुर्गा तेज की शादी में पूर्व पत्नी संग पहुंचे एक्टर? वायरल वीडियो देख उत्साहित हुए फैंस",
-          "canonical_url": "https://www.amarujala.com/entertainment/south-cinema/pawan-kalyan-and-estranged-wife-anna-lezhneva-at-sai-durgha-tej-s-wedding-clip-viral-2026-12-12",
-          "published_at": "2026-12-12T03:34:48Z",
-          "focus_summary": "हाल ही में साई दुर्गा तेज और किरण गुट्टिकोंडा की भव्य शादी हुई है। इस शुभ मौके पर पवन कल्याण भी शामिल हुए थे। मगर उनके पीछे कांजीवरम साड़ी में एक महिला भी दिखाई दीं।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:32.211993Z"
-    },
-    {
-      "event_id": "evt_ba7966b2a7",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "मोहित रैना: 'रामायण 2' में भगवान शिव का रोल अदा करेंगे अभिनेता? अटकलों पर तोड़ी चुप्पी, कहा- चौंक जाओगे",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "मोहित",
-        "रैना",
-        "रामायण",
-        "भगवान",
-        "शिव",
-        "रोल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "फिल्म 'रामायण' को दर्शकों ने खूब पसंद किया है। अब इसके दूसरे पार्ट को लेकर दर्शक उत्साहित हैं। 'रामायण 2' की रिलीज से पहले ऐसी अटकलें लग रही हैं कि अभिेनता मोहित रैना फिल्म का हिस्सा बन सकते हैं। वे भगवान शिव का रोल अदा कर सकते हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "मोहित रैना: 'रामायण 2' में भगवान शिव का रोल अदा करेंगे अभिनेता? अटकलों पर तोड़ी चुप्पी, कहा- चौंक जाओगे. फिल्म 'रामायण' को दर्शकों ने खूब पसंद किया है। अब इसके दूसरे पार्ट को लेकर दर्शक उत्साहित हैं। 'रामायण 2' की रिलीज",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "मोहित रैना: 'रामायण 2' में भगवान शिव का रोल अदा करेंगे अभिनेता? अटकलों पर तोड़ी चुप्पी, कहा- चौंक जाओगे",
-          "canonical_url": "https://www.amarujala.com/entertainment/mohit-raina-reaction-on-playing-lord-shiva-in-nitesh-tiwari-ramayana-2-says-just-come-and-wait-for-part-two-2026-12-12",
-          "published_at": "2026-12-12T01:25:28Z",
-          "focus_summary": "फिल्म 'रामायण' को दर्शकों ने खूब पसंद किया है। अब इसके दूसरे पार्ट को लेकर दर्शक उत्साहित हैं। 'रामायण 2' की रिलीज से पहले ऐसी अटकलें लग रही हैं कि अभिेनता मोहित रैना फिल्म का हिस्सा बन सकते हैं। वे भगवान शिव का रोल अदा कर सकते हैं।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:32.096757Z"
-    },
-    {
-      "event_id": "evt_f83d67a09e",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "बॉक्स ऑफिस कलेक्शन: 'रामायण' का जलवा बरकरार, ‘ईठा’ की कमाई में दिखी बढ़त, जानें कैसा है ‘मातृभूमि’ का हाल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बॉक्स",
-        "ऑफिस",
-        "कलेक्शन",
-        "रामायण",
-        "जलवा",
-        "बरकरार"
-      ],
-      "consensus_brief": [
-        {
-          "text": "फिल्म ‘ईठा’ सिनेमाघरों में दर्शकों को लुभा रही है। इस फिल्म में अभिनेत्री श्रद्धा कपूर ने ईठा बाई का किरदार निभाया है। वहीं दूसरी तरफ सलमान खान की फिल्म मातृभूमि का कलेक्शन लाखों में सिमटने लगा है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "बॉक्स ऑफिस कलेक्शन: 'रामायण' का जलवा बरकरार, ‘ईठा’ की कमाई में दिखी बढ़त, जानें कैसा है ‘मातृभूमि’ का हाल. फिल्म ‘ईठा’ सिनेमाघरों में दर्शकों को लुभा रही है। इस फिल्म में अभिनेत्री श्रद्धा कपूर ने ईठा बाई का किरदार निभाय",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "बॉक्स ऑफिस कलेक्शन: 'रामायण' का जलवा बरकरार, ‘ईठा’ की कमाई में दिखी बढ़त, जानें कैसा है ‘मातृभूमि’ का हाल",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/film-eetha-and-maatrubhumi-8th-day-box-office-collection-with-ramayana-37th-day-collection-2026-12-12",
-          "published_at": "2026-12-12T04:00:03Z",
-          "focus_summary": "फिल्म ‘ईठा’ सिनेमाघरों में दर्शकों को लुभा रही है। इस फिल्म में अभिनेत्री श्रद्धा कपूर ने ईठा बाई का किरदार निभाया है। वहीं दूसरी तरफ सलमान खान की फिल्म मातृभूमि का कलेक्शन लाखों में सिमटने लगा है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:32.000491Z"
-    },
-    {
-      "event_id": "evt_4782381d98",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "एवेंजर्स डूम्सडे फिल्म को लेकर हैदराबाद के प्रशंसकों में जबरदस्त दीवानगी और सात साल से इंतजार",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "एवेंजर्स डूम्सडे",
-        "हैदराबाद",
-        "सिनेमाघर",
-        "एडवांस बुकिंग"
-      ],
-      "consensus_brief": [
-        {
-          "text": "हैदराबाद में एवेंजर्स डूम्सडे फिल्म को लेकर प्रशंसकों के बीच भारी दीवानगी और सात साल के इंतजार की बात सामने आई है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "हैदराबाद में एक फैन ने बातचीत में फिल्म को लेकर अपना प्यार जताते हुए काफी कुछ कहा।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "एवेंजर्स डूम्सडे: हैदराबाद में फैंस पर छाई फिल्म की दीवानगी, रिलीज के लिए हैं बेताब, बोले- सात साल से इंतजार",
-          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-fans-crazy-about-its-release-in-hyderabad-2026-12-12",
-          "published_at": "2026-12-12T04:57:20Z",
-          "focus_summary": "हैदराबाद में एवेंजर्स डूम्सडे के प्रशंसकों की दीवानगी और फिल्म रिलीज के प्रति उनका उत्साह।",
-          "unique_detail": "फिल्म 17 दिसंबर 2026 को रिलीज होने वाली है और प्रशंसक सात साल से इसका इंतजार कर रहे हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:30.609071Z"
-    },
-    {
-      "event_id": "evt_1d08c495ff",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "टाइम100 नेक्स्ट गाला: पार्टी में नीता अंबानी के साथ पहुंची एंजेलिना जोली; विक्की-आलिया समेत कई सेलेब्स आए नजर",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "टाइम",
-        "नेक्स्ट",
-        "गाला",
-        "पार्टी",
-        "नीता",
-        "अंबानी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "टाइम100 नेक्स्ट इंडिया गाला का आज पहली बार आयोजित हुआ। इस खास मौके पर हॉलीवुड से लेकर बॉलीवुड तक से सितारे पोज देते हुए दिखाई दिये। वहीं इन फिल्मी हस्तियों के लुक ने भी",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "टाइम100 नेक्स्ट गाला: पार्टी में नीता अंबानी के साथ पहुंची एंजेलिना जोली; विक्की-आलिया समेत कई सेलेब्स आए नजर. टाइम100 नेक्स्ट इंडिया गाला का आज पहली बार आयोजित हुआ। इस खास मौके पर हॉलीवुड से लेकर बॉलीवुड तक से सितारे पो",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "टाइम100 नेक्स्ट गाला: पार्टी में नीता अंबानी के साथ पहुंची एंजेलिना जोली; विक्की-आलिया समेत कई सेलेब्स आए नजर",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/time100-next-gala-angelina-jolie-steal-spotlight-alia-bhatt-and-vicky-kaushal-joins-at-star-studded-event-2026-12-12",
-          "published_at": "2026-12-12T06:18:46Z",
-          "focus_summary": "टाइम100 नेक्स्ट इंडिया गाला का आज पहली बार आयोजित हुआ। इस खास मौके पर हॉलीवुड से लेकर बॉलीवुड तक से सितारे पोज देते हुए दिखाई दिये। वहीं इन फिल्मी हस्तियों के लुक ने भी",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:29.576782Z"
-    },
-    {
-      "event_id": "evt_69db1334b3",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "tennis",
-      "headline": "टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "टेनिस",
-        "ज्वेरेव",
-        "रयबाकिना",
-        "हासिल",
-        "बड़ा",
-        "सम्मान"
-      ],
-      "consensus_brief": [
-        {
-          "text": "टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन. टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
-          "canonical_url": "https://www.amarujala.com/sports/zverev-and-rybakina-named-world-tennis-champions-of-the-year-2026-12-11",
-          "published_at": "2026-12-11T01:55:38Z",
-          "focus_summary": "टेनिस: ज्वेरेव और रयबाकिना ने हासिल किया साल का बड़ा सम्मान, दोनों पहली बार बने वर्ल्ड चैंपियन",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:29.498027Z"
-    },
-    {
-      "event_id": "evt_e6f3c4e13a",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "एंथनी जोशुआ तीसरी बार बने हेवीवेट चैंपियन: चिर प्रतिद्वंद्वी टायसन फ्यूरी को हराया, करीबी रहा मुकाबला",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "एंथनी",
-        "जोशुआ",
-        "तीसरी",
-        "बने",
-        "हेवीवेट",
-        "चैंपियन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "दिग्गज मुक्केबाज एंथनी जोशुआ ने दर्शकों की हूटिंग के बीच अपनी एकाग्रता बनाए रखकर अपने चिर प्रतिद्वंद्वी टायसन फ्यूरी को हराकर तीसरी बार हैवीवेट चैंपियन बनने का गौरव हासिल किया।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "एंथनी जोशुआ तीसरी बार बने हेवीवेट चैंपियन: चिर प्रतिद्वंद्वी टायसन फ्यूरी को हराया, करीबी रहा मुकाबला. दिग्गज मुक्केबाज एंथनी जोशुआ ने दर्शकों की हूटिंग के बीच अपनी एकाग्रता बनाए रखकर अपने चिर प्रतिद्वंद्वी टायसन फ्यूरी",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "एंथनी जोशुआ तीसरी बार बने हेवीवेट चैंपियन: चिर प्रतिद्वंद्वी टायसन फ्यूरी को हराया, करीबी रहा मुकाबला",
-          "canonical_url": "https://www.amarujala.com/sports/anthony-joshua-beat-tyson-fury-become-a-three-time-heavyweight-champion-match-highlights-2026-12-12",
-          "published_at": "2026-12-12T05:55:59Z",
-          "focus_summary": "दिग्गज मुक्केबाज एंथनी जोशुआ ने दर्शकों की हूटिंग के बीच अपनी एकाग्रता बनाए रखकर अपने चिर प्रतिद्वंद्वी टायसन फ्यूरी को हराकर तीसरी बार हैवीवेट चैंपियन बनने का गौरव हासिल किया।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:29.404091Z"
-    },
-    {
-      "event_id": "evt_0471138a7b",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "hockey",
-      "headline": "हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "इतिहास और संस्कृति",
-        "हॉकी",
-        "भारतीय",
-        "युवा",
-        "महिला"
-      ],
-      "consensus_brief": [
-        {
-          "text": "हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब. हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब",
-          "canonical_url": "https://www.amarujala.com/sports/hockey/india-women-beat-ukraine-to-win-fih-hockey5s-world-cup-2026-2026-12-12",
-          "published_at": "2026-12-12T04:29:33Z",
-          "focus_summary": "हॉकी: भारतीय युवा महिला टीम ने रचा इतिहास, पहली बार जीता एफआईएच यूथ हॉकी5एस वर्ल्ड कप का खिताब",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:29.304438Z"
-    },
-    {
-      "event_id": "evt_014894ed45",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "सक़लैन मुश्ताक़: 150 रुपये महीने में ट्यूशन पढ़ाने वाले क्रिकेटर ने कैसे ईजाद किया 'दूसरा'?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "सक़लैन",
-        "मुश्ताक़",
-        "रुपये",
-        "महीने",
-        "ट्यूशन",
-        "पढ़ाने"
-      ],
-      "consensus_brief": [
-        {
-          "text": "हर ऑफ़ स्पिनर 'दूसरा' नहीं फेंक पाता. सक़लैन ने न सिर्फ़ इस गेंद को अपनी पहचान बनाया, बल्कि उस पर ऐसी पकड़ बनाई कि बड़े से बड़े बल्लेबाज़ों के लिए उसे खेलना मुश्किल हो गया.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "सक़लैन मुश्ताक़: 150 रुपये महीने में ट्यूशन पढ़ाने वाले क्रिकेटर ने कैसे ईजाद किया 'दूसरा'?. हर ऑफ़ स्पिनर 'दूसरा' नहीं फेंक पाता. सक़लैन ने न सिर्फ़ इस गेंद को अपनी पहचान बनाया, बल्कि उस पर ऐसी पकड़ बनाई कि बड़े से बड़े",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "सक़लैन मुश्ताक़: 150 रुपये महीने में ट्यूशन पढ़ाने वाले क्रिकेटर ने कैसे ईजाद किया 'दूसरा'?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cm9d72znj5nzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-12T04:05:02Z",
-          "focus_summary": "हर ऑफ़ स्पिनर 'दूसरा' नहीं फेंक पाता. सक़लैन ने न सिर्फ़ इस गेंद को अपनी पहचान बनाया, बल्कि उस पर ऐसी पकड़ बनाई कि बड़े से बड़े बल्लेबाज़ों के लिए उसे खेलना मुश्किल हो गया.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:29.179572Z"
-    },
-    {
       "event_id": "evt_509f9bbe7e",
       "language": "hi",
       "section": "national",
@@ -2401,58 +3544,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-13T00:47:29.083398Z"
-    },
-    {
-      "event_id": "evt_a342c2fec9",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "योगी का तीन करोड़ महिलाओं को 20 हज़ार रुपये देने का वादा, यूपी के ख़ज़ाने पर कितना बढ़ेगा बोझ?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "योगी",
-        "तीन",
-        "करोड़",
-        "महिलाओं",
-        "हज़ार",
-        "रुपये"
-      ],
-      "consensus_brief": [
-        {
-          "text": "सवाल सिर्फ़ महिलाओं के फ़ायदे का नहीं है, बल्कि यह भी है कि क़रीब नौ लाख करोड़ रुपये के बजट वाले उत्तर प्रदेश में इस पर कितना ख़र्च आएगा और सरकार इसके लिए संसाधन कहां से जुटाएगी?",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "योगी का तीन करोड़ महिलाओं को 20 हज़ार रुपये देने का वादा, यूपी के ख़ज़ाने पर कितना बढ़ेगा बोझ?. सवाल सिर्फ़ महिलाओं के फ़ायदे का नहीं है, बल्कि यह भी है कि क़रीब नौ लाख करोड़ रुपये के बजट वाले उत्तर प्रदेश में इस पर कितन",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "योगी का तीन करोड़ महिलाओं को 20 हज़ार रुपये देने का वादा, यूपी के ख़ज़ाने पर कितना बढ़ेगा बोझ?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/ck98728j7jv2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-12T10:58:19Z",
-          "focus_summary": "सवाल सिर्फ़ महिलाओं के फ़ायदे का नहीं है, बल्कि यह भी है कि क़रीब नौ लाख करोड़ रुपये के बजट वाले उत्तर प्रदेश में इस पर कितना ख़र्च आएगा और सरकार इसके लिए संसाधन कहां से जुटाएगी?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:29.006152Z"
     },
     {
       "event_id": "evt_b8a63b3a55",
@@ -2607,307 +3698,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-13T00:47:27.919577Z"
-    },
-    {
-      "event_id": "evt_d4b0405b7b",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "वर्ल्ड",
-        "टूर",
-        "फाइनल्स",
-        "सेमीफाइनल",
-        "लक्ष्य"
-      ],
-      "consensus_brief": [
-        {
-          "text": "वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त. वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
-          "canonical_url": "https://www.amarujala.com/sports/lakshya-sen-storms-into-bwf-world-tour-finals-semifinals-defeats-world-champion-alex-lanier-2026-12-11",
-          "published_at": "2026-12-11T00:29:51Z",
-          "focus_summary": "वर्ल्ड टूर फाइनल्स: सेमीफाइनल में पहुंचे लक्ष्य सेन, मौजूदा विश्व चैंपियन लैनियर को सीधे गेम में दी शिकस्त",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:26.893686Z"
-    },
-    {
-      "event_id": "evt_b3142d9e15",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "भास्कर अपडेट्स:गुजरात में गुरुद्वारा गिराने के मामले में सस्पेंड नगर निकाय अधिकारी ने सिख समुदाय से माफी मांगी",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "गुरुद्वारा",
-        "अधिकारी",
-        "मांगी",
-        "माफी",
-        "मेहसाणा",
-        "विवाद"
-      ],
-      "consensus_brief": [
-        {
-          "text": "गुजरात के मेहसाणा जिले के विसनगर में एक गुरुद्वारा गिराए जाने के मामले में सस्पेंड किए गए नगर निकाय अधिकारी ने शनिवार को सिख समुदाय से माफी मांगी। पार्थकुमार के. त्रिवेदी ने कहा कि प्रशासन को इस बात की जानकारी नहीं थी कि जिस ढांचे को 8 दिसंबर को अतिक्रमण विरोधी अभियान के दौरान...",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "भास्कर अपडेट्स:गुजरात में गुरुद्वारा गिराने के मामले में सस्पेंड नगर निकाय अधिकारी ने सिख समुदाय से माफी मांगी. गुजरात के मेहसाणा जिले के विसनगर में एक गुरुद्वारा गिराए जाने के मामले में सस्पेंड किए गए नगर निकाय अधिकारी",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "भास्कर अपडेट्स:गुजरात में गुरुद्वारा गिराने के मामले में सस्पेंड नगर निकाय अधिकारी ने सिख समुदाय से माफी मांगी",
-          "canonical_url": "https://www.bhaskar.com/g/national/news/telangana-nipah-virus-health-alert-monitoring-update-139960706.html",
-          "published_at": "2026-12-11T21:09:13Z",
-          "focus_summary": "गुजरात के मेहसाणा जिले के विसनगर में एक गुरुद्वारा गिराए जाने के मामले में सस्पेंड किए गए नगर निकाय अधिकारी ने शनिवार को सिख समुदाय से माफी मांगी। पार्थकुमार के. त्रिवेदी ने कहा कि प्रशासन को इस बात की जानकारी नहीं थी कि जिस ढांचे को 8 दिसंबर को अतिक्रमण वि...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:26.799070Z"
-    },
-    {
-      "event_id": "evt_8197bf4f6d",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "मॉर्निंग न्यूज ब्रीफ:परिसीमन बिल को राष्ट्रपति की मंजूरी; एक ही दिन में ममता-अभिषेक दोनों पर हमला; श्रीलंका के खिलाफ पहले वनडे में श्रेयस ड्रॉप, किशन इन",
-      "status_flag": "DEVELOPING",
-      "parent_topic": "dossier_winter_parliament_2026",
-      "image_url": null,
-      "keywords": [
-        "नीति और चुनाव",
-        "परिसीमन",
-        "बिल",
-        "राष्ट्रपति",
-        "मंजूरी",
-        "मॉर्निंग"
-      ],
-      "consensus_brief": [
-        {
-          "text": "नमस्कार, परिसीमन और महिला आरक्षण से जुड़े बिल अब कानून बन गए हैं। कोलकाता में पूर्व मुख्यमंत्री ममता बनर्जी पर हमला हुआ। श्रीलंका के खिलाफ पहले वनडे में ईशान किशन चौथे नंबर पर बल्लेबाजी करेंगे। ⏰आज के प्रमुख इवेंट्स… 📰 कल की बड़ी खबरें… 1. परिसीमन-महिला आरक्षण बिल कानून बना, र...",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "मॉर्निंग न्यूज ब्रीफ:परिसीमन बिल को राष्ट्रपति की मंजूरी; एक ही दिन में ममता-अभिषेक दोनों पर हमला; श्रीलंका के खिलाफ पहले वनडे में श्रेयस ड्रॉप, किशन इन. नमस्कार, परिसीमन और महिला आरक्षण से जुड़े बिल अब कानून बन गए हैं।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "मॉर्निंग न्यूज ब्रीफ:परिसीमन बिल को राष्ट्रपति की मंजूरी; एक ही दिन में ममता-अभिषेक दोनों पर हमला; श्रीलंका के खिलाफ पहले वनडे में श्रेयस ड्रॉप, किशन इन",
-          "canonical_url": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-brief-delimitation-bill-mamata-banerjee-attack-kolkata-shreyas-ishan-kishan-139968334.html",
-          "published_at": "2026-12-12T23:10:00Z",
-          "focus_summary": "नमस्कार, परिसीमन और महिला आरक्षण से जुड़े बिल अब कानून बन गए हैं। कोलकाता में पूर्व मुख्यमंत्री ममता बनर्जी पर हमला हुआ। श्रीलंका के खिलाफ पहले वनडे में ईशान किशन चौथे नंबर पर बल्लेबाजी करेंगे। ⏰आज के प्रमुख इवेंट्स… 📰 कल की बड़ी खबरें… 1. परिसीमन-महिला आरक...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:26.701352Z"
-    },
-    {
-      "event_id": "evt_8e2e113784",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "tennis",
-      "headline": "टेबल टेनिस स्टार मनिका बत्रा ने अभिनेता प्रखर शुक्ला के साथ रचाई शादी, सोशल मीडिया पर तस्वीरें कीं साझा",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "मनिका बत्रा",
-        "प्रखर शुक्ला",
-        "टेबल टेनिस",
-        "प्यार का पंचनामा 2"
-      ],
-      "consensus_brief": [
-        {
-          "text": "टेबल टेनिस स्टार मनिका बत्रा और अभिनेता प्रखर शुक्ला ने शादी कर ली है और इसकी जानकारी सोशल मीडिया पर तस्वीरें साझा करके दी है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi",
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "टेबल टेनिस स्टार मनिका बत्रा ने रचाई शादी: सोशल मीडिया पर पोस्ट शेयर कर फैंस को दी खुशखबरी, देखें तस्वीरें.",
-              "verified": true
-            },
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "‘प्यार का पंचनामा 2’ में नजर आए अभिनेता प्रखर शुक्ला ने शनिवार को अचानक शादी की तस्वीरें साझा कर अपने फैंस को चौंका दिया।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "टेबल टेनिस स्टार मनिका बत्रा ने रचाई शादी: सोशल मीडिया पर पोस्ट शेयर कर फैंस को दी खुशखबरी, देखें तस्वीरें",
-          "canonical_url": "https://www.amarujala.com/sports/manika-batra-gets-married-table-tennis-star-shares-wedding-news-2026-12-12",
-          "published_at": "2026-12-12T00:53:18Z",
-          "focus_summary": "टेबल टेनिस स्टार मनिका बत्रा की शादी की खबर और सोशल मीडिया पर तस्वीरें साझा करने की जानकारी दी गई है।",
-          "unique_detail": "मनिका बत्रा के टेबल टेनिस स्टार होने के रूप में इस खबर को खेल वर्ग में प्रस्तुत किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "कौन हैं प्रखर शुक्ला?: टेबल टेनिस ओलंपियन मनिका बत्रा से की शादी, 'प्यार का पंचनामा 2' में आए थे नजर",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/who-is-actor-prakhar-shukla-married-to-3-times-table-tennis-olympian-manika-batra-2026-12-12",
-          "published_at": "2026-12-12T02:06:53Z",
-          "focus_summary": "प्रखर शुक्ला का परिचय देते हुए बताया गया है कि उन्होंने मनिका बत्रा से शादी की है और वे 'प्यार का पंचनामा 2' में नजर आए थे।",
-          "unique_detail": "प्रखर शुक्ला के 'प्यार का पंचनामा 2' फिल्म में अभिनय करने का विशेष उल्लेख किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:25.761475Z"
-    },
-    {
-      "event_id": "evt_1d55abe51b",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "भास्कर अपडेट्स:विनेश के निलंबन पर रोक के मामले में दिल्ली हाईकोर्ट में सुनवाई आज, WFI ने लगाया है 6 महीने का बैन",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "न्यायपालिका",
-        "विनेश",
-        "निलंबन",
-        "रोक",
-        "डब्ल्यूएफआई",
-        "दिल्ली"
-      ],
-      "consensus_brief": [
-        {
-          "text": "पहलवान विनेश फोगाट के 6 महीने के निलंबन पर रोक लगाने की मांग वाली याचिका पर दिल्ली हाई कोर्ट 13 दिसंबर को सुनवाई करेगा। जस्टिस अमित महाजन की पीठ मामले की सुनवाई करेगी। भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) ने उन्हें 9 दिसंबर से अगले साल 9 मई तक निलंबित किया है। विनेश ने अंतरिम आव...",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "भास्कर अपडेट्स:विनेश के निलंबन पर रोक के मामले में दिल्ली हाईकोर्ट में सुनवाई आज, WFI ने लगाया है 6 महीने का बैन. पहलवान विनेश फोगाट के 6 महीने के निलंबन पर रोक लगाने की मांग वाली याचिका पर दिल्ली हाई कोर्ट 13 दिसंबर को",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "पहलवान विनेश फोगाट की याचिका पर दिल्ली हाई कोर्ट में सोमवार को सुनवाई होगी। विनेश ने भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) के निलंबन के खिलाफ कोर्ट में याचिका दर्ज की है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "डब्ल्यूएफआई: विनेश फोगाट की याचिका पर दिल्ली हाई कोर्ट में कब होगी सुनवाई? निलंबन पर रोक लगाने की है मांग. पहलवान विनेश फोगाट की याचिका पर दिल्ली हाई कोर्ट में सोमवार को सुनवाई होगी। विनेश ने भारतीय कुश्ती महासंघ (डब्ल्य",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "भास्कर अपडेट्स:विनेश के निलंबन पर रोक के मामले में दिल्ली हाईकोर्ट में सुनवाई आज, WFI ने लगाया है 6 महीने का बैन",
-          "canonical_url": "https://www.bhaskar.com/g/national/news/breaking-news-live-updates-headlines-13-december-mp-rajasthan-cg-delhi-uttar-pradesh-maharashtra-mumbai-139969931.html",
-          "published_at": "2026-12-12T19:20:01Z",
-          "focus_summary": "पहलवान विनेश फोगाट के 6 महीने के निलंबन पर रोक लगाने की मांग वाली याचिका पर दिल्ली हाई कोर्ट 13 दिसंबर को सुनवाई करेगा। जस्टिस अमित महाजन की पीठ मामले की सुनवाई करेगी। भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) ने उन्हें 9 दिसंबर से अगले साल 9 मई तक निलंबित किया है...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "डब्ल्यूएफआई: विनेश फोगाट की याचिका पर दिल्ली हाई कोर्ट में कब होगी सुनवाई? निलंबन पर रोक लगाने की है मांग",
-          "canonical_url": "https://www.amarujala.com/sports/delhi-high-court-will-hear-wrestler-vinesh-phogat-s-plea-to-stay-suspension-dec-14-know-all-details-2026-12-12",
-          "published_at": "2026-12-12T06:41:07Z",
-          "focus_summary": "पहलवान विनेश फोगाट की याचिका पर दिल्ली हाई कोर्ट में सोमवार को सुनवाई होगी। विनेश ने भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) के निलंबन के खिलाफ कोर्ट में याचिका दर्ज की है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T00:47:24.169814Z"
     },
     {
       "event_id": "evt_9b6838847e",
