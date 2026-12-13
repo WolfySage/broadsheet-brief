@@ -462,6 +462,13 @@ function renderAboutPage() {
         and engineered by <strong>AtrangiLabs</strong>. Every multi-source story surfaces corroborated facts backed by
         verbatim quotes verified through a deterministic guardrail—and lets you reorder or mute any outlet locally in your browser.
       </p>
+      <p class="meta-text" style="margin-top:0.5rem;display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;">
+        <strong>Follow:</strong>
+        <a href="https://t.me/BroadsheetBrief" target="_blank" rel="noopener noreferrer">Telegram</a> •
+        <a href="https://x.com/BroadsheetBrief" target="_blank" rel="noopener noreferrer">X (@BroadsheetBrief)</a> •
+        <a href="https://instagram.com/broadsheetbrief" target="_blank" rel="noopener noreferrer">Instagram</a> •
+        <a href="/rss.xml" target="_blank" rel="noopener noreferrer">RSS Feed</a>
+      </p>
       <p class="meta-text">
         Editorial tips &amp; corrections: <a href="mailto:editor@broadsheetbrief.in">editor@broadsheetbrief.in</a> •
         General inquiries: <a href="mailto:contact@broadsheetbrief.in">contact@broadsheetbrief.in</a>
