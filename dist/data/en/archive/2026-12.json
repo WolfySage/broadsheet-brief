@@ -1,18 +1,19 @@
 {
   "month": "2026-12",
   "language": "en",
-  "generated_at": "2026-12-13T12:43:57.077405Z",
+  "generated_at": "2026-12-13T12:48:19.171164Z",
   "top_keywords": [
     {
       "keyword": "india",
-      "mention_count": 60,
+      "mention_count": 61,
       "event_ids": [
-        "evt_7037f43c06",
         "evt_8c8cbbebc5",
         "evt_757216ab52",
         "evt_1a003c4467",
         "evt_390431acae",
         "evt_d83e1c5125",
+        "evt_623a593768",
+        "evt_7037f43c06",
         "evt_d801654acc",
         "evt_fe09980eff",
         "evt_d1e3f01ee1",
@@ -71,9 +72,8 @@
     },
     {
       "keyword": "geopolitics",
-      "mention_count": 25,
+      "mention_count": 24,
       "event_ids": [
-        "evt_1a003c4467",
         "evt_d83e1c5125",
         "evt_d1e3f01ee1",
         "evt_aea4e49625",
@@ -104,8 +104,8 @@
       "keyword": "history & culture",
       "mention_count": 16,
       "event_ids": [
-        "evt_f94b68470a",
         "evt_f5e5267a91",
+        "evt_f94b68470a",
         "evt_f68d419bef",
         "evt_f201d0220c",
         "evt_f78035c7bb",
@@ -168,8 +168,9 @@
     },
     {
       "keyword": "chennai",
-      "mention_count": 14,
+      "mention_count": 15,
       "event_ids": [
+        "evt_2679693bce",
         "evt_d7394d91b2",
         "evt_33b6bb8425",
         "evt_f11597135f",
@@ -184,6 +185,25 @@
         "evt_96adc92372",
         "evt_b14ebc0fcf",
         "evt_80f6ed9324"
+      ]
+    },
+    {
+      "keyword": "canada",
+      "mention_count": 13,
+      "event_ids": [
+        "evt_623a593768",
+        "evt_aea4e49625",
+        "evt_4987673409",
+        "evt_f7e6fc5af7",
+        "evt_89713a7f2b",
+        "evt_99aac334ec",
+        "evt_ba9e58def9",
+        "evt_14a1cf1047",
+        "evt_dd7a4019f7",
+        "evt_04407ca701",
+        "evt_6b7d430705",
+        "evt_324d09d054",
+        "evt_d32d0c905f"
       ]
     },
     {
@@ -225,24 +245,6 @@
       ]
     },
     {
-      "keyword": "canada",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_aea4e49625",
-        "evt_4987673409",
-        "evt_f7e6fc5af7",
-        "evt_89713a7f2b",
-        "evt_99aac334ec",
-        "evt_ba9e58def9",
-        "evt_14a1cf1047",
-        "evt_dd7a4019f7",
-        "evt_04407ca701",
-        "evt_6b7d430705",
-        "evt_324d09d054",
-        "evt_d32d0c905f"
-      ]
-    },
-    {
       "keyword": "war & peace",
       "mention_count": 12,
       "event_ids": [
@@ -278,23 +280,6 @@
       ]
     },
     {
-      "keyword": "gadi eisenkot",
-      "mention_count": 11,
-      "event_ids": [
-        "evt_9f22c86b0f",
-        "evt_fc4124c57c",
-        "evt_f5feb160c0",
-        "evt_cf1cd26f0e",
-        "evt_5b126ebc21",
-        "evt_5cfe423746",
-        "evt_99b5cf7e79",
-        "evt_c9cab66cda",
-        "evt_69bc9b47c8",
-        "evt_c087904f34",
-        "evt_21b24347e8"
-      ]
-    },
-    {
       "keyword": "china",
       "mention_count": 10,
       "event_ids": [
@@ -308,6 +293,22 @@
         "evt_421d5455b4",
         "evt_0be5d80727",
         "evt_4c7ba2ed42"
+      ]
+    },
+    {
+      "keyword": "gadi eisenkot",
+      "mention_count": 10,
+      "event_ids": [
+        "evt_fc4124c57c",
+        "evt_f5feb160c0",
+        "evt_cf1cd26f0e",
+        "evt_5b126ebc21",
+        "evt_5cfe423746",
+        "evt_99b5cf7e79",
+        "evt_c9cab66cda",
+        "evt_69bc9b47c8",
+        "evt_c087904f34",
+        "evt_21b24347e8"
       ]
     },
     {
@@ -540,6 +541,48 @@
       ]
     },
     {
+      "keyword": "bjp",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_596a1740ca",
+        "evt_b8285bbb7a",
+        "evt_a94a3c534a",
+        "evt_c5b71ff31f",
+        "evt_7ea67b6568",
+        "evt_339733c263",
+        "evt_1fc161b3b0",
+        "evt_f740a40ada"
+      ]
+    },
+    {
+      "keyword": "donald trump",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_97b037d025",
+        "evt_957e46f278",
+        "evt_a6cf443ae1",
+        "evt_a3e897271b",
+        "evt_876a45518d",
+        "evt_7a46eb7f24",
+        "evt_224e853f99",
+        "evt_4e67d95984"
+      ]
+    },
+    {
+      "keyword": "g20 summit",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_97b037d025",
+        "evt_957e46f278",
+        "evt_a6cf443ae1",
+        "evt_a3e897271b",
+        "evt_876a45518d",
+        "evt_6b7d32d9e6",
+        "evt_ba13be90fc",
+        "evt_3729048ede"
+      ]
+    },
+    {
       "keyword": "mark carney",
       "mention_count": 8,
       "event_ids": [
@@ -551,20 +594,6 @@
         "evt_d32d0c905f",
         "evt_47665ab829",
         "evt_d9953e601d"
-      ]
-    },
-    {
-      "keyword": "nasa",
-      "mention_count": 8,
-      "event_ids": [
-        "evt_2d17131662",
-        "evt_27e818e64b",
-        "evt_9ab3bc9064",
-        "evt_77c5813927",
-        "evt_a33b8eb2f0",
-        "evt_6dedf99573",
-        "evt_af4020e729",
-        "evt_5fb9c8d1e4"
       ]
     },
     {
@@ -582,6 +611,20 @@
       ]
     },
     {
+      "keyword": "vandalur zoo",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_2679693bce",
+        "evt_d7394d91b2",
+        "evt_33b6bb8425",
+        "evt_9be827ecd4",
+        "evt_d9e3a3633f",
+        "evt_bf4fe742d4",
+        "evt_8d20fa456b",
+        "evt_2e277a2e6b"
+      ]
+    },
+    {
       "keyword": "vinesh phogat",
       "mention_count": 8,
       "event_ids": [
@@ -596,19 +639,6 @@
       ]
     },
     {
-      "keyword": "donald trump",
-      "mention_count": 7,
-      "event_ids": [
-        "evt_957e46f278",
-        "evt_a6cf443ae1",
-        "evt_a3e897271b",
-        "evt_876a45518d",
-        "evt_7a46eb7f24",
-        "evt_224e853f99",
-        "evt_4e67d95984"
-      ]
-    },
-    {
       "keyword": "france",
       "mention_count": 7,
       "event_ids": [
@@ -619,19 +649,6 @@
         "evt_eb27eaac88",
         "evt_f87291caa5",
         "evt_be94427b15"
-      ]
-    },
-    {
-      "keyword": "g20 summit",
-      "mention_count": 7,
-      "event_ids": [
-        "evt_957e46f278",
-        "evt_a6cf443ae1",
-        "evt_a3e897271b",
-        "evt_876a45518d",
-        "evt_6b7d32d9e6",
-        "evt_ba13be90fc",
-        "evt_3729048ede"
       ]
     },
     {
@@ -687,19 +704,6 @@
       ]
     },
     {
-      "keyword": "vandalur zoo",
-      "mention_count": 7,
-      "event_ids": [
-        "evt_d7394d91b2",
-        "evt_33b6bb8425",
-        "evt_9be827ecd4",
-        "evt_d9e3a3633f",
-        "evt_bf4fe742d4",
-        "evt_8d20fa456b",
-        "evt_2e277a2e6b"
-      ]
-    },
-    {
       "keyword": "anthony joshua",
       "mention_count": 6,
       "event_ids": [
@@ -733,18 +737,6 @@
         "evt_cdfadfa9bc",
         "evt_fa5cd4365e",
         "evt_8b0a61c4d6"
-      ]
-    },
-    {
-      "keyword": "bjp",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_a94a3c534a",
-        "evt_c5b71ff31f",
-        "evt_7ea67b6568",
-        "evt_339733c263",
-        "evt_1fc161b3b0",
-        "evt_f740a40ada"
       ]
     },
     {
@@ -796,6 +788,18 @@
       ]
     },
     {
+      "keyword": "nasa",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_9ab3bc9064",
+        "evt_77c5813927",
+        "evt_a33b8eb2f0",
+        "evt_6dedf99573",
+        "evt_af4020e729",
+        "evt_5fb9c8d1e4"
+      ]
+    },
+    {
       "keyword": "nipah virus",
       "mention_count": 6,
       "event_ids": [
@@ -805,6 +809,18 @@
         "evt_9cd2a06e9b",
         "evt_95452857ea",
         "evt_49a809ad91"
+      ]
+    },
+    {
+      "keyword": "tamil nadu",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_2679693bce",
+        "evt_d7394d91b2",
+        "evt_33b6bb8425",
+        "evt_9be827ecd4",
+        "evt_bf4fe742d4",
+        "evt_6f55259776"
       ]
     },
     {
@@ -842,17 +858,6 @@
       ]
     },
     {
-      "keyword": "benjamin netanyahu",
-      "mention_count": 5,
-      "event_ids": [
-        "evt_9f22c86b0f",
-        "evt_5cfe423746",
-        "evt_c9cab66cda",
-        "evt_c087904f34",
-        "evt_21b24347e8"
-      ]
-    },
-    {
       "keyword": "bharatiya janata party",
       "mention_count": 5,
       "event_ids": [
@@ -886,6 +891,17 @@
       ]
     },
     {
+      "keyword": "elephants",
+      "mention_count": 5,
+      "event_ids": [
+        "evt_390431acae",
+        "evt_51ad39c6ab",
+        "evt_e5ea9f4349",
+        "evt_47bc4477c9",
+        "evt_96adc92372"
+      ]
+    },
+    {
       "keyword": "entertainment",
       "mention_count": 5,
       "event_ids": [
@@ -894,6 +910,17 @@
         "evt_94135019c3",
         "evt_acf3fb6985",
         "evt_2e0e27e714"
+      ]
+    },
+    {
+      "keyword": "explosives factory",
+      "mention_count": 5,
+      "event_ids": [
+        "evt_7aed8a8ea6",
+        "evt_943d729522",
+        "evt_f0f710df2e",
+        "evt_846c27666f",
+        "evt_2c58ae2f86"
       ]
     },
     {
@@ -1040,14 +1067,14 @@
       ]
     },
     {
-      "keyword": "tamil nadu",
+      "keyword": "tiger t37",
       "mention_count": 5,
       "event_ids": [
+        "evt_2679693bce",
         "evt_d7394d91b2",
         "evt_33b6bb8425",
-        "evt_9be827ecd4",
-        "evt_bf4fe742d4",
-        "evt_6f55259776"
+        "evt_2e277a2e6b",
+        "evt_d4337705a2"
       ]
     },
     {
@@ -1073,16 +1100,6 @@
       ]
     },
     {
-      "keyword": "artificial intelligence",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_ad18122a91",
-        "evt_0837b6c687",
-        "evt_2eaf438ae7",
-        "evt_05724fb075"
-      ]
-    },
-    {
       "keyword": "bart de wever",
       "mention_count": 4,
       "event_ids": [
@@ -1090,6 +1107,16 @@
         "evt_3006b5f0d9",
         "evt_d47528c417",
         "evt_ee835b7d84"
+      ]
+    },
+    {
+      "keyword": "benjamin netanyahu",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_5cfe423746",
+        "evt_c9cab66cda",
+        "evt_c087904f34",
+        "evt_21b24347e8"
       ]
     },
     {
@@ -1160,26 +1187,6 @@
         "evt_03d23b2b4b",
         "evt_468cac4495",
         "evt_cf42448aac"
-      ]
-    },
-    {
-      "keyword": "elephants",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_51ad39c6ab",
-        "evt_e5ea9f4349",
-        "evt_47bc4477c9",
-        "evt_96adc92372"
-      ]
-    },
-    {
-      "keyword": "explosives factory",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_943d729522",
-        "evt_f0f710df2e",
-        "evt_846c27666f",
-        "evt_2c58ae2f86"
       ]
     },
     {
@@ -1263,6 +1270,26 @@
       ]
     },
     {
+      "keyword": "miami",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_97b037d025",
+        "evt_a3e897271b",
+        "evt_ba13be90fc",
+        "evt_3729048ede"
+      ]
+    },
+    {
+      "keyword": "netanyahu",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_9f22c86b0f",
+        "evt_0ec344e138",
+        "evt_69bc9b47c8",
+        "evt_125b5318b8"
+      ]
+    },
+    {
       "keyword": "palestine",
       "mention_count": 4,
       "event_ids": [
@@ -1321,26 +1348,6 @@
         "evt_51610e6d6a",
         "evt_4209dee63d"
       ]
-    },
-    {
-      "keyword": "superstar",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_75c566697c",
-        "evt_d9453acb74",
-        "evt_cdb6b9795a",
-        "evt_dac16f64dc"
-      ]
-    },
-    {
-      "keyword": "supreme court",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_96658b502b",
-        "evt_55e805496d",
-        "evt_4fa8fe40ec",
-        "evt_7ee6f57bf2"
-      ]
     }
   ],
   "archived_stories": [
@@ -1390,7 +1397,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.407030Z"
+      "updated_at": "2026-12-13T12:47:32.279038Z"
     },
     {
       "event_id": "evt_2aa031ce8b",
@@ -1438,7 +1445,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.406939Z"
+      "updated_at": "2026-12-13T12:47:32.278949Z"
     },
     {
       "event_id": "evt_ba6cb07886",
@@ -1486,7 +1493,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.406841Z"
+      "updated_at": "2026-12-13T12:47:32.278855Z"
     },
     {
       "event_id": "evt_dd9ae9171b",
@@ -1531,7 +1538,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.406739Z"
+      "updated_at": "2026-12-13T12:47:32.278765Z"
     },
     {
       "event_id": "evt_c9360c9b03",
@@ -1578,7 +1585,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.406595Z"
+      "updated_at": "2026-12-13T12:47:32.278670Z"
     },
     {
       "event_id": "evt_6321bf4050",
@@ -1626,7 +1633,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.406509Z"
+      "updated_at": "2026-12-13T12:47:32.278568Z"
     },
     {
       "event_id": "evt_3385ca83a4",
@@ -1673,7 +1680,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.406411Z"
+      "updated_at": "2026-12-13T12:47:32.278472Z"
     },
     {
       "event_id": "evt_5e309e35a5",
@@ -1720,7 +1727,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.406316Z"
+      "updated_at": "2026-12-13T12:47:32.278344Z"
     },
     {
       "event_id": "evt_4973ffd6dc",
@@ -1767,7 +1774,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.406231Z"
+      "updated_at": "2026-12-13T12:47:32.278265Z"
     },
     {
       "event_id": "evt_b70b1f365d",
@@ -1816,7 +1823,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.406178Z"
+      "updated_at": "2026-12-13T12:47:32.278214Z"
     },
     {
       "event_id": "evt_07702b49bd",
@@ -1863,7 +1870,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.406120Z"
+      "updated_at": "2026-12-13T12:47:32.278157Z"
     },
     {
       "event_id": "evt_ae4fa2e1f4",
@@ -1912,7 +1919,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.406059Z"
+      "updated_at": "2026-12-13T12:47:32.278098Z"
     },
     {
       "event_id": "evt_b900783c82",
@@ -1960,7 +1967,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.405690Z"
+      "updated_at": "2026-12-13T12:47:32.277773Z"
     },
     {
       "event_id": "evt_68a7a1d905",
@@ -2007,7 +2014,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.404767Z"
+      "updated_at": "2026-12-13T12:47:32.276955Z"
     },
     {
       "event_id": "evt_bd8f3c7c4e",
@@ -2057,7 +2064,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.404662Z"
+      "updated_at": "2026-12-13T12:47:32.276850Z"
     },
     {
       "event_id": "evt_08ac58d9cf",
@@ -2108,7 +2115,54 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.404590Z"
+      "updated_at": "2026-12-13T12:47:32.276791Z"
+    },
+    {
+      "event_id": "evt_82f57be3e0",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "What’s cooking inside your body? Krish Ashok answers",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Krish Ashok"
+      ],
+      "consensus_brief": [
+        {
+          "text": "In his new book, Masala Body, Ashok unpacks the science of what we eat and can digest while busting food myths",
+          "supporting_source_ids": [
+            "the_hindu_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_culture",
+              "verbatim_quote": "What’s cooking inside your body? Krish Ashok answers. In his new book, Masala Body, Ashok unpacks the science of what we eat and can digest while busting food myths",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_culture",
+          "source_name": "The Hindu Culture & Life",
+          "language": "en",
+          "article_title": "What’s cooking inside your body? Krish Ashok answers",
+          "canonical_url": "https://www.thehindu.com/books/what-moved-the-biryani/article71772598.ece",
+          "published_at": "2026-12-13T04:49:10Z",
+          "focus_summary": "In his new book, Masala Body, Ashok unpacks the science of what we eat and can digest while busting food myths",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T12:47:32.276733Z"
     },
     {
       "event_id": "evt_7138ec1bb5",
@@ -2157,7 +2211,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.404529Z"
+      "updated_at": "2026-12-13T12:47:32.276669Z"
     },
     {
       "event_id": "evt_e7e5b79722",
@@ -2202,54 +2256,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.404458Z"
-    },
-    {
-      "event_id": "evt_f94b68470a",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "2024 pagers explosives victims turn to theatre",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "History & Culture"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Survivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark comedy and features ten non-professional actors, seven of whom are Hezbollah fighters wounded in the blasts....",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "2024 pagers explosives victims turn to theatre. Survivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark com",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "2024 pagers explosives victims turn to theatre",
-          "canonical_url": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
-          "published_at": "2026-12-13T12:32:32Z",
-          "focus_summary": "Survivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark comedy and features ten non-professional actors, seven of whom are Hezbollah fighters wo...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.404372Z"
+      "updated_at": "2026-12-13T12:47:32.276598Z"
     },
     {
       "event_id": "evt_f5e5267a91",
@@ -2298,7 +2305,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.404239Z"
+      "updated_at": "2026-12-13T12:47:32.276520Z"
     },
     {
       "event_id": "evt_2b6f4601b4",
@@ -2346,7 +2353,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.404146Z"
+      "updated_at": "2026-12-13T12:47:32.276432Z"
     },
     {
       "event_id": "evt_a99ca78541",
@@ -2395,7 +2402,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.404008Z"
+      "updated_at": "2026-12-13T12:47:32.276305Z"
     },
     {
       "event_id": "evt_90f3218606",
@@ -2443,7 +2450,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.403919Z"
+      "updated_at": "2026-12-13T12:47:32.276216Z"
     },
     {
       "event_id": "evt_70ccec0516",
@@ -2493,7 +2500,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.403693Z"
+      "updated_at": "2026-12-13T12:47:32.276009Z"
     },
     {
       "event_id": "evt_d66a3977d7",
@@ -2542,7 +2549,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.403592Z"
+      "updated_at": "2026-12-13T12:47:32.275926Z"
     },
     {
       "event_id": "evt_7d30e674b6",
@@ -2594,7 +2601,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.403471Z"
+      "updated_at": "2026-12-13T12:47:32.275801Z"
     },
     {
       "event_id": "evt_b7f42b7d6c",
@@ -2644,7 +2651,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.403388Z"
+      "updated_at": "2026-12-13T12:47:32.275723Z"
     },
     {
       "event_id": "evt_8a22073e42",
@@ -2693,7 +2700,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.403312Z"
+      "updated_at": "2026-12-13T12:47:32.275644Z"
     },
     {
       "event_id": "evt_6ef43f4dbc",
@@ -2743,55 +2750,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.403238Z"
-    },
-    {
-      "event_id": "evt_4cebd8a993",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "chess",
-      "headline": "Checks on squares: On Sindarov’s chess victory",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Checks",
-        "Sindarov"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Sindarov is at the centre of Uzbekistan’s rise in chess",
-          "supporting_source_ids": [
-            "the_hindu_ed"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ed",
-              "verbatim_quote": "Checks on squares: On Sindarov’s chess victory. Sindarov is at the centre of Uzbekistan’s rise in chess",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ed",
-          "source_name": "The Hindu Editorial",
-          "language": "en",
-          "article_title": "Checks on squares: On Sindarov’s chess victory",
-          "canonical_url": "https://www.thehindu.com/opinion/editorial/checks-on-squares-on-sindarovs-chess-victory/article71804659.ece",
-          "published_at": "2026-12-11T18:22:40Z",
-          "focus_summary": "Sindarov is at the centre of Uzbekistan’s rise in chess",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.403179Z"
+      "updated_at": "2026-12-13T12:47:32.275556Z"
     },
     {
       "event_id": "evt_a45347a564",
@@ -2841,7 +2800,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.403115Z"
+      "updated_at": "2026-12-13T12:47:32.275490Z"
     },
     {
       "event_id": "evt_bc1c1a91ec",
@@ -2890,7 +2849,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.403032Z"
+      "updated_at": "2026-12-13T12:47:32.275415Z"
     },
     {
       "event_id": "evt_50831c48f6",
@@ -2938,7 +2897,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.402948Z"
+      "updated_at": "2026-12-13T12:47:32.275336Z"
     },
     {
       "event_id": "evt_6b1d5a6ca1",
@@ -2988,7 +2947,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.402796Z"
+      "updated_at": "2026-12-13T12:47:32.275197Z"
     },
     {
       "event_id": "evt_e7cb61d98f",
@@ -3027,7 +2986,7 @@
           "language": "en",
           "article_title": "Pawan Kalyan calls for intensified vigil after 75-year-old farmer killed in elephant attack in Kuppam",
           "canonical_url": "https://www.thehindu.com/news/national/andhra-pradesh/pawan-kalyan-calls-for-intensified-vigil-after-75-year-old-farmer-killed-in-elephant-attack-in-kuppam/article71810456.ece",
-          "published_at": "2026-12-13T12:37:37Z",
+          "published_at": "2026-12-13T12:38:23Z",
           "focus_summary": "Forest officials asked to step up surveillance in forest-fringe villages and alert residents to elephant movement; CM assures assistance to bereaved family",
           "unique_detail": null,
           "is_translated_fallback": false,
@@ -3036,7 +2995,54 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.402546Z"
+      "updated_at": "2026-12-13T12:47:32.274980Z"
+    },
+    {
+      "event_id": "evt_596a1740ca",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "BJP’s new national executive a mix of youth and veterans",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "BJP"
+      ],
+      "consensus_brief": [
+        {
+          "text": "18 women find a place in the list of 130 leaders and special invitees, making up 14% of the new BJP national executive",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "BJP’s new national executive a mix of youth and veterans. 18 women find a place in the list of 130 leaders and special invitees, making up 14% of the new BJP national executive",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "BJP’s new national executive a mix of youth and veterans",
+          "canonical_url": "https://www.thehindu.com/news/national/bjp-reconstitutes-national-executive-committee/article71810324.ece",
+          "published_at": "2026-12-13T12:41:10Z",
+          "focus_summary": "18 women find a place in the list of 130 leaders and special invitees, making up 14% of the new BJP national executive",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T12:47:32.274909Z"
     },
     {
       "event_id": "evt_f87fb77faf",
@@ -3086,7 +3092,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.402390Z"
+      "updated_at": "2026-12-13T12:47:32.274762Z"
     },
     {
       "event_id": "evt_19cea76a0a",
@@ -3133,7 +3139,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.402119Z"
+      "updated_at": "2026-12-13T12:47:32.274509Z"
     },
     {
       "event_id": "evt_e20766668e",
@@ -3180,7 +3186,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.401933Z"
+      "updated_at": "2026-12-13T12:47:32.274349Z"
     },
     {
       "event_id": "evt_9af4f2cf60",
@@ -3228,7 +3234,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.401570Z"
+      "updated_at": "2026-12-13T12:47:32.274059Z"
     },
     {
       "event_id": "evt_d6d8c7dd6e",
@@ -3279,7 +3285,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.401301Z"
+      "updated_at": "2026-12-13T12:47:32.273824Z"
     },
     {
       "event_id": "evt_50d9d4b44a",
@@ -3329,7 +3335,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.401206Z"
+      "updated_at": "2026-12-13T12:47:32.273735Z"
     },
     {
       "event_id": "evt_84fede8d78",
@@ -3376,7 +3382,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.401115Z"
+      "updated_at": "2026-12-13T12:47:32.273648Z"
     },
     {
       "event_id": "evt_0972fd6893",
@@ -3428,7 +3434,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.400911Z"
+      "updated_at": "2026-12-13T12:47:32.273453Z"
     },
     {
       "event_id": "evt_a70c5f6bf1",
@@ -3480,7 +3486,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.400230Z"
+      "updated_at": "2026-12-13T12:47:32.272854Z"
     },
     {
       "event_id": "evt_6adb18af5f",
@@ -3529,34 +3535,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.400129Z"
+      "updated_at": "2026-12-13T12:47:32.272767Z"
     },
     {
-      "event_id": "evt_7037f43c06",
+      "event_id": "evt_4e2843c33a",
       "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "India must develop effective counter-drone capabilities: Rajnath Singh",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "Sources: Lions RB Gibbs unlikely to play vs. Titans due to ankle injury",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "India",
-        "Rajnath Singh",
-        "Adityanath",
-        "IIT",
-        "Kanpur"
+        "Sources",
+        "Lions",
+        "RB",
+        "Gibbs",
+        "Titans",
+        "Bears"
       ],
       "consensus_brief": [
         {
-          "text": "India must develop effective counter-drone capabilities: Rajnath Singh",
+          "text": "NFL rushing leader Jahmyr Gibbs is likely out for the Lions' game Sunday with an ankle sprain, sources told NFL Network's Ian Rapoport and ESPN's Adam Schefter.",
           "supporting_source_ids": [
-            "ht_optin"
+            "espn_news"
           ],
           "quotes": [
             {
-              "source_id": "ht_optin",
-              "verbatim_quote": "India must develop effective counter-drone capabilities: Rajnath Singh. India must develop effective counter-drone capabilities: Rajnath Singh",
+              "source_id": "espn_news",
+              "verbatim_quote": "Sources: Lions RB Gibbs unlikely to play vs. Titans due to ankle injury. NFL rushing leader Jahmyr Gibbs is likely out for the Lions' game Sunday with an ankle sprain, sources told NFL Network's Ian Rapoport and ESPN's A",
               "verified": true
             }
           ]
@@ -3566,21 +3573,21 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "ht_optin",
-          "source_name": "Hindustan Times (Opt-In)",
+          "source_id": "espn_news",
+          "source_name": "ESPN",
           "language": "en",
-          "article_title": "India must develop effective counter-drone capabilities: Rajnath Singh",
-          "canonical_url": "https://www.hindustantimes.com/india-news/india-must-develop-effective-counter-drone-capabilities-rajnath-singh-101797154751403.html",
-          "published_at": "2026-12-13T09:39:11Z",
-          "focus_summary": "India must develop effective counter-drone capabilities: Rajnath Singh",
+          "article_title": "Sources: Lions RB Gibbs unlikely to play vs. Titans due to ankle injury",
+          "canonical_url": "https://www.espn.com/nfl/story/_/id/50768632/lions-rb-jahmyr-gibbs-ankle-unlikely-play-sources-say",
+          "published_at": "2026-12-13T12:18:12Z",
+          "focus_summary": "NFL rushing leader Jahmyr Gibbs is likely out for the Lions' game Sunday with an ankle sprain, sources told NFL Network's Ian Rapoport and ESPN's Adam Schefter.",
           "unique_detail": null,
           "is_translated_fallback": false,
-          "is_curated_default": false
+          "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.400056Z"
+      "updated_at": "2026-12-13T12:47:32.272688Z"
     },
     {
       "event_id": "evt_8c8cbbebc5",
@@ -3631,7 +3638,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.399990Z"
+      "updated_at": "2026-12-13T12:47:32.272606Z"
     },
     {
       "event_id": "evt_b0a706cf0c",
@@ -3683,7 +3690,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.399894Z"
+      "updated_at": "2026-12-13T12:47:32.272503Z"
     },
     {
       "event_id": "evt_2425d527fc",
@@ -3735,7 +3742,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.399535Z"
+      "updated_at": "2026-12-13T12:47:32.272180Z"
     },
     {
       "event_id": "evt_82eefa8a9a",
@@ -3810,7 +3817,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.395874Z"
+      "updated_at": "2026-12-13T12:47:32.268843Z"
     },
     {
       "event_id": "evt_02ad532dbd",
@@ -3887,7 +3894,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.395765Z"
+      "updated_at": "2026-12-13T12:47:32.268733Z"
     },
     {
       "event_id": "evt_bde4f99321",
@@ -3962,7 +3969,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.395603Z"
+      "updated_at": "2026-12-13T12:47:32.268568Z"
     },
     {
       "event_id": "evt_a62eb80829",
@@ -4038,7 +4045,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.395376Z"
+      "updated_at": "2026-12-13T12:47:32.268361Z"
     },
     {
       "event_id": "evt_75c566697c",
@@ -4113,7 +4120,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.395178Z"
+      "updated_at": "2026-12-13T12:47:32.268183Z"
     },
     {
       "event_id": "evt_fa84319991",
@@ -4188,7 +4195,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.395041Z"
+      "updated_at": "2026-12-13T12:47:32.268051Z"
     },
     {
       "event_id": "evt_8b1d8553ea",
@@ -4265,7 +4272,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.394907Z"
+      "updated_at": "2026-12-13T12:47:32.267914Z"
     },
     {
       "event_id": "evt_757216ab52",
@@ -4339,7 +4346,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.394714Z"
+      "updated_at": "2026-12-13T12:47:32.267712Z"
     },
     {
       "event_id": "evt_de41bcb875",
@@ -4412,53 +4419,49 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.394389Z"
+      "updated_at": "2026-12-13T12:47:32.267376Z"
     },
     {
       "event_id": "evt_1a003c4467",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "status_flag": "CONFIRMED",
+      "headline": "India-Bangladesh Water Treaty Set to Expire Amid Stalled Renewal Negotiations",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "India",
         "Bangladesh",
-        "Geopolitics",
-        "Covenant",
-        "Ganga Water Treaty"
+        "Water Treaty",
+        "Ganga Water Treaty",
+        "Water-Sharing Treaty"
       ],
       "consensus_brief": [
         {
-          "text": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+          "text": "The water-sharing treaty between India and Bangladesh is set to expire this week without a renewal deal in sight.",
           "supporting_source_ids": [
             "bbc_india"
           ],
           "quotes": [
             {
               "source_id": "bbc_india",
-              "verbatim_quote": "India-Bangladesh water treaty set to expire with no deal in sight. Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "India and Bangladesh must normalise ties and sort out difficult issues",
-          "supporting_source_ids": [
-            "the_hindu_ed"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ed",
-              "verbatim_quote": "Covenant of water: On India, Bangladesh and the Ganga Water Treaty. India and Bangladesh must normalise ties and sort out difficult issues",
+              "verbatim_quote": "India-Bangladesh water treaty set to expire with no deal in sight.",
               "verified": true
             }
           ]
         }
       ],
-      "divergences": [],
+      "divergences": [
+        {
+          "topic": "Negotiation Stalemate",
+          "description": "Bangladesh explicitly accuses India of stalling the treaty renewal negotiations, while editorial perspectives emphasize the broader need to normalize bilateral ties and resolve difficult issues.",
+          "outlets_involved": [
+            "BBC News India",
+            "The Hindu Editorial"
+          ]
+        }
+      ],
       "timeline_updates": [],
       "sources": [
         {
@@ -4468,8 +4471,8 @@
           "article_title": "India-Bangladesh water treaty set to expire with no deal in sight",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-11T00:42:04Z",
-          "focus_summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-          "unique_detail": null,
+          "focus_summary": "Reports on the impending expiration of the India-Bangladesh water treaty and Bangladesh's accusation that India is stalling negotiations.",
+          "unique_detail": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty expiring this week.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4480,34 +4483,34 @@
           "article_title": "Covenant of water: On India, Bangladesh and the Ganga Water Treaty",
           "canonical_url": "https://www.thehindu.com/opinion/editorial/covenant-of-water-on-india-bangladesh-and-the-ganga-water-treaty/article71783825.ece",
           "published_at": "2026-12-10T05:46:54Z",
-          "focus_summary": "India and Bangladesh must normalise ties and sort out difficult issues",
-          "unique_detail": null,
+          "focus_summary": "Editorial perspective on the Ganga Water Treaty, urging both nations to normalise ties and address difficult issues.",
+          "unique_detail": "Emphasizes the covenant of water and the necessity of normalizing bilateral relations regarding the Ganga Water Treaty.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:16.393520Z"
+      "updated_at": "2026-12-13T12:47:31.467040Z"
     },
     {
       "event_id": "evt_ad18122a91",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "Nvidia CEO Jensen Huang Faces US Lawmaker Backlash and Salary Cut Amid Chip Smuggling Controversy",
+      "headline": "Nvidia CEO Jensen Huang Faces US Lawmaker Anger and 99.9999% Salary Cut Amid Chip Smuggling Controversy",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Nvidia",
         "Jensen Huang",
+        "Nvidia",
         "US Lawmakers",
-        "Artificial Intelligence"
+        "China AI Chips"
       ],
       "consensus_brief": [
         {
-          "text": "Nvidia CEO Jensen Huang has faced anger from US lawmakers following admissions regarding AI chip sales.",
+          "text": "Nvidia CEO Jensen Huang has faced strong anger from US lawmakers following admissions regarding AI chip sales and national security concerns.",
           "supporting_source_ids": [
             "bbc_tech"
           ],
@@ -4520,14 +4523,14 @@
           ]
         },
         {
-          "text": "Jensen Huang's remarks followed his acknowledgment that Nvidia's AI chips were smuggled into China, raising national security concerns.",
+          "text": "Nvidia has drastically reduced Jensen Huang's salary by 99.9999%.",
           "supporting_source_ids": [
-            "bbc_tech"
+            "skynews_optin"
           ],
           "quotes": [
             {
-              "source_id": "bbc_tech",
-              "verbatim_quote": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+              "source_id": "skynews_optin",
+              "verbatim_quote": "Nvidia cuts Jensen Huang's salary by 99.9999%.",
               "verified": true
             }
           ]
@@ -4535,11 +4538,11 @@
       ],
       "divergences": [
         {
-          "topic": "Executive Compensation and Regulatory Scrutiny",
-          "description": "While one report focuses on congressional anger and testimony regarding illegal chip smuggling to China, the other highlights a dramatic 99.9999% reduction in Jensen Huang's salary.",
+          "topic": "Company Retaliation and Compensation",
+          "description": "BBC Technology focuses on legislative fallout and security concerns over smuggled chips, while Sky News reports on an extreme executive salary reduction.",
           "outlets_involved": [
-            "bbc_tech",
-            "skynews_optin"
+            "BBC Technology",
+            "Sky News World (Opt-In)"
           ]
         }
       ],
@@ -4552,8 +4555,8 @@
           "article_title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-11T11:15:53Z",
-          "focus_summary": "Covers Jensen Huang's testimony before US lawmakers and the backlash over AI chips being smuggled into China.",
-          "unique_detail": "Huang made remarks just days after admitting that Nvidia's AI chips were smuggled into China, causing national security concerns.",
+          "focus_summary": "Covers Jensen Huang's testimony before US lawmakers and the fallout from admitted AI chip smuggling into China.",
+          "unique_detail": "Huang made remarks admitting that Nvidia's AI chips were smuggled into China just days prior.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4564,110 +4567,34 @@
           "article_title": "Nvidia cuts Jensen Huang's salary by 99.9999%",
           "canonical_url": "https://news.sky.com/story/nvidia-cuts-jensen-huangs-salary-to-1-and-admits-it-could-face-large-penalties-13622153",
           "published_at": "2026-12-10T02:04:00Z",
-          "focus_summary": "Reports on the drastic reduction of Nvidia CEO Jensen Huang's compensation.",
-          "unique_detail": "Nvidia cut Jensen Huang's salary by 99.9999%.",
+          "focus_summary": "Reports on a drastic financial penalty imposed on Nvidia's chief executive.",
+          "unique_detail": "Jensen Huang's salary was cut by 99.9999%.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:15.506546Z"
-    },
-    {
-      "event_id": "evt_957e46f278",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "German Chancellor Friedrich Merz Expresses Concern Over Donald Trump's Upcoming G20 Summit in Miami",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Friedrich Merz",
-        "Donald Trump",
-        "G20 Summit",
-        "Alternative for Germany"
-      ],
-      "consensus_brief": [
-        {
-          "text": "German Chancellor Friedrich Merz has expressed low expectations and concern regarding the upcoming G20 summit hosted by Donald Trump in Miami, Florida.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Friedrich Merz has low expectations for Trump's G20-Summit in Miami.",
-              "verified": true
-            },
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "The guest list and agenda for the G20 summit in Florida are sources of concern for German Chancellor Friedrich Merz.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Summit Impact and Effectiveness",
-          "description": "While DW focuses on the specific policy and political concerns raised by Germany's chancellor regarding the guest list, agenda, and Trump's support for the AfD, Al Jazeera highlights expert warnings that the summit may be rendered inconsequential by the splintering effects of Trump's policies.",
-          "outlets_involved": [
-            "dw_en",
-            "aljazeera_en"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Friedrich Merz has low expectations for Trump's G20-Summit in Miami",
-          "canonical_url": "https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-13T07:25:00Z",
-          "focus_summary": "Covers German Chancellor Friedrich Merz's skepticism and concern over the G20 summit in Florida under Donald Trump.",
-          "unique_detail": "Notes that Donald Trump has again spoken out in favor of Germany's far-right AfD.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Trump sets a ‘back to basics’ approach for G20 summit",
-          "canonical_url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
-          "published_at": "2026-12-13T10:23:45Z",
-          "focus_summary": "Outlines Trump's 'back to basics' approach for the G20 summit and expert skepticism.",
-          "unique_detail": "Reports expert views that the summit will be inconsequential due to the 'splintering of the world' by Trump's policies.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:12.865284Z"
+      "updated_at": "2026-12-13T12:47:29.307427Z"
     },
     {
       "event_id": "evt_b4d1afeed8",
       "language": "en",
       "section": "environment_climate",
       "sport_tag": null,
-      "headline": "UK Met Office Forecasts 2027 Will Be the Hottest Year on Record Amid El Niño and Climate Change",
+      "headline": "UK Met Office Forecasts 2027 to Be the Hottest Year on Record Amid El Niño Warming",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "UK Met Office",
+        "El Niño",
         "Global Temperatures",
-        "El Nino",
         "Climate Change"
       ],
       "consensus_brief": [
         {
-          "text": "The UK Met Office has forecast that 2027 is virtually certain to become the hottest year on record, with global temperatures expected to average 1.7C above preindustrial levels.",
+          "text": "The UK Met Office has forecast that 2027 is virtually certain to be the hottest year on record, with global temperatures expected to reach 1.7C above preindustrial levels.",
           "supporting_source_ids": [
             "guardian_env",
             "bbc_sci_env"
@@ -4686,7 +4613,7 @@
           ]
         },
         {
-          "text": "The unprecedented temperature rise is driven by human-induced climate change combined with the warming effect of El Niño.",
+          "text": "The unprecedented rise in global temperatures is driven by the combined effects of human-induced greenhouse gas emissions and the warming impact of El Niño.",
           "supporting_source_ids": [
             "guardian_env",
             "bbc_sci_env"
@@ -4715,8 +4642,8 @@
           "article_title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record",
           "canonical_url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
           "published_at": "2026-12-10T00:01:12Z",
-          "focus_summary": "The Met Office forecasts that 2027 will be the hottest year on record, exceeding preindustrial levels by 1.7C.",
-          "unique_detail": "Prof Adam Scaife noted that 2027 is virtually certain to be the hottest year since records began in 1850.",
+          "focus_summary": "Reports on the UK Met Office prediction that 2027 will be the hottest year on record, exceeding preindustrial levels by 1.7C.",
+          "unique_detail": "Quotes Prof Adam Scaife regarding the certainty of the record and mentions records beginning in 1850.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4727,29 +4654,29 @@
           "article_title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
           "canonical_url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-10T00:31:09Z",
-          "focus_summary": "Global temperatures are predicted to reach unprecedented levels in 2027 due to El Niño and human-induced climate change.",
-          "unique_detail": "Describes the phenomenon as the warming effect of El Niño stacked on top of human-induced climate change.",
+          "focus_summary": "Highlights the Met Office forecast regarding 2027 becoming the world's hottest year due to El Niño and human-induced climate change.",
+          "unique_detail": "Emphasizes the stacking effect of El Niño on top of human-induced climate change.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:10.445363Z"
+      "updated_at": "2026-12-13T12:47:26.831683Z"
     },
     {
       "event_id": "evt_2d17131662",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "NASA Reveals First Images From Nancy Grace Roman Space Telescope Capturing Carina Nebula Complex",
+      "headline": "NASA Unveils First Images and Billion-Pixel Carina Nebula Panorama from Roman Space Telescope",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
       "keywords": [
         "Roman Space Telescope",
         "Carina Nebula Complex",
-        "NASA",
+        "Nancy Grace Roman",
         "American Geophysical Union"
       ],
       "consensus_brief": [
@@ -4761,13 +4688,13 @@
           "quotes": [
             {
               "source_id": "nasa_iotd",
-              "verbatim_quote": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting",
+              "verbatim_quote": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA.",
               "verified": true
             }
           ]
         },
         {
-          "text": "The telescope captured a billion-pixel panorama of the Carina Nebula Complex, revealing over 2 million stars in unprecedented detail in just nine hours.",
+          "text": "The telescope captured a billion-pixel panorama of the Carina Nebula Complex, imaging over 2 million stars in nine hours.",
           "supporting_source_ids": [
             "sciencedaily_tech"
           ],
@@ -4790,8 +4717,8 @@
           "article_title": "NASA's Roman Space Telescope First Images Revealed",
           "canonical_url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
           "published_at": "2026-12-07T23:13:00Z",
-          "focus_summary": "Announcement of the first images from the Roman Space Telescope at the AGU annual meeting in San Francisco.",
-          "unique_detail": "Revealed at the Moscone Center during the American Geophysical Union 2026 annual meeting.",
+          "focus_summary": "Focuses on the public unveiling of the Roman Space Telescope's first images at the AGU 2026 meeting in San Francisco.",
+          "unique_detail": "Mention of the American Geophysical Union (AGU) 2026 annual meeting at the Moscone Center in San Francisco.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4802,81 +4729,72 @@
           "article_title": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
           "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
           "published_at": "2026-12-12T12:54:50Z",
-          "focus_summary": "Technical details of the billion-pixel image of the Carina Nebula Complex captured by the Roman Space Telescope.",
-          "unique_detail": "The remarkable feat was accomplished in just nine hours, capturing more than 2 million stars.",
+          "focus_summary": "Highlights the technical achievement of the billion-pixel panorama capturing the Carina Nebula Complex.",
+          "unique_detail": "Details that the panorama captured over 2 million stars in just nine hours.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:08.003947Z"
+      "updated_at": "2026-12-13T12:47:24.263195Z"
     },
     {
       "event_id": "evt_27e818e64b",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "Geminid Meteor Shower Peaks This Weekend With Up To 150 Shooting Stars Per Hour",
+      "headline": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Geminid meteor shower",
-        "NASA",
-        "night sky",
-        "asteroid"
+        "Sunday",
+        "Here",
+        "Geminid"
       ],
       "consensus_brief": [
         {
-          "text": "The annual Geminid meteor shower is reaching its peak this weekend, offering stargazers a chance to see dozens of shooting stars per hour.",
+          "text": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA. (Image credit: Tayfun Coskun/Anadolu)",
           "supporting_source_ids": [
-            "npr_news",
-            "sciencedaily_tech"
+            "npr_news"
           ],
           "quotes": [
             {
               "source_id": "npr_news",
-              "verbatim_quote": "One of the biggest meteor showers of the year peaks Sunday.",
-              "verified": true
-            },
-            {
-              "source_id": "sciencedaily_tech",
-              "verbatim_quote": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour.",
+              "verbatim_quote": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it. Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA. (Image credit: Tayfun",
               "verified": true
             }
           ]
         },
         {
-          "text": "Observers can expect varying rates of meteors, with estimates ranging from up to 50 to as many as 150 per hour under optimal conditions.",
+          "text": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient...",
           "supporting_source_ids": [
-            "npr_news",
             "sciencedaily_tech"
           ],
           "quotes": [
             {
-              "source_id": "npr_news",
-              "verbatim_quote": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
-              "verified": true
-            },
-            {
               "source_id": "sciencedaily_tech",
-              "verbatim_quote": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon.",
+              "verbatim_quote": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour. The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interfer",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+          "supporting_source_ids": [
+            "bbc_sci_env"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_sci_env",
+              "verbatim_quote": "Will there be clear skies for the peak of the Geminid meteor shower?. The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
               "verified": true
             }
           ]
         }
       ],
-      "divergences": [
-        {
-          "topic": "Expected Meteor Rates",
-          "description": "NPR cites NASA expectations of 50 to 150 meteors per hour, whereas ScienceDaily Tech specifies up to 50 shooting stars an hour.",
-          "outlets_involved": [
-            "npr_news",
-            "sciencedaily_tech"
-          ]
-        }
-      ],
+      "divergences": [],
       "timeline_updates": [],
       "sources": [
         {
@@ -4886,8 +4804,8 @@
           "article_title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
           "canonical_url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
           "published_at": "2026-12-12T20:20:28Z",
-          "focus_summary": "Discusses the peaking of the Geminid meteor shower on Sunday and viewing tips according to NASA.",
-          "unique_detail": "Mentions that stargazers can expect 50 to 150 meteors per hour under the best conditions.",
+          "focus_summary": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA. (Image credit: Tayfun Coskun/Anadolu)",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4898,8 +4816,8 @@
           "article_title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
           "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
           "published_at": "2026-12-11T05:25:45Z",
-          "focus_summary": "Highlights the peak of the strongest meteor shower this weekend and its unique asteroid origins.",
-          "unique_detail": "Notes that unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet.",
+          "focus_summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4910,65 +4828,66 @@
           "article_title": "Will there be clear skies for the peak of the Geminid meteor shower?",
           "canonical_url": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-11T17:06:23Z",
-          "focus_summary": "Asks whether there will be clear skies for the peak of the Geminid meteor shower and chances of catching a glimpse.",
-          "unique_detail": "Focuses on the weather and visibility conditions for viewers.",
+          "focus_summary": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:05.794706Z"
+      "updated_at": "2026-12-13T12:47:22.549726Z"
     },
     {
       "event_id": "evt_390431acae",
       "language": "en",
       "section": "national",
       "sport_tag": null,
-      "headline": "Escaped Tiger Recaptured Alive in India After Extensive Weeklong Search Operation",
+      "headline": "Escaped tiger recaptured alive in India after a week on loose",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Escaped Tiger",
         "India",
-        "Wildlife Search"
+        "Escaped",
+        "Elephants"
       ],
       "consensus_brief": [
         {
-          "text": "An escaped tiger that spent days on the loose in India has been successfully recaptured alive following an intensive search operation.",
+          "text": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
           "supporting_source_ids": [
-            "bbc_india",
-            "dw_en"
+            "bbc_india"
           ],
           "quotes": [
             {
               "source_id": "bbc_india",
-              "verbatim_quote": "Escaped tiger recaptured alive in India after a week on loose.",
-              "verified": true
-            },
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "India: Escaped tiger recaptured after days on the loose.",
+              "verbatim_quote": "Escaped tiger recaptured alive in India after a week on loose. The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
               "verified": true
             }
           ]
         },
         {
-          "text": "The extensive search utilized various resources including elephants, armed commandos, thermal drones, and wildlife trackers.",
+          "text": "A dayslong search for an escaped tiger using drones and even elephants has been successful. The prodigal animal is now in the care of vets.",
           "supporting_source_ids": [
-            "bbc_india",
             "dw_en"
           ],
           "quotes": [
             {
-              "source_id": "bbc_india",
-              "verbatim_quote": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
-              "verified": true
-            },
-            {
               "source_id": "dw_en",
-              "verbatim_quote": "A dayslong search for an escaped tiger using drones and even elephants has been successful.",
+              "verbatim_quote": "India: Escaped tiger recaptured after days on the loose. A dayslong search for an escaped tiger using drones and even elephants has been successful. The prodigal animal is now in the care of vets.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+          "supporting_source_ids": [
+            "bbc_sci_env"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_sci_env",
+              "verbatim_quote": "Elephants join search for Indian tiger on the loose for six days. Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
               "verified": true
             }
           ]
@@ -4984,8 +4903,8 @@
           "article_title": "Escaped tiger recaptured alive in India after a week on loose",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-13T02:25:54Z",
-          "focus_summary": "Covers the recapture of the escaped tiger in India after a week, detailing the intense search methods used.",
-          "unique_detail": "Mentions the use of live goats and thermal drones during the search.",
+          "focus_summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4996,8 +4915,8 @@
           "article_title": "India: Escaped tiger recaptured after days on the loose",
           "canonical_url": "https://www.dw.com/en/india-escaped-tiger-recaptured-after-days-on-the-loose/a-80211086?maca=en-rss-en-all-1573-rdf",
           "published_at": "2026-12-13T06:47:00Z",
-          "focus_summary": "Reports on the successful end of the dayslong search for the tiger and its current status.",
-          "unique_detail": "Notes that the animal is now in the care of veterinarians.",
+          "focus_summary": "A dayslong search for an escaped tiger using drones and even elephants has been successful. The prodigal animal is now in the care of vets.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5008,34 +4927,34 @@
           "article_title": "Elephants join search for Indian tiger on the loose for six days",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-10T09:53:36Z",
-          "focus_summary": "Highlights the involvement of elephants and hundreds of officials in the southern India search.",
-          "unique_detail": "Specifies that the search took place in southern India and lasted for six days.",
+          "focus_summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:02.745764Z"
+      "updated_at": "2026-12-13T12:47:22.462057Z"
     },
     {
       "event_id": "evt_43ea13674f",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "Family of Slain Chinese Chef Liang Jie Cai Calls for Justice as Rallies Honor Him Across United States",
-      "status_flag": "CONFIRMED",
+      "headline": "Family of Slain Chinese Chef Liang Jie Cai Calls for Unity as US Rallies Demand Justice",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "Liang Jie Cai",
         "New York City",
-        "US Subways",
-        "Chinese Chef"
+        "Chinese Chef",
+        "US Rallies"
       ],
       "consensus_brief": [
         {
-          "text": "The family of slain chef Liang Jie Cai has called for unity while rallies and vigils are held across the United States to honor him following a deadly subway attack.",
+          "text": "Rallies were held across the United States to honor Liang Jie Cai, a Chinese chef killed in a subway attack, with protesters demanding justice and improved public safety.",
           "supporting_source_ids": [
             "bbc_world",
             "abc_au_world"
@@ -5052,25 +4971,6 @@
               "verified": true
             }
           ]
-        },
-        {
-          "text": "More than 100 rallies took place across dozens of American cities as protesters and the victim's family demanded accountability and justice.",
-          "supporting_source_ids": [
-            "bbc_world",
-            "abc_au_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-              "verified": true
-            },
-            {
-              "source_id": "abc_au_world",
-              "verbatim_quote": "People march toward New York City Hall demanding justice for Jacky Jie Cai Liang.",
-              "verified": true
-            }
-          ]
         }
       ],
       "divergences": [],
@@ -5083,8 +4983,8 @@
           "article_title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-13T00:13:23Z",
-          "focus_summary": "Focuses on the nationwide rallies held across 84 cities and the family's call for unity and better public safety.",
-          "unique_detail": "Notes that more than 100 rallies were held on Saturday in at least 84 cities.",
+          "focus_summary": "Reported on nationwide rallies across the US honoring Liang Jie Cai and calling for accountability and public safety.",
+          "unique_detail": "More than 100 rallies were held on Saturday in at least 84 cities.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5095,8 +4995,8 @@
           "article_title": "US rallies honour Chinese chef killed in NYC subway attack",
           "canonical_url": "https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450",
           "published_at": "2026-12-13T09:26:21Z",
-          "focus_summary": "Covers the march toward New York City Hall demanding justice for the killed chef.",
-          "unique_detail": "Mentions the specific destination of the march toward New York City Hall.",
+          "focus_summary": "Covered the march toward New York City Hall where participants demanded justice for the slain chef.",
+          "unique_detail": "People marched specifically toward New York City Hall.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5107,22 +5007,106 @@
           "article_title": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms",
           "canonical_url": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
           "published_at": "2026-12-13T00:59:00Z",
-          "focus_summary": "Reports on the arrival of the victim's family in the US and statements from his cousin.",
-          "unique_detail": "Notes that Liang Jie Cai's cousin Wu Jiming spoke during a vigil in New York.",
+          "focus_summary": "Highlighted the arrival of the victim's family in the US and statements from his cousin.",
+          "unique_detail": "Liang Jie Cai's cousin Wu Jiming spoke during a vigil in New York on Saturday.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:43:00.238222Z"
+      "updated_at": "2026-12-13T12:47:21.571064Z"
+    },
+    {
+      "event_id": "evt_97b037d025",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "World Leaders Arrive in Miami for Donald Trump's G20 Summit Amid Controversial Guest List and Agenda",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Friedrich Merz",
+        "Donald Trump",
+        "G20 Summit",
+        "Miami",
+        "Volodymyr Zelensky"
+      ],
+      "consensus_brief": [
+        {
+          "text": "World leaders are arriving in Miami for the G20 summit hosted by US President Donald Trump, which features a controversial agenda and guest list.",
+          "supporting_source_ids": [
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "World leaders, including French President Emmanuel Macron, arrive in Miami on Sunday for a G20 summit hosted by US President Donald Trump.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Expectations and Assessment of the Summit",
+          "description": "German Chancellor Friedrich Merz expresses low expectations and concern over the guest list and agenda, whereas experts interviewed by Al Jazeera describe the summit as potentially inconsequential due to Trump's policies.",
+          "outlets_involved": [
+            "dw_en",
+            "aljazeera_en"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Friedrich Merz has low expectations for Trump's G20-Summit in Miami",
+          "canonical_url": "https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-13T07:25:00Z",
+          "focus_summary": "Focuses on German Chancellor Friedrich Merz's concerns regarding the G20 summit and Donald Trump's support for Germany's AfD.",
+          "unique_detail": "Donald Trump has again spoken out in favor of Germany's far-right AfD.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
+          "canonical_url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky",
+          "published_at": "2026-12-13T01:31:30Z",
+          "focus_summary": "Details the arrival of world leaders in Miami and highlights specific attendance details like Putin via Zoom and the exclusion of Zelensky.",
+          "unique_detail": "Russia's Putin will attend via Zoom and a small bilateral dinner is scheduled with China's Xi.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Trump sets a ‘back to basics’ approach for G20 summit",
+          "canonical_url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
+          "published_at": "2026-12-13T10:23:45Z",
+          "focus_summary": "Outlines Trump's 'back to basics' approach for the summit and expert opinions on its potential inconsequence.",
+          "unique_detail": "Some experts say the summit will be inconsequential because of the 'splintering of the world' by Trump's policies.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T12:47:19.263158Z"
     },
     {
       "event_id": "evt_8d988de9c4",
       "language": "en",
       "section": "national",
       "sport_tag": null,
-      "headline": "Telangana Confirms Seventh Nipah Case as Authorities Race to Contain Deadly Virus Outbreak",
+      "headline": "Telangana Reports Seventh Confirmed Nipah Virus Case as Authorities Step Up Containment Efforts",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
@@ -5130,21 +5114,15 @@
         "Telangana",
         "Nipah virus",
         "Haryana",
-        "Karimnagar",
-        "Sirsa district"
+        "Karimnagar"
       ],
       "consensus_brief": [
         {
-          "text": "Telangana has reported a new Nipah virus case, bringing the total number of confirmed cases in the state to seven, while authorities continue quarantine and containment measures.",
+          "text": "Telangana has confirmed its seventh case of the Nipah virus, involving an individual under institutional quarantine in Karimnagar since December 8.",
           "supporting_source_ids": [
             "scroll_in"
           ],
           "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "Telangana reported one more Nipah virus case on Saturday, taking the total number of confirmed cases in the state to seven",
-              "verified": true
-            },
             {
               "source_id": "scroll_in",
               "verbatim_quote": "The latest case involves a person who has been under institutional quarantine in Karimnagar since December 8.",
@@ -5153,7 +5131,7 @@
           ]
         },
         {
-          "text": "All 19 samples collected in Haryana's Sirsa district from individuals including relatives and co-passengers of deceased travelers from Telangana have tested negative for the Nipah virus.",
+          "text": "All 19 samples collected in Haryana from Sirsa district following the deaths of three travelers from Telangana have tested negative for the Nipah virus.",
           "supporting_source_ids": [
             "scroll_in"
           ],
@@ -5168,8 +5146,8 @@
       ],
       "divergences": [
         {
-          "topic": "Total Death Toll Reporting",
-          "description": "BBC News India reports that at least five people have died from the virus, whereas Scroll.in specifies five Nipah-related deaths distributed across Jagtial and Karimnagar alongside three recent deaths of travelers in Haryana that ultimately tested negative.",
+          "topic": "Total Number of Fatalities and Deaths",
+          "description": "BBC India reports at least five deaths from the virus, while Scroll.in notes five Nipah-related deaths specifically across Jagtial and Karimnagar districts with no fresh deaths reported on Saturday.",
           "outlets_involved": [
             "bbc_india",
             "scroll_in"
@@ -5185,8 +5163,8 @@
           "article_title": "Telangana races to fight spread of deadly Nipah virus",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-10T07:08:53Z",
-          "focus_summary": "Covers the urgent response in Telangana to combat the spread of the Nipah virus.",
-          "unique_detail": "Notes that nearly 700 people have been quarantined in the state.",
+          "focus_summary": "Focuses on the urgent race in Telangana to contain the deadly Nipah virus outbreak.",
+          "unique_detail": "Reports that nearly 700 people have been quarantined in the state.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5197,8 +5175,8 @@
           "article_title": "Telangana reports seventh Nipah case",
           "canonical_url": "https://scroll.in/latest/1097720/telangana-reports-seventh-nipah-case?utm_source=rss&utm_medium=public",
           "published_at": "2026-12-13T04:42:20Z",
-          "focus_summary": "Details the confirmation of the seventh Nipah case, negative test results in Haryana, and suspected transmission via contaminated toddy.",
-          "unique_detail": "Mentions specific precautionary measures like keeping additional ambulances on standby in Jagtial and Karimnagar.",
+          "focus_summary": "Details the rise in confirmed cases to seven, negative tests in Haryana, and potential transmission via contaminated toddy.",
+          "unique_detail": "Identifies the suspected source of infection as contaminated toddy from palm trees visited by fruit bats.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5209,8 +5187,8 @@
           "article_title": "Stop the spread: on the Nipah cases in Telangana",
           "canonical_url": "https://www.thehindu.com/opinion/editorial/stop-the-spread-on-the-nipah-cases-in-telangana/article71795751.ece",
           "published_at": "2026-12-09T19:43:27Z",
-          "focus_summary": "Editorial perspective on managing the new Nipah cases in Telangana without triggering wider panic.",
-          "unique_detail": "Emphasizes that new Nipah cases must not lead to fears of a wider epidemic.",
+          "focus_summary": "Editorial perspective urging that the new Nipah cases should not trigger fears of a wider epidemic.",
+          "unique_detail": "Emphasizes the need to stop the spread through measured response.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5222,34 +5200,33 @@
           "canonical_url": "https://www.thehindu.com/news/national/haryana/all-19-samples-from-haryanas-sirsa-test-negative-for-nipah-virus-official/article71807160.ece",
           "published_at": "2026-12-13T04:41:57Z",
           "focus_summary": "Reports on the negative test results from Haryana and increased central surveillance in Telangana.",
-          "unique_detail": "Highlights that the 19 negative samples included tests from co-passengers and relatives of patients who died after traveling.",
+          "unique_detail": "Notes that the 19 negative samples came from deceased travelers, relatives, and co-passengers.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:42:57.601198Z"
+      "updated_at": "2026-12-13T12:47:16.517284Z"
     },
     {
       "event_id": "evt_f9f36d817a",
       "language": "en",
       "section": "sports",
       "sport_tag": "cricket",
-      "headline": "BCCI Issues Strong Advisory to Team Management Following Gautam Gambhir's Explosive Press Conference",
+      "headline": "BCCI Issues Strong Advisory and 20-Point Diktat to Team India Following Gautam Gambhir's Press Conference",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "BCCI",
         "Gautam Gambhir",
-        "Christchurch",
-        "Devajit Saikia",
-        "Indian Cricket Team"
+        "Team India",
+        "Christchurch"
       ],
       "consensus_brief": [
         {
-          "text": "Following Gautam Gambhir's explosive press conference in Christchurch, the BCCI issued a strong advisory and media advisory to India's team officials, reminding them to keep press comments focused on cricket.",
+          "text": "The BCCI has issued a strong advisory and a 20-point diktat to India's team officials, players, and support staff following head coach Gautam Gambhir's explosive press conference in Christchurch.",
           "supporting_source_ids": [
             "toi_optin",
             "indiatoday_optin"
@@ -5278,8 +5255,8 @@
           "article_title": "BCCI acts after Gautam Gambhir's explosive press conference, issues strong advisory",
           "canonical_url": "https://timesofindia.indiatimes.com/sports/cricket/news/bcci-acts-after-gautam-gambhirs-explosive-press-conference-issues-strong-advisory/articleshow/136699713.cms",
           "published_at": "2026-12-13T11:23:07Z",
-          "focus_summary": "Details the BCCI advisory sent by Secretary Devajit Saikia to the coach, captain, managers, players, and support staff after Gautam Gambhir's press conference in Christchurch.",
-          "unique_detail": "Secretary Devajit Saikia specifically addressed the communication to the coach, captain, managers, players and support staff.",
+          "focus_summary": "Details the BCCI advisory sent by Secretary Devajit Saikia to team officials, reminding them to keep press conference comments focused on cricket.",
+          "unique_detail": "Secretary Devajit Saikia specifically addressed the communication to the coach, captain, managers, players, and support staff.",
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -5290,15 +5267,15 @@
           "article_title": "BCCI issues strong response to Gambhir's presser, rolls out 20-point diktat",
           "canonical_url": "https://www.indiatoday.in/sports/cricket/story/gautam-gambhir-press-conference-remarks-bcci-indian-team-devajit-saikia-3060403-2026-12-13?utm_source=rss",
           "published_at": "2026-12-13T11:39:53Z",
-          "focus_summary": "Reports on the BCCI's strong response to Gambhir's presser and mentions the rollout of a 20-point diktat.",
-          "unique_detail": "Mentioned the rollout of a 20-point diktat in response to the presser.",
+          "focus_summary": "Highlights the Board of Control for Cricket in India's strong response to the presser by rolling out a 20-point diktat.",
+          "unique_detail": "Mentioned the rollout of a specific 20-point diktat in response to the press conference.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:42:54.674408Z"
+      "updated_at": "2026-12-13T12:47:13.796392Z"
     },
     {
       "event_id": "evt_a91d2138b8",
@@ -5313,11 +5290,11 @@
         "Mitchell Marsh",
         "Indian Premier League",
         "Pakistan Super League",
-        "World Cup"
+        "Cricket World Cup"
       ],
       "consensus_brief": [
         {
-          "text": "Allrounder Mitchell Marsh has withdrawn from the Indian Premier League to prioritize his family and career workload.",
+          "text": "Mitchell Marsh has decided to withdraw from the Indian Premier League in order to prioritize his family and participate in the Pakistan Super League instead.",
           "supporting_source_ids": [
             "the_hindu_sport",
             "espncricinfo"
@@ -5330,7 +5307,7 @@
             },
             {
               "source_id": "espncricinfo",
-              "verbatim_quote": "The 11 weeks of the IPL has become too much for me to commit to at this stage of my career",
+              "verbatim_quote": "Mitchell Marsh retires from IPL to play PSL.",
               "verified": true
             }
           ]
@@ -5346,8 +5323,8 @@
           "article_title": "Mitchell Marsh retires from IPL to prioritise family, opts for PSL",
           "canonical_url": "https://www.thehindu.com/sport/cricket/mitchell-marsh-retires-from-ipl-to-prioritise-family-opts-for-psl/article71810181.ece",
           "published_at": "2026-12-13T07:19:45Z",
-          "focus_summary": "Mitchell Marsh has pulled out of the IPL to focus on family and opted to play in the PSL instead.",
-          "unique_detail": "Mentioned Australia's strategy to manage player workloads ahead of the 50-over World Cup in South Africa, Zimbabwe, and Namibia.",
+          "focus_summary": "Reports on Mitchell Marsh's withdrawal from the IPL to prioritize family and play in the PSL, noting Australia's player workload management ahead of the 50-over World Cup.",
+          "unique_detail": "Mentions Australia's strategy to manage player workloads ahead of next year's 50-over World Cup to be hosted by South Africa, Zimbabwe, and Namibia.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5358,22 +5335,22 @@
           "article_title": "Mitchell Marsh retires from IPL to play PSL",
           "canonical_url": "https://www.cricinfo.com/ci/content/story/1566803.html?ex_cid=OTC-RSS",
           "published_at": "2026-12-13T11:00:37Z",
-          "focus_summary": "Mitchell Marsh steps away from the IPL citing the demanding 11-week duration of the tournament.",
-          "unique_detail": "Included a direct quote from Marsh about the 11-week commitment being too much for this stage of his career.",
+          "focus_summary": "Covers Mitchell Marsh's decision to step away from the IPL and join the PSL, highlighting his career stage as a factor.",
+          "unique_detail": "Includes direct quotes from Mitchell Marsh explaining that the 11 weeks of the IPL has become too much to commit to at this stage of his career.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:42:52.399217Z"
+      "updated_at": "2026-12-13T12:47:11.346025Z"
     },
     {
       "event_id": "evt_b8285bbb7a",
       "language": "en",
       "section": "national",
       "sport_tag": null,
-      "headline": "Congress Sets December 17 Deadline For Uttar Pradesh Alliance Amid Seat-Sharing Feud With Akhilesh Yadav",
+      "headline": "Congress Sets December 17 Deadline For Seat-Sharing Alliance With Akhilesh Yadav's Samajwadi Party",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
@@ -5381,11 +5358,12 @@
         "Congress",
         "Akhilesh Yadav",
         "Samajwadi Party",
-        "Uttar Pradesh Seats"
+        "Uttar Pradesh",
+        "BJP"
       ],
       "consensus_brief": [
         {
-          "text": "Congress has established a December 17 deadline regarding potential alliance talks and seat-sharing with Akhilesh Yadav's Samajwadi Party in Uttar Pradesh.",
+          "text": "The Congress has set a deadline of December 17 regarding a potential seat-sharing alliance with Akhilesh Yadav's Samajwadi Party for Uttar Pradesh.",
           "supporting_source_ids": [
             "ndtv_optin",
             "indiatoday_optin"
@@ -5414,8 +5392,8 @@
           "article_title": "'Politics Has No Deadlines': Akhilesh Yadav On Congress' Go-It-Alone Threat Amid Feud Over UP Seats",
           "canonical_url": "https://www.ndtv.com/india-news/samajwadi-congress-feud-over-seats-deepens-deadline-and-gunpoint-dont-work-12457889#publisher=newsstand",
           "published_at": "2026-12-13T12:07:41Z",
-          "focus_summary": "Covers Samajwadi Party MP Rajeev Rai's comments emphasizing that the primary target is unseating the BJP government in Uttar Pradesh rather than internal seat disputes.",
-          "unique_detail": "Includes quotes from SP MP Rajeev Rai stating that 'politics has no deadlines' and questioning whether Congress wants to fight the BJP or the Samajwadi Party.",
+          "focus_summary": "Details the back-and-forth between Congress and the Samajwadi Party over seat allocations and deadlines in Uttar Pradesh.",
+          "unique_detail": "Includes statements from SP MP Rajeev Rai emphasizing that the primary target is unseating the Yogi Adityanath-led BJP government.",
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -5426,35 +5404,35 @@
           "article_title": "Congress sets December 17 deadline for alliance with Akhilesh Yadav's SP",
           "canonical_url": "https://www.indiatoday.in/elections/assembly/story/congress-sp-seat-sharing-december-17-deadline-uttar-pradesh-assembly-elections-3060357-2026-12-13?utm_source=rss",
           "published_at": "2026-12-13T11:48:24Z",
-          "focus_summary": "Highlights the firm deadline issued by the Congress party for finalizing an electoral alliance with Akhilesh Yadav's faction.",
-          "unique_detail": "Explicitly details the December 17 timeline set by Congress for the coalition.",
+          "focus_summary": "Reports on the ultimatum issued by the Congress party to Akhilesh Yadav regarding the alliance.",
+          "unique_detail": "Explicitly highlights the December 17 deadline set by the Congress.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:42:50.392058Z"
+      "updated_at": "2026-12-13T12:47:07.714358Z"
     },
     {
       "event_id": "evt_c2674ed084",
       "language": "en",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "CBFC Reverses Decision to Remove Protagonist Name Ambethkar from Tamil Film Makkal Kaavalan Amid Backlash",
+      "headline": "CBFC reverses decision to remove Dalit protagonist name Ambethkar from Tamil film Makkal Kaavalan",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "Makkal Kaavalan",
         "CBFC",
-        "Caste Identity",
-        "Tamil Cinema",
-        "Dr. B.R. Ambedkar"
+        "Tamil film",
+        "caste identity",
+        "Indian cinema"
       ],
       "consensus_brief": [
         {
-          "text": "The CBFC faced widespread backlash for deciding to remove the protagonist's name, Ambethkar, from the Tamil film Makkal Kaavalan before ultimately agreeing to reverse its decision.",
+          "text": "The Tamil film Makkal Kaavalan faced widespread backlash after the CBFC decided to remove the protagonist's name, Ambethkar, before the board reversed its decision.",
           "supporting_source_ids": [
             "the_hindu_ent"
           ],
@@ -5467,7 +5445,7 @@
           ]
         },
         {
-          "text": "The film centers on a Dalit trainee sub-inspector dealing with caste discrimination inside the police force, with the protagonist's name directly referencing Dr. B.R. Ambedkar.",
+          "text": "The film centers on a Dalit trainee sub-inspector dealing with caste discrimination inside the police system, using the protagonist's name to explore caste identity.",
           "supporting_source_ids": [
             "the_hindu_nat"
           ],
@@ -5490,8 +5468,8 @@
           "article_title": "Caste identity in Makkal Kaavalan, and making sense of CBFC’s decisions | Explained",
           "canonical_url": "https://www.thehindu.com/entertainment/movies/caste-identity-in-makkal-kaavalan-and-making-sense-of-cbfcs-decisions-explained/article71807020.ece",
           "published_at": "2026-12-13T12:25:49Z",
-          "focus_summary": "Explores caste identity and the significance of the protagonist's name in relation to Dr. B.R. Ambedkar.",
-          "unique_detail": "Details that the protagonist is a Dalit trainee sub-inspector facing caste discrimination within the police system, named S. Ambethkar.",
+          "focus_summary": "Explores caste identity in Makkal Kaavalan and the CBFC decisions regarding the Dalit protagonist named S. Ambethkar.",
+          "unique_detail": "The protagonist's name refers directly to Dr. B.R. Ambedkar and highlights caste discrimination within the police system.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5502,22 +5480,22 @@
           "article_title": "Makkal Kaavalan row: why does the CBFC censor caste in Indian cinema? | Insight India",
           "canonical_url": "https://www.thehindu.com/videos/shows/makkal-kaavalan-row-why-does-the-cbfc-censor-caste-in-indian-cinema-insight-india/article71808038.ece",
           "published_at": "2026-12-12T13:43:51Z",
-          "focus_summary": "Examines the controversy and wider industry context regarding the CBFC censoring caste themes in Indian cinema.",
-          "unique_detail": "Highlights the podcast discussion featuring Sonikka Loganathan and Prathyush Parasuraman analyzing censorship, representation, and the backlash.",
+          "focus_summary": "Discusses the backlash and subsequent reversal of the CBFC censorship regarding caste representation in Indian cinema.",
+          "unique_detail": "Sonikka Loganathan discusses caste, censorship, and representation with critic and columnist Prathyush Parasuraman.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:42:48.201497Z"
+      "updated_at": "2026-12-13T12:47:05.553043Z"
     },
     {
       "event_id": "evt_b6fe195710",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "French Presidential Race Intensifies as Hard-Left and Right-Wing Contenders Gain Momentum",
+      "headline": "French Presidential Election Race Intensifies as Hard-Left and Right-Wing Candidates Campaign",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
@@ -5525,44 +5503,31 @@
         "Jean-Luc Melenchon",
         "Marine Le Pen",
         "David Lisnard",
-        "French presidential election",
-        "France Greens"
+        "French Presidential Election"
       ],
       "consensus_brief": [
         {
-          "text": "Far-right leader Marine Le Pen is currently leading in the polls for the upcoming French presidential election, while other political figures rally support.",
+          "text": "Far-right leader Marine Le Pen is currently leading in the polls for the upcoming French presidential election.",
           "supporting_source_ids": [
-            "dw_en",
-            "france24_en"
+            "dw_en"
           ],
           "quotes": [
             {
               "source_id": "dw_en",
               "verbatim_quote": "Far-right leader Marine Le Pen is currently topping the polls.",
               "verified": true
-            },
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "far-right frontrunner Marine Le Pen",
-              "verified": true
             }
           ]
         },
         {
-          "text": "Hard-left politician Jean-Luc Melenchon has received a boost in his presidential bid following backing from France's Greens.",
+          "text": "Hard-left politician Jean-Luc Melenchon has received a boost in his presidential campaign following backing from France's Greens.",
           "supporting_source_ids": [
-            "dw_en",
-            "france24_en"
+            "dw_en"
           ],
           "quotes": [
             {
               "source_id": "dw_en",
               "verbatim_quote": "The backing from France's Greens gives hard-left politician Jean-Luc Melenchon a boost in his bid to reach next year's presidential runoff.",
-              "verified": true
-            },
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "hard-left's Jean-Luc Mélenchon",
               "verified": true
             }
           ]
@@ -5570,8 +5535,8 @@
       ],
       "divergences": [
         {
-          "topic": "Campaign Milestones and Candidates",
-          "description": "DW (Deutsche Welle) focuses on the Greens endorsing Jean-Luc Melenchon for the presidential runoff, whereas France 24 highlights right-wing candidate David Lisnard holding his first major campaign rally in Lyon.",
+          "topic": "Campaign Focus and Events",
+          "description": "DW highlights the hard-left coalition and Greens' support for Jean-Luc Melenchon, while France 24 focuses on right-wing candidate David Lisnard holding his first major campaign rally in Lyon.",
           "outlets_involved": [
             "dw_en",
             "france24_en"
@@ -5587,8 +5552,8 @@
           "article_title": "France's hard left hails Greens' backing of Melenchon for president",
           "canonical_url": "https://www.dw.com/en/france-s-hard-left-hails-greens-backing-of-melenchon-for-president/a-80212184?maca=en-rss-en-all-1573-rdf",
           "published_at": "2026-12-13T11:59:00Z",
-          "focus_summary": "Jean-Luc Melenchon receives crucial backing from France's Greens, bolstering his presidential campaign against frontrunner Marine Le Pen.",
-          "unique_detail": "The endorsement specifically aims to help Melenchon reach next year's presidential runoff.",
+          "focus_summary": "Focuses on the hard left and the endorsement of Jean-Luc Melenchon by France's Greens.",
+          "unique_detail": "Highlights that Marine Le Pen is currently topping the polls.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5599,15 +5564,15 @@
           "article_title": "French right-wing presidential hopeful Lisnard holds key campaign rally",
           "canonical_url": "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally",
           "published_at": "2026-12-13T07:26:01Z",
-          "focus_summary": "Right-wing presidential hopeful David Lisnard, mayor of Cannes, holds his first major campaign rally in Lyon amidst a deeply divided election race.",
-          "unique_detail": "Lisnard is shaking up the 2027 French presidential race as a significant right-wing contender.",
+          "focus_summary": "Covers right-wing presidential hopeful David Lisnard and his campaign rally in Lyon.",
+          "unique_detail": "Notes that David Lisnard is the mayor of Cannes shaking up the 2027 French presidential race.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:42:45.721253Z"
+      "updated_at": "2026-12-13T12:47:03.241756Z"
     },
     {
       "event_id": "evt_d83e1c5125",
@@ -5709,73 +5674,66 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:42:43.846698Z"
+      "updated_at": "2026-12-13T12:47:01.659758Z"
     },
     {
       "event_id": "evt_9f22c86b0f",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "Rival Rallies and Police Clashes Erupt in Tel Aviv Following Gadi Eisenkot's Takeover as Israeli Prime Minister",
-      "status_flag": "DEVELOPING",
+      "headline": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
+      "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Gadi Eisenkot",
-        "Benjamin Netanyahu",
-        "Tel Aviv",
-        "Israel"
+        "Israel",
+        "Eisenkot",
+        "Netanyahu",
+        "Protest",
+        "Tel Aviv"
       ],
       "consensus_brief": [
         {
-          "text": "Rival rallies were held in Tel Aviv by supporters and opponents of newly appointed Prime Minister Gadi Eisenkot, following the departure of former Prime Minister Benjamin Netanyahu.",
+          "text": "Supporters of new Israeli Prime Minister Gadi Eisenkot celebrated his victory at a rally on Tel Aviv's Hostage Square Saturday night while Benjamin Netanyahu's far-right supporters gathered at Kaplan Street chanted \"theft\" and \"Death to Arabs\". Anti-Eisenkot protesters clashed...",
           "supporting_source_ids": [
-            "france24_en",
-            "npr_news"
+            "france24_en"
           ],
           "quotes": [
             {
               "source_id": "france24_en",
-              "verbatim_quote": "Supporters of new Israeli Prime Minister Gadi Eisenkot celebrated his victory at a rally on Tel Aviv's Hostage Square Saturday night while Benjamin Netanyahu's far-right supporters gathered at Kaplan Street chanted \"theft\" and \"Death to Arabs\".",
-              "verified": true
-            },
-            {
-              "source_id": "npr_news",
-              "verbatim_quote": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
+              "verbatim_quote": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police. Supporters of new Israeli Prime Minister Gadi Eisenkot celebrated his victory at a rally on Tel Aviv's Hostage Square Saturday",
               "verified": true
             }
           ]
         },
         {
-          "text": "The demonstrations led to clashes with law enforcement and multiple arrests in Tel Aviv.",
+          "text": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure. (Image credit: Mahmoud Illean)",
           "supporting_source_ids": [
-            "france24_en",
+            "npr_news"
+          ],
+          "quotes": [
+            {
+              "source_id": "npr_news",
+              "verbatim_quote": "Protest against Israel's new government leads to arrests. Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed reli",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "A demonstrator pushes an object towards a fire during a rally against the new government led by Prime Minister Gadi Eisenkot, after former Prime Minister Benjamin Netanyahu called on Israelis to join the protest to \"save the country,\" in Tel Aviv, Israel, December 12, 2026. RE...",
+          "supporting_source_ids": [
             "abc_au_world"
           ],
           "quotes": [
             {
-              "source_id": "france24_en",
-              "verbatim_quote": "Anti-Eisenkot protesters clashed with police, who made 16 arrests following violent incidents.",
-              "verified": true
-            },
-            {
               "source_id": "abc_au_world",
-              "verbatim_quote": "Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv.",
+              "verbatim_quote": "Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv. A demonstrator pushes an object towards a fire during a rally against the new government led by Prime Minister Gadi Eisenkot, after former",
               "verified": true
             }
           ]
         }
       ],
-      "divergences": [
-        {
-          "topic": "Total Arrest Numbers",
-          "description": "Different outlets report differing numbers of total arrests made during the Tel Aviv protests, with France 24 citing 16 arrests and ABC News reporting 30 arrests.",
-          "outlets_involved": [
-            "france24_en",
-            "abc_au_world"
-          ]
-        }
-      ],
+      "divergences": [],
       "timeline_updates": [],
       "sources": [
         {
@@ -5785,8 +5743,8 @@
           "article_title": "Israelis hold rival rallies for and against Eisenkot, Netanyahu supporters clash with police",
           "canonical_url": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot",
           "published_at": "2026-12-13T06:43:19Z",
-          "focus_summary": "Covers the rival rallies on Hostage Square and Kaplan Street, detailing Netanyahu supporters chanting slogans and clashes resulting in 16 arrests.",
-          "unique_detail": "Notes specific locations of the rallies including Hostage Square and Kaplan Street, alongside the specific chants used by far-right demonstrators.",
+          "focus_summary": "Supporters of new Israeli Prime Minister Gadi Eisenkot celebrated his victory at a rally on Tel Aviv's Hostage Square Saturday night while Benjamin Netanyahu's far-right supporters gathered at Kaplan Street chanted \"theft\" and \"Death to Arabs\". Anti-Eisenko...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5797,8 +5755,8 @@
           "article_title": "Protest against Israel's new government leads to arrests",
           "canonical_url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
           "published_at": "2026-12-13T11:52:27Z",
-          "focus_summary": "Highlights the arrests of protesters blocking Tel Aviv's main highway and the pro-government relief over Netanyahu's departure.",
-          "unique_detail": "Mentions that protesters blocked Tel Aviv's main highway.",
+          "focus_summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure. (Image credit: Mahmoud Illean)",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5809,22 +5767,22 @@
           "article_title": "Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv",
           "canonical_url": "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256",
           "published_at": "2026-12-13T06:57:15Z",
-          "focus_summary": "Reports on the rival rallies over Eisenkot's government and notes a higher arrest toll in Tel Aviv.",
-          "unique_detail": "Cites that former Prime Minister Benjamin Netanyahu called on Israelis to join the protest to 'save the country' and notes 30 arrests.",
+          "focus_summary": "A demonstrator pushes an object towards a fire during a rally against the new government led by Prime Minister Gadi Eisenkot, after former Prime Minister Benjamin Netanyahu called on Israelis to join the protest to \"save the country,\" in Tel Aviv, Israel, D...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:42:41.526859Z"
+      "updated_at": "2026-12-13T12:47:00.089425Z"
     },
     {
       "event_id": "evt_f4413a1f4e",
       "language": "en",
       "section": "national",
       "sport_tag": null,
-      "headline": "Sanjay Jha Takes Over as JD(U) National President as Nitish Kumar Passes Party Baton",
+      "headline": "Sanjay Jha Takes Over As JD(U) National President As Nitish Kumar Passes Party Baton",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
@@ -5832,15 +5790,14 @@
         "Sanjay Jha",
         "Nitish Kumar",
         "JD(U)",
-        "Bihar Politics"
+        "Patna Meeting"
       ],
       "consensus_brief": [
         {
           "text": "Sanjay Jha has been appointed as the new national president of the Janata Dal (United), succeeding Nitish Kumar who handed over the party leadership baton during a meeting in Patna.",
           "supporting_source_ids": [
             "ndtv_optin",
-            "toi_optin",
-            "ht_optin"
+            "toi_optin"
           ],
           "quotes": [
             {
@@ -5852,19 +5809,14 @@
               "source_id": "toi_optin",
               "verbatim_quote": "Sanjay Jha takes over as JD(U) chief, succeeds ex-Bihar CM Nitish Kumar.",
               "verified": true
-            },
-            {
-              "source_id": "ht_optin",
-              "verbatim_quote": "Sanjay Jha named new JD(U) chief as Nitish Kumar hands over party reins at Patna meeting.",
-              "verified": true
             }
           ]
         }
       ],
       "divergences": [
         {
-          "topic": "Meeting Timing and Proceedings",
-          "description": "Different outlets reported slightly varying details regarding the exact meeting schedule and committee approvals, with Times of India mentioning Saturday approval and Hindustan Times noting a Sunday council meeting.",
+          "topic": "Meeting Timing",
+          "description": "Some reports state the national executive meeting took place on Saturday while another mentions Sunday.",
           "outlets_involved": [
             "toi_optin",
             "ht_optin"
@@ -5880,8 +5832,8 @@
           "article_title": "'Now He Will Run Party': Nitish Kumar Passes JDU Baton To Sanjay Kumar Jha",
           "canonical_url": "https://www.ndtv.com/india-news/nitish-kumar-proposes-sanjay-jhas-name-as-next-jd-u-chief-12457679#publisher=newsstand",
           "published_at": "2026-12-13T11:56:52Z",
-          "focus_summary": "Nitish Kumar handed over the JDU leadership to Sanjay Kumar Jha during the national executive meeting.",
-          "unique_detail": "Nitish Kumar embraced Sanjay Jha, handed him a bouquet, and told him that he must take charge of the party.",
+          "focus_summary": "Nitish Kumar handed over the JDU leadership to Sanjay Kumar Jha at the national executive meeting.",
+          "unique_detail": "Nitish Kumar embraced Sanjay Jha and handed him a bouquet during the announcement.",
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -5892,8 +5844,8 @@
           "article_title": "Sanjay Jha takes over as JD(U) chief, succeeds ex-Bihar CM Nitish Kumar",
           "canonical_url": "https://timesofindia.indiatimes.com/india/sanjay-jha-takes-over-as-jdu-chief-succeeds-ex-bihar-cm-nitish-kumar/articleshow/136698969.cms",
           "published_at": "2026-12-13T10:45:06Z",
-          "focus_summary": "Sanjay Jha succeeded Nitish Kumar as JD(U) chief following unanimous approval by the National Executive Committee.",
-          "unique_detail": "Jha called Nishant Kumar a future leader and congratulatory posters appeared near Nitish Kumar's residence and outside Shyam Rajak's home in Patna.",
+          "focus_summary": "Sanjay Jha succeeded Nitish Kumar as JD(U) chief after being unanimously approved by the National Executive Committee.",
+          "unique_detail": "Congratulatory posters appeared near Nitish Kumar's residence and outside Shyam Rajak's home in Patna.",
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -5904,8 +5856,8 @@
           "article_title": "Sanjay Jha named new JD(U) chief as Nitish Kumar hands over party reins at Patna meeting",
           "canonical_url": "https://www.hindustantimes.com/india-news/sanjay-jha-succeeds-nitish-kumar-as-jd-u-national-president-101797154686828.html",
           "published_at": "2026-12-13T10:49:00Z",
-          "focus_summary": "Sanjay Jha was named the new JD(U) chief after Nitish Kumar handed over the party reins in Patna.",
-          "unique_detail": "The proposal for Sanjay Jha's appointment was moved at the party's national executive and council meeting on Sunday.",
+          "focus_summary": "Sanjay Jha was named the new JD(U) chief as Nitish Kumar handed over party reins in Patna.",
+          "unique_detail": "The proposal for the appointment was moved at both the national executive and council meeting.",
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -5917,14 +5869,14 @@
           "canonical_url": "https://www.indiatoday.in/india/story/sanjay-jha-becomes-jdu-national-president-nitish-kumar-3060315-2026-12-13?utm_source=rss",
           "published_at": "2026-12-13T10:17:28Z",
           "focus_summary": "Nitish Kumar officially passed the JDU leadership baton to Sanjay Jha.",
-          "unique_detail": "Emphasized the formal handover of leadership from Nitish Kumar to Sanjay Jha.",
+          "unique_detail": "Highlighted the transition of party leadership directly to Sanjay Jha.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:42:38.527336Z"
+      "updated_at": "2026-12-13T12:46:58.247445Z"
     },
     {
       "event_id": "evt_623a593768",
@@ -5936,15 +5888,15 @@
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "India Canada Trade Deal",
+        "India",
+        "Canada",
         "Narendra Modi",
         "Mark Carney",
-        "Piyush Goyal",
-        "Free Trade Agreement"
+        "Piyush Goyal"
       ],
       "consensus_brief": [
         {
-          "text": "India and Canada have successfully concluded negotiations and announced a new bilateral trade deal aimed at cutting or eliminating most tariffs.",
+          "text": "India and Canada have successfully concluded negotiations on a bilateral trade agreement aimed at cutting or eliminating most bilateral tariffs, ushering in a new era in diplomatic and economic relations.",
           "supporting_source_ids": [
             "the_hindu_nat",
             "bbc_india",
@@ -5963,20 +5915,7 @@
             },
             {
               "source_id": "aljazeera_en",
-              "verbatim_quote": "India, Canada announce trade deal: How do they each gain?.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Commerce Minister Piyush Goyal stated that the newly agreed trade agreement is expected to become operational within four to five months.",
-          "supporting_source_ids": [
-            "the_hindu_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Commerce Minister Piyush Goyal who led the negotiations for India said the agreement will be operational “within four to five months”",
+              "verbatim_quote": "PMs Narendra Modi and Mark Carney hail 'new momentum' in relationship after finalising the free trade agreement.",
               "verified": true
             }
           ]
@@ -5984,11 +5923,11 @@
       ],
       "divergences": [
         {
-          "topic": "Potential India-US Trade Agreement",
-          "description": "India Today reported on Commerce Minister Piyush Goyal dropping hints regarding an upcoming India-US trade pact ahead of a Modi-Trump meeting, while other sources focused exclusively on the finalized Canada trade deal.",
+          "topic": "Future Trade Negotiations",
+          "description": "While multiple outlets focus strictly on the newly announced India-Canada trade agreement, India Today highlights an upcoming meeting between Prime Minister Narendra Modi and US leadership alongside hints regarding an India-US trade pact.",
           "outlets_involved": [
-            "indiatoday_optin",
-            "the_hindu_nat"
+            "the_hindu_nat",
+            "indiatoday_optin"
           ]
         }
       ],
@@ -6001,8 +5940,8 @@
           "article_title": "Modi, Carney announce India-Canada trade deal and a new era in ties",
           "canonical_url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
           "published_at": "2026-12-13T12:31:35Z",
-          "focus_summary": "Covers the Modi-Carney trade deal announcement and Piyush Goyal's timeline for implementation.",
-          "unique_detail": "States that the agreement will be operational within four to five months.",
+          "focus_summary": "Reports the Modi-Carney trade deal announcement and timeline provided by Commerce Minister Piyush Goyal.",
+          "unique_detail": "Commerce Minister Piyush Goyal stated the agreement will become operational within four to five months.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6013,8 +5952,8 @@
           "article_title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-13T03:36:30Z",
-          "focus_summary": "Reports on the successful conclusion of trade negotiations and tariff reductions.",
-          "unique_detail": "Explicitly highlights that bilateral tariffs will be cut or eliminated.",
+          "focus_summary": "Covers the tariff reductions agreed upon by Canada and India.",
+          "unique_detail": "Emphasizes that both nations will cut or eliminate most bilateral tariffs.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6025,8 +5964,8 @@
           "article_title": "India, Canada announce trade deal: How do they each gain?",
           "canonical_url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
           "published_at": "2026-12-13T11:34:20Z",
-          "focus_summary": "Details the announcement of the India-Canada trade deal and the leaders' remarks.",
-          "unique_detail": "Mentions that PMs Narendra Modi and Mark Carney hailed a 'new momentum' in their relationship.",
+          "focus_summary": "Analyzes the mutual gains of the India-Canada trade deal and the renewed momentum in bilateral leadership.",
+          "unique_detail": "Describes the agreement specifically as a free trade agreement hailed by PMs Narendra Modi and Mark Carney.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6037,54 +5976,66 @@
           "article_title": "Ahead of PM Modi-Trump meet, Piyush Goyal drops big hint on India-US trade pact",
           "canonical_url": "https://www.indiatoday.in/business/story/pm-modi-donald-trump-meeting-could-open-up-big-possibilities-says-piyush-goyal-on-india-us-trade-deal-3060241-2026-12-13?utm_source=rss",
           "published_at": "2026-12-13T07:54:47Z",
-          "focus_summary": "Hints at potential future trade agreements involving the United States.",
-          "unique_detail": "Provides a hint on an India-US trade pact ahead of a PM Modi-Trump meeting.",
+          "focus_summary": "Shifts focus to broader trade developments involving India and hints at future agreements.",
+          "unique_detail": "Mentions an upcoming PM Modi-Trump meeting and Piyush Goyal's hint regarding an India-US trade pact.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:42:35.962129Z"
+      "updated_at": "2026-12-13T12:46:55.557136Z"
     },
     {
       "event_id": "evt_7aed8a8ea6",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "Serbia Begins Three Days of National Mourning Following Deadly Explosives Factory Blast Near Belgrade",
+      "headline": "Serbia Begins Three Days of National Mourning Following Deadly Explosions at Explosives Factory Near Belgrade",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "Serbia",
         "Belgrade",
-        "explosives factory blast",
-        "sabotage investigation"
+        "explosives factory",
+        "national mourning"
       ],
       "consensus_brief": [
         {
-          "text": "Serbia has declared three days of national mourning following a massive and deadly blast at an explosives factory near Belgrade.",
+          "text": "Serbia has declared three days of national mourning following a massive, deadly blast at an explosives factory near Belgrade.",
           "supporting_source_ids": [
-            "france24_en"
+            "france24_en",
+            "dw_en"
           ],
           "quotes": [
             {
               "source_id": "france24_en",
               "verbatim_quote": "Serbia on Sunday began three days of national mourning for the victims of a massive blast at an explosives factory near Belgrade that killed 11 people and injured nearly 1,800.",
               "verified": true
+            },
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster.",
+              "verified": true
             }
           ]
         },
         {
-          "text": "Authorities and prosecutors are investigating the cause of the disaster, noting that sabotage cannot be ruled out.",
+          "text": "Authorities have not ruled out the possibility of sabotage as the cause of the multiple explosions.",
           "supporting_source_ids": [
-            "dw_en"
+            "dw_en",
+            "bbc_world"
           ],
           "quotes": [
             {
               "source_id": "dw_en",
               "verbatim_quote": "Possible sabotage cannot be ruled out, according to the country's caretaker defense minister.",
+              "verified": true
+            },
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
               "verified": true
             }
           ]
@@ -6092,11 +6043,12 @@
       ],
       "divergences": [
         {
-          "topic": "Death Toll Figures",
-          "description": "Reports vary on the exact number of fatalities, with some outlets reporting 11 deaths and others reporting 13 deaths.",
+          "topic": "Death Toll and Injury Figures",
+          "description": "Reports vary on the exact number of fatalities and injured individuals resulting from the factory blast.",
           "outlets_involved": [
             "france24_en",
-            "bbc_world"
+            "bbc_world",
+            "aljazeera_en"
           ]
         }
       ],
@@ -6109,8 +6061,8 @@
           "article_title": "Serbian prosecutors probe deadly blast at explosives factory",
           "canonical_url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
           "published_at": "2026-12-13T08:44:00Z",
-          "focus_summary": "Serbian prosecutors are investigating the fatal explosion at an explosives factory during a period of national mourning.",
-          "unique_detail": "The caretaker defense minister stated that possible sabotage cannot be ruled out.",
+          "focus_summary": "Focuses on the criminal prosecutors investigating the disaster and the caretaker defense minister mentioning the possibility of sabotage.",
+          "unique_detail": "Highlights that criminal prosecutors are leading the probe into the causes of Saturday's disaster.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6121,8 +6073,8 @@
           "article_title": "Serbia begins three days of national mourning after deadly explosives plant blast",
           "canonical_url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
           "published_at": "2026-12-13T06:36:24Z",
-          "focus_summary": "Serbia begins three days of national mourning after a massive factory blast near Belgrade.",
-          "unique_detail": "Mentioned that a police officer and a firefighter were among the dead, and injured individuals included over 20 Chinese workers according to the Chinese embassy.",
+          "focus_summary": "Covers the start of the three days of national mourning and provides initial casualty and demographic details.",
+          "unique_detail": "Notes that a police officer and firefighter were among the dead, and over 20 Chinese workers were among the injured according to the Chinese embassy.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6133,8 +6085,8 @@
           "article_title": "What we know about the deadly Serbia factory blast",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-13T06:34:05Z",
-          "focus_summary": "Details what is known about the multiple explosions and ongoing investigations.",
-          "unique_detail": "States that the death toll has reached 13 people.",
+          "focus_summary": "Outlines what is known about the multiple explosions and the ongoing investigation into sabotage.",
+          "unique_detail": "Reports a death toll of 13 people and hundreds injured.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6145,8 +6097,8 @@
           "article_title": "Serbia mourns as factory explosions death toll rises to 13",
           "canonical_url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
           "published_at": "2026-12-13T12:25:50Z",
-          "focus_summary": "Covers the start of the three days of mourning as the death toll rises.",
-          "unique_detail": "Reports that the blasts injured more than 1,700 people.",
+          "focus_summary": "Reports on the rising death toll to 13 and the commencement of the three days of mourning.",
+          "unique_detail": "Mentions more than 1,700 people injured by the blasts near Belgrade.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6157,15 +6109,393 @@
           "article_title": "Three days of mourning begin after deadly blast at Serbia explosives factory",
           "canonical_url": "https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247",
           "published_at": "2026-12-13T04:06:00Z",
-          "focus_summary": "Reports on the beginning of the three days of mourning following the factory disaster.",
-          "unique_detail": "Includes mention of drone footage showing the aftermath of the explosion.",
+          "focus_summary": "Provides a brief report on the three days of mourning following the deadly blast.",
+          "unique_detail": "Includes mention of a drone shot showing the aftermath of the explosion.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T12:42:33.123256Z"
+      "updated_at": "2026-12-13T12:46:52.737999Z"
+    },
+    {
+      "event_id": "evt_2679693bce",
+      "language": "en",
+      "section": "environment_climate",
+      "sport_tag": null,
+      "headline": "Escaped 12-Year-Old Tiger Recaptured Near Chennai After Eight-Day Search Operation",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/11204748/AP26343334856124-768x512.jpg",
+      "keywords": [
+        "Chennai",
+        "Tamil Nadu",
+        "Vandalur Zoo",
+        "Tiger T37"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A 12-year-old male tiger that escaped from the Animal Rescue and Rehabilitation Centre at Vandalur zoo near Chennai has been recaptured following an eight-day search.",
+          "supporting_source_ids": [
+            "scroll_in",
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "The conflict tiger that escaped from its enclosure at Vandalur zoo near Chennai has been safely recaptured , Tamil Nadu forest minister said on Sunday.",
+              "verified": true
+            },
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "A 12-year-old male tiger that escaped from a rescue centre in southern India was captured on Sunday after an eight-day search",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The search operation involved over 100 personnel, thermal imaging drones, trained elephants, and a veterinary team that successfully tranquilized the animal.",
+          "supporting_source_ids": [
+            "scroll_in",
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "On Sunday, the forest minister said that the tiger was tranquillised at 4.31 am on Sunday by a veterinary team, The Hindu reported.",
+              "verified": true
+            },
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "an eight-day search that involved thermal drones, trained elephants and live animal bait",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Current status of the tiger capture",
+          "description": "Some outlets report that the tiger was successfully captured and caged on Sunday morning, while Mongabay published a report stating that while wildlife officials struck the tiger with a tranquilizer dart, it evaded capture again.",
+          "outlets_involved": [
+            "scroll_in",
+            "mongabay_env"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Chennai: Escaped tiger captured after eight-day search",
+          "canonical_url": "https://scroll.in/latest/1097719/chennai-escaped-tiger-captured-after-eight-day-search?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-13T05:12:26Z",
+          "focus_summary": "Details the successful tranquilization and cage recovery of tiger T37 after an eight-day search by over 100 personnel.",
+          "unique_detail": "The tiger was given two bottles of glucose to help it recover from fatigue after being caged.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Indian officials capture elusive tiger after frustrating eight-day search",
+          "canonical_url": "https://www.france24.com/en/asia-pacific/20261213-indian-officials-capture-elusive-tiger-after-frustrating-eight-day-search",
+          "published_at": "2026-12-13T10:55:14Z",
+          "focus_summary": "Reports on the capture of the elusive tiger in southern India and its rise as an internet sensation.",
+          "unique_detail": "Mentioned the use of live animal bait alongside thermal drones and trained elephants.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Escaped tiger captured after eight-day hunt in India",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss",
+          "published_at": "2026-12-13T10:15:02Z",
+          "focus_summary": "Briefly notes the capture of the escaped tiger after an eight-day hunt in India.",
+          "unique_detail": "Concise headline-level summary of the event.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "abc_au_world",
+          "source_name": "ABC News (Australia)",
+          "language": "en",
+          "article_title": "Escaped tiger from Indian zoo caught after massive search",
+          "canonical_url": "https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220",
+          "published_at": "2026-12-13T04:30:37Z",
+          "focus_summary": "Reports on the catching of the escaped Indian zoo tiger following a massive search.",
+          "unique_detail": "Authorities released surveillance footage of the tiger escaping earlier in the week.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "the_hindu_ed",
+          "source_name": "The Hindu Editorial",
+          "language": "en",
+          "article_title": "Tantalising hunt: on the elusive Vandalur tiger",
+          "canonical_url": "https://www.thehindu.com/opinion/editorial/tantalising-hunt-on-the-vandalur-tiger-t37/article71791724.ece",
+          "published_at": "2026-12-09T04:44:43Z",
+          "focus_summary": "Editorial piece discussing human coexistence with predators following the Vandalur tiger incident.",
+          "unique_detail": "Highlights the need for sustained investment in human-wildlife coexistence.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "mongabay_env",
+          "source_name": "Mongabay",
+          "language": "en",
+          "article_title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
+          "canonical_url": "https://news.mongabay.com/short-article/2026/12/wildlife-officials-dart-an-escaped-tiger-in-india-but-it-evades-capture-again/",
+          "published_at": "2026-12-11T20:50:48Z",
+          "focus_summary": "Reports on the wildlife operation and notes the social media interest, including AI memes and local brand posts.",
+          "unique_detail": "Mentions that the tiger was originally transferred to the rescue center in September after being blamed for two deaths.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ht_optin",
+          "source_name": "Hindustan Times (Opt-In)",
+          "language": "en",
+          "article_title": "Vandalur tiger escape: Probe ordered after animal recaptured following 8-day search",
+          "canonical_url": "https://www.hindustantimes.com/india-news/vandalur-tiger-escape-probe-ordered-after-animal-recaptured-following-8-day-search-101797156656971.html",
+          "published_at": "2026-12-13T10:10:56Z",
+          "focus_summary": "Focuses on the aftermath of the recapture, highlighting that a probe has been ordered.",
+          "unique_detail": "Announces an official inquiry following the eight-day search operation.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T12:46:49.711668Z"
+    },
+    {
+      "event_id": "evt_f94b68470a",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "2024 pagers explosives victims turn to theatre",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "History & Culture"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Survivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark comedy and features ten non-professional actors, seven of whom are Hezbollah fighters wounded in the blasts....",
+          "supporting_source_ids": [
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "2024 pagers explosives victims turn to theatre. Survivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark com",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "2024 pagers explosives victims turn to theatre",
+          "canonical_url": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
+          "published_at": "2026-12-13T12:32:32Z",
+          "focus_summary": "Survivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark comedy and features ten non-professional actors, seven of whom are Hezbollah fighters wo...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T12:43:16.404372Z"
+    },
+    {
+      "event_id": "evt_4cebd8a993",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "chess",
+      "headline": "Checks on squares: On Sindarov’s chess victory",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Checks",
+        "Sindarov"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Sindarov is at the centre of Uzbekistan’s rise in chess",
+          "supporting_source_ids": [
+            "the_hindu_ed"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ed",
+              "verbatim_quote": "Checks on squares: On Sindarov’s chess victory. Sindarov is at the centre of Uzbekistan’s rise in chess",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ed",
+          "source_name": "The Hindu Editorial",
+          "language": "en",
+          "article_title": "Checks on squares: On Sindarov’s chess victory",
+          "canonical_url": "https://www.thehindu.com/opinion/editorial/checks-on-squares-on-sindarovs-chess-victory/article71804659.ece",
+          "published_at": "2026-12-11T18:22:40Z",
+          "focus_summary": "Sindarov is at the centre of Uzbekistan’s rise in chess",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T12:43:16.403179Z"
+    },
+    {
+      "event_id": "evt_7037f43c06",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "India must develop effective counter-drone capabilities: Rajnath Singh",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "Rajnath Singh",
+        "Adityanath",
+        "IIT",
+        "Kanpur"
+      ],
+      "consensus_brief": [
+        {
+          "text": "India must develop effective counter-drone capabilities: Rajnath Singh",
+          "supporting_source_ids": [
+            "ht_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "ht_optin",
+              "verbatim_quote": "India must develop effective counter-drone capabilities: Rajnath Singh. India must develop effective counter-drone capabilities: Rajnath Singh",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "ht_optin",
+          "source_name": "Hindustan Times (Opt-In)",
+          "language": "en",
+          "article_title": "India must develop effective counter-drone capabilities: Rajnath Singh",
+          "canonical_url": "https://www.hindustantimes.com/india-news/india-must-develop-effective-counter-drone-capabilities-rajnath-singh-101797154751403.html",
+          "published_at": "2026-12-13T09:39:11Z",
+          "focus_summary": "India must develop effective counter-drone capabilities: Rajnath Singh",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T12:43:16.400056Z"
+    },
+    {
+      "event_id": "evt_957e46f278",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "German Chancellor Friedrich Merz Expresses Concern Over Donald Trump's Upcoming G20 Summit in Miami",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Friedrich Merz",
+        "Donald Trump",
+        "G20 Summit",
+        "Alternative for Germany"
+      ],
+      "consensus_brief": [
+        {
+          "text": "German Chancellor Friedrich Merz has expressed low expectations and concern regarding the upcoming G20 summit hosted by Donald Trump in Miami, Florida.",
+          "supporting_source_ids": [
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Friedrich Merz has low expectations for Trump's G20-Summit in Miami.",
+              "verified": true
+            },
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "The guest list and agenda for the G20 summit in Florida are sources of concern for German Chancellor Friedrich Merz.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Summit Impact and Effectiveness",
+          "description": "While DW focuses on the specific policy and political concerns raised by Germany's chancellor regarding the guest list, agenda, and Trump's support for the AfD, Al Jazeera highlights expert warnings that the summit may be rendered inconsequential by the splintering effects of Trump's policies.",
+          "outlets_involved": [
+            "dw_en",
+            "aljazeera_en"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Friedrich Merz has low expectations for Trump's G20-Summit in Miami",
+          "canonical_url": "https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-13T07:25:00Z",
+          "focus_summary": "Covers German Chancellor Friedrich Merz's skepticism and concern over the G20 summit in Florida under Donald Trump.",
+          "unique_detail": "Notes that Donald Trump has again spoken out in favor of Germany's far-right AfD.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Trump sets a ‘back to basics’ approach for G20 summit",
+          "canonical_url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss",
+          "published_at": "2026-12-13T10:23:45Z",
+          "focus_summary": "Outlines Trump's 'back to basics' approach for the G20 summit and expert skepticism.",
+          "unique_detail": "Reports expert views that the summit will be inconsequential due to the 'splintering of the world' by Trump's policies.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-13T12:43:12.865284Z"
     },
     {
       "event_id": "evt_d7394d91b2",
@@ -6316,53 +6646,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-13T12:42:30.236555Z"
-    },
-    {
-      "event_id": "evt_82f57be3e0",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "What’s cooking inside your body? Krish Ashok answers",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Krish Ashok"
-      ],
-      "consensus_brief": [
-        {
-          "text": "In his new book, Masala Body, Ashok unpacks the science of what we eat and can digest while busting food myths",
-          "supporting_source_ids": [
-            "the_hindu_culture"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_culture",
-              "verbatim_quote": "What’s cooking inside your body? Krish Ashok answers. In his new book, Masala Body, Ashok unpacks the science of what we eat and can digest while busting food myths",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_culture",
-          "source_name": "The Hindu Culture & Life",
-          "language": "en",
-          "article_title": "What’s cooking inside your body? Krish Ashok answers",
-          "canonical_url": "https://www.thehindu.com/books/what-moved-the-biryani/article71772598.ece",
-          "published_at": "2026-12-13T04:49:10Z",
-          "focus_summary": "In his new book, Masala Body, Ashok unpacks the science of what we eat and can digest while busting food myths",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-13T09:47:28.650535Z"
     },
     {
       "event_id": "evt_6161bd64de",
