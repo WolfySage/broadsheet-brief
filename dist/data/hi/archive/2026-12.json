@@ -1,19 +1,19 @@
 {
   "month": "2026-12",
   "language": "hi",
-  "generated_at": "2026-12-14T06:15:43.750640Z",
+  "generated_at": "2026-12-14T06:47:36.467556Z",
   "top_keywords": [
     {
       "keyword": "भारत",
       "mention_count": 54,
       "event_ids": [
-        "evt_d4eaf211f0",
         "evt_4ed34f03c9",
         "evt_3adb962e4f",
         "evt_aebaf890fc",
         "evt_28da758a0e",
         "evt_0471138a7b",
         "evt_56bba4a761",
+        "evt_d4eaf211f0",
         "evt_727993e178",
         "evt_a322ff2e3d",
         "evt_e93aa96af1",
@@ -67,9 +67,9 @@
       "keyword": "अमेरिका",
       "mention_count": 23,
       "event_ids": [
-        "evt_d4eaf211f0",
         "evt_6aeb491e37",
         "evt_4fb94eb47e",
+        "evt_d4eaf211f0",
         "evt_595b15be25",
         "evt_6cc96c3121",
         "evt_986c636226",
@@ -174,9 +174,9 @@
       "keyword": "भू-राजनीति",
       "mention_count": 17,
       "event_ids": [
-        "evt_d4eaf211f0",
         "evt_4ed34f03c9",
         "evt_b80b434afe",
+        "evt_d4eaf211f0",
         "evt_595b15be25",
         "evt_a322ff2e3d",
         "evt_d192aef55e",
@@ -195,9 +195,10 @@
     },
     {
       "keyword": "न्यायपालिका",
-      "mention_count": 9,
+      "mention_count": 10,
       "event_ids": [
         "evt_9265637e7c",
+        "evt_c93522030a",
         "evt_842b229d4d",
         "evt_b3b50d936a",
         "evt_d31056a49a",
@@ -239,6 +240,20 @@
       ]
     },
     {
+      "keyword": "चीन",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_38e0b900ce",
+        "evt_b80b434afe",
+        "evt_dbd055f647",
+        "evt_a322ff2e3d",
+        "evt_089a882fbb",
+        "evt_ae977a5a02",
+        "evt_8c9d1752e8",
+        "evt_e7487e7c4d"
+      ]
+    },
+    {
       "keyword": "नीति और चुनाव",
       "mention_count": 8,
       "event_ids": [
@@ -267,16 +282,30 @@
       ]
     },
     {
-      "keyword": "चीन",
+      "keyword": "रामायण",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_c48197b749",
+        "evt_1efd761fb4",
+        "evt_b011effc6c",
+        "evt_f6e459d5b7",
+        "evt_ba7966b2a7",
+        "evt_f83d67a09e",
+        "evt_ffcba71062",
+        "evt_7960c65f34"
+      ]
+    },
+    {
+      "keyword": "ऑफिस",
       "mention_count": 7,
       "event_ids": [
-        "evt_b80b434afe",
-        "evt_38e0b900ce",
-        "evt_a322ff2e3d",
-        "evt_089a882fbb",
-        "evt_ae977a5a02",
-        "evt_8c9d1752e8",
-        "evt_e7487e7c4d"
+        "evt_c48197b749",
+        "evt_1efd761fb4",
+        "evt_f6e459d5b7",
+        "evt_f83d67a09e",
+        "evt_ffcba71062",
+        "evt_774cc27d35",
+        "evt_0a371d7254"
       ]
     },
     {
@@ -293,41 +322,52 @@
       ]
     },
     {
-      "keyword": "भारतीय जनता पार्टी",
+      "keyword": "बॉक्स",
       "mention_count": 7,
       "event_ids": [
-        "evt_1773d80bc3",
-        "evt_cf39bdde1d",
-        "evt_e1b6c6e4b4",
-        "evt_bf74bc3915",
-        "evt_0536d24da4",
-        "evt_d3ed99924f",
-        "evt_bde502e54e"
-      ]
-    },
-    {
-      "keyword": "रामायण",
-      "mention_count": 7,
-      "event_ids": [
-        "evt_1efd761fb4",
-        "evt_b011effc6c",
-        "evt_f6e459d5b7",
-        "evt_ba7966b2a7",
-        "evt_f83d67a09e",
-        "evt_ffcba71062",
-        "evt_7960c65f34"
-      ]
-    },
-    {
-      "keyword": "ऑफिस",
-      "mention_count": 6,
-      "event_ids": [
+        "evt_c48197b749",
         "evt_1efd761fb4",
         "evt_f6e459d5b7",
         "evt_f83d67a09e",
         "evt_ffcba71062",
         "evt_774cc27d35",
         "evt_0a371d7254"
+      ]
+    },
+    {
+      "keyword": "अमेरिकी",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_aebaf890fc",
+        "evt_7c0a42214b",
+        "evt_2cca404d90",
+        "evt_de25052f97",
+        "evt_ac08578300",
+        "evt_4a7e301d61"
+      ]
+    },
+    {
+      "keyword": "ईठा",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_c48197b749",
+        "evt_1efd761fb4",
+        "evt_f6e459d5b7",
+        "evt_ffcba71062",
+        "evt_e2601723a1",
+        "evt_0a371d7254"
+      ]
+    },
+    {
+      "keyword": "ईरान",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_7c0a42214b",
+        "evt_595b15be25",
+        "evt_1f35d61fad",
+        "evt_a55f880264",
+        "evt_0aff8cbf4a",
+        "evt_4a7e301d61"
       ]
     },
     {
@@ -346,8 +386,8 @@
       "keyword": "पिता",
       "mention_count": 6,
       "event_ids": [
-        "evt_5dc8898235",
         "evt_6d00bee0f6",
+        "evt_5dc8898235",
         "evt_913c8d061d",
         "evt_07a776d276",
         "evt_2b10d72332",
@@ -367,15 +407,15 @@
       ]
     },
     {
-      "keyword": "बॉक्स",
+      "keyword": "भारतीय जनता पार्टी",
       "mention_count": 6,
       "event_ids": [
-        "evt_1efd761fb4",
-        "evt_f6e459d5b7",
-        "evt_f83d67a09e",
-        "evt_ffcba71062",
-        "evt_774cc27d35",
-        "evt_0a371d7254"
+        "evt_cf39bdde1d",
+        "evt_e1b6c6e4b4",
+        "evt_bf74bc3915",
+        "evt_0536d24da4",
+        "evt_d3ed99924f",
+        "evt_bde502e54e"
       ]
     },
     {
@@ -415,17 +455,6 @@
       ]
     },
     {
-      "keyword": "अमेरिकी",
-      "mention_count": 5,
-      "event_ids": [
-        "evt_aebaf890fc",
-        "evt_2cca404d90",
-        "evt_de25052f97",
-        "evt_ac08578300",
-        "evt_4a7e301d61"
-      ]
-    },
-    {
       "keyword": "इस्राइल",
       "mention_count": 5,
       "event_ids": [
@@ -434,28 +463,6 @@
         "evt_83842374dc",
         "evt_0971324229",
         "evt_405092c91e"
-      ]
-    },
-    {
-      "keyword": "ईठा",
-      "mention_count": 5,
-      "event_ids": [
-        "evt_1efd761fb4",
-        "evt_f6e459d5b7",
-        "evt_ffcba71062",
-        "evt_e2601723a1",
-        "evt_0a371d7254"
-      ]
-    },
-    {
-      "keyword": "ईरान",
-      "mention_count": 5,
-      "event_ids": [
-        "evt_595b15be25",
-        "evt_1f35d61fad",
-        "evt_a55f880264",
-        "evt_0aff8cbf4a",
-        "evt_4a7e301d61"
       ]
     },
     {
@@ -511,6 +518,17 @@
         "evt_da4f998182",
         "evt_19e1c6ce94",
         "evt_e74da1153a"
+      ]
+    },
+    {
+      "keyword": "फिल्म",
+      "mention_count": 5,
+      "event_ids": [
+        "evt_5ddf69e913",
+        "evt_c7f95185e1",
+        "evt_e18b74fb29",
+        "evt_4782381d98",
+        "evt_c45edecc95"
       ]
     },
     {
@@ -644,16 +662,6 @@
       ]
     },
     {
-      "keyword": "इंस्टाग्राम",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_7c0a42214b",
-        "evt_c63ecff8a9",
-        "evt_46483b8734",
-        "evt_36aadbf64c"
-      ]
-    },
-    {
       "keyword": "इसराइल",
       "mention_count": 4,
       "event_ids": [
@@ -677,8 +685,8 @@
       "keyword": "कुमार",
       "mention_count": 4,
       "event_ids": [
-        "evt_ff406f479d",
         "evt_03d8f6b83a",
+        "evt_ff406f479d",
         "evt_685f02975c",
         "evt_261128d682"
       ]
@@ -744,6 +752,26 @@
       ]
     },
     {
+      "keyword": "पश्चिम बंगाल",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_63bee22b0e",
+        "evt_20888b9c7a",
+        "evt_e59a15a085",
+        "evt_7829af4609"
+      ]
+    },
+    {
+      "keyword": "प्रकाश",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_1773d80bc3",
+        "evt_570e5f66af",
+        "evt_e6417aef00",
+        "evt_c45edecc95"
+      ]
+    },
+    {
       "keyword": "फंसे",
       "mention_count": 4,
       "event_ids": [
@@ -761,16 +789,6 @@
         "evt_3077824715",
         "evt_7311ca54b1",
         "evt_7ca81df8a0"
-      ]
-    },
-    {
-      "keyword": "फिल्म",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_c7f95185e1",
-        "evt_e18b74fb29",
-        "evt_4782381d98",
-        "evt_c45edecc95"
       ]
     },
     {
@@ -801,6 +819,16 @@
         "evt_340b47bf7b",
         "evt_30b3b5dc78",
         "evt_566d14aad4"
+      ]
+    },
+    {
+      "keyword": "भास्कर",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_907f8dd85d",
+        "evt_1773d80bc3",
+        "evt_1ec2d198b3",
+        "evt_008a45347f"
       ]
     },
     {
@@ -888,9 +916,19 @@
       "mention_count": 4,
       "event_ids": [
         "evt_d955175b45",
-        "evt_076c355f34",
         "evt_84f329596d",
+        "evt_076c355f34",
         "evt_e48717567d"
+      ]
+    },
+    {
+      "keyword": "श्रद्धा",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_c48197b749",
+        "evt_6b744a211c",
+        "evt_e2601723a1",
+        "evt_0a371d7254"
       ]
     },
     {
@@ -953,6 +991,15 @@
       ]
     },
     {
+      "keyword": "अपडेट्स",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_907f8dd85d",
+        "evt_1773d80bc3",
+        "evt_008a45347f"
+      ]
+    },
+    {
       "keyword": "आया",
       "mention_count": 3,
       "event_ids": [
@@ -971,12 +1018,30 @@
       ]
     },
     {
+      "keyword": "आरोप",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_1773d80bc3",
+        "evt_16bbe0f6ce",
+        "evt_91a74b1760"
+      ]
+    },
+    {
       "keyword": "इंडिया",
       "mention_count": 3,
       "event_ids": [
         "evt_7e70dba305",
         "evt_12628c258a",
         "evt_8e7aa04b85"
+      ]
+    },
+    {
+      "keyword": "इंस्टाग्राम",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_c63ecff8a9",
+        "evt_46483b8734",
+        "evt_36aadbf64c"
       ]
     },
     {
@@ -1025,6 +1090,15 @@
       ]
     },
     {
+      "keyword": "कमाई",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_c48197b749",
+        "evt_1efd761fb4",
+        "evt_ffcba71062"
+      ]
+    },
+    {
       "keyword": "कश्मीर",
       "mention_count": 3,
       "event_ids": [
@@ -1070,6 +1144,15 @@
       ]
     },
     {
+      "keyword": "कोयला खदान",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_63bee22b0e",
+        "evt_20888b9c7a",
+        "evt_e59a15a085"
+      ]
+    },
+    {
       "keyword": "कोहली",
       "mention_count": 3,
       "event_ids": [
@@ -1104,108 +1187,36 @@
         "evt_06d77b10ba",
         "evt_2bde254ba9"
       ]
-    },
-    {
-      "keyword": "जलवा",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_f83d67a09e",
-        "evt_0874ee39b0",
-        "evt_057dd5eea1"
-      ]
-    },
-    {
-      "keyword": "जिन्ना",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_ae977a5a02",
-        "evt_e6417aef00",
-        "evt_5f3454e4e7"
-      ]
-    },
-    {
-      "keyword": "टीम",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_130ce79f03",
-        "evt_3077824715",
-        "evt_405092c91e"
-      ]
-    },
-    {
-      "keyword": "टेनिस",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_4fbf24a8ea",
-        "evt_69db1334b3",
-        "evt_8e2e113784"
-      ]
-    },
-    {
-      "keyword": "ट्रंप",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_66b38abdc9",
-        "evt_36e873898d",
-        "evt_0aff8cbf4a"
-      ]
-    },
-    {
-      "keyword": "ट्रायल",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_9265637e7c",
-        "evt_842b229d4d",
-        "evt_b3b50d936a"
-      ]
-    },
-    {
-      "keyword": "डोनाल्ड ट्रंप",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_3b5c018336",
-        "evt_6cc96c3121",
-        "evt_0971324229"
-      ]
-    },
-    {
-      "keyword": "नाम",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_07a776d276",
-        "evt_3a26d61d45",
-        "evt_eb3e632b63"
-      ]
     }
   ],
   "archived_stories": [
     {
-      "event_id": "evt_d4eaf211f0",
+      "event_id": "evt_38e0b900ce",
       "language": "hi",
       "section": "international",
       "sport_tag": null,
-      "headline": "भारत-अमेरिका व्यापार समझौते पर लगेगी मुहर?: पीएम मोदी से मुलाकात से पहले बोले ट्रंप- बातचीत अंतिम चरण के करीब",
+      "headline": "चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 61 लोगों की मौत और 116 घायल; राहत और बचाव कार्य जारी",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "भारत",
-        "अमेरिका",
-        "भू-राजनीति",
-        "व्यापार",
-        "समझौते",
-        "लगेगी"
+        "चीन",
+        "भूकंप",
+        "शक्तिशाली",
+        "झटकों",
+        "भूस्खलन",
+        "कांपी"
       ],
       "consensus_brief": [
         {
-          "text": "US President Donald Trump says India-US bilateral trade deal negotiations getting- very close - भारत-अमेरिका ट्रेड डील: डोनाल्ड ट्रंप बोले- बातचीत अंतिम चरण के करीब, पीएम मोदी से मुलाकात से पहले दिया बयान",
+          "text": "चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 39 लोगों की मौत और 116 घायल; राहत और बचाव कार्य जारी",
           "supporting_source_ids": [
             "amar_ujala_world_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "भारत-अमेरिका व्यापार समझौते पर लगेगी मुहर?: पीएम मोदी से मुलाकात से पहले बोले ट्रंप- बातचीत अंतिम चरण के करीब. US President Donald Trump says India-US bilateral trade deal negotiations getting- very close - भारत-अमेरिका",
+              "verbatim_quote": "चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 61 लोगों की मौत और 116 घायल; राहत और बचाव कार्य जारी. चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 39 लोगों की मौत और 116 घायल; राहत और बचाव कार्य जारी",
               "verified": true
             }
           ]
@@ -1218,10 +1229,10 @@
           "source_id": "amar_ujala_world_hi",
           "source_name": "Amar Ujala World",
           "language": "hi",
-          "article_title": "भारत-अमेरिका व्यापार समझौते पर लगेगी मुहर?: पीएम मोदी से मुलाकात से पहले बोले ट्रंप- बातचीत अंतिम चरण के करीब",
-          "canonical_url": "https://www.amarujala.com/world/us-president-donald-trump-says-india-us-bilateral-trade-deal-negotiations-getting-very-close-2026-12-14",
-          "published_at": "2026-12-14T00:27:06Z",
-          "focus_summary": "US President Donald Trump says India-US bilateral trade deal negotiations getting- very close - भारत-अमेरिका ट्रेड डील: डोनाल्ड ट्रंप बोले- बातचीत अंतिम चरण के करीब, पीएम मोदी से मुलाकात से पहले दिया बयान",
+          "article_title": "चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 61 लोगों की मौत और 116 घायल; राहत और बचाव कार्य जारी",
+          "canonical_url": "https://www.amarujala.com/world/china-earthquake-tremors-shake-many-people-dead-relief-and-rescue-operations-underway-2026-12-14",
+          "published_at": "2026-12-14T06:17:36Z",
+          "focus_summary": "चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 39 लोगों की मौत और 116 घायल; राहत और बचाव कार्य जारी",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -1229,7 +1240,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:43.029302Z"
+      "updated_at": "2026-12-14T06:47:35.889223Z"
     },
     {
       "event_id": "evt_4ed34f03c9",
@@ -1281,7 +1292,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:42.921447Z"
+      "updated_at": "2026-12-14T06:47:35.786013Z"
     },
     {
       "event_id": "evt_66b38abdc9",
@@ -1333,7 +1344,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:42.846081Z"
+      "updated_at": "2026-12-14T06:47:35.674035Z"
     },
     {
       "event_id": "evt_c4b0559f59",
@@ -1385,7 +1396,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:42.752478Z"
+      "updated_at": "2026-12-14T06:47:35.584690Z"
     },
     {
       "event_id": "evt_6aeb491e37",
@@ -1437,7 +1448,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:42.665596Z"
+      "updated_at": "2026-12-14T06:47:35.461532Z"
     },
     {
       "event_id": "evt_3adb962e4f",
@@ -1489,7 +1500,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:42.584976Z"
+      "updated_at": "2026-12-14T06:47:35.376342Z"
     },
     {
       "event_id": "evt_b80b434afe",
@@ -1541,32 +1552,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:42.466399Z"
+      "updated_at": "2026-12-14T06:47:35.284532Z"
     },
     {
       "event_id": "evt_dbd055f647",
       "language": "hi",
       "section": "international",
       "sport_tag": null,
-      "headline": "अनोखी खबरें: चीन में किराए पर मिल रहे पिता, UAE में 2.79 लाख में बिका केले का गुच्छा",
-      "status_flag": "CONFIRMED",
+      "headline": "खबर हटके- ₹2.79 लाख में बिका केला:चीन में किराए पर मिल रहे पिता; लड़की ने खुद से शादी की, फिर अंतिम संस्कार करवाया",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "दैनिक भास्कर",
-        "अनोखी खबरें",
-        "आंध्र प्रदेश"
+        "चीन",
+        "खबर",
+        "हटके",
+        "लाख",
+        "बिका",
+        "केला"
       ],
       "consensus_brief": [
         {
-          "text": "संयुक्त अरब अमीरात में केले का एक गुच्छा 2.79 लाख रुपए में बिका, जबकि चीन में सिंगल मदर्स किराए पर पिता ले रही हैं।",
+          "text": "UAE में केले का एक गुच्छा 2.79 लाख में बिका। चीन में सिंगल मदर्स अपने बच्चों के लिए किराए पर पिता ले रही हैं। कैंसर से जूझ रही एक लड़की ने खुद से शादी की और उसी दिन अपने अंतिम संस्कार की रस्में भी पूरी कीं। ब्रिटेन में एक शख्स ने डस्टबिन को ही गाड़ी बना दिया। आंध्र प्रदेश के ए...",
           "supporting_source_ids": [
             "dainik_bhaskar_hi"
           ],
           "quotes": [
             {
               "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "UAE में केले का एक गुच्छा 2.79 लाख में बिका। चीन में सिंगल मदर्स अपने बच्चों के लिए किराए पर पिता ले रही हैं।",
+              "verbatim_quote": "खबर हटके- ₹2.79 लाख में बिका केला:चीन में किराए पर मिल रहे पिता; लड़की ने खुद से शादी की, फिर अंतिम संस्कार करवाया. UAE में केले का एक गुच्छा 2.79 लाख में बिका। चीन में सिंगल मदर्स अपने बच्चों के लिए किराए पर पिता ले रही",
               "verified": true
             }
           ]
@@ -1582,15 +1596,15 @@
           "article_title": "खबर हटके- ₹2.79 लाख में बिका केला:चीन में किराए पर मिल रहे पिता; लड़की ने खुद से शादी की, फिर अंतिम संस्कार करवाया",
           "canonical_url": "https://www.bhaskar.com/national/news/khabar-hatke-banana-bunch-sold-for-rs-279-lakh-china-rent-ad-ad-self-wedding-funeral-viral-news-139977607.html",
           "published_at": "2026-12-13T23:35:00Z",
-          "focus_summary": "दुनियाभर से चुनिंदा पांच रोचक और अनोखी खबरों का संकलन।",
-          "unique_detail": "UAE में केले का गुच्छा 2.79 लाख में बिका और ब्रिटेन में एक शख्स ने डस्टबिन को गाड़ी बना दिया।",
+          "focus_summary": "UAE में केले का एक गुच्छा 2.79 लाख में बिका। चीन में सिंगल मदर्स अपने बच्चों के लिए किराए पर पिता ले रही हैं। कैंसर से जूझ रही एक लड़की ने खुद से शादी की और उसी दिन अपने अंतिम संस्कार की रस्में भी पूरी कीं। ब्रिटेन में एक शख्स ने डस्टबिन को ही गाड़ी बना दिय...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:41.575330Z"
+      "updated_at": "2026-12-14T06:47:35.193452Z"
     },
     {
       "event_id": "evt_400044ca54",
@@ -1633,7 +1647,7 @@
           "language": "hi",
           "article_title": "आसनसोल हादसा LIVE: बचाव कार्य युद्धस्तर पर जारी, वायुसेना का सी-130 विमान भी तैनात; सीएम शुभेंदु क्या बोले?",
           "canonical_url": "https://www.amarujala.com/india-news/cm-suvendu-takes-stock-of-rescue-operation-at-bengal-coal-mine-directs-round-the-clock-efforts-2026-12-14",
-          "published_at": "2026-12-14T04:59:37Z",
+          "published_at": "2026-12-14T06:25:20Z",
           "focus_summary": "CM Suvendu takes stock of rescue operation at Bengal coal mine, directs round-the-clock efforts - आसनसोल हादसा: सीएम शुभेंदु ने रातभर रेस्क्यू के दिए निर्देश, खदान में 48 मजदूर फंसे; NDRF की चार टीमें जुटीं",
           "unique_detail": null,
           "is_translated_fallback": false,
@@ -1642,7 +1656,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:40.490259Z"
+      "updated_at": "2026-12-14T06:47:35.117396Z"
     },
     {
       "event_id": "evt_907f8dd85d",
@@ -1694,7 +1708,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:40.368415Z"
+      "updated_at": "2026-12-14T06:47:35.007410Z"
     },
     {
       "event_id": "evt_aebaf890fc",
@@ -1746,7 +1760,59 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:40.258298Z"
+      "updated_at": "2026-12-14T06:47:34.919138Z"
+    },
+    {
+      "event_id": "evt_6d00bee0f6",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "चौथी बार पिता बनेंगे मार्क जकरबर्ग: पत्नी प्रिसिला ने सुनाई खुशखबरी, इंस्टाग्राम पर तस्वीर शेयर कर क्या लिखा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "चौथी",
+        "पिता",
+        "बनेंगे",
+        "मार्क",
+        "जकरबर्ग",
+        "पत्नी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मार्क जकरबर्ग चौथी बार बनेंगे पिता। इंस्टाग्राम पर शेयर की खास तस्वीर पहले से हैं तीन बेटियों के माता-पिता। मेडिकल इमेजिंग सुविधाओं को मिलेगा बढ़ावा।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "चौथी बार पिता बनेंगे मार्क जकरबर्ग: पत्नी प्रिसिला ने सुनाई खुशखबरी, इंस्टाग्राम पर तस्वीर शेयर कर क्या लिखा?. मार्क जकरबर्ग चौथी बार बनेंगे पिता। इंस्टाग्राम पर शेयर की खास तस्वीर पहले से हैं तीन बेटियों के माता-पिता। म",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "चौथी बार पिता बनेंगे मार्क जकरबर्ग: पत्नी प्रिसिला ने सुनाई खुशखबरी, इंस्टाग्राम पर तस्वीर शेयर कर क्या लिखा?",
+          "canonical_url": "https://www.amarujala.com/automobiles/mark-zuckerberg-welcome-fourth-child-shares-pregnancy-news-with-wife-priscilla-s-baby-bump-photo-2026-12-13",
+          "published_at": "2026-12-12T20:17:49Z",
+          "focus_summary": "मार्क जकरबर्ग चौथी बार बनेंगे पिता। इंस्टाग्राम पर शेयर की खास तस्वीर पहले से हैं तीन बेटियों के माता-पिता। मेडिकल इमेजिंग सुविधाओं को मिलेगा बढ़ावा।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-14T06:47:34.794249Z"
     },
     {
       "event_id": "evt_d955175b45",
@@ -1798,7 +1864,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:40.133715Z"
+      "updated_at": "2026-12-14T06:47:34.688350Z"
     },
     {
       "event_id": "evt_e8ad1ad1cc",
@@ -1850,7 +1916,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:40.024321Z"
+      "updated_at": "2026-12-14T06:47:34.597845Z"
     },
     {
       "event_id": "evt_4fb94eb47e",
@@ -1902,7 +1968,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:39.913136Z"
+      "updated_at": "2026-12-14T06:47:34.509425Z"
     },
     {
       "event_id": "evt_28da758a0e",
@@ -1954,7 +2020,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:39.829015Z"
+      "updated_at": "2026-12-14T06:47:34.380223Z"
     },
     {
       "event_id": "evt_130ce79f03",
@@ -2006,59 +2072,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:39.746285Z"
-    },
-    {
-      "event_id": "evt_076c355f34",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कहा?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "व्हाट्सएप",
-        "इंस्टा",
-        "फेसबुक",
-        "सर्वर",
-        "डाउन",
-        "फाइल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कहा?---WhatsApp Outage Today Photo Upload Problem Retry Option Downdetector Complaints",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कहा?. व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कह",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कहा?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/whatsapp-outage-today-photo-upload-problem-retry-option-downdetector-complaints-2026-12-14",
-          "published_at": "2026-12-14T04:58:46Z",
-          "focus_summary": "व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कहा?---WhatsApp Outage Today Photo Upload Problem Retry Option Downdetector Complaints",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:39.657264Z"
+      "updated_at": "2026-12-14T06:47:34.301940Z"
     },
     {
       "event_id": "evt_c25677d3ca",
@@ -2101,7 +2115,7 @@
           "language": "hi",
           "article_title": "माइक्रोसॉफ्ट एज्योर: कैसे काम करता है यह क्लाउड सिस्टम, जिसकी खराबी से रुक गईं इंडिगो की फ्लाइट?",
           "canonical_url": "https://www.amarujala.com/technology/tech-diary/what-is-microsoft-azure-cloud-computing-system-how-it-works-reason-behind-indigo-flight-outage-2026-12-14",
-          "published_at": "2026-12-14T05:15:39Z",
+          "published_at": "2026-12-14T06:23:37Z",
           "focus_summary": "what is Microsoft Azure cloud computing system how it works reason behind indigo flight outage",
           "unique_detail": null,
           "is_translated_fallback": false,
@@ -2110,7 +2124,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:39.530964Z"
+      "updated_at": "2026-12-14T06:47:34.179654Z"
     },
     {
       "event_id": "evt_1c3baa1667",
@@ -2162,7 +2176,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:39.416418Z"
+      "updated_at": "2026-12-14T06:47:34.108148Z"
     },
     {
       "event_id": "evt_41008fa36b",
@@ -2214,46 +2228,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:39.306626Z"
+      "updated_at": "2026-12-14T06:47:34.027383Z"
     },
     {
       "event_id": "evt_5ddf69e913",
       "language": "hi",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "शाहरुख खान की आगामी फिल्म किंग और आर्यन खान के अभिनय को लेकर सोशल मीडिया पर तेज हुईं अटकलें",
+      "headline": "'किंग’: क्या शाहरुख खान की फिल्म में दिखेंगे आर्यन? सोशल मीडिया पर ट्रेलर को लेकर चल रहीं अटकलें",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "शाहरुख खान",
-        "आर्यन खान",
-        "किंग फिल्म",
-        "सोशल मीडिया"
+        "किंग",
+        "शाहरुख",
+        "खान",
+        "फिल्म",
+        "दिखेंगे",
+        "आर्यन"
       ],
       "consensus_brief": [
         {
-          "text": "शाहरुख खान की आने वाली फिल्म 'किंग' और उसके ट्रेलर को लेकर सोशल मीडिया पर विभिन्न प्रकार की चर्चाएं और अटकलें लगाई जा रही हैं।",
+          "text": "फिल्म 'किंग’ के ट्रेलर को लेकर कई खबरें सामने आ रही हैं। कई रिपोर्ट्स में ट्रेलर के रन टाइम को लेकर खास जानकारी दी जा रही है। वहीं सोशल मीडिया पर आर्यन खान के फिल्म में शामिल होने की कथित बातें कही जा रही हैं।",
           "supporting_source_ids": [
             "amar_ujala_ent_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "'किंग’: क्या शाहरुख खान की फिल्म में दिखेंगे आर्यन? सोशल मीडिया पर ट्रेलर को लेकर चल रहीं अटकलें.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "रिपोर्ट्स में फिल्म के ट्रेलर के रन टाइम और आर्यन खान के इस फिल्म में नजर आने को लेकर दावे किए जा रहे हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "कई रिपोर्ट्स में ट्रेलर के रन टाइम को लेकर खास जानकारी दी जा रही है। वहीं सोशल मीडिया पर आर्यन खान के फिल्म में शामिल होने की कथित बातें कही जा रही हैं।",
+              "verbatim_quote": "'किंग’: क्या शाहरुख खान की फिल्म में दिखेंगे आर्यन? सोशल मीडिया पर ट्रेलर को लेकर चल रहीं अटकलें. फिल्म 'किंग’ के ट्रेलर को लेकर कई खबरें सामने आ रही हैं। कई रिपोर्ट्स में ट्रेलर के रन टाइम को लेकर खास जानकारी दी जा रही",
               "verified": true
             }
           ]
@@ -2269,15 +2272,15 @@
           "article_title": "'किंग’: क्या शाहरुख खान की फिल्म में दिखेंगे आर्यन? सोशल मीडिया पर ट्रेलर को लेकर चल रहीं अटकलें",
           "canonical_url": "https://www.amarujala.com/entertainment/bollywood/shah-rukh-khan-film-king-has-reported-aryan-khan-cameo-in-trailer-with-longest-runtime-2026-12-13",
           "published_at": "2026-12-13T04:41:07Z",
-          "focus_summary": "शाहरुख खान की फिल्म 'किंग' के ट्रेलर और आर्यन खान के फिल्म में शामिल होने की सोशल मीडिया पर चल रही अफवाहों का जिक्र।",
-          "unique_detail": "ट्रेलर के रन टाइम और आर्यन खान की कथित संलिप्तता को लेकर खबरें सामने आ रही हैं।",
+          "focus_summary": "फिल्म 'किंग’ के ट्रेलर को लेकर कई खबरें सामने आ रही हैं। कई रिपोर्ट्स में ट्रेलर के रन टाइम को लेकर खास जानकारी दी जा रही है। वहीं सोशल मीडिया पर आर्यन खान के फिल्म में शामिल होने की कथित बातें कही जा रही हैं।",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:38.418615Z"
+      "updated_at": "2026-12-14T06:47:33.932366Z"
     },
     {
       "event_id": "evt_c7f95185e1",
@@ -2329,7 +2332,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:36.657832Z"
+      "updated_at": "2026-12-14T06:47:33.840073Z"
     },
     {
       "event_id": "evt_df398e1a01",
@@ -2381,59 +2384,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:36.525374Z"
-    },
-    {
-      "event_id": "evt_c38fb266b6",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "अर्जुन रामपाल: 'धुंरधर' फिल्मों के अभिनेता को कैसी लगी 'सतलुज'? 'ब्लाइंड गेम' के निर्देशक को लेकर कही ये बात",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अर्जुन",
-        "रामपाल",
-        "धुंरधर",
-        "फिल्मों",
-        "अभिनेता",
-        "कैसी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अर्जुन रामपाल जल्द ही 'ब्लाइंड गेम' में नजर आने वाले हैं। उन्होंने बताया है कि 'धुंरधर' फिल्मों ने कैसी उनकी जिंदगी बदली।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "अर्जुन रामपाल: 'धुंरधर' फिल्मों के अभिनेता को कैसी लगी 'सतलुज'? 'ब्लाइंड गेम' के निर्देशक को लेकर कही ये बात. अर्जुन रामपाल जल्द ही 'ब्लाइंड गेम' में नजर आने वाले हैं। उन्होंने बताया है कि 'धुंरधर' फिल्मों ने कैसी उनकी ज",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "अर्जुन रामपाल: 'धुंरधर' फिल्मों के अभिनेता को कैसी लगी 'सतलुज'? 'ब्लाइंड गेम' के निर्देशक को लेकर कही ये बात",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/arjun-rampal-compares-dhurandhar-with-banned-satluj-says-they-are-honest-films-2026-12-14",
-          "published_at": "2026-12-14T06:06:12Z",
-          "focus_summary": "अर्जुन रामपाल जल्द ही 'ब्लाइंड गेम' में नजर आने वाले हैं। उन्होंने बताया है कि 'धुंरधर' फिल्मों ने कैसी उनकी जिंदगी बदली।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:36.414274Z"
+      "updated_at": "2026-12-14T06:47:33.747134Z"
     },
     {
       "event_id": "evt_d8c17768a4",
@@ -2485,7 +2436,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:36.314028Z"
+      "updated_at": "2026-12-14T06:47:33.632870Z"
     },
     {
       "event_id": "evt_4fbf24a8ea",
@@ -2537,7 +2488,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:36.218593Z"
+      "updated_at": "2026-12-14T06:47:33.543381Z"
     },
     {
       "event_id": "evt_0471138a7b",
@@ -2589,7 +2540,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:36.114672Z"
+      "updated_at": "2026-12-14T06:47:33.469315Z"
     },
     {
       "event_id": "evt_539a64b33e",
@@ -2641,7 +2592,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:35.998647Z"
+      "updated_at": "2026-12-14T06:47:33.358668Z"
     },
     {
       "event_id": "evt_1211fff5be",
@@ -2693,7 +2644,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:35.881601Z"
+      "updated_at": "2026-12-14T06:47:33.265725Z"
     },
     {
       "event_id": "evt_36fc6ee074",
@@ -2745,35 +2696,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:35.788547Z"
+      "updated_at": "2026-12-14T06:47:33.159730Z"
     },
     {
-      "event_id": "evt_5dc8898235",
+      "event_id": "evt_03d8f6b83a",
       "language": "hi",
       "section": "national",
       "sport_tag": null,
-      "headline": "राहुल गांधी बोले, 'मेरे पिता का ख़ून आपकी मिट्टी में, इसलिए तमिल हूं', स्टालिन ने क्या कहा",
+      "headline": "'टच द कार चैलेंज' में श्याम कुमार बने चैंपियन, 16 लाख की कार जीती, रनर-अप को भी मिली गाड़ी",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "राहुल",
-        "गांधी",
-        "बोले",
-        "मेरे",
-        "पिता",
-        "ख़ून"
+        "कार",
+        "चैलेंज",
+        "श्याम",
+        "कुमार",
+        "बने",
+        "चैंपियन"
       ],
       "consensus_brief": [
         {
-          "text": "राहुल गांधी ने तमिल भाषा के दैनिक अख़बार 'दिना थांथी' में एक लेख लिखकर आरएसएस बीजेपी पर निशाना साधा है. साथ ही डीएमके पर बिना नाम लिए हमला किया है. राहुल के बयान पर स्टालिन ने जवाबी हमला किया है.",
+          "text": "बिहार के मुज़फ़्फ़रपुर में 5 दिसंबर से चल रही इस प्रतियोगिता में शुरुआत में 32 प्रतिभागियों ने हिस्सा लिया था. आखिर में एक विजेता और उप विजेता चुने गए.",
           "supporting_source_ids": [
             "bbc_hindi"
           ],
           "quotes": [
             {
               "source_id": "bbc_hindi",
-              "verbatim_quote": "राहुल गांधी बोले, 'मेरे पिता का ख़ून आपकी मिट्टी में, इसलिए तमिल हूं', स्टालिन ने क्या कहा. राहुल गांधी ने तमिल भाषा के दैनिक अख़बार 'दिना थांथी' में एक लेख लिखकर आरएसएस बीजेपी पर निशाना साधा है. साथ ही डीएमके पर बिना ना",
+              "verbatim_quote": "'टच द कार चैलेंज' में श्याम कुमार बने चैंपियन, 16 लाख की कार जीती, रनर-अप को भी मिली गाड़ी. बिहार के मुज़फ़्फ़रपुर में 5 दिसंबर से चल रही इस प्रतियोगिता में शुरुआत में 32 प्रतिभागियों ने हिस्सा लिया था. आखिर में एक विजेता",
               "verified": true
             }
           ]
@@ -2786,10 +2737,10 @@
           "source_id": "bbc_hindi",
           "source_name": "BBC News Hindi",
           "language": "hi",
-          "article_title": "राहुल गांधी बोले, 'मेरे पिता का ख़ून आपकी मिट्टी में, इसलिए तमिल हूं', स्टालिन ने क्या कहा",
-          "canonical_url": "https://www.bbc.com/hindi/articles/ckj0568m4l9eo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-13T11:11:24Z",
-          "focus_summary": "राहुल गांधी ने तमिल भाषा के दैनिक अख़बार 'दिना थांथी' में एक लेख लिखकर आरएसएस बीजेपी पर निशाना साधा है. साथ ही डीएमके पर बिना नाम लिए हमला किया है. राहुल के बयान पर स्टालिन ने जवाबी हमला किया है.",
+          "article_title": "'टच द कार चैलेंज' में श्याम कुमार बने चैंपियन, 16 लाख की कार जीती, रनर-अप को भी मिली गाड़ी",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmrrgv7y0jggo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T16:15:30Z",
+          "focus_summary": "बिहार के मुज़फ़्फ़रपुर में 5 दिसंबर से चल रही इस प्रतियोगिता में शुरुआत में 32 प्रतिभागियों ने हिस्सा लिया था. आखिर में एक विजेता और उप विजेता चुने गए.",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -2797,35 +2748,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:35.698348Z"
+      "updated_at": "2026-12-14T06:47:31.062545Z"
     },
     {
       "event_id": "evt_7c0a42214b",
       "language": "hi",
       "section": "national",
       "sport_tag": null,
-      "headline": "फेसबुक, इंस्टाग्राम और व्हाट्सऐप इस्तेमाल करने में दिक्कत की शिकायतें",
+      "headline": "ईरान का कुवैत में अमेरिकी ड्रोन कम्युनिकेशन सेंटर पर हमले का दावा",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "फेसबुक",
-        "इंस्टाग्राम",
-        "व्हाट्सऐप",
-        "इस्तेमाल",
-        "दिक्कत",
-        "शिकायतें"
+        "ईरान",
+        "कुवैत",
+        "अमेरिकी",
+        "ड्रोन",
+        "कम्युनिकेशन",
+        "सेंटर"
       ],
       "consensus_brief": [
         {
-          "text": "मेटा दुनिया के कई लोकप्रिय सोशल मीडिया और मैसेजिंग प्लेटफॉर्म चलाती है. इनमें फेसबुक, इंस्टाग्राम, मैसेंजर और व्हाट्सऐप शामिल हैं.",
+          "text": "आईआरजीसी ने एक बयान में कहा कि यह हमला मिसाइलों और ड्रोन से किया गया.",
           "supporting_source_ids": [
             "bbc_hindi"
           ],
           "quotes": [
             {
               "source_id": "bbc_hindi",
-              "verbatim_quote": "फेसबुक, इंस्टाग्राम और व्हाट्सऐप इस्तेमाल करने में दिक्कत की शिकायतें. मेटा दुनिया के कई लोकप्रिय सोशल मीडिया और मैसेजिंग प्लेटफॉर्म चलाती है. इनमें फेसबुक, इंस्टाग्राम, मैसेंजर और व्हाट्सऐप शामिल हैं.",
+              "verbatim_quote": "ईरान का कुवैत में अमेरिकी ड्रोन कम्युनिकेशन सेंटर पर हमले का दावा. आईआरजीसी ने एक बयान में कहा कि यह हमला मिसाइलों और ड्रोन से किया गया.",
               "verified": true
             }
           ]
@@ -2838,10 +2789,10 @@
           "source_id": "bbc_hindi",
           "source_name": "BBC News Hindi",
           "language": "hi",
-          "article_title": "फेसबुक, इंस्टाग्राम और व्हाट्सऐप इस्तेमाल करने में दिक्कत की शिकायतें",
+          "article_title": "ईरान का कुवैत में अमेरिकी ड्रोन कम्युनिकेशन सेंटर पर हमले का दावा",
           "canonical_url": "https://www.bbc.co.uk/hindi/live/cq9vw9rg9mp1t?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-14T06:14:21.379635Z",
-          "focus_summary": "मेटा दुनिया के कई लोकप्रिय सोशल मीडिया और मैसेजिंग प्लेटफॉर्म चलाती है. इनमें फेसबुक, इंस्टाग्राम, मैसेंजर और व्हाट्सऐप शामिल हैं.",
+          "published_at": "2026-12-14T06:46:19.897960Z",
+          "focus_summary": "आईआरजीसी ने एक बयान में कहा कि यह हमला मिसाइलों और ड्रोन से किया गया.",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -2849,7 +2800,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:33.329723Z"
+      "updated_at": "2026-12-14T06:47:30.971262Z"
     },
     {
       "event_id": "evt_84f329596d",
@@ -2901,35 +2852,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:33.212648Z"
+      "updated_at": "2026-12-14T06:47:30.857176Z"
     },
     {
-      "event_id": "evt_1efd761fb4",
+      "event_id": "evt_917bea5571",
       "language": "hi",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "बॉक्स ऑफिस: क्या ‘ईठा’ के लिए मीठा रहा वीकेंड? 'मातृभूमी' की कमाई में कितना हुआ सुधार, ‘रामायण’ में दिखा उछाल",
+      "headline": "एवेंजर्स- डूम्सडे एडवांस बुकिंग: 200 करोड़ के पार हुई कमाई, कौन सा राज्य-शहर सबसे आगे? इस भाषा ने मारी बाजी",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "बॉक्स",
-        "ऑफिस",
-        "ईठा",
-        "कमाई",
-        "रामायण",
-        "दूसरे"
+        "एवेंजर्स",
+        "डूम्सडे",
+        "एडवांस",
+        "बुकिंग",
+        "करोड़",
+        "पार"
       ],
       "consensus_brief": [
         {
-          "text": "सलमान खान की फिल्म ‘मातृभूमि’ को ‘ईठा’ कड़ी टक्कर दे रही है। वहीं फिल्म ‘रामायण’ का भौकाल अब भी सिनेमाघरों पर छाया हुआ है। इस वीकेंड पर मातृभूमि छोड़ कर दोनों ही फिल्मों ने बॉक्स ऑफिस पर तगड़ी कमाई की।",
+          "text": "'कॉफी विद करण 9' के अगले एपिसोड का नया प्रोमो रिलीज हो गया है। शो में दिशा पाटनी, आदित्य रॉय कपूर, तारा सुतारिया नोरा फतेही नजर आएंगी।",
           "supporting_source_ids": [
             "amar_ujala_ent_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "बॉक्स ऑफिस: क्या ‘ईठा’ के लिए मीठा रहा वीकेंड? 'मातृभूमी' की कमाई में कितना हुआ सुधार, ‘रामायण’ में दिखा उछाल. सलमान खान की फिल्म ‘मातृभूमि’ को ‘ईठा’ कड़ी टक्कर दे रही है। वहीं फिल्म ‘रामायण’ का भौकाल अब भी सिनेमाघरों पर",
+              "verbatim_quote": "एवेंजर्स- डूम्सडे एडवांस बुकिंग: 200 करोड़ के पार हुई कमाई, कौन सा राज्य-शहर सबसे आगे? इस भाषा ने मारी बाजी. 'कॉफी विद करण 9' के अगले एपिसोड का नया प्रोमो रिलीज हो गया है। शो में दिशा पाटनी, आदित्य रॉय कपूर, तारा सुतारिय",
               "verified": true
             }
           ]
@@ -2942,10 +2893,10 @@
           "source_id": "amar_ujala_ent_hi",
           "source_name": "Amar Ujala Entertainment",
           "language": "hi",
-          "article_title": "बॉक्स ऑफिस: क्या ‘ईठा’ के लिए मीठा रहा वीकेंड? 'मातृभूमी' की कमाई में कितना हुआ सुधार, ‘रामायण’ में दिखा उछाल",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/eetha-movie-and-maatrubhumi-day-10-collection-with-ramayana-day-39-box-office-collection-2026-12-13",
-          "published_at": "2026-12-13T03:41:46Z",
-          "focus_summary": "सलमान खान की फिल्म ‘मातृभूमि’ को ‘ईठा’ कड़ी टक्कर दे रही है। वहीं फिल्म ‘रामायण’ का भौकाल अब भी सिनेमाघरों पर छाया हुआ है। इस वीकेंड पर मातृभूमि छोड़ कर दोनों ही फिल्मों ने बॉक्स ऑफिस पर तगड़ी कमाई की।",
+          "article_title": "एवेंजर्स- डूम्सडे एडवांस बुकिंग: 200 करोड़ के पार हुई कमाई, कौन सा राज्य-शहर सबसे आगे? इस भाषा ने मारी बाजी",
+          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-advance-booking-collection-more-than-200-crore-43-lakh-tickets-sold-2026-12-14",
+          "published_at": "2026-12-14T04:47:57Z",
+          "focus_summary": "'कॉफी विद करण 9' के अगले एपिसोड का नया प्रोमो रिलीज हो गया है। शो में दिशा पाटनी, आदित्य रॉय कपूर, तारा सुतारिया नोरा फतेही नजर आएंगी।",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -2953,7 +2904,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:33.108790Z"
+      "updated_at": "2026-12-14T06:47:30.738312Z"
     },
     {
       "event_id": "evt_ff406f479d",
@@ -3005,35 +2956,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:33.001939Z"
+      "updated_at": "2026-12-14T06:47:30.649910Z"
     },
     {
-      "event_id": "evt_8cad831cd3",
+      "event_id": "evt_c48197b749",
       "language": "hi",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "मॉर्निंग न्यूज ब्रीफ:बंगाल में कोयला खदान में 70 से ज्यादा मजदूर फंसे; BCCI बोला- खिलाड़ी और कोच पर्सनल कमेंट नहीं करेंगे; उत्तराखंड-हिमाचल में तापमान -10°C",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "बॉक्स ऑफिस: क्या ‘ईठा’ के लिए मीठा रहा वीकेंड? 'मातृभूमी' की कमाई में कितना हुआ सुधार, ‘रामायण’ में दिखा उछाल",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "बंगाल",
-        "खदान",
-        "मजदूर",
-        "गैस",
-        "धमाका",
-        "फंसे"
+        "ईठा",
+        "बॉक्स",
+        "ऑफिस",
+        "कमाई",
+        "रामायण",
+        "श्रद्धा"
       ],
       "consensus_brief": [
         {
-          "text": "नमस्कार, प. बंगाल के आसनसोल में कोयला खदान में मीथेन गैस लीक हो गई। टीम इंडिया के कोच गौतम गंभीर के बयानों के बाद BCCI ने एडवाइजरी जारी की है। पहाड़ी राज्यों में बर्फबारी से तापमान में तेज गिरावट आई है। ⏰आज के प्रमुख इवेंट्स… 📰 कल की बड़ी खबरें… 1. बंगाल में कोयला खदान में गैस...",
+          "text": "सलमान खान की फिल्म ‘मातृभूमि’ को ‘ईठा’ कड़ी टक्कर दे रही है। वहीं फिल्म ‘रामायण’ का भौकाल अब भी सिनेमाघरों पर छाया हुआ है। इस वीकेंड पर मातृभूमि छोड़ कर दोनों ही फिल्मों ने बॉक्स ऑफिस पर तगड़ी कमाई की।",
           "supporting_source_ids": [
-            "dainik_bhaskar_hi"
+            "amar_ujala_ent_hi"
           ],
           "quotes": [
             {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "मॉर्निंग न्यूज ब्रीफ:बंगाल में कोयला खदान में 70 से ज्यादा मजदूर फंसे; BCCI बोला- खिलाड़ी और कोच पर्सनल कमेंट नहीं करेंगे; उत्तराखंड-हिमाचल में तापमान -10°C. नमस्कार, प. बंगाल के आसनसोल में कोयला खदान में मीथेन गैस लीक ह",
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "बॉक्स ऑफिस: क्या ‘ईठा’ के लिए मीठा रहा वीकेंड? 'मातृभूमी' की कमाई में कितना हुआ सुधार, ‘रामायण’ में दिखा उछाल. सलमान खान की फिल्म ‘मातृभूमि’ को ‘ईठा’ कड़ी टक्कर दे रही है। वहीं फिल्म ‘रामायण’ का भौकाल अब भी सिनेमाघरों पर",
               "verified": true
             }
           ]
@@ -3043,13 +2994,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
           "language": "hi",
-          "article_title": "मॉर्निंग न्यूज ब्रीफ:बंगाल में कोयला खदान में 70 से ज्यादा मजदूर फंसे; BCCI बोला- खिलाड़ी और कोच पर्सनल कमेंट नहीं करेंगे; उत्तराखंड-हिमाचल में तापमान -10°C",
-          "canonical_url": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-brief-asansol-coal-mine-accident-bcci-gautam-gambhir-advisory-weather-update-139977489.html",
-          "published_at": "2026-12-13T23:10:00Z",
-          "focus_summary": "नमस्कार, प. बंगाल के आसनसोल में कोयला खदान में मीथेन गैस लीक हो गई। टीम इंडिया के कोच गौतम गंभीर के बयानों के बाद BCCI ने एडवाइजरी जारी की है। पहाड़ी राज्यों में बर्फबारी से तापमान में तेज गिरावट आई है। ⏰आज के प्रमुख इवेंट्स… 📰 कल की बड़ी खबरें… 1. बंगाल मे...",
+          "article_title": "बॉक्स ऑफिस: क्या ‘ईठा’ के लिए मीठा रहा वीकेंड? 'मातृभूमी' की कमाई में कितना हुआ सुधार, ‘रामायण’ में दिखा उछाल",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/eetha-movie-and-maatrubhumi-day-10-collection-with-ramayana-day-39-box-office-collection-2026-12-13",
+          "published_at": "2026-12-13T03:41:46Z",
+          "focus_summary": "सलमान खान की फिल्म ‘मातृभूमि’ को ‘ईठा’ कड़ी टक्कर दे रही है। वहीं फिल्म ‘रामायण’ का भौकाल अब भी सिनेमाघरों पर छाया हुआ है। इस वीकेंड पर मातृभूमि छोड़ कर दोनों ही फिल्मों ने बॉक्स ऑफिस पर तगड़ी कमाई की।",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -3057,7 +3008,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:32.890175Z"
+      "updated_at": "2026-12-14T06:47:30.554939Z"
     },
     {
       "event_id": "evt_9265637e7c",
@@ -3109,33 +3060,48 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:32.768531Z"
+      "updated_at": "2026-12-14T06:47:30.459444Z"
     },
     {
       "event_id": "evt_1773d80bc3",
       "language": "hi",
       "section": "national",
       "sport_tag": null,
-      "headline": "तेलंगाना में अभिनेता प्रकाश राज के खिलाफ भड़काऊ भाषण और हमले के आरोप में एफआईआर दर्ज",
+      "headline": "भास्कर अपडेट्स:तेलंगाना में प्रकाश राज के खिलाफ FIR, पीएम मोदी के लिए नफरत भरे भाषण और अभद्र भाषा का इस्तेमाल का आरोप",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "प्रकाश राज",
-        "तेलंगाना",
-        "भारतीय जनता पार्टी",
-        "कोठागुडेम"
+        "प्रकाश",
+        "राज",
+        "भाषण",
+        "आरोप",
+        "भास्कर",
+        "अपडेट्स"
       ],
       "consensus_brief": [
         {
-          "text": "तेलंगाना के कोठागुडेम शहर में अभिनेता प्रकाश राज के खिलाफ एफआईआर दर्ज की गई है, जिन पर प्रधानमंत्री नरेंद्र मोदी और केंद्रीय गृह मंत्री अमित शाह के खिलाफ अभद्र भाषा का इस्तेमाल करने तथा भाजपा कार्यकर्ताओं पर हमले के लिए उकसाने का आरोप है।",
+          "text": "कोठागुडेम शहर में अभिनेता प्रकाश राज के खिलाफ मामला दर्ज किया गया है। BJP के जिला सचिव ने शिकायत की थी कि प्रकाश राज ने प्रधानमंत्री नरेंद्र मोदी, केंद्रीय गृह मंत्री अमित शाह और अन्य नेताओं के खिलाफ नफरत भरा भाषण दिया और अभद्र भाषा का इस्तेमाल किया। 5 दिसंबर को दर्ज कराई गई श...",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "भास्कर अपडेट्स:तेलंगाना में प्रकाश राज के खिलाफ FIR, पीएम मोदी के लिए नफरत भरे भाषण और अभद्र भाषा का इस्तेमाल का आरोप. कोठागुडेम शहर में अभिनेता प्रकाश राज के खिलाफ मामला दर्ज किया गया है। BJP के जिला सचिव ने शिकायत की थ",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "प्रकाश राज हाल ही में कोथागुडेम क्लब की एक बैठक में शामिल हुए थे। वहां उन्होंने कथित तौर पर अपने भाषण के दौरान राष्ट्रविरोधी टिप्पणियां कीं। इसके बाद प्रकाश राज के खिलाफ भाजपा नेता ने शिकायत दर्ज कराई है।",
           "supporting_source_ids": [
             "amar_ujala_ent_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "प्रकाश राज के खिलाफ भाजपा नेता ने शिकायत दर्ज कराई है।",
+              "verbatim_quote": "बुरे फंसे प्रकाश राज: भाषण के दौरान की राष्ट्रविरोधी टिप्पणी, भाजपा नेता पर हमला करने का भी आरोप; शिकायत दर्ज. प्रकाश राज हाल ही में कोथागुडेम क्लब की एक बैठक में शामिल हुए थे। वहां उन्होंने कथित तौर पर अपने भाषण के दौरा",
               "verified": true
             }
           ]
@@ -3151,8 +3117,8 @@
           "article_title": "भास्कर अपडेट्स:तेलंगाना में प्रकाश राज के खिलाफ FIR, पीएम मोदी के लिए नफरत भरे भाषण और अभद्र भाषा का इस्तेमाल का आरोप",
           "canonical_url": "https://www.bhaskar.com/g/national/news/breaking-news-live-updates-headlines-13-december-mp-rajasthan-cg-delhi-uttar-pradesh-maharashtra-mumbai-139969931.html",
           "published_at": "2026-12-12T19:20:01Z",
-          "focus_summary": "प्रकाश राज के खिलाफ एफआईआर, कलकत्ता हाईकोर्ट में अभिषेक बनर्जी पर अवमानना कार्यवाही, और देश के अन्य सड़क हादसों की खबरें दी गई हैं।",
-          "unique_detail": "शिकायत में यह आरोप भी है कि प्रकाश राज के उकसाने पर हुए हमले में भाजपा के जिला दलित मोर्चा के अध्यक्ष गंभीर रूप से घायल हो गए।",
+          "focus_summary": "कोठागुडेम शहर में अभिनेता प्रकाश राज के खिलाफ मामला दर्ज किया गया है। BJP के जिला सचिव ने शिकायत की थी कि प्रकाश राज ने प्रधानमंत्री नरेंद्र मोदी, केंद्रीय गृह मंत्री अमित शाह और अन्य नेताओं के खिलाफ नफरत भरा भाषण दिया और अभद्र भाषा का इस्तेमाल किया। 5 दिसं...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -3163,15 +3129,15 @@
           "article_title": "बुरे फंसे प्रकाश राज: भाषण के दौरान की राष्ट्रविरोधी टिप्पणी, भाजपा नेता पर हमला करने का भी आरोप; शिकायत दर्ज",
           "canonical_url": "https://www.amarujala.com/entertainment/south-cinema/actor-prakash-raj-booked-for-alleged-anti-national-remarks-attack-on-bjp-workers-in-kothagudem-2026-12-13",
           "published_at": "2026-12-13T00:49:41Z",
-          "focus_summary": "प्रकाश राज द्वारा कोठागुडेम क्लब की बैठक में राष्ट्रविरोधी टिप्पणियां करने और भाजपा नेता द्वारा शिकायत दर्ज कराने की जानकारी दी गई है।",
-          "unique_detail": "घटना का संदर्भ कोठागुडेम क्लब की एक बैठक का बताया गया है जहां उन्होंने राष्ट्रविरोधी टिप्पणी की थी।",
+          "focus_summary": "प्रकाश राज हाल ही में कोथागुडेम क्लब की एक बैठक में शामिल हुए थे। वहां उन्होंने कथित तौर पर अपने भाषण के दौरान राष्ट्रविरोधी टिप्पणियां कीं। इसके बाद प्रकाश राज के खिलाफ भाजपा नेता ने शिकायत दर्ज कराई है।",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:31.861925Z"
+      "updated_at": "2026-12-14T06:47:30.361363Z"
     },
     {
       "event_id": "evt_56bba4a761",
@@ -3248,48 +3214,48 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:30.334732Z"
+      "updated_at": "2026-12-14T06:47:30.221509Z"
     },
     {
-      "event_id": "evt_917bea5571",
+      "event_id": "evt_c93522030a",
       "language": "hi",
       "section": "national",
       "sport_tag": null,
-      "headline": "एवेंजर्स- डूम्सडे एडवांस बुकिंग: 200 करोड़ के पार हुई कमाई, कौन सा राज्य-शहर सबसे आगे? इस भाषा ने मारी बाजी",
+      "headline": "CJI बोले- अभिषेक बनर्जी पर हमले की जानकारी नहीं:मामले पर तत्काल सुनवाई से इनकार; कहा- हर किसी को Z+ सुरक्षा कैसे देंगे",
       "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "एवेंजर्स",
-        "डूम्सडे",
-        "एडवांस",
-        "बुकिंग",
-        "करोड़",
-        "पार"
+        "न्यायपालिका",
+        "अभिषेक",
+        "बनर्जी",
+        "तत्काल",
+        "सुनवाई",
+        "इनकार"
       ],
       "consensus_brief": [
         {
-          "text": "'कॉफी विद करण 9' के अगले एपिसोड का नया प्रोमो रिलीज हो गया है। शो में दिशा पाटनी, आदित्य रॉय कपूर, तारा सुतारिया नोरा फतेही नजर आएंगी।",
+          "text": "तृणमूल कांग्रेस सांसद और पार्टी महासचिव अभिषेक बनर्जी ने अपनी सुरक्षा Z+ से घटाकर X कैटेगरी किए जाने के खिलाफ सोमवार को सुप्रीम कोर्ट का रुख किया। उन्होंने लगातार हमलों का हवाला देते हुए अंतरिम सुरक्षा और याचिका पर जल्द सुनवाई की मांग की है। CJI सूर्यकांत ने अगले दिन सुनवाई से...",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "CJI बोले- अभिषेक बनर्जी पर हमले की जानकारी नहीं:मामले पर तत्काल सुनवाई से इनकार; कहा- हर किसी को Z+ सुरक्षा कैसे देंगे. तृणमूल कांग्रेस सांसद और पार्टी महासचिव अभिषेक बनर्जी ने अपनी सुरक्षा Z+ से घटाकर X कैटेगरी किए जाने",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "सुप्रीम कोर्ट: अभिषेक बनर्जी ने सुरक्षा में कटौती के फैसले को दी चुनौती, अदालत ने तत्काल सुनवाई से किया इनकार",
           "supporting_source_ids": [
             "amar_ujala_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_hi",
-              "verbatim_quote": "एवेंजर्स- डूम्सडे एडवांस बुकिंग: 200 करोड़ के पार हुई कमाई, कौन सा राज्य-शहर सबसे आगे? इस भाषा ने मारी बाजी. 'कॉफी विद करण 9' के अगले एपिसोड का नया प्रोमो रिलीज हो गया है। शो में दिशा पाटनी, आदित्य रॉय कपूर, तारा सुतारिय",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "'कॉफी विद करण' सीजन 9 का नया प्रोमो जारी हो गया है। इसमें दिशा पाटनी, आदित्य रॉय कपूर और तारा सुतारिया नजर आएंगे।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "क्या दिशा पाटनी ने खुद को बताया लेस्बियन?: 'कॉफी विद करण 9' में तारा-आदित्य के साथ नोरा निभाएंगी ये जिम्मेदारी. 'कॉफी विद करण' सीजन 9 का नया प्रोमो जारी हो गया है। इसमें दिशा पाटनी, आदित्य रॉय कपूर और तारा सुतारिया नजर आ",
+              "verbatim_quote": "सुप्रीम कोर्ट: अभिषेक बनर्जी ने सुरक्षा में कटौती के फैसले को दी चुनौती, अदालत ने तत्काल सुनवाई से किया इनकार. सुप्रीम कोर्ट: अभिषेक बनर्जी ने सुरक्षा में कटौती के फैसले को दी चुनौती, अदालत ने तत्काल सुनवाई से किया इनकार",
               "verified": true
             }
           ]
@@ -3299,25 +3265,25 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
           "language": "hi",
-          "article_title": "एवेंजर्स- डूम्सडे एडवांस बुकिंग: 200 करोड़ के पार हुई कमाई, कौन सा राज्य-शहर सबसे आगे? इस भाषा ने मारी बाजी",
-          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-advance-booking-collection-more-than-200-crore-43-lakh-tickets-sold-2026-12-14",
-          "published_at": "2026-12-14T04:47:57Z",
-          "focus_summary": "'कॉफी विद करण 9' के अगले एपिसोड का नया प्रोमो रिलीज हो गया है। शो में दिशा पाटनी, आदित्य रॉय कपूर, तारा सुतारिया नोरा फतेही नजर आएंगी।",
+          "article_title": "CJI बोले- अभिषेक बनर्जी पर हमले की जानकारी नहीं:मामले पर तत्काल सुनवाई से इनकार; कहा- हर किसी को Z+ सुरक्षा कैसे देंगे",
+          "canonical_url": "https://www.bhaskar.com/g/national/news/supreme-court-abhi-banerjee-attack-case-cji-security-plea-139981869.html",
+          "published_at": "2026-12-14T06:01:37Z",
+          "focus_summary": "तृणमूल कांग्रेस सांसद और पार्टी महासचिव अभिषेक बनर्जी ने अपनी सुरक्षा Z+ से घटाकर X कैटेगरी किए जाने के खिलाफ सोमवार को सुप्रीम कोर्ट का रुख किया। उन्होंने लगातार हमलों का हवाला देते हुए अंतरिम सुरक्षा और याचिका पर जल्द सुनवाई की मांग की है। CJI सूर्यकांत न...",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
         {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
           "language": "hi",
-          "article_title": "क्या दिशा पाटनी ने खुद को बताया लेस्बियन?: 'कॉफी विद करण 9' में तारा-आदित्य के साथ नोरा निभाएंगी ये जिम्मेदारी",
-          "canonical_url": "https://www.amarujala.com/entertainment/television/why-dish-patani-says-she-is-lesbian-in-koffee-with-karan-9-leaves-aditya-roy-kapur-and-tara-sutaria-amused-2026-12-14",
-          "published_at": "2026-12-14T04:12:00Z",
-          "focus_summary": "'कॉफी विद करण' सीजन 9 का नया प्रोमो जारी हो गया है। इसमें दिशा पाटनी, आदित्य रॉय कपूर और तारा सुतारिया नजर आएंगे।",
+          "article_title": "सुप्रीम कोर्ट: अभिषेक बनर्जी ने सुरक्षा में कटौती के फैसले को दी चुनौती, अदालत ने तत्काल सुनवाई से किया इनकार",
+          "canonical_url": "https://www.amarujala.com/india-news/supreme-court-abhishek-banerjee-challenges-decision-to-reduce-his-security-court-declines-urgent-hearing-2026-12-14",
+          "published_at": "2026-12-14T06:32:12Z",
+          "focus_summary": "सुप्रीम कोर्ट: अभिषेक बनर्जी ने सुरक्षा में कटौती के फैसले को दी चुनौती, अदालत ने तत्काल सुनवाई से किया इनकार",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -3325,52 +3291,119 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:30.231787Z"
+      "updated_at": "2026-12-14T06:47:28.916176Z"
+    },
+    {
+      "event_id": "evt_63bee22b0e",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "पश्चिम बंगाल के आसनसोल में कोयला खदान के भीतर मीथेन गैस लीक होने के बाद हुए जोरदार धमाके से बड़ी संख्या में मजदूर फंसे",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "पश्चिम बंगाल",
+        "कोयला खदान",
+        "आसनसोल",
+        "मीथेन गैस",
+        "भारतीय क्रिकेट कंट्रोल बोर्ड"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पश्चिम बंगाल के आसनसोल स्थित कोयला खदान में विस्फोट के बाद कई मजदूर अंदर फंस गए हैं, जिन्हें निकालने के लिए रेस्क्यू ऑपरेशन चलाया जा रहा है।",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "पश्चिम बंगाल के आसनसोल स्थित चिनाकुरी नंबर-3 कोयला खदान में रविवार शाम 7 बजे मीथेन गैस लीक होने के बाद ब्लास्ट हुआ।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "खदान में फंसे और प्रभावित मजदूरों की संख्या",
+          "description": "विभिन्न मीडिया आउटलेट्स ने खदान के अंदर फंसे मजदूरों की संख्या अलग-अलग बताई है, जहां बीबीसी हिंदी ने करीब 48 मजदूरों के फंसने की बात कही है, वहीं दैनिक भास्कर ने मीथेन गैस लीक के बाद 82 मजदूरों के अंदर होने और 4 के बचाए जाने की जानकारी दी है।",
+          "outlets_involved": [
+            "bbc_hindi",
+            "dainik_bhaskar_hi"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "पश्चिम बंगाल: कोयला खदान में विस्फोट के बाद क़रीब 48 मज़दूर फंसे, अब तक क्या पता है",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c54gn7zde723o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-14T06:24:11Z",
+          "focus_summary": "आसनसोल की कोयला खदान में हुए विस्फोट और फंसे हुए मजदूरों की जानकारी पर आधारित रिपोर्ट।",
+          "unique_detail": "विस्फोट इतना जोरदार था कि स्थानीय लोग दहशत में आ गए।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "मॉर्निंग न्यूज ब्रीफ:बंगाल में कोयला खदान में 70 से ज्यादा मजदूर फंसे; BCCI बोला- खिलाड़ी और कोच पर्सनल कमेंट नहीं करेंगे; उत्तराखंड-हिमाचल में तापमान -10°C",
+          "canonical_url": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-brief-asansol-coal-mine-accident-bcci-gautam-gambhir-advisory-weather-update-139977489.html",
+          "published_at": "2026-12-13T23:10:00Z",
+          "focus_summary": "पश्चिम बंगाल खदान हादसा, बीसीसीआई की नई एडवाइजरी और राहुल गांधी के लेख से जुड़ी खबरें।",
+          "unique_detail": "चिनाकुरी नंबर-3 कोयला खदान में रविवार शाम 7 बजे मीथेन गैस लीक होने के बाद 10 किलोमीटर के दायरे में हादसा हुआ।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-14T06:47:27.999212Z"
     },
     {
       "event_id": "evt_241ad238e5",
       "language": "hi",
       "section": "national",
       "sport_tag": null,
-      "headline": "माइक्रोसॉफ्ट की तकनीकी गड़बड़ी के कारण इंडिगो की सैकड़ों उड़ानें रद्द, देश के कई हवाई अड्डों पर यात्री परेशान",
-      "status_flag": "BREAKING",
+      "headline": "माइक्रोसॉफ्ट की तकनीकी गड़बड़ी के कारण इंडिगो की सैकड़ों उड़ानें रद्द, देश के 60 हवाई अड्डों पर सेवाएं प्रभावित",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "माइक्रोसॉफ्ट",
         "इंडिगो",
-        "दिल्ली-मुंबई",
-        "तकनीकी खराबी"
+        "माइक्रोसॉफ्ट",
+        "तकनीकी गड़बड़ी",
+        "विमान सेवाएं",
+        "साइबर हमला"
       ],
       "consensus_brief": [
         {
-          "text": "माइक्रोसॉफ्ट की वैश्विक तकनीकी गड़बड़ी और सर्वर में खराबी के कारण इंडिगो एयरलाइन की सैकड़ों उड़ानें रद्द करनी पड़ीं, जिससे देश भर के हवाई अड्डों पर यात्रियों को भारी परेशानी का सामना करना पड़ा।",
+          "text": "माइक्रोसॉफ्ट की तकनीकी गड़बड़ी और सर्वर में खराबी के कारण देश की सबसे बड़ी एयरलाइन इंडिगो की सैकड़ों उड़ानें रद्द हो गईं, जिससे यात्रियों को भारी परेशानी का सामना करना पड़ा।",
           "supporting_source_ids": [
-            "bbc_hindi",
             "dainik_bhaskar_hi"
           ],
           "quotes": [
             {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "माइक्रोसॉफ्ट की वैश्विक सेवा में आई गड़बड़ी के कारण सैकड़ों उड़ानें रद्द करनी पड़ीं.",
-              "verified": true
-            },
-            {
               "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "सोमवार सुबह इंडिगो की 332 उड़ानें रद्द हो गईं।",
+              "verbatim_quote": "सोमवार सुबह इंडिगो की 354 उड़ानें रद्द हो गईं।",
               "verified": true
             }
           ]
         },
         {
-          "text": "माइक्रोसॉफ्ट ने स्पष्ट किया है कि यह कोई साइबर हमला नहीं था, बल्कि क्लाउड सर्विस एमएस अज्योर के स्टोरेज सर्वरों में तकनीकी खराबी आई थी।",
+          "text": "माइक्रोसॉफ्ट ने स्पष्ट किया है कि यह कोई साइबर हमला नहीं था, बल्कि क्लाउड सर्विस एमएस अज्योर के स्टोरेज सर्वरों में तकनीकी खराबी थी।",
           "supporting_source_ids": [
             "dainik_bhaskar_hi"
           ],
           "quotes": [
             {
               "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "माइक्रोसॉफ्ट के मुताबिक, यह साइबर अटैक नहीं है।",
+              "verbatim_quote": "माइक्रोसॉफ्ट के मुताबिक, यह साइबर अटैक नहीं है। क्लाउड सर्विस एमएस अज्योर के स्टोरेज के कुछ सर्वरों में तकनीकी खराबी आई थी।",
               "verified": true
             }
           ]
@@ -3386,8 +3419,8 @@
           "article_title": "माइक्रोसॉफ्ट की तकनीकी गड़बड़ी से इंडिगो की सैकड़ों फ्लाइट्स रद्द, यात्रियों ने क्या बताया?",
           "canonical_url": "https://www.bbc.com/hindi/articles/cm782041v7pgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-14T05:00:49Z",
-          "focus_summary": "माइक्रोसॉफ्ट की तकनीकी गड़बड़ी के कारण इंडिगो की उड़ानें रद्द होने और यात्रियों की प्रतिक्रिया पर केंद्रित है।",
-          "unique_detail": "यात्रियों से बातचीत के आधार पर उनकी परेशानियों का जिक्र किया गया है।",
+          "focus_summary": "माइक्रोसॉफ्ट की तकनीकी गड़बड़ी से इंडिगो की उड़ानें रद्द होने और यात्रियों की परेशानी पर केंद्रित है।",
+          "unique_detail": "यात्रियों के अनुभवों और प्रतिक्रियाओं का जिक्र किया गया है।",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -3395,11 +3428,11 @@
           "source_id": "dainik_bhaskar_hi",
           "source_name": "Dainik Bhaskar",
           "language": "hi",
-          "article_title": "इंडिगो की 332 उड़ानें रद्द, इनमें दिल्ली-मुंबई से 143 फ्लाइट:हर 7वीं फ्लाइट पर असर; 3 महीने में 5 बार माइक्रोसॉफ्ट सर्विस ठप",
+          "article_title": "इंडिगो की 354 उड़ानें रद्द, इनमें दिल्ली-मुंबई से 143 फ्लाइट:हर 7वीं फ्लाइट पर असर; 3 महीने में 5 बार माइक्रोसॉफ्ट सर्विस ठप",
           "canonical_url": "https://www.bhaskar.com/g/national/news/microsoft-azure-cloud-outage-indigo-booking-service-glitch-india-139980383.html",
           "published_at": "2026-12-13T23:21:05Z",
-          "focus_summary": "रद्द उड़ानों के विस्तृत आंकड़े, प्रभावित एयरपोर्ट्स और माइक्रोसॉफ्ट की तकनीकी खामी की तकनीकी जानकारी देता है।",
-          "unique_detail": "332 उड़ानें रद्द होने, दिल्ली-मुंबई के आंकड़े तथा पिछले 3 महीने में माइक्रोसॉफ्ट सर्विस 5 बार ठप होने का इतिहास बताया गया है।",
+          "focus_summary": "इंडिगो की 354 उड़ानें रद्द होने, 60 एयरपोर्ट्स के प्रभावित होने और माइक्रोसॉफ्ट की तकनीकी खराबी के तकनीकी कारणों का विस्तृत विवरण।",
+          "unique_detail": "दिल्ली और मुंबई से रद्द हुई उड़ानों के आंकड़े और पिछले तीन महीनों में माइक्रोसॉफ्ट सर्विस ठप होने का इतिहास बताया गया है।",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -3410,15 +3443,327 @@
           "article_title": "इंडिगो संकट: सैकड़ों उड़ानें रद्द होने पर माइक्रोसॉफ्ट ने तोड़ी चुप्पी, क्या हुआ था साइबर हमला?",
           "canonical_url": "https://www.amarujala.com/technology/tech-diary/indigo-flight-cancellations-microsoft-clarifies-azure-outage-not-a-cyber-attack-2026-12-14",
           "published_at": "2026-12-14T05:35:49Z",
-          "focus_summary": "माइक्रोसॉफ्ट द्वारा इस संकट पर दी गई सफाई और साइबर हमले की आशंका पर आधारित है।",
-          "unique_detail": "माइक्रोसॉफ्ट ने आधिकारिक तौर पर स्पष्ट किया है कि यह साइबर हमला नहीं था।",
+          "focus_summary": "माइक्रोसॉफ्ट द्वारा इस बात पर सफाई दिए जाने पर जोर दिया गया है कि यह कोई साइबर हमला नहीं था।",
+          "unique_detail": "माइक्रोसॉफ्ट के स्पष्टीकरण और साइबर हमले की आशंका को खारिज करने पर विशेष फोकस है।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T06:15:27.880130Z"
+      "updated_at": "2026-12-14T06:47:25.293276Z"
+    },
+    {
+      "event_id": "evt_d4eaf211f0",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "भारत-अमेरिका व्यापार समझौते पर लगेगी मुहर?: पीएम मोदी से मुलाकात से पहले बोले ट्रंप- बातचीत अंतिम चरण के करीब",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "अमेरिका",
+        "भू-राजनीति",
+        "व्यापार",
+        "समझौते",
+        "लगेगी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "US President Donald Trump says India-US bilateral trade deal negotiations getting- very close - भारत-अमेरिका ट्रेड डील: डोनाल्ड ट्रंप बोले- बातचीत अंतिम चरण के करीब, पीएम मोदी से मुलाकात से पहले दिया बयान",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "भारत-अमेरिका व्यापार समझौते पर लगेगी मुहर?: पीएम मोदी से मुलाकात से पहले बोले ट्रंप- बातचीत अंतिम चरण के करीब. US President Donald Trump says India-US bilateral trade deal negotiations getting- very close - भारत-अमेरिका",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "भारत-अमेरिका व्यापार समझौते पर लगेगी मुहर?: पीएम मोदी से मुलाकात से पहले बोले ट्रंप- बातचीत अंतिम चरण के करीब",
+          "canonical_url": "https://www.amarujala.com/world/us-president-donald-trump-says-india-us-bilateral-trade-deal-negotiations-getting-very-close-2026-12-14",
+          "published_at": "2026-12-14T00:27:06Z",
+          "focus_summary": "US President Donald Trump says India-US bilateral trade deal negotiations getting- very close - भारत-अमेरिका ट्रेड डील: डोनाल्ड ट्रंप बोले- बातचीत अंतिम चरण के करीब, पीएम मोदी से मुलाकात से पहले दिया बयान",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-14T06:15:43.029302Z"
+    },
+    {
+      "event_id": "evt_076c355f34",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कहा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "व्हाट्सएप",
+        "इंस्टा",
+        "फेसबुक",
+        "सर्वर",
+        "डाउन",
+        "फाइल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कहा?---WhatsApp Outage Today Photo Upload Problem Retry Option Downdetector Complaints",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कहा?. व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कह",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कहा?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/whatsapp-outage-today-photo-upload-problem-retry-option-downdetector-complaints-2026-12-14",
+          "published_at": "2026-12-14T04:58:46Z",
+          "focus_summary": "व्हाट्सएप-इंस्टा-फेसबुक के सर्वर डाउन: फाइल भेजने में आ रही दिक्कत, बार-बार आ रहा 'रिट्राई'; मेटा ने क्या कहा?---WhatsApp Outage Today Photo Upload Problem Retry Option Downdetector Complaints",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-14T06:15:39.657264Z"
+    },
+    {
+      "event_id": "evt_c38fb266b6",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "अर्जुन रामपाल: 'धुंरधर' फिल्मों के अभिनेता को कैसी लगी 'सतलुज'? 'ब्लाइंड गेम' के निर्देशक को लेकर कही ये बात",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अर्जुन",
+        "रामपाल",
+        "धुंरधर",
+        "फिल्मों",
+        "अभिनेता",
+        "कैसी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अर्जुन रामपाल जल्द ही 'ब्लाइंड गेम' में नजर आने वाले हैं। उन्होंने बताया है कि 'धुंरधर' फिल्मों ने कैसी उनकी जिंदगी बदली।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "अर्जुन रामपाल: 'धुंरधर' फिल्मों के अभिनेता को कैसी लगी 'सतलुज'? 'ब्लाइंड गेम' के निर्देशक को लेकर कही ये बात. अर्जुन रामपाल जल्द ही 'ब्लाइंड गेम' में नजर आने वाले हैं। उन्होंने बताया है कि 'धुंरधर' फिल्मों ने कैसी उनकी ज",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "अर्जुन रामपाल: 'धुंरधर' फिल्मों के अभिनेता को कैसी लगी 'सतलुज'? 'ब्लाइंड गेम' के निर्देशक को लेकर कही ये बात",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/arjun-rampal-compares-dhurandhar-with-banned-satluj-says-they-are-honest-films-2026-12-14",
+          "published_at": "2026-12-14T06:06:12Z",
+          "focus_summary": "अर्जुन रामपाल जल्द ही 'ब्लाइंड गेम' में नजर आने वाले हैं। उन्होंने बताया है कि 'धुंरधर' फिल्मों ने कैसी उनकी जिंदगी बदली।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-14T06:15:36.414274Z"
+    },
+    {
+      "event_id": "evt_5dc8898235",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "राहुल गांधी बोले, 'मेरे पिता का ख़ून आपकी मिट्टी में, इसलिए तमिल हूं', स्टालिन ने क्या कहा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "राहुल",
+        "गांधी",
+        "बोले",
+        "मेरे",
+        "पिता",
+        "ख़ून"
+      ],
+      "consensus_brief": [
+        {
+          "text": "राहुल गांधी ने तमिल भाषा के दैनिक अख़बार 'दिना थांथी' में एक लेख लिखकर आरएसएस बीजेपी पर निशाना साधा है. साथ ही डीएमके पर बिना नाम लिए हमला किया है. राहुल के बयान पर स्टालिन ने जवाबी हमला किया है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "राहुल गांधी बोले, 'मेरे पिता का ख़ून आपकी मिट्टी में, इसलिए तमिल हूं', स्टालिन ने क्या कहा. राहुल गांधी ने तमिल भाषा के दैनिक अख़बार 'दिना थांथी' में एक लेख लिखकर आरएसएस बीजेपी पर निशाना साधा है. साथ ही डीएमके पर बिना ना",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "राहुल गांधी बोले, 'मेरे पिता का ख़ून आपकी मिट्टी में, इसलिए तमिल हूं', स्टालिन ने क्या कहा",
+          "canonical_url": "https://www.bbc.com/hindi/articles/ckj0568m4l9eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T11:11:24Z",
+          "focus_summary": "राहुल गांधी ने तमिल भाषा के दैनिक अख़बार 'दिना थांथी' में एक लेख लिखकर आरएसएस बीजेपी पर निशाना साधा है. साथ ही डीएमके पर बिना नाम लिए हमला किया है. राहुल के बयान पर स्टालिन ने जवाबी हमला किया है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-14T06:15:35.698348Z"
+    },
+    {
+      "event_id": "evt_1efd761fb4",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "बॉक्स ऑफिस: क्या ‘ईठा’ के लिए मीठा रहा वीकेंड? 'मातृभूमी' की कमाई में कितना हुआ सुधार, ‘रामायण’ में दिखा उछाल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बॉक्स",
+        "ऑफिस",
+        "ईठा",
+        "कमाई",
+        "रामायण",
+        "दूसरे"
+      ],
+      "consensus_brief": [
+        {
+          "text": "सलमान खान की फिल्म ‘मातृभूमि’ को ‘ईठा’ कड़ी टक्कर दे रही है। वहीं फिल्म ‘रामायण’ का भौकाल अब भी सिनेमाघरों पर छाया हुआ है। इस वीकेंड पर मातृभूमि छोड़ कर दोनों ही फिल्मों ने बॉक्स ऑफिस पर तगड़ी कमाई की।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "बॉक्स ऑफिस: क्या ‘ईठा’ के लिए मीठा रहा वीकेंड? 'मातृभूमी' की कमाई में कितना हुआ सुधार, ‘रामायण’ में दिखा उछाल. सलमान खान की फिल्म ‘मातृभूमि’ को ‘ईठा’ कड़ी टक्कर दे रही है। वहीं फिल्म ‘रामायण’ का भौकाल अब भी सिनेमाघरों पर",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "बॉक्स ऑफिस: क्या ‘ईठा’ के लिए मीठा रहा वीकेंड? 'मातृभूमी' की कमाई में कितना हुआ सुधार, ‘रामायण’ में दिखा उछाल",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/eetha-movie-and-maatrubhumi-day-10-collection-with-ramayana-day-39-box-office-collection-2026-12-13",
+          "published_at": "2026-12-13T03:41:46Z",
+          "focus_summary": "सलमान खान की फिल्म ‘मातृभूमि’ को ‘ईठा’ कड़ी टक्कर दे रही है। वहीं फिल्म ‘रामायण’ का भौकाल अब भी सिनेमाघरों पर छाया हुआ है। इस वीकेंड पर मातृभूमि छोड़ कर दोनों ही फिल्मों ने बॉक्स ऑफिस पर तगड़ी कमाई की।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-14T06:15:33.108790Z"
+    },
+    {
+      "event_id": "evt_8cad831cd3",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "मॉर्निंग न्यूज ब्रीफ:बंगाल में कोयला खदान में 70 से ज्यादा मजदूर फंसे; BCCI बोला- खिलाड़ी और कोच पर्सनल कमेंट नहीं करेंगे; उत्तराखंड-हिमाचल में तापमान -10°C",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बंगाल",
+        "खदान",
+        "मजदूर",
+        "गैस",
+        "धमाका",
+        "फंसे"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नमस्कार, प. बंगाल के आसनसोल में कोयला खदान में मीथेन गैस लीक हो गई। टीम इंडिया के कोच गौतम गंभीर के बयानों के बाद BCCI ने एडवाइजरी जारी की है। पहाड़ी राज्यों में बर्फबारी से तापमान में तेज गिरावट आई है। ⏰आज के प्रमुख इवेंट्स… 📰 कल की बड़ी खबरें… 1. बंगाल में कोयला खदान में गैस...",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "मॉर्निंग न्यूज ब्रीफ:बंगाल में कोयला खदान में 70 से ज्यादा मजदूर फंसे; BCCI बोला- खिलाड़ी और कोच पर्सनल कमेंट नहीं करेंगे; उत्तराखंड-हिमाचल में तापमान -10°C. नमस्कार, प. बंगाल के आसनसोल में कोयला खदान में मीथेन गैस लीक ह",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "मॉर्निंग न्यूज ब्रीफ:बंगाल में कोयला खदान में 70 से ज्यादा मजदूर फंसे; BCCI बोला- खिलाड़ी और कोच पर्सनल कमेंट नहीं करेंगे; उत्तराखंड-हिमाचल में तापमान -10°C",
+          "canonical_url": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-brief-asansol-coal-mine-accident-bcci-gautam-gambhir-advisory-weather-update-139977489.html",
+          "published_at": "2026-12-13T23:10:00Z",
+          "focus_summary": "नमस्कार, प. बंगाल के आसनसोल में कोयला खदान में मीथेन गैस लीक हो गई। टीम इंडिया के कोच गौतम गंभीर के बयानों के बाद BCCI ने एडवाइजरी जारी की है। पहाड़ी राज्यों में बर्फबारी से तापमान में तेज गिरावट आई है। ⏰आज के प्रमुख इवेंट्स… 📰 कल की बड़ी खबरें… 1. बंगाल मे...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-14T06:15:32.890175Z"
     },
     {
       "event_id": "evt_595b15be25",
@@ -3575,58 +3920,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-14T03:47:30.258916Z"
-    },
-    {
-      "event_id": "evt_38e0b900ce",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 39 लोगों की मौत और 88 घायल; राहत और बचाव कार्य जारी",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "चीन",
-        "भूकंप",
-        "शक्तिशाली",
-        "झटकों",
-        "भूस्खलन",
-        "कांपी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 39 लोगों की मौत और 88 घायल; राहत और बचाव कार्य जारी",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 39 लोगों की मौत और 88 घायल; राहत और बचाव कार्य जारी. चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 39 लोगों की मौत और 88 घायल; राहत और बचाव कार्य जारी",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 39 लोगों की मौत और 88 घायल; राहत और बचाव कार्य जारी",
-          "canonical_url": "https://www.amarujala.com/world/china-earthquake-tremors-shake-many-people-dead-relief-and-rescue-operations-underway-2026-12-14",
-          "published_at": "2026-12-14T02:34:13Z",
-          "focus_summary": "चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 39 लोगों की मौत और 88 घायल; राहत और बचाव कार्य जारी",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T03:47:30.181094Z"
     },
     {
       "event_id": "evt_fd2e0c2436",
@@ -3889,58 +4182,6 @@
       "updated_at": "2026-12-14T03:47:28.455321Z"
     },
     {
-      "event_id": "evt_6d00bee0f6",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "चौथी बार पिता बनेंगे मार्क जकरबर्ग: पत्नी प्रिसिला ने सुनाई खुशखबरी, इंस्टाग्राम पर तस्वीर शेयर कर क्या लिखा?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "चौथी",
-        "पिता",
-        "बनेंगे",
-        "मार्क",
-        "जकरबर्ग",
-        "पत्नी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मार्क जकरबर्ग चौथी बार बनेंगे पिता। इंस्टाग्राम पर शेयर की खास तस्वीर पहले से हैं तीन बेटियों के माता-पिता। मेडिकल इमेजिंग सुविधाओं को मिलेगा बढ़ावा।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "चौथी बार पिता बनेंगे मार्क जकरबर्ग: पत्नी प्रिसिला ने सुनाई खुशखबरी, इंस्टाग्राम पर तस्वीर शेयर कर क्या लिखा?. मार्क जकरबर्ग चौथी बार बनेंगे पिता। इंस्टाग्राम पर शेयर की खास तस्वीर पहले से हैं तीन बेटियों के माता-पिता। म",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "चौथी बार पिता बनेंगे मार्क जकरबर्ग: पत्नी प्रिसिला ने सुनाई खुशखबरी, इंस्टाग्राम पर तस्वीर शेयर कर क्या लिखा?",
-          "canonical_url": "https://www.amarujala.com/automobiles/mark-zuckerberg-welcome-fourth-child-shares-pregnancy-news-with-wife-priscilla-s-baby-bump-photo-2026-12-13",
-          "published_at": "2026-12-12T20:17:49Z",
-          "focus_summary": "मार्क जकरबर्ग चौथी बार बनेंगे पिता। इंस्टाग्राम पर शेयर की खास तस्वीर पहले से हैं तीन बेटियों के माता-पिता। मेडिकल इमेजिंग सुविधाओं को मिलेगा बढ़ावा।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T03:47:28.367446Z"
-    },
-    {
       "event_id": "evt_f182218587",
       "language": "hi",
       "section": "national",
@@ -3991,58 +4232,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-14T03:47:28.005192Z"
-    },
-    {
-      "event_id": "evt_03d8f6b83a",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "'टच द कार चैलेंज' में श्याम कुमार बने चैंपियन, 16 लाख की कार जीती, रनर-अप को भी मिली गाड़ी",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कार",
-        "चैलेंज",
-        "श्याम",
-        "कुमार",
-        "बने",
-        "चैंपियन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बिहार के मुज़फ़्फ़रपुर में 5 दिसंबर से चल रही इस प्रतियोगिता में शुरुआत में 32 प्रतिभागियों ने हिस्सा लिया था. आखिर में एक विजेता और उप विजेता चुने गए.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "'टच द कार चैलेंज' में श्याम कुमार बने चैंपियन, 16 लाख की कार जीती, रनर-अप को भी मिली गाड़ी. बिहार के मुज़फ़्फ़रपुर में 5 दिसंबर से चल रही इस प्रतियोगिता में शुरुआत में 32 प्रतिभागियों ने हिस्सा लिया था. आखिर में एक विजेता",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "'टच द कार चैलेंज' में श्याम कुमार बने चैंपियन, 16 लाख की कार जीती, रनर-अप को भी मिली गाड़ी",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmrrgv7y0jggo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-13T16:15:30Z",
-          "focus_summary": "बिहार के मुज़फ़्फ़रपुर में 5 दिसंबर से चल रही इस प्रतियोगिता में शुरुआत में 32 प्रतिभागियों ने हिस्सा लिया था. आखिर में एक विजेता और उप विजेता चुने गए.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-14T03:47:27.912080Z"
     },
     {
       "event_id": "evt_e93aa96af1",
