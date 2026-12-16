@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "language": "hi",
-  "generated_at": "2026-12-16T15:17:21.577676Z",
+  "generated_at": "2026-12-16T15:50:02.518243Z",
   "top_keywords": [
     {
       "keyword": "भारत",
@@ -10,7 +10,7 @@
         "evt_796d84984c",
         "evt_0a9f032350",
         "evt_25dca0467d",
-        "evt_1f78ecc5fc",
+        "evt_331906e964",
         "evt_0a691de870",
         "evt_e3ec2d25af",
         "evt_059fc8b873",
@@ -95,8 +95,10 @@
     },
     {
       "keyword": "अमेरिका",
-      "mention_count": 47,
+      "mention_count": 49,
       "event_ids": [
+        "evt_b1e877ddc3",
+        "evt_71fc4fa660",
         "evt_864c790320",
         "evt_059fc8b873",
         "evt_e3629317ed",
@@ -287,10 +289,31 @@
       ]
     },
     {
-      "keyword": "ऑफिस",
+      "keyword": "चीन",
       "mention_count": 16,
       "event_ids": [
-        "evt_f89d2d8886",
+        "evt_c0fc3af45a",
+        "evt_ee596e0d89",
+        "evt_65e62989f4",
+        "evt_e2406aac75",
+        "evt_f188fabe3b",
+        "evt_351e5bd480",
+        "evt_7a0525e8d5",
+        "evt_184015336a",
+        "evt_dbd055f647",
+        "evt_b80b434afe",
+        "evt_38e0b900ce",
+        "evt_a322ff2e3d",
+        "evt_089a882fbb",
+        "evt_ae977a5a02",
+        "evt_8c9d1752e8",
+        "evt_e7487e7c4d"
+      ]
+    },
+    {
+      "keyword": "ऑफिस",
+      "mention_count": 15,
+      "event_ids": [
         "evt_caa912510f",
         "evt_daeb5ef120",
         "evt_eb05f79c8b",
@@ -306,27 +329,6 @@
         "evt_ffcba71062",
         "evt_774cc27d35",
         "evt_0a371d7254"
-      ]
-    },
-    {
-      "keyword": "चीन",
-      "mention_count": 15,
-      "event_ids": [
-        "evt_c0fc3af45a",
-        "evt_65e62989f4",
-        "evt_e2406aac75",
-        "evt_f188fabe3b",
-        "evt_351e5bd480",
-        "evt_7a0525e8d5",
-        "evt_184015336a",
-        "evt_dbd055f647",
-        "evt_b80b434afe",
-        "evt_38e0b900ce",
-        "evt_a322ff2e3d",
-        "evt_089a882fbb",
-        "evt_ae977a5a02",
-        "evt_8c9d1752e8",
-        "evt_e7487e7c4d"
       ]
     },
     {
@@ -450,24 +452,6 @@
       ]
     },
     {
-      "keyword": "नीति और चुनाव",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_022ad4bdfd",
-        "evt_170b7dc331",
-        "evt_64a184056d",
-        "evt_f015c30c56",
-        "evt_913c8d061d",
-        "evt_dae744f0e5",
-        "evt_8197bf4f6d",
-        "evt_5698e63a87",
-        "evt_8d9b6030d3",
-        "evt_ca8fbdfc87",
-        "evt_c45a42dcb0",
-        "evt_0825cfe8cd"
-      ]
-    },
-    {
       "keyword": "न्यायपालिका",
       "mention_count": 12,
       "event_ids": [
@@ -522,10 +506,26 @@
       ]
     },
     {
-      "keyword": "युद्ध और शांति",
-      "mention_count": 12,
+      "keyword": "नीति और चुनाव",
+      "mention_count": 11,
       "event_ids": [
-        "evt_b27d7c90b0",
+        "evt_170b7dc331",
+        "evt_64a184056d",
+        "evt_f015c30c56",
+        "evt_913c8d061d",
+        "evt_dae744f0e5",
+        "evt_8197bf4f6d",
+        "evt_5698e63a87",
+        "evt_8d9b6030d3",
+        "evt_ca8fbdfc87",
+        "evt_c45a42dcb0",
+        "evt_0825cfe8cd"
+      ]
+    },
+    {
+      "keyword": "युद्ध और शांति",
+      "mention_count": 11,
+      "event_ids": [
         "evt_250bf78bb8",
         "evt_c9e7e98ae9",
         "evt_c3e68a8d94",
@@ -554,6 +554,22 @@
         "evt_842b229d4d",
         "evt_09828f976a",
         "evt_8128ca4fb7"
+      ]
+    },
+    {
+      "keyword": "अमर उजाला",
+      "mention_count": 10,
+      "event_ids": [
+        "evt_ab708e3512",
+        "evt_cd418bf182",
+        "evt_a524c41c4d",
+        "evt_134baf5e06",
+        "evt_7c33496bf6",
+        "evt_0bd492c989",
+        "evt_9398300358",
+        "evt_fc38e29822",
+        "evt_630d574842",
+        "evt_5543f03dee"
       ]
     },
     {
@@ -685,21 +701,6 @@
       ]
     },
     {
-      "keyword": "अमर उजाला",
-      "mention_count": 9,
-      "event_ids": [
-        "evt_cd418bf182",
-        "evt_a524c41c4d",
-        "evt_134baf5e06",
-        "evt_7c33496bf6",
-        "evt_0bd492c989",
-        "evt_9398300358",
-        "evt_fc38e29822",
-        "evt_630d574842",
-        "evt_5543f03dee"
-      ]
-    },
-    {
       "keyword": "ईठा",
       "mention_count": 9,
       "event_ids": [
@@ -715,33 +716,18 @@
       ]
     },
     {
-      "keyword": "ट्रंप",
+      "keyword": "डोनाल्ड ट्रंप",
       "mention_count": 9,
       "event_ids": [
         "evt_4346cf44ac",
-        "evt_e2406aac75",
-        "evt_7616894bc6",
-        "evt_64a184056d",
-        "evt_4db4f0a04b",
-        "evt_f015c30c56",
-        "evt_66b38abdc9",
-        "evt_36e873898d",
-        "evt_0aff8cbf4a"
-      ]
-    },
-    {
-      "keyword": "दुनिया",
-      "mention_count": 9,
-      "event_ids": [
-        "evt_1f78ecc5fc",
-        "evt_e2406aac75",
-        "evt_cb7a5321a4",
-        "evt_e8198d0e13",
-        "evt_4db4f0a04b",
-        "evt_36e873898d",
-        "evt_509f9bbe7e",
-        "evt_51d9e76e48",
-        "evt_4bf3275c87"
+        "evt_864c790320",
+        "evt_ab20787ff9",
+        "evt_3b53155f60",
+        "evt_e3629317ed",
+        "evt_8d1a6e3426",
+        "evt_3b5c018336",
+        "evt_6cc96c3121",
+        "evt_0971324229"
       ]
     },
     {
@@ -820,17 +806,60 @@
       ]
     },
     {
-      "keyword": "डोनाल्ड ट्रंप",
+      "keyword": "विवाद",
+      "mention_count": 9,
+      "event_ids": [
+        "evt_c0fc3af45a",
+        "evt_ee596e0d89",
+        "evt_b1e877ddc3",
+        "evt_7d22881380",
+        "evt_170b7dc331",
+        "evt_404e0287db",
+        "evt_986c636226",
+        "evt_b3142d9e15",
+        "evt_1ac83c9a2c"
+      ]
+    },
+    {
+      "keyword": "ट्रंप",
       "mention_count": 8,
       "event_ids": [
-        "evt_864c790320",
-        "evt_ab20787ff9",
-        "evt_3b53155f60",
-        "evt_e3629317ed",
-        "evt_8d1a6e3426",
-        "evt_3b5c018336",
-        "evt_6cc96c3121",
-        "evt_0971324229"
+        "evt_e2406aac75",
+        "evt_7616894bc6",
+        "evt_64a184056d",
+        "evt_4db4f0a04b",
+        "evt_f015c30c56",
+        "evt_66b38abdc9",
+        "evt_36e873898d",
+        "evt_0aff8cbf4a"
+      ]
+    },
+    {
+      "keyword": "ट्रेड",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_71fc4fa660",
+        "evt_331906e964",
+        "evt_0568ba42c7",
+        "evt_d23fb54945",
+        "evt_831bda48a1",
+        "evt_f56e2eff64",
+        "evt_981a3d3a80",
+        "evt_b122c3328b"
+      ]
+    },
+    {
+      "keyword": "दुनिया",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_e2406aac75",
+        "evt_cb7a5321a4",
+        "evt_e8198d0e13",
+        "evt_4db4f0a04b",
+        "evt_36e873898d",
+        "evt_509f9bbe7e",
+        "evt_51d9e76e48",
+        "evt_4bf3275c87"
       ]
     },
     {
@@ -876,17 +905,17 @@
       ]
     },
     {
-      "keyword": "भारतीय जनता पार्टी",
+      "keyword": "बीच",
       "mention_count": 8,
       "event_ids": [
-        "evt_71fc4fa660",
-        "evt_36fc6ee074",
-        "evt_cf39bdde1d",
-        "evt_e1b6c6e4b4",
-        "evt_bf74bc3915",
-        "evt_0536d24da4",
-        "evt_d3ed99924f",
-        "evt_bde502e54e"
+        "evt_331906e964",
+        "evt_6fa7ce0a1c",
+        "evt_72013345f1",
+        "evt_a5da733378",
+        "evt_b80b434afe",
+        "evt_981a3d3a80",
+        "evt_7357302af3",
+        "evt_de24762284"
       ]
     },
     {
@@ -971,29 +1000,29 @@
       ]
     },
     {
-      "keyword": "बीच",
+      "keyword": "भारतीय जनता पार्टी",
       "mention_count": 7,
       "event_ids": [
-        "evt_6fa7ce0a1c",
-        "evt_72013345f1",
-        "evt_a5da733378",
-        "evt_b80b434afe",
-        "evt_981a3d3a80",
-        "evt_7357302af3",
-        "evt_de24762284"
+        "evt_36fc6ee074",
+        "evt_cf39bdde1d",
+        "evt_e1b6c6e4b4",
+        "evt_bf74bc3915",
+        "evt_0536d24da4",
+        "evt_d3ed99924f",
+        "evt_bde502e54e"
       ]
     },
     {
-      "keyword": "विवाद",
+      "keyword": "राहुल",
       "mention_count": 7,
       "event_ids": [
-        "evt_c0fc3af45a",
-        "evt_7d22881380",
-        "evt_170b7dc331",
-        "evt_404e0287db",
-        "evt_986c636226",
-        "evt_b3142d9e15",
-        "evt_1ac83c9a2c"
+        "evt_71fc4fa660",
+        "evt_d143258ff4",
+        "evt_831bda48a1",
+        "evt_5dc8898235",
+        "evt_913c8d061d",
+        "evt_5f3454e4e7",
+        "evt_35c3f0f25d"
       ]
     },
     {
@@ -1007,19 +1036,6 @@
         "evt_cf58f129e4",
         "evt_cb389f995f",
         "evt_1ce20b9218"
-      ]
-    },
-    {
-      "keyword": "हुए",
-      "mention_count": 7,
-      "event_ids": [
-        "evt_cf4933cb10",
-        "evt_76996d2d66",
-        "evt_cb7a5321a4",
-        "evt_de3d44d489",
-        "evt_4ea558ac6a",
-        "evt_f209450544",
-        "evt_c45a42dcb0"
       ]
     },
     {
@@ -1104,18 +1120,6 @@
         "evt_1298783c3f",
         "evt_9aa601c2f4",
         "evt_cf58f129e4"
-      ]
-    },
-    {
-      "keyword": "ट्रेड",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_0568ba42c7",
-        "evt_d23fb54945",
-        "evt_831bda48a1",
-        "evt_f56e2eff64",
-        "evt_981a3d3a80",
-        "evt_b122c3328b"
       ]
     },
     {
@@ -1215,27 +1219,15 @@
       ]
     },
     {
-      "keyword": "राहुल",
+      "keyword": "रुपये",
       "mention_count": 6,
       "event_ids": [
-        "evt_d143258ff4",
-        "evt_831bda48a1",
-        "evt_5dc8898235",
-        "evt_913c8d061d",
-        "evt_5f3454e4e7",
-        "evt_35c3f0f25d"
-      ]
-    },
-    {
-      "keyword": "राहुल गांधी",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_71fc4fa660",
-        "evt_44db7e3c52",
-        "evt_1d44798992",
-        "evt_691246a427",
-        "evt_e1b6c6e4b4",
-        "evt_dd52dc3c1f"
+        "evt_b1e877ddc3",
+        "evt_6b58dda34a",
+        "evt_a374ab1e56",
+        "evt_014894ed45",
+        "evt_a342c2fec9",
+        "evt_f9a933691f"
       ]
     },
     {
@@ -1299,6 +1291,18 @@
       ]
     },
     {
+      "keyword": "हुए",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_cf4933cb10",
+        "evt_cb7a5321a4",
+        "evt_de3d44d489",
+        "evt_4ea558ac6a",
+        "evt_f209450544",
+        "evt_c45a42dcb0"
+      ]
+    },
+    {
       "keyword": "आईपीएल",
       "mention_count": 5,
       "event_ids": [
@@ -1332,28 +1336,6 @@
       ]
     },
     {
-      "keyword": "एकता",
-      "mention_count": 5,
-      "event_ids": [
-        "evt_f89d2d8886",
-        "evt_caa912510f",
-        "evt_daeb5ef120",
-        "evt_3d96473408",
-        "evt_cef386a324"
-      ]
-    },
-    {
-      "keyword": "एक्सप्लेनर",
-      "mention_count": 5,
-      "event_ids": [
-        "evt_022ad4bdfd",
-        "evt_cc0e4da409",
-        "evt_5698e63a87",
-        "evt_f2d3c42772",
-        "evt_b18dd8e146"
-      ]
-    },
-    {
       "keyword": "कभी",
       "mention_count": 5,
       "event_ids": [
@@ -1362,6 +1344,17 @@
         "evt_85d7464cbb",
         "evt_c7f95185e1",
         "evt_ef7660cb73"
+      ]
+    },
+    {
+      "keyword": "करोड़",
+      "mention_count": 5,
+      "event_ids": [
+        "evt_b1e877ddc3",
+        "evt_db733c9d75",
+        "evt_40c25fa207",
+        "evt_917bea5571",
+        "evt_a342c2fec9"
       ]
     },
     {
@@ -1409,14 +1402,14 @@
       ]
     },
     {
-      "keyword": "जन्मदिन",
+      "keyword": "डील",
       "mention_count": 5,
       "event_ids": [
-        "evt_ab708e3512",
-        "evt_6808d04569",
-        "evt_cc6b9955e9",
-        "evt_0d568396f7",
-        "evt_f209450544"
+        "evt_71fc4fa660",
+        "evt_d23fb54945",
+        "evt_f56e2eff64",
+        "evt_981a3d3a80",
+        "evt_b122c3328b"
       ]
     },
     {
@@ -1552,14 +1545,14 @@
       ]
     },
     {
-      "keyword": "रुपये",
+      "keyword": "राहुल गांधी",
       "mention_count": 5,
       "event_ids": [
-        "evt_6b58dda34a",
-        "evt_a374ab1e56",
-        "evt_014894ed45",
-        "evt_a342c2fec9",
-        "evt_f9a933691f"
+        "evt_44db7e3c52",
+        "evt_1d44798992",
+        "evt_691246a427",
+        "evt_e1b6c6e4b4",
+        "evt_dd52dc3c1f"
       ]
     },
     {
@@ -1571,6 +1564,17 @@
         "evt_de25052f97",
         "evt_057dd5eea1",
         "evt_4a1ccc41e2"
+      ]
+    },
+    {
+      "keyword": "साइबर",
+      "mention_count": 5,
+      "event_ids": [
+        "evt_7b3a37c675",
+        "evt_c67de10ccb",
+        "evt_167da7c057",
+        "evt_ac08578300",
+        "evt_76ef7ca209"
       ]
     }
   ],
@@ -1625,7 +1629,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:17:19.283010Z"
+      "updated_at": "2026-12-16T15:49:55.570577Z"
     },
     {
       "event_id": "evt_fbf18dc2ea",
@@ -1677,35 +1681,33 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:17:18.820175Z"
+      "updated_at": "2026-12-16T15:49:54.771115Z"
     },
     {
       "event_id": "evt_b27d7c90b0",
       "language": "hi",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "अंजलि वर्मा: हथियार तस्करी केस में पंजाबी सिंगर की बढ़ीं मुश्किलें, इतने दिनों की न्यायिक हिरासत में भेजीं गईं",
-      "status_flag": "DEVELOPING",
+      "headline": "हथियार तस्करी मामले में पंजाबी सिंगर अंजलि वर्मा को चौदह दिन की न्यायिक हिरासत में भेजा गया",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "युद्ध और शांति",
-        "अंजलि",
-        "वर्मा",
-        "हथियार",
-        "तस्करी",
-        "केस"
+        "अंजलि वर्मा",
+        "हथियार तस्करी",
+        "पंजाबी सिंगर",
+        "किला कोर्ट"
       ],
       "consensus_brief": [
         {
-          "text": "पंजाबी सिंगर अंजलि वर्मा की मुश्किलें बढ़ती जा रही हैं। अंजलि को बुधवार को मुंबई की किला कोर्ट ने 14 दिन की न्यायिक हिरासत में भेज दिया है। बीते दिनों अंजलि हथियारों की तस्करी के मामले में गिरफ्तार हुई थी।",
+          "text": "हथियार तस्करी के मामले में गिरफ्तार पंजाबी सिंगर अंजलि वर्मा को मुंबई की किला कोर्ट ने 14 दिनों की न्यायिक हिरासत में भेज दिया है।",
           "supporting_source_ids": [
             "amar_ujala_ent_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "अंजलि वर्मा: हथियार तस्करी केस में पंजाबी सिंगर की बढ़ीं मुश्किलें, इतने दिनों की न्यायिक हिरासत में भेजीं गईं. पंजाबी सिंगर अंजलि वर्मा की मुश्किलें बढ़ती जा रही हैं। अंजलि को बुधवार को मुंबई की किला कोर्ट ने 14 दिन की",
+              "verbatim_quote": "अंजलि को बुधवार को मुंबई की किला कोर्ट ने 14 दिन की न्यायिक हिरासत में भेज दिया है।",
               "verified": true
             }
           ]
@@ -1721,43 +1723,41 @@
           "article_title": "अंजलि वर्मा: हथियार तस्करी केस में पंजाबी सिंगर की बढ़ीं मुश्किलें, इतने दिनों की न्यायिक हिरासत में भेजीं गईं",
           "canonical_url": "https://www.amarujala.com/entertainment/punjabi-singer-anjali-verma-sent-to-14-day-judicial-custody-in-illegal-arms-supply-case-2026-12-16",
           "published_at": "2026-12-15T22:53:39Z",
-          "focus_summary": "पंजाबी सिंगर अंजलि वर्मा की मुश्किलें बढ़ती जा रही हैं। अंजलि को बुधवार को मुंबई की किला कोर्ट ने 14 दिन की न्यायिक हिरासत में भेज दिया है। बीते दिनों अंजलि हथियारों की तस्करी के मामले में गिरफ्तार हुई थी।",
-          "unique_detail": null,
+          "focus_summary": "हथियार तस्करी केस में गिरफ्तार पंजाबी सिंगर अंजलि वर्मा को अदालत द्वारा न्यायिक हिरासत में भेजे जाने की जानकारी।",
+          "unique_detail": "मुंबई की किला कोर्ट द्वारा 14 दिन की न्यायिक हिरासत में भेजा जाना।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:17:17.631441Z"
+      "updated_at": "2026-12-16T15:49:53.805999Z"
     },
     {
       "event_id": "evt_4532769aa5",
       "language": "hi",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "अनन्या पांडे: ‘किंग’ के लिए सुहाना को दी कैसी सलाह? शनाया संग दोस्ती पर कही यह बड़ी बात",
-      "status_flag": "DEVELOPING",
+      "headline": "अनन्या पांडे ने सुहाना खान और शनाया कपूर के साथ अपनी गहरी दोस्ती और बॉलीवुड करियर पर की खुलकर बात",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "अनन्या",
-        "पांडे",
-        "किंग",
-        "सुहाना",
-        "कैसी",
-        "सलाह"
+        "अनन्या पांडे",
+        "सुहाना खान",
+        "शनाया कपूर",
+        "बॉलीवुड"
       ],
       "consensus_brief": [
         {
-          "text": "अनन्या पांडे, सुहाना खान और शनाया कपूर बॉलीवुड की बेस्ट फ्रेंड्स में गिनी जाती हैं। जहां अनन्या अभिनेत्री बन चुकी हैं वहीं सुहाना खान और शनाया कपूर ने इंडस्ट्री में अब कदम रखा है।",
+          "text": "अनन्या पांडे, सुहाना खान और शनाया कपूर को बॉलीवुड की बेहतरीन दोस्तों में गिना जाता है, जहां अनन्या पहले ही अभिनेत्री बन चुकी हैं और सुहाना तथा शनाया ने अब इंडस्ट्री में कदम रखा है।",
           "supporting_source_ids": [
             "amar_ujala_ent_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "अनन्या पांडे: ‘किंग’ के लिए सुहाना को दी कैसी सलाह? शनाया संग दोस्ती पर कही यह बड़ी बात. अनन्या पांडे, सुहाना खान और शनाया कपूर बॉलीवुड की बेस्ट फ्रेंड्स में गिनी जाती हैं। जहां अनन्या अभिनेत्री बन चुकी हैं वहीं सुहाना ख",
+              "verbatim_quote": "अनन्या पांडे, सुहाना खान और शनाया कपूर बॉलीवुड की बेस्ट फ्रेंड्स में गिनी जाती हैं।",
               "verified": true
             }
           ]
@@ -1773,43 +1773,42 @@
           "article_title": "अनन्या पांडे: ‘किंग’ के लिए सुहाना को दी कैसी सलाह? शनाया संग दोस्ती पर कही यह बड़ी बात",
           "canonical_url": "https://www.amarujala.com/entertainment/bollywood/ananya-panday-shared-she-has-no-advice-for-friend-suhana-khan-because-of-shahrukh-khan-amid-king-release-2026-12-16",
           "published_at": "2026-12-15T23:23:41Z",
-          "focus_summary": "अनन्या पांडे, सुहाना खान और शनाया कपूर बॉलीवुड की बेस्ट फ्रेंड्स में गिनी जाती हैं। जहां अनन्या अभिनेत्री बन चुकी हैं वहीं सुहाना खान और शनाया कपूर ने इंडस्ट्री में अब कदम रखा है।",
-          "unique_detail": null,
+          "focus_summary": "अनन्या पांडे ने सुहाना खान और शनाया कपूर के साथ अपनी दोस्ती और उनके बॉलीवुड सफर पर चर्चा की।",
+          "unique_detail": "सुहाना खान और शनाया कपूर ने अब फिल्म इंडस्ट्री में कदम रखा है जबकि अनन्या पांडे पहले ही अभिनेत्री बन चुकी हैं।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:17:17.190998Z"
+      "updated_at": "2026-12-16T15:49:51.325172Z"
     },
     {
       "event_id": "evt_f89d2d8886",
       "language": "hi",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "एकता ऑफिस फायरिंग केस: रामदास आठवले, रोहित पवार समेत कई नेताओं के बयान आए सामने, घटना पर दिया कड़ा रिएक्शन",
+      "headline": "एकता कपूर के प्रोडक्शन हाउस के बाहर फायरिंग मामले में नेताओं की तीखी प्रतिक्रिया",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "एकता",
-        "ऑफिस",
-        "फायरिंग",
-        "केस",
-        "रामदास",
-        "आठवले"
+        "एकता कपूर",
+        "बालाजी टेलीफिल्म्स",
+        "रामदास आठवले",
+        "रोहित पवार",
+        "मुंबई पुलिस"
       ],
       "consensus_brief": [
         {
-          "text": "मंगलवार रात मुंबई में एकता कपूर के प्रोडक्शन हाउस बालाजी टेलीफिल्म्स के ऑफिस के बाहर फायरिंग हुई। अब यह पूरा मामला राजनीतिक रंग लेता जा रहा है। घटना के बाद मंत्रियों और नेताओं ने सरकार से सख्त कार्रवाई की मांग की है।",
+          "text": "मुंबई में एकता कपूर के प्रोडक्शन हाउस बालाजी टेलीफिल्म्स के कार्यालय के बाहर मंगलवार रात को फायरिंग की घटना घटी, जिसके बाद यह मामला राजनीतिक रंग ले चुका है।",
           "supporting_source_ids": [
             "amar_ujala_ent_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "एकता ऑफिस फायरिंग केस: रामदास आठवले, रोहित पवार समेत कई नेताओं के बयान आए सामने, घटना पर दिया कड़ा रिएक्शन. मंगलवार रात मुंबई में एकता कपूर के प्रोडक्शन हाउस बालाजी टेलीफिल्म्स के ऑफिस के बाहर फायरिंग हुई। अब यह पूरा माम",
+              "verbatim_quote": "मंगलवार रात मुंबई में एकता कपूर के प्रोडक्शन हाउस बालाजी टेलीफिल्म्स के ऑफिस के बाहर फायरिंग हुई।",
               "verified": true
             }
           ]
@@ -1825,15 +1824,15 @@
           "article_title": "एकता ऑफिस फायरिंग केस: रामदास आठवले, रोहित पवार समेत कई नेताओं के बयान आए सामने, घटना पर दिया कड़ा रिएक्शन",
           "canonical_url": "https://www.amarujala.com/entertainment/ramdas-athawale-urges-police-to-take-action-against-lawrence-bishnoi-gang-after-balaji-telefilms-firing-2026-12-16",
           "published_at": "2026-12-15T23:26:27Z",
-          "focus_summary": "मंगलवार रात मुंबई में एकता कपूर के प्रोडक्शन हाउस बालाजी टेलीफिल्म्स के ऑफिस के बाहर फायरिंग हुई। अब यह पूरा मामला राजनीतिक रंग लेता जा रहा है। घटना के बाद मंत्रियों और नेताओं ने सरकार से सख्त कार्रवाई की मांग की है।",
-          "unique_detail": null,
+          "focus_summary": "मुंबई में एकता कपूर के बालाजी टेलीफिल्म्स ऑफिस के बाहर हुई फायरिंग और उस पर नेताओं की राजनीतिक प्रतिक्रिया।",
+          "unique_detail": "घटना मंगलवार रात को हुई और रामदास आठवले तथा रोहित पवार ने इस पर कड़ा रिएक्शन दिया है।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:17:12.480976Z"
+      "updated_at": "2026-12-16T15:49:44.667531Z"
     },
     {
       "event_id": "evt_4abf9672b0",
@@ -1885,7 +1884,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:17:11.602338Z"
+      "updated_at": "2026-12-16T15:49:43.115116Z"
     },
     {
       "event_id": "evt_464637667f",
@@ -1937,20 +1936,20 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:17:11.061860Z"
+      "updated_at": "2026-12-16T15:49:28.082523Z"
     },
     {
       "event_id": "evt_ab708e3512",
       "language": "hi",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "हर्षवर्धन राणे ने फैंस के बीच मनाया अपना 43वां जन्मदिन, केक काटकर जताया प्यार",
+      "headline": "बॉलीवुड अभिनेता हर्षवर्धन राणे ने फैंस के बीच मनाया अपना 43वां जन्मदिन",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "हर्षवर्धन राणे",
-        "जन्मदिन",
+        "अमर उजाला",
         "बॉलीवुड अभिनेता"
       ],
       "consensus_brief": [
@@ -1978,43 +1977,41 @@
           "article_title": "हर्षवर्धन राणे बर्थडे: एक्टर ने फैंस के बीच मनाया जन्मदिन, केक काटकर जताया प्यार; वायरल हुए वीडियो",
           "canonical_url": "https://www.amarujala.com/entertainment/bollywood/harshvardhan-rane-celebrates-birthday-with-fans-cuts-cake-with-paps-videos-go-viral-2026-12-16",
           "published_at": "2026-12-16T02:41:47Z",
-          "focus_summary": "हर्षवर्धन राणे ने अपना 43वां जन्मदिन फैंस के बीच मनाया और केक काटा।",
-          "unique_detail": "एक्टर के जन्मदिन के वीडियो सोशल मीडिया पर वायरल हुए हैं।",
+          "focus_summary": "हर्षवर्धन राणे के जन्मदिन के जश्न और उनके वीडियो के वायरल होने की जानकारी।",
+          "unique_detail": "अभिनेता ने अपने 43वें जन्मदिन पर फैंस के बीच केक काटकर प्यार जताया।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:17:01.224190Z"
+      "updated_at": "2026-12-16T15:49:27.214039Z"
     },
     {
       "event_id": "evt_022ad4bdfd",
       "language": "hi",
       "section": "weekly_editorial",
       "sport_tag": null,
-      "headline": "एक्सप्लेनर: जिसके नाम पर उत्तर प्रदेश में चुनाव से पहले मचा है घमासान, क्या है उस जिन्ना की असल कहानी?",
+      "headline": "उत्तर प्रदेश विधानसभा चुनाव से पहले मोहम्मद अली जिन्ना के नाम पर छिड़ा राजनीतिक घमासान",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "नीति और चुनाव",
-        "एक्सप्लेनर",
-        "जिसके",
-        "नाम",
-        "उत्तर",
-        "प्रदेश"
+        "उत्तर प्रदेश",
+        "मोहम्मद अली जिन्ना",
+        "राजनीतिक घमासान",
+        "चुनाव"
       ],
       "consensus_brief": [
         {
-          "text": "Who Was Muhammad Ali Jinnah Why His Name Has Triggered a Political Row in Uttar Pradesh Explainer- एक्सप्लेनर: जिसके नाम पर उत्तर प्रदेश में चुनाव से पहले मचा है घमासान, क्या है उस जिन्ना की असल कहानी?",
+          "text": "उत्तर प्रदेश में चुनाव से ठीक पहले मोहम्मद अली जिन्ना के नाम को लेकर राजनीतिक घमासान मचा हुआ है और उनकी असल कहानी को लेकर चर्चा तेज हो गई है।",
           "supporting_source_ids": [
             "amar_ujala_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_hi",
-              "verbatim_quote": "एक्सप्लेनर: जिसके नाम पर उत्तर प्रदेश में चुनाव से पहले मचा है घमासान, क्या है उस जिन्ना की असल कहानी?. Who Was Muhammad Ali Jinnah Why His Name Has Triggered a Political Row in Uttar Pradesh Explainer- एक्सप्लेनर: जिसके",
+              "verbatim_quote": "एक्सप्लेनर: जिसके नाम पर उत्तर प्रदेश में चुनाव से पहले मचा है घमासान, क्या है उस जिन्ना की असल कहानी?",
               "verified": true
             }
           ]
@@ -2030,65 +2027,15 @@
           "article_title": "एक्सप्लेनर: जिसके नाम पर उत्तर प्रदेश में चुनाव से पहले मचा है घमासान, क्या है उस जिन्ना की असल कहानी?",
           "canonical_url": "https://www.amarujala.com/election/who-was-muhammad-ali-jinnah-why-his-name-has-triggered-a-political-row-in-uttar-pradesh-explainer-2026-12-16",
           "published_at": "2026-12-16T01:28:01Z",
-          "focus_summary": "Who Was Muhammad Ali Jinnah Why His Name Has Triggered a Political Row in Uttar Pradesh Explainer- एक्सप्लेनर: जिसके नाम पर उत्तर प्रदेश में चुनाव से पहले मचा है घमासान, क्या है उस जिन्ना की असल कहानी?",
-          "unique_detail": null,
+          "focus_summary": "उत्तर प्रदेश में चुनावों से पहले मोहम्मद अली जिन्ना के नाम पर हो रहे राजनीतिक विवाद और उनकी पृष्ठभूमि पर प्रकाश डाला गया है।",
+          "unique_detail": "जिन्ना के नाम पर उत्तर प्रदेश चुनाव से पहले घмаसान मचने की बात कही गई है।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:16:59.816951Z"
-    },
-    {
-      "event_id": "evt_c3b83c52ff",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "बलूचिस्तान लिबरेशन फ्रंट का बड़ा दावा, पाकिस्तान कोस्ट गार्ड मुख्यालय पर हमले में 53 सैनिक ढेर",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बलूचिस्तान",
-        "पाकिस्तान कोस्ट गार्ड",
-        "बीएलएफ",
-        "पाकिस्तानी सैनिक"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बलूचिस्तान लिबरेशन फ्रंट (बीएलएफ) ने पाकिस्तान कोस्ट गार्ड मुख्यालय पर हमले का दावा किया है, जिसमें 53 पाकिस्तानी सैनिकों के मारे जाने की बात कही गई है।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "बलूचिस्तान में बीएलएफ का बड़ा दावा: पाकिस्तान कोस्ट गार्ड मुख्यालय पर हमला, मार गिराए 53 पाकिस्तानी सैनिक.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "बलूचिस्तान में बीएलएफ का बड़ा दावा: पाकिस्तान कोस्ट गार्ड मुख्यालय पर हमला, मार गिराए 53 पाकिस्तानी सैनिक",
-          "canonical_url": "https://www.amarujala.com/world/balochistan-blf-claim-killed-many-pakistan-soldiers-attack-on-coast-guard-headquarter-2026-12-16",
-          "published_at": "2026-12-15T20:17:21Z",
-          "focus_summary": "बीएलएफ द्वारा पाकिस्तान कोस्ट गार्ड मुख्यालय पर किए गए हमले और उसमें 53 सैनिकों के मारे जाने की जानकारी दी गई है।",
-          "unique_detail": "हमले में 53 पाकिस्तानी सैनिकों के मारे जाने का विशिष्ट दावा किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:16:58.058368Z"
+      "updated_at": "2026-12-16T15:49:25.296768Z"
     },
     {
       "event_id": "evt_ae2391e27a",
@@ -2140,33 +2087,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:16:51.520696Z"
+      "updated_at": "2026-12-16T15:49:19.350438Z"
     },
     {
       "event_id": "evt_13da039215",
       "language": "hi",
       "section": "international",
       "sport_tag": null,
-      "headline": "उत्तर कोरिया ने समुद्र की ओर दागी मिसाइलें, किम जोंग उन की धमकी से बढ़ा क्षेत्रीय तनाव",
-      "status_flag": "BREAKING",
+      "headline": "तनाव: उत्तर कोरिया ने समुद्र की ओर दागी मिसाइलें, किम जोंग उन की धमकी से भड़का दक्षिण कोरिया",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "उत्तर कोरिया",
-        "किम जोंग उन",
-        "दक्षिण कोरिया",
+        "कोरिया",
+        "तनाव",
+        "उत्तर",
+        "समुद्र",
+        "दागी",
         "मिसाइलें"
       ],
       "consensus_brief": [
         {
-          "text": "उत्तर कोरिया द्वारा समुद्र की ओर मिसाइलें दागे जाने के बाद दक्षिण कोरिया भड़क गया है और क्षेत्र में तनाव बढ़ गया है।",
+          "text": "तनाव: उत्तर कोरिया ने समुद्र की ओर दागी मिसाइलें, किम जोंग उन की धमकी से भड़का दक्षिण कोरिया",
           "supporting_source_ids": [
             "amar_ujala_world_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "तनाव: उत्तर कोरिया ने समुद्र की ओर दागी मिसाइलें, किम जोंग उन की धमकी से भड़का दक्षिण कोरिया",
+              "verbatim_quote": "तनाव: उत्तर कोरिया ने समुद्र की ओर दागी मिसाइलें, किम जोंग उन की धमकी से भड़का दक्षिण कोरिया. तनाव: उत्तर कोरिया ने समुद्र की ओर दागी मिसाइलें, किम जोंग उन की धमकी से भड़का दक्षिण कोरिया",
               "verified": true
             }
           ]
@@ -2182,15 +2131,15 @@
           "article_title": "तनाव: उत्तर कोरिया ने समुद्र की ओर दागी मिसाइलें, किम जोंग उन की धमकी से भड़का दक्षिण कोरिया",
           "canonical_url": "https://www.amarujala.com/world/tension-arise-south-korea-says-north-korea-has-launched-unidentified-projectile-toward-sea-2026-12-16",
           "published_at": "2026-12-15T21:34:37Z",
-          "focus_summary": "उत्तर कोरिया द्वारा मिसाइलें दागे जाने और किम जोंग उन की धमकी के कारण दक्षिण कोरिया के साथ तनाव की स्थिति उत्पन्न हो गई है।",
-          "unique_detail": "उत्तर कोरिया ने समुद्र की ओर मिसाइलें दागी हैं।",
+          "focus_summary": "तनाव: उत्तर कोरिया ने समुद्र की ओर दागी मिसाइलें, किम जोंग उन की धमकी से भड़का दक्षिण कोरिया",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:16:50.124025Z"
+      "updated_at": "2026-12-16T15:49:13.701219Z"
     },
     {
       "event_id": "evt_c0fc3af45a",
@@ -2242,7 +2191,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:16:45.860164Z"
+      "updated_at": "2026-12-16T15:49:13.480059Z"
     },
     {
       "event_id": "evt_c2a3308570",
@@ -2294,33 +2243,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:16:41.350791Z"
+      "updated_at": "2026-12-16T15:49:12.031820Z"
     },
     {
       "event_id": "evt_ee596e0d89",
       "language": "hi",
       "section": "international",
       "sport_tag": null,
-      "headline": "अमेरिकी रोक के बावजूद एनवीडिया चिप्स के लिए चीन की सेना ने किए तीन साल में तीन सौ से अधिक सौदे",
+      "headline": "एनवीडिया विवाद: चीन की सेना को इन चिप की जरूरत क्यों, अमेरिकी रोक के बावजूद तीन साल में किए 304 सौदे?",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
+        "चीन",
         "एनवीडिया",
-        "चीन की सेना",
-        "अमेरिकी रोक",
-        "चिप सौदे"
+        "विवाद",
+        "सेना",
+        "चिप",
+        "जरूरत"
       ],
       "consensus_brief": [
         {
-          "text": "अमेरिकी प्रतिबंधों और रोक के बावजूद, चीन की सेना ने पिछले तीन वर्षों में एनवीडिया चिप्स के लिए 304 सौदे किए हैं।",
+          "text": "एनवीडिया विवाद: चीन की सेना को इस चिप की जरूरत क्यों, अमेरिकी रोक के बावजूद तीन साल में किए 304 सौदे? china military nvidia chips 304 deals despite us ban Reports",
           "supporting_source_ids": [
             "amar_ujala_world_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "अमेरिकी रोक के बावजूद तीन साल में किए 304 सौदे?",
+              "verbatim_quote": "एनवीडिया विवाद: चीन की सेना को इन चिप की जरूरत क्यों, अमेरिकी रोक के बावजूद तीन साल में किए 304 सौदे?. एनवीडिया विवाद: चीन की सेना को इस चिप की जरूरत क्यों, अमेरिकी रोक के बावजूद तीन साल में किए 304 सौदे? china military",
               "verified": true
             }
           ]
@@ -2336,43 +2287,41 @@
           "article_title": "एनवीडिया विवाद: चीन की सेना को इन चिप की जरूरत क्यों, अमेरिकी रोक के बावजूद तीन साल में किए 304 सौदे?",
           "canonical_url": "https://www.amarujala.com/world/china-military-nvidia-chips-304-deals-despite-us-ban-reports-2026-12-16",
           "published_at": "2026-12-16T00:25:40Z",
-          "focus_summary": "अमेरिकी प्रतिबंधों को दरकिनार करते हुए चीनी सेना द्वारा एनवीडिया चिप्स के संबंध में किए गए भारी संख्या में सौदों पर प्रकाश डाला गया है।",
-          "unique_detail": "तीन साल की अवधि में कुल 304 सौदे किए जाने का मामला सामने आया है।",
+          "focus_summary": "एनवीडिया विवाद: चीन की सेना को इस चिप की जरूरत क्यों, अमेरिकी रोक के बावजूद तीन साल में किए 304 सौदे? china military nvidia chips 304 deals despite us ban Reports",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:16:35.612873Z"
+      "updated_at": "2026-12-16T15:49:11.057697Z"
     },
     {
       "event_id": "evt_4346cf44ac",
       "language": "hi",
       "section": "international",
       "sport_tag": null,
-      "headline": "ट्रंप को बताया गुस्सैल चिड़िया: लीक मेमो से क्यों मचा बवाल? ब्रिटिश पीएम बर्नहम ने दी सख्त कार्रवाई की चेतावनी",
-      "status_flag": "DEVELOPING",
+      "headline": "ब्रिटिश प्रधानमंत्री बर्नहम ने लीक मेमो पर डोनाल्ड ट्रंप के खिलाफ सख्त कार्रवाई की चेतावनी दी",
+      "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "ट्रंप",
-        "गुस्सैल",
-        "चिड़िया",
-        "लीक",
-        "मेमो",
-        "मचा"
+        "ब्रिटिश प्रधानमंत्री",
+        "डोनाल्ड ट्रंप",
+        "लीक मेमो",
+        "बर्नहम"
       ],
       "consensus_brief": [
         {
-          "text": "ट्रंप को बताया गुस्सैल चिड़िया: लीक मेमो से क्यों मचा बवाल? ब्रिटिश पीएम बर्नहम ने दी सख्त कार्रवाई की चेतावनी- Trump dubbed an angry bird Why did leaked memo spark an uproar British PM Burnham warns of stern action",
+          "text": "ब्रिटिश पीएम बर्नहम ने एक लीक हुए मेमो को लेकर तीखी प्रतिक्रिया दी है जिसमें डोनाल्ड ट्रंप को 'गुस्सैल चिड़िया' कहा गया था, और इस मामले पर सख्त कार्रवाई की चेतावनी दी है।",
           "supporting_source_ids": [
             "amar_ujala_world_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "ट्रंप को बताया गुस्सैल चिड़िया: लीक मेमो से क्यों मचा बवाल? ब्रिटिश पीएम बर्नहम ने दी सख्त कार्रवाई की चेतावनी. ट्रंप को बताया गुस्सैल चिड़िया: लीक मेमो से क्यों मचा बवाल? ब्रिटिश पीएम बर्नहम ने दी सख्त कार्रवाई की चेताव",
+              "verbatim_quote": "ब्रिटिश पीएम बर्नहम ने दी सख्त कार्रवाई की चेतावनी",
               "verified": true
             }
           ]
@@ -2388,7 +2337,59 @@
           "article_title": "ट्रंप को बताया गुस्सैल चिड़िया: लीक मेमो से क्यों मचा बवाल? ब्रिटिश पीएम बर्नहम ने दी सख्त कार्रवाई की चेतावनी",
           "canonical_url": "https://www.amarujala.com/world/trump-dubbed-an-angry-bird-why-did-leaked-memo-spark-an-uproar-british-pm-burnham-warns-of-stern-action-2026-12-16",
           "published_at": "2026-12-16T01:24:22Z",
-          "focus_summary": "ट्रंप को बताया गुस्सैल चिड़िया: लीक मेमो से क्यों मचा बवाल? ब्रिटिश पीएम बर्नहम ने दी सख्त कार्रवाई की चेतावनी- Trump dubbed an angry bird Why did leaked memo spark an uproar British PM Burnham warns of stern action",
+          "focus_summary": "लीक मेमो में डोनाल्ड ट्रंप को गुस्सैल चिड़िया कहे जाने पर ब्रिटिश पीएम बर्नहम ने नाराजगी जताई और सख्त कार्रवाई की बात कही।",
+          "unique_detail": "मेमो में ट्रंप को 'गुस्सैल चिड़िया' की संज्ञा दी गई है जिसके बाद विवाद और बवाल मच गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:49:09.462617Z"
+    },
+    {
+      "event_id": "evt_b1e877ddc3",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "एनवीडिया विवाद: अमेरिका में ₹1,840 करोड़ रुपये की चिप बरामद, दो आरोपी गिरफ्तार; कब और कैसे हुई थी चोरी?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "एनवीडिया",
+        "विवाद",
+        "करोड़",
+        "रुपये",
+        "चिप"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एनवीडिया विवाद: अमेरिका में ₹1,840 करोड़ रुपये की चिप बरामद, दो आरोपी गिरफ्तार; कब और कैसे हुई थी चोरी?",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "एनवीडिया विवाद: अमेरिका में ₹1,840 करोड़ रुपये की चिप बरामद, दो आरोपी गिरफ्तार; कब और कैसे हुई थी चोरी?. एनवीडिया विवाद: अमेरिका में ₹1,840 करोड़ रुपये की चिप बरामद, दो आरोपी गिरफ्तार; कब और कैसे हुई थी चोरी?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "एनवीडिया विवाद: अमेरिका में ₹1,840 करोड़ रुपये की चिप बरामद, दो आरोपी गिरफ्तार; कब और कैसे हुई थी चोरी?",
+          "canonical_url": "https://www.amarujala.com/world/200-million-dollar-stolen-nvidia-chips-recovered-in-california-two-arrested-2026-12-16",
+          "published_at": "2026-12-16T02:24:03Z",
+          "focus_summary": "एनवीडिया विवाद: अमेरिका में ₹1,840 करोड़ रुपये की चिप बरामद, दो आरोपी गिरफ्तार; कब और कैसे हुई थी चोरी?",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -2396,34 +2397,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:16:28.812844Z"
+      "updated_at": "2026-12-16T15:49:08.250372Z"
     },
     {
       "event_id": "evt_71fc4fa660",
       "language": "hi",
       "section": "international",
       "sport_tag": null,
-      "headline": "भारत-अमेरिका ट्रेड डील को लेकर भाजपा और कांग्रेस आमने-सामने, राहुल गांधी के बयानों पर गरमाई सियासत",
-      "status_flag": "CONFIRMED",
+      "headline": "ट्रेड डील पर भाजपा बोली- राहुल झूठ फैला रहे:उन्हें रोने की आदत; कांग्रेस ने कहा- अब मेक इन इंडिया नहीं, बाय फ्रॉम अमेरिका होगा",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "भारतीय जनता पार्टी",
-        "भारतीय राष्ट्रीय कांग्रेस",
-        "राहुल गांधी",
-        "संबित पात्रा",
-        "जयराम रमेश"
+        "अमेरिका",
+        "ट्रेड",
+        "डील",
+        "भाजपा",
+        "बोली",
+        "राहुल"
       ],
       "consensus_brief": [
         {
-          "text": "भारत-अमेरिका ट्रेड डील को लेकर भाजपा और कांग्रेस के बीच तीखा आरोप-प्रत्यारोप चल रहा है, जहां कांग्रेस ने सरकार पर अमेरिका से आयात बढ़ाने का आरोप लगाया है, वहीं भाजपा ने राहुल गांधी पर भ्रम फैलाने की बात कही है।",
+          "text": "भारत-अमेरिका ट्रेड डील को लेकर भाजपा और कांग्रेस के बीच आरोप-प्रत्यारोप जारी है। भाजपा सांसद संबित पात्रा ने दिल्ली में प्रेस कॉन्फ्रेंस के दौरान राहुल गांधी पर भ्रम फैलाने का आरोप लगाया। उन्होंने कहा- राहुल को हर मुद्दे पर रोने की आदत है। उन्हें देशहित में होने वाला कोई फैसला...",
           "supporting_source_ids": [
             "dainik_bhaskar_hi"
           ],
           "quotes": [
             {
               "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "भारत-अमेरिका ट्रेड डील को लेकर भाजपा और कांग्रेस के बीच आरोप-प्रत्यारोप जारी है।",
+              "verbatim_quote": "ट्रेड डील पर भाजपा बोली- राहुल झूठ फैला रहे:उन्हें रोने की आदत; कांग्रेस ने कहा- अब मेक इन इंडिया नहीं, बाय फ्रॉम अमेरिका होगा. भारत-अमेरिका ट्रेड डील को लेकर भाजपा और कांग्रेस के बीच आरोप-प्रत्यारोप जारी है। भाजपा सांसद",
               "verified": true
             }
           ]
@@ -2439,40 +2441,43 @@
           "article_title": "ट्रेड डील पर भाजपा बोली- राहुल झूठ फैला रहे:उन्हें रोने की आदत; कांग्रेस ने कहा- अब मेक इन इंडिया नहीं, बाय फ्रॉम अमेरिका होगा",
           "canonical_url": "https://www.bhaskar.com/g/national/news/india-us-trade-deal-controversy-modi-rahul-gandhi-bj-congress-list-140001914.html",
           "published_at": "2026-12-16T05:41:27Z",
-          "focus_summary": "ट्रेड डील और राहुल गांधी के बयानों को लेकर भाजपा और कांग्रेस के नेताओं के बीच प्रेस कॉन्फ्रेंस और रैलियों में तीखी बयानबाजी हुई।",
-          "unique_detail": "संबित पात्रा ने राहुल गांधी के पुराने बयानों (सर्जिकल स्ट्राइक, सेना के अपमान और राफेल डील) का जिक्र करते हुए उन पर पलटवार किया।",
+          "focus_summary": "भारत-अमेरिका ट्रेड डील को लेकर भाजपा और कांग्रेस के बीच आरोप-प्रत्यारोप जारी है। भाजपा सांसद संबित पात्रा ने दिल्ली में प्रेस कॉन्फ्रेंस के दौरान राहुल गांधी पर भ्रम फैलाने का आरोप लगाया। उन्होंने कहा- राहुल को हर मुद्दे पर रोने की आदत है। उन्हें देशहित में...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:16:22.679004Z"
+      "updated_at": "2026-12-16T15:49:07.776041Z"
     },
     {
       "event_id": "evt_0a9f032350",
       "language": "hi",
       "section": "environment_climate",
       "sport_tag": null,
-      "headline": "जलवायु परिवर्तन से निपटने के प्रयासों के लिए भारत को मिला प्रतिष्ठित संयुक्त राष्ट्र पुरस्कार",
-      "status_flag": "CONFIRMED",
+      "headline": "जलवायु परिवर्तन: भारत को मिला यूएन अवॉर्ड; फिजी में ऐसा क्या किया, जिसकी दुनियाभर में हो रही सराहना?",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "जलवायु परिवर्तन",
-        "संयुक्त राष्ट्र",
-        "भारत"
+        "भारत",
+        "पर्यावरण और जलवायु",
+        "जलवायु",
+        "परिवर्तन",
+        "यूएन",
+        "अवॉर्ड"
       ],
       "consensus_brief": [
         {
-          "text": "जलवायु परिवर्तन के क्षेत्र में किए गए कार्यों के लिए भारत को संयुक्त राष्ट्र का एक महत्वपूर्ण पुरस्कार प्राप्त हुआ है।",
+          "text": "जलवायु परिवर्तन: भारत को मिला यूएन अवॉर्ड, फिजी में ऐसा क्या किया, जिसकी दुनियाभर में हो रही सराहना?",
           "supporting_source_ids": [
             "amar_ujala_world_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "जलवायु परिवर्तन: भारत को मिला यूएन अवॉर्ड; फिजी में ऐसा क्या किया, जिसकी दुनियाभर में हो रही सराहना?",
+              "verbatim_quote": "जलवायु परिवर्तन: भारत को मिला यूएन अवॉर्ड; फिजी में ऐसा क्या किया, जिसकी दुनियाभर में हो रही सराहना?. जलवायु परिवर्तन: भारत को मिला यूएन अवॉर्ड, फिजी में ऐसा क्या किया, जिसकी दुनियाभर में हो रही सराहना?",
               "verified": true
             }
           ]
@@ -2488,54 +2493,43 @@
           "article_title": "जलवायु परिवर्तन: भारत को मिला यूएन अवॉर्ड; फिजी में ऐसा क्या किया, जिसकी दुनियाभर में हो रही सराहना?",
           "canonical_url": "https://www.amarujala.com/world/climate-change-india-receives-a-un-award-for-fiji-disaster-insurance-scheme-earning-global-praise-2026-12-16",
           "published_at": "2026-12-15T20:39:54Z",
-          "focus_summary": "भारत को जलवायु परिवर्तन के क्षेत्र में उत्कृष्ट कार्यों के लिए संयुक्त राष्ट्र पुरस्कार मिलने की जानकारी दी गई है।",
-          "unique_detail": "फिजी में किए गए कार्यों की दुनियाभर में सराहना हो रही है।",
+          "focus_summary": "जलवायु परिवर्तन: भारत को मिला यूएन अवॉर्ड, फिजी में ऐसा क्या किया, जिसकी दुनियाभर में हो रही सराहना?",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:16:15.885256Z"
+      "updated_at": "2026-12-16T15:49:06.074574Z"
     },
     {
       "event_id": "evt_234c5e4b51",
       "language": "hi",
       "section": "environment_climate",
       "sport_tag": null,
-      "headline": "एक जनवरी 2027 से पुरानी गाड़ियों की खरीद-बिक्री के नियम बदलेंगे, बकाया चालान होने पर नहीं होगा मालिकाना हक ट्रांसफर",
-      "status_flag": "CONFIRMED",
+      "headline": "1 जनवरी से पुरानी गाड़ियां खरीदने-बेचने के नए नियम:पुरानी गाड़ियां ऑनलाइन ट्रांसफर कर सकेंगे, चालान बाकी तो डील नहीं होगी",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "सड़क परिवहन और राजमार्ग मंत्रालय",
-        "वाहन पोर्टल",
-        "पुरानी गाड़ियां",
-        "फॉर्म 29C"
+        "पुरानी",
+        "गाड़ियां",
+        "जनवरी",
+        "खरीदने",
+        "बेचने",
+        "नियम"
       ],
       "consensus_brief": [
         {
-          "text": "देश में एक जनवरी 2027 से पुरानी गाड़ियों की खरीद-बिक्री के नए नियम लागू होंगे, जिसके तहत चालान या अन्य बकाया होने पर मालिकाना हक ट्रांसफर नहीं किया जाएगा।",
+          "text": "देश में एक जनवरी 2027 से पुरानी गाड़ियों की खरीद-बिक्री के नियम बदल जाएंगे। चालान या कोई दूसरी फीस बकाया है तो मालिकाना हक ट्रांसफर नहीं होगा। वैलिड आरसी, इंश्योरेंस और प्रदूषण नियंत्रण प्रमाणपत्र (PUC) होना जरूरी होगा। सड़क परिवहन और राजमार्ग मंत्रालय ने 11 दिसंबर को इसकी अधि...",
           "supporting_source_ids": [
             "dainik_bhaskar_hi"
           ],
           "quotes": [
             {
               "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "देश में एक जनवरी 2027 से पुरानी गाड़ियों की खरीद-बिक्री के नियम बदल जाएंगे। चालान या कोई दूसरी फीस बकाया है तो मालिकाना हक ट्रांसफर नहीं होगा।",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "सड़क परिवहन और राजमार्ग मंत्रालय ने 11 दिसंबर को इसकी अधिसूचना जारी की है, जिसके अनुसार गाड़ी बेचने की सूचना वाहन पोर्टल पर ऑनलाइन देनी होगी।",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "सड़क परिवहन और राजमार्ग मंत्रालय ने 11 दिसंबर को इसकी अधिसूचना जारी की है। इसके मुताबिक गाड़ी बेचने की सूचना वाहन पोर्टल पर ऑनलाइन देनी होगी।",
+              "verbatim_quote": "1 जनवरी से पुरानी गाड़ियां खरीदने-बेचने के नए नियम:पुरानी गाड़ियां ऑनलाइन ट्रांसफर कर सकेंगे, चालान बाकी तो डील नहीं होगी. देश में एक जनवरी 2027 से पुरानी गाड़ियों की खरीद-बिक्री के नियम बदल जाएंगे। चालान या कोई दूसरी फी",
               "verified": true
             }
           ]
@@ -2551,15 +2545,15 @@
           "article_title": "1 जनवरी से पुरानी गाड़ियां खरीदने-बेचने के नए नियम:पुरानी गाड़ियां ऑनलाइन ट्रांसफर कर सकेंगे, चालान बाकी तो डील नहीं होगी",
           "canonical_url": "https://www.bhaskar.com/g/national/news/used-car-transfer-rules-online-india-vehicle-portal-guidelines-140000500.html",
           "published_at": "2026-12-16T00:40:00Z",
-          "focus_summary": "1 जनवरी 2027 से पुरानी गाड़ियों के ट्रांसफर और खरीद-बिक्री के नए नियमों की घोषणा, जिसमें चालान क्लियर होना और फॉर्म 29C भरना अनिवार्य है।",
-          "unique_detail": "फॉर्म जमा करने के 6 महीने में ओनरशिप ट्रांसफर न होने पर गाड़ी स्वतः डीलर के नाम हो जाएगी, और डीलर सर्टिफिकेट की फीस ₹50 हजार तय की गई है।",
+          "focus_summary": "देश में एक जनवरी 2027 से पुरानी गाड़ियों की खरीद-बिक्री के नियम बदल जाएंगे। चालान या कोई दूसरी फीस बकाया है तो मालिकाना हक ट्रांसफर नहीं होगा। वैलिड आरसी, इंश्योरेंस और प्रदूषण नियंत्रण प्रमाणपत्र (PUC) होना जरूरी होगा। सड़क परिवहन और राजमार्ग मंत्रालय ने 1...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:16:03.138654Z"
+      "updated_at": "2026-12-16T15:49:05.383698Z"
     },
     {
       "event_id": "evt_a92072f216",
@@ -2611,27 +2605,26 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:52.140088Z"
+      "updated_at": "2026-12-16T15:49:04.665841Z"
     },
     {
       "event_id": "evt_702c65c2f0",
       "language": "hi",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "अमेरिकी राज्य मिशिगन ने मेटा पर फेसबुक और इंस्टाग्राम के स्कैम विज्ञापनों से कमाई करने का लगाया आरोप",
+      "headline": "मिशिगन सरकार ने मेटा पर धोखाधड़ी वाले विज्ञापनों से कमाई करने का लगाया गंभीर आरोप",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "अमेरिकी राज्य मिशिगन",
+        "मिशिगन",
         "मेटा",
         "फेसबुक",
-        "इंस्टाग्राम",
-        "स्कैम विज्ञापन"
+        "इंस्टाग्राम"
       ],
       "consensus_brief": [
         {
-          "text": "अमेरिकी राज्य मिशिगन ने फेसबुक और इंस्टाग्राम पर ठगी वाले विज्ञापनों से कमाई करने का आरोप लगाते हुए मेटा पर मुकदमा दर्ज किया है।",
+          "text": "अमेरिकी राज्य मिशिगन ने फेसबुक और इंस्टाग्राम पर स्कैम विज्ञापनों से कमाई करने के आरोप में मेटा के खिलाफ मुकदमा दर्ज किया है।",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
@@ -2654,7 +2647,7 @@
           "article_title": "अमेरिकी राज्य मिशिगन ने मेटा पर किया केस: स्कैम विज्ञापनों से कमाई का लगाया आरोप: जानिए क्या है पूरा मामला?",
           "canonical_url": "https://www.amarujala.com/technology/tech-diary/michigan-sues-meta-over-alleged-profit-from-scam-ads-2026-12-16",
           "published_at": "2026-12-15T20:35:13Z",
-          "focus_summary": "मिशिगन राज्य द्वारा मेटा पर फेसबुक और इंस्टाग्राम के स्कैम विज्ञापनों से भारी कमाई करने का आरोप लगाकर केस करना।",
+          "focus_summary": "मिशिगन राज्य द्वारा मेटा पर स्कैम विज्ञापनों के जरिए भारी कमाई करने का आरोप लगाते हुए मुकदमा दायर करना।",
           "unique_detail": "मेटा द्वारा 2024 के आखिर में ऐसे विज्ञापनों से लगभग 16 अरब डॉलर कमाने का अनुमान लगाया गया था।",
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -2662,7 +2655,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:45.977222Z"
+      "updated_at": "2026-12-16T15:49:02.678192Z"
     },
     {
       "event_id": "evt_cf4933cb10",
@@ -2714,7 +2707,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:44.416681Z"
+      "updated_at": "2026-12-16T15:49:01.530687Z"
     },
     {
       "event_id": "evt_56bc55b36e",
@@ -2766,7 +2759,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:43.818434Z"
+      "updated_at": "2026-12-16T15:49:00.642411Z"
     },
     {
       "event_id": "evt_e493bdcd69",
@@ -2818,25 +2811,26 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:39.523853Z"
+      "updated_at": "2026-12-16T15:49:00.015093Z"
     },
     {
       "event_id": "evt_0b243aa9af",
       "language": "hi",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "अम्ब्रेन के पावर बैंक पर बीआईएस ने रद्द किया लाइसेंस, टाइपिंग की गलती से कारोबार ठप",
+      "headline": "अम्ब्रेन के पावर बैंक पर लगा ब्रेक: बीआईएस ने लाइसेंस रद्द किया",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "अम्ब्रेन",
         "पावर बैंक",
-        "बीआईएस"
+        "बीआईएस",
+        "लाइसेंस"
       ],
       "consensus_brief": [
         {
-          "text": "बीआईएस ने अम्ब्रेन के पावर बैंक का लाइसेंस रद्द कर दिया है, जिसके कारण उत्पादन और बिक्री बंद हो गई है।",
+          "text": "भारतीय मानक ब्यूरो (बीआईएस) ने अम्ब्रेन के पावर बैंक का लाइसेंस रद्द कर दिया है, जिससे कंपनी का कारोबार प्रभावित हुआ है।",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
@@ -2859,15 +2853,15 @@
           "article_title": "अम्ब्रेन के पावर बैंक पर लगा ब्रेक: बीआईएस ने रद्द किया लाइसेंस, टाइपिंग की एक गलती से कैसे बंद हुआ कारोबार?",
           "canonical_url": "https://www.amarujala.com/technology/gadgets/typing-error-stalls-production-and-sales-of-ambrane-powerbanks-bis-licence-cancelled-2026-12-16",
           "published_at": "2026-12-16T00:12:25Z",
-          "focus_summary": "बीआईएस द्वारा अम्ब्रेन पावर बैंक का लाइसेंस रद्द किए जाने की जानकारी।",
-          "unique_detail": "टाइपिंग की एक गलती के कारण कारोबार बंद होने की बात कही गई है।",
+          "focus_summary": "बीआईएस द्वारा अम्ब्रेन पावर बैंक का लाइसेंस रद्द किए जाने और टाइपिंग की गलती के कारण कारोबार बंद होने की जानकारी दी गई है।",
+          "unique_detail": "लाइसेंस रद्द होने और कारोबार बंद होने के पीछे टाइपिंग की एक गलती को मुख्य कारण बताया गया है।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:37.614761Z"
+      "updated_at": "2026-12-16T15:48:53.413076Z"
     },
     {
       "event_id": "evt_a8492e46e5",
@@ -2919,7 +2913,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:33.460956Z"
+      "updated_at": "2026-12-16T15:48:47.691887Z"
     },
     {
       "event_id": "evt_25dca0467d",
@@ -2971,7 +2965,364 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:33.365642Z"
+      "updated_at": "2026-12-16T15:48:46.699091Z"
+    },
+    {
+      "event_id": "evt_e1fc44cfcf",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "कॉफ़ी विद करण: विवादों में रहने के बाद भी क्यों है 'खास'?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कॉफ़ी",
+        "करण",
+        "विवादों",
+        "रहने",
+        "खास"
+      ],
+      "consensus_brief": [
+        {
+          "text": "'कॉफ़ी विद करण' हर सीज़न में ऐसी कोई बात हो ही जाती है कि ये शो सुर्खियों में छाने के साथ सोशल मीडिया पर बहस खड़ी कर देता है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "कॉफ़ी विद करण: विवादों में रहने के बाद भी क्यों है 'खास'?. 'कॉफ़ी विद करण' हर सीज़न में ऐसी कोई बात हो ही जाती है कि ये शो सुर्खियों में छाने के साथ सोशल मीडिया पर बहस खड़ी कर देता है.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "कॉफ़ी विद करण: विवादों में रहने के बाद भी क्यों है 'खास'?",
+          "canonical_url": "https://www.bbc.com/hindi/watch/c8r4gy7k6xezo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T12:14:00Z",
+          "focus_summary": "'कॉफ़ी विद करण' हर सीज़न में ऐसी कोई बात हो ही जाती है कि ये शो सुर्खियों में छाने के साथ सोशल मीडिया पर बहस खड़ी कर देता है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:48:39.037392Z"
+    },
+    {
+      "event_id": "evt_2b5664aeb4",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "जम्मू-कश्मीर एलजी के इस फ़ैसले से क्या उमर अब्दुल्लाह सरकार 'ख़तरे' में पड़ चुकी है?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "जम्मू",
+        "कश्मीर",
+        "एलजी",
+        "फ़ैसले",
+        "उमर",
+        "अब्दुल्लाह"
+      ],
+      "consensus_brief": [
+        {
+          "text": "इस फ़ैसले को लेकर नेशनल कॉन्फ़्रेंस के सहयोगियों कांग्रेस और कम्युनिस्ट पार्टी ऑफ़ इंडिया (मार्क्सवादी) के साथ-साथ पूर्व अलगाववादी सज्जाद लोन ने भी उप राज्यपाल की आलोचना की है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "जम्मू-कश्मीर एलजी के इस फ़ैसले से क्या उमर अब्दुल्लाह सरकार 'ख़तरे' में पड़ चुकी है?. इस फ़ैसले को लेकर नेशनल कॉन्फ़्रेंस के सहयोगियों कांग्रेस और कम्युनिस्ट पार्टी ऑफ़ इंडिया (मार्क्सवादी) के साथ-साथ पूर्व अलगाववादी सज्जा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "जम्मू-कश्मीर एलजी के इस फ़ैसले से क्या उमर अब्दुल्लाह सरकार 'ख़तरे' में पड़ चुकी है?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cqy0er2znj5po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T09:57:00Z",
+          "focus_summary": "इस फ़ैसले को लेकर नेशनल कॉन्फ़्रेंस के सहयोगियों कांग्रेस और कम्युनिस्ट पार्टी ऑफ़ इंडिया (मार्क्सवादी) के साथ-साथ पूर्व अलगाववादी सज्जाद लोन ने भी उप राज्यपाल की आलोचना की है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:48:38.329792Z"
+    },
+    {
+      "event_id": "evt_880cdf9f09",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "कानपुर ज़िले के अखरी गाँव से प्रेमानंद महाराज बनने की दिलचस्प कहानी",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "प्रेमानंद महाराज",
+        "कानपुर ज़िला",
+        "अखरी गाँव",
+        "अनिरुद्ध कुमार पांडे"
+      ],
+      "consensus_brief": [
+        {
+          "text": "प्रेमानंद महाराज का पूर्व नाम अनिरुद्ध कुमार पांडे था और उनके संन्यासी बनने की यह यात्रा कानपुर ज़िले के अखरी गाँव से शुरू हुई थी।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "अनिरुद्ध पांडे...जो बन गए प्रेमानंद महाराज. अनिरुद्ध कुमार पांडे के प्रेमानंद बनने की कहानी दिलचस्प है. इस कहानी की शुरुआत कानपुर ज़िले के अखरी गाँव से होती है.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अनिरुद्ध पांडे...जो बन गए प्रेमानंद महाराज",
+          "canonical_url": "https://www.bbc.com/hindi/watch/cv5y1nzg8pw6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T12:14:42Z",
+          "focus_summary": "प्रेमानंद महाराज के पूर्व नाम अनिरुद्ध कुमार पांडे और उनके कानपुर ज़िले के अखरी गाँव से ताल्लुक रखने की जानकारी देता है।",
+          "unique_detail": "उनकी जीवन यात्रा की शुरुआत कानपुर के अखरी गाँव से होने का उल्लेख।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:48:37.455427Z"
+    },
+    {
+      "event_id": "evt_1f78ecc5fc",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "भारत में विरोध प्रदर्शनों की बढ़ती संख्या और नए तौर-तरीकों पर विशेष रिपोर्ट",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "विरोध प्रदर्शन",
+        "रोज़गार और महंगाई",
+        "पेपर लीक",
+        "सोशल मीडिया"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत में पेपर लीक, वोटर लिस्ट, रोज़गार और महंगाई जैसे विभिन्न मुद्दों को लेकर बड़े पैमाने पर विरोध प्रदर्शन देखने को मिले हैं।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "पेपर लीक से लेकर वोटर लिस्ट, रोज़गार और महंगाई तक, किन मुद्दों पर लोग सड़कों पर उतरे?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "दुनिया भर में घटे विरोध प्रदर्शन, भारत में बढ़े: कैसे बना 'विरोध प्रदर्शनों की राजधानी'?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c68x0zqrkj8eo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T12:10:53Z",
+          "focus_summary": "भारत में विरोध प्रदर्शनों के बढ़ने के कारण और सोशल मीडिया के जरिए प्रदर्शन करने वाली नई पीढ़ी के तौर-तरीकों पर चर्चा।",
+          "unique_detail": "भारत को 'विरोध प्रदर्शनों की राजधानी' के रूप में उभरने और इसके विभिन्न मुद्दों पर प्रकाश डाला गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:48:31.124442Z"
+    },
+    {
+      "event_id": "evt_031d090f27",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "इसराइल: आइज़नकोट की सरकार बनते ही हिंसक प्रदर्शन क्यों शुरू हुए, नेतन्याहू बोले- 'अभी तो शुरुआत है'",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "इसराइल",
+        "आइज़नकोट",
+        "सरकार",
+        "बनते",
+        "हिंसक",
+        "प्रदर्शन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "इसराइली पीएम गादी आइज़नकोट ने बताया कि उन्होंने सार्वजनिक सुरक्षा मंत्री यायर गोलान से बात की है. गोलान ने क़ानूनी एजेंसियों को हिंसा में शामिल सभी लोगों की पहचान करने और उनके ख़िलाफ़ सख़्त कार्रवाई के निर्देश दिए हैं.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "इसराइल: आइज़नकोट की सरकार बनते ही हिंसक प्रदर्शन क्यों शुरू हुए, नेतन्याहू बोले- 'अभी तो शुरुआत है'. इसराइली पीएम गादी आइज़नकोट ने बताया कि उन्होंने सार्वजनिक सुरक्षा मंत्री यायर गोलान से बात की है. गोलान ने क़ानूनी एजेंसि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "इसराइल: आइज़नकोट की सरकार बनते ही हिंसक प्रदर्शन क्यों शुरू हुए, नेतन्याहू बोले- 'अभी तो शुरुआत है'",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cwp9dgldy7d8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T13:23:26Z",
+          "focus_summary": "इसराइली पीएम गादी आइज़नकोट ने बताया कि उन्होंने सार्वजनिक सुरक्षा मंत्री यायर गोलान से बात की है. गोलान ने क़ानूनी एजेंसियों को हिंसा में शामिल सभी लोगों की पहचान करने और उनके ख़िलाफ़ सख़्त कार्रवाई के निर्देश दिए हैं.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:48:29.625572Z"
+    },
+    {
+      "event_id": "evt_65661f7be8",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "राजस्थान रॉयल्स ने बांग्लादेशी तेज गेंदबाज नाहिद राणा को पंद्रह करोड़ रुपये में खरीदा",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नाहिद राणा",
+        "राजस्थान रॉयल्स",
+        "इंडियन प्रीमियर लीग",
+        "मुस्तफ़िज़ुर रहमान"
+      ],
+      "consensus_brief": [
+        {
+          "text": "राजस्थान रॉयल्स ने बांग्लादेश के नाहिद राणा को 15 करोड़ रुपये में खरीदा है, जिससे बांग्लादेशी खिलाड़ियों की आईपीएल में कीमत का पिछला रिकॉर्ड टूट गया है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "बांग्लादेश के नाहिद राणा को राजस्थान रॉयल्स ने 15 करोड़ में ख़रीदा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "बांग्लादेश के नाहिद राणा को राजस्थान रॉयल्स ने 15 करोड़ में ख़रीदा, सोशल मीडिया पर चर्चा- 'शाहरुख़ को जवाब दे बीसीसीआई'",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cm3wgvj2d022o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T15:26:36Z",
+          "focus_summary": "राजस्थान रॉयल्स द्वारा नाहिद राणा को 15 करोड़ रुपये में खरीदे जाने और आईपीएल में रिकॉर्ड कीमत मिलने की खबर।",
+          "unique_detail": "इससे पहले कोलकाता नाइट राइडर्स ने मुस्तफ़िज़ुर रहमान को 9.20 करोड़ रुपये में खरीदा था।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:48:24.648989Z"
+    },
+    {
+      "event_id": "evt_331906e964",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "भारत और यूरोपीय संघ के बीच फ़्री ट्रेड एग्रीमेंट पर हस्ताक्षर हुए",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "यूरोपीय",
+        "संघ",
+        "बीच",
+        "फ़्री",
+        "ट्रेड"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत और 27 सदस्यीय यूरोपीय संघ (ईयू) के बीच बुधवार को फ़्री ट्रेड एग्रीमेंट (एफ़टीए) पर हस्ताक्षर हुए.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "भारत और यूरोपीय संघ के बीच फ़्री ट्रेड एग्रीमेंट पर हस्ताक्षर हुए. भारत और 27 सदस्यीय यूरोपीय संघ (ईयू) के बीच बुधवार को फ़्री ट्रेड एग्रीमेंट (एफ़टीए) पर हस्ताक्षर हुए.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "भारत और यूरोपीय संघ के बीच फ़्री ट्रेड एग्रीमेंट पर हस्ताक्षर हुए",
+          "canonical_url": "https://www.bbc.co.uk/hindi/live/cv702p96l466t?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T15:46:16.132872Z",
+          "focus_summary": "भारत और 27 सदस्यीय यूरोपीय संघ (ईयू) के बीच बुधवार को फ़्री ट्रेड एग्रीमेंट (एफ़टीए) पर हस्ताक्षर हुए.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:48:17.668507Z"
     },
     {
       "event_id": "evt_8e1df943e2",
@@ -3023,7 +3374,695 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:32.285426Z"
+      "updated_at": "2026-12-16T15:48:17.051808Z"
+    },
+    {
+      "event_id": "evt_ec8c0a8d99",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "एआईएफएफ चुनाव: प्रफुल्ल पटेल का अध्यक्ष बनना तय, कल्याण चौबे ने वापस लिया नामांकन",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारतीय फुटबॉल महासंघ",
+        "प्रफुल्ल पटेल",
+        "कल्याण चौबे",
+        "एआईएफएफ चुनाव"
+      ],
+      "consensus_brief": [
+        {
+          "text": "प्रफुल्ल पटेल की भारतीय फुटबॉल महासंघ के अध्यक्ष पद पर वापसी तय हो गई है क्योंकि कल्याण चौबे ने अपना नामांकन वापस ले लिया है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "पूर्व केंद्रीय मंत्री प्रफुल्ल पटेल की भारतीय फुटबॉल महासंघ (एआईएफएफ) के अध्यक्ष पद पर वापसी तय हो गई है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "एआईएफएफ चुनाव: प्रफुल्ल पटेल का अध्यक्ष बनना तय, निर्विरोध होगा चयन; कल्याण चौबे ने वापस लिया नामांकन",
+          "canonical_url": "https://www.amarujala.com/sports/football/aiff-election-praful-patel-return-as-aiff-chief-confirmed-kalyan-chaubey-withdrew-his-candidature-2026-12-15",
+          "published_at": "2026-12-15T00:07:47Z",
+          "focus_summary": "कल्याण चौबे द्वारा नामांकन वापस लेने के बाद प्रफुल्ल पटेल का एआईएफएफ अध्यक्ष के रूप में निर्विरोध चुना जाना तय है।",
+          "unique_detail": "कल्याण चौबे ने अपना नामांकन वापस ले लिया है, जिससे पटेल इस पद के एकमात्र उम्मीदवार रह गए हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:48:15.383447Z"
+    },
+    {
+      "event_id": "evt_802f6efcbe",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "badminton",
+      "headline": "भारतीय बैडमिंटन संघ के अध्यक्ष पद के लिए हिमंत बिस्वा सरमा ने दाखिल किया नामांकन",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "हिमंत बिस्वा सरमा",
+        "भारतीय बैडमिंटन संघ",
+        "अध्यक्ष पद",
+        "नामांकन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "असम के मुख्यमंत्री हिमंत बिस्वा सरमा ने भारतीय बैडमिंटन संघ के अध्यक्ष पद के लिए अपना नामांकन दाखिल किया है। वह वर्ष 2017 से इस पद पर बने हुए हैं और आगामी 26 दिसंबर को चुनाव होने हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "असम के मुख्यमंत्री हिमंत बिस्वा सरमा ने भारतीय बैडमिंटन संघ (बीएआई) के अध्यक्ष पद के लिए नामांकन भरा है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "बीएफआई चुनाव: हिमंत बिस्वा सरमा ने अध्यक्ष पद के लिए किया नामांकन, क्या मिलेगी कोई चुनौती? 26 दिसंबर को चुनाव",
+          "canonical_url": "https://www.amarujala.com/sports/badminton/badminton-association-of-india-president-himanta-biswa-sarma-files-nomination-know-all-details-2026-12-15",
+          "published_at": "2026-12-15T02:18:55Z",
+          "focus_summary": "हिमंत बिस्वा सरमा द्वारा भारतीय बैडमिंटन संघ के अध्यक्ष पद के लिए नामांकन दाखिल करने और 26 दिसंबर को होने वाले चुनावों की जानकारी।",
+          "unique_detail": "हिमंत 2017 से लगातार बीएआई के अध्यक्ष हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:48:12.986925Z"
+    },
+    {
+      "event_id": "evt_76996d2d66",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "ब्रिस्बेन ओलंपिक 2032 के लिए 38 खेल हुए चयनित, क्रिकेट और हॉकी की भागीदारी पर संशय बरकरार",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ब्रिस्बेन ओलंपिक",
+        "अंतरराष्ट्रीय ओलंपिक समिति",
+        "क्रिकेट",
+        "हॉकी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अंतरराष्ट्रीय ओलंपिक समिति (आईओसी) ने ब्रिस्बेन 2032 ओलंपिक खेलों के लिए 38 खेल स्पर्धाओं की सिफारिश की है, लेकिन क्रिकेट, गोल्फ, हॉकी और सर्फिंग को शुरुआती सूची में जगह नहीं मिली है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "अंतरराष्ट्रीय ओलंपिक समिति (आईओसी) ने ब्रिस्बेन 2032 ओलंपिक के लिए 38 खेल स्पर्धाओं की सिफारिश की है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ब्रिस्बेन ओलंपिक 2032: 38 खेल हुए चयनित, क्रिकेट भी हो सकता है शामिल; हॉकी की भागीदारी पर छाए संकट के बादल",
+          "canonical_url": "https://www.amarujala.com/sports/38-disciplines-shortlisted-for-inclusion-in-brisbane-2032-olympics-cricket-golf-hockey-still-in-race-2026-12-15",
+          "published_at": "2026-12-15T05:13:09Z",
+          "focus_summary": "ब्रिस्बेन ओलंपिक 2032 के लिए 38 खेलों के चयन और क्रिकेट व हॉकी जैसे खेलों की अनिश्चित स्थिति पर रिपोर्ट।",
+          "unique_detail": "क्रिकेट, गोल्फ, हॉकी और सर्फिंग को शुरुआती सूची में जगह नहीं मिली है, फिर भी वे दौड़ में बने हुए हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:48:05.491190Z"
+    },
+    {
+      "event_id": "evt_351d7499c8",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "विनेश फोगाट को बड़ा झटका: हरियाणा राज्य कुश्ती ट्रायल के क्वार्टर फाइनल में हारीं, युवा पहलवान काजल ने दी मात",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "विनेश",
+        "फोगाट",
+        "बड़ा",
+        "झटका",
+        "हरियाणा",
+        "राज्य"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत की अनुभवी पहलवान विनेश फोगाट को हरियाणा राज्य कुश्ती ट्रायल्स में झटका लगा है। विनेश क्वार्टर फाइनल में हार गई हैं जिससे वह अब सीनियर राष्ट्रीय कुश्ती चैंपियनशिप में हिस्सा नहीं ले पाएंगी।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "विनेश फोगाट को बड़ा झटका: हरियाणा राज्य कुश्ती ट्रायल के क्वार्टर फाइनल में हारीं, युवा पहलवान काजल ने दी मात. भारत की अनुभवी पहलवान विनेश फोगाट को हरियाणा राज्य कुश्ती ट्रायल्स में झटका लगा है। विनेश क्वार्टर फाइनल में",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "विनेश फोगाट को बड़ा झटका: हरियाणा राज्य कुश्ती ट्रायल के क्वार्टर फाइनल में हारीं, युवा पहलवान काजल ने दी मात",
+          "canonical_url": "https://www.amarujala.com/sports/vinesh-phogat-loses-to-kajal-in-haryana-state-wrestling-trials-quater-final-match-highlights-and-updates-2026-12-16",
+          "published_at": "2026-12-15T19:48:30Z",
+          "focus_summary": "भारत की अनुभवी पहलवान विनेश फोगाट को हरियाणा राज्य कुश्ती ट्रायल्स में झटका लगा है। विनेश क्वार्टर फाइनल में हार गई हैं जिससे वह अब सीनियर राष्ट्रीय कुश्ती चैंपियनशिप में हिस्सा नहीं ले पाएंगी।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:47:59.571859Z"
+    },
+    {
+      "event_id": "evt_1b57039ddc",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "hockey",
+      "headline": "अमर उजाला संवाद 2026 में भारतीय महिला हॉकी टीम की उपकप्तान नवनीत कौर के खेल करियर पर चर्चा",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारतीय हॉकी टीम",
+        "नवनीत कौर",
+        "अमर उजाला संवाद"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमर उजाला संवाद 2026 के दौरान भारतीय हॉकी टीम की उपकप्तान नवनीत कौर ने अपने करियर और नौ साल की उम्र में हॉकी स्टिक थामने के सफर के बारे में बताया।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "अमर उजाला संवाद 2026: नौ साल की उम्र में थामी थी हॉकी स्टिक, आज भारतीय टीम की उपकप्तान हैं नवनीत कौर; करियर",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "अमर उजाला संवाद 2026: नौ साल की उम्र में थामी थी हॉकी स्टिक, आज भारतीय टीम की उपकप्तान हैं नवनीत कौर; करियर",
+          "canonical_url": "https://www.amarujala.com/sports/hockey/navneet-kaur-journey-career-and-achievements-of-indian-women-s-hockey-vice-captain-amar-ujala-samwad-2026-12-16",
+          "published_at": "2026-12-16T03:06:09Z",
+          "focus_summary": "अमर उजाला संवाद 2026 में नवनीत कौर के हॉकी करियर और उनके शुरुआती जीवन पर प्रकाश डाला गया।",
+          "unique_detail": "उन्होंने नौ साल की उम्र में हॉकी स्टिक थाम ली थी और वर्तमान में वह भारतीय टीम की उपकप्तान हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:47:53.812154Z"
+    },
+    {
+      "event_id": "evt_84a2b843f4",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "क्या पाकिस्तान सुपर लीग IPL की बादशाहत को चुनौती दे पाएगी?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "पाकिस्तान",
+        "सुपर",
+        "लीग",
+        "बादशाहत",
+        "चुनौती",
+        "पाएगी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "आईपीएल को दुनिया की सबसे बड़ी क्रिकेट लीग माना जाता है, लेकिन अब कुछ बड़े खिलाड़ी इससे किनारा कर पीएसएल का रुख कर रहे हैं. इसके पीछे क्या वजहें हैं और इस बदलाव का दोनों लीगों पर क्या असर पड़ सकता है?",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "क्या पाकिस्तान सुपर लीग IPL की बादशाहत को चुनौती दे पाएगी?. आईपीएल को दुनिया की सबसे बड़ी क्रिकेट लीग माना जाता है, लेकिन अब कुछ बड़े खिलाड़ी इससे किनारा कर पीएसएल का रुख कर रहे हैं. इसके पीछे क्या वजहें हैं और इस बदलाव",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "क्या पाकिस्तान सुपर लीग IPL की बादशाहत को चुनौती दे पाएगी?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cqx2x8d74pr2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T07:21:44Z",
+          "focus_summary": "आईपीएल को दुनिया की सबसे बड़ी क्रिकेट लीग माना जाता है, लेकिन अब कुछ बड़े खिलाड़ी इससे किनारा कर पीएसएल का रुख कर रहे हैं. इसके पीछे क्या वजहें हैं और इस बदलाव का दोनों लीगों पर क्या असर पड़ सकता है?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:47:48.598259Z"
+    },
+    {
+      "event_id": "evt_bf64d38b6b",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "एआई का कमाल: अब कागज के टुकड़े करके भी नहीं छिपा पाएंगे राज! एआई ने 20 मिनट में जोड़ दिए 4 फटे दस्तावेज",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "एआई",
+        "कमाल",
+        "कागज",
+        "टुकड़े",
+        "करके",
+        "छिपा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "openai gpt 6 3 astra reconstructs four shredded documents in 20 minutes cyber security concerns ओपनएआई के GPT-6.3 एस्ट्रा मॉडल ने एक प्रयोग में सैकड़ों छोटे टुकड़ों से महज 20 मिनट में चार अलग-अलग दस्तावेज दोबारा तैयार कर दिए।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "एआई का कमाल: अब कागज के टुकड़े करके भी नहीं छिपा पाएंगे राज! एआई ने 20 मिनट में जोड़ दिए 4 फटे दस्तावेज. openai gpt 6 3 astra reconstructs four shredded documents in 20 minutes cyber security concerns ओपनएआई के GPT-6.3 ए",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "एआई का कमाल: अब कागज के टुकड़े करके भी नहीं छिपा पाएंगे राज! एआई ने 20 मिनट में जोड़ दिए 4 फटे दस्तावेज",
+          "canonical_url": "https://www.amarujala.com/technology/social-network/openai-gpt-6-3-astra-reconstructs-four-shredded-documents-in-20-minutes-cyber-security-concerns-2026-12-16",
+          "published_at": "2026-12-15T23:09:58Z",
+          "focus_summary": "openai gpt 6 3 astra reconstructs four shredded documents in 20 minutes cyber security concerns ओपनएआई के GPT-6.3 एस्ट्रा मॉडल ने एक प्रयोग में सैकड़ों छोटे टुकड़ों से महज 20 मिनट में चार अलग-अलग दस्तावेज दोबारा तैयार कर दिए।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:47:46.253528Z"
+    },
+    {
+      "event_id": "evt_b91379e1ec",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "विनेश फोगाट को राहत: दिल्ली हाई कोर्ट ने डब्ल्यूएफआई के प्रतिबंध के फैसले को किया निलंबित, कब तक रहेगी रोक?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "विनेश",
+        "फोगाट",
+        "डब्ल्यूएफआई",
+        "राहत",
+        "दिल्ली",
+        "हाई"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारतीय पहलवान विनेश फोगाट को दिल्ली हाईकोर्ट से बड़ी राहत मिली है। मंगलवार को अदालत ने स्पष्ट किया कि भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) की ओर से विनेश फोगाट पर लगाए गए छह महीने के प्रतिबंध पर लगी रोक 20 जनवरी तक जारी रहेगी।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "विनेश फोगाट को राहत: दिल्ली हाई कोर्ट ने डब्ल्यूएफआई के प्रतिबंध के फैसले को किया निलंबित, कब तक रहेगी रोक?. भारतीय पहलवान विनेश फोगाट को दिल्ली हाईकोर्ट से बड़ी राहत मिली है। मंगलवार को अदालत ने स्पष्ट किया कि भारतीय कु",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "विनेश फोगाट को राहत: दिल्ली हाई कोर्ट ने डब्ल्यूएफआई के प्रतिबंध के फैसले को किया निलंबित, कब तक रहेगी रोक?",
+          "canonical_url": "https://www.amarujala.com/sports/delhi-high-court-suspended-grappler-vinesh-phogat-6-month-ban-by-wrestling-federation-of-india-2026-12-15",
+          "published_at": "2026-12-15T01:03:31Z",
+          "focus_summary": "भारतीय पहलवान विनेश फोगाट को दिल्ली हाईकोर्ट से बड़ी राहत मिली है। मंगलवार को अदालत ने स्पष्ट किया कि भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) की ओर से विनेश फोगाट पर लगाए गए छह महीने के प्रतिबंध पर लगी रोक 20 जनवरी तक जारी रहेगी।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:47:45.452265Z"
+    },
+    {
+      "event_id": "evt_e3242691ce",
+      "language": "hi",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "एवेंजर्स डूम्सडे: रिलीज से पहले ही फिल्म को लगा बड़ा झटका, क्या बनी फ्रेंचाइजी की सबसे खराब रेटिंग वाली फिल्म?",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "इतिहास और संस्कृति",
+        "फिल्म",
+        "एवेंजर्स",
+        "डूम्सडे",
+        "रिलीज",
+        "पहले"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मार्वल की मच-अवेटेड फिल्म 'एवेंजर्स: डूम्सडे' रिलीज से पहले ही चर्चा में आ गई है। हालांकि, इस बार वजह फिल्म का धमाकेदार एक्शन नहीं, बल्कि इसकी रेटिंग है। जानिए फिल्म को रिव्यू एग्रीगेटर वेबसाइट रॉटन टोमेटोज पर कितना स्कोर मिला है।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "एवेंजर्स डूम्सडे: रिलीज से पहले ही फिल्म को लगा बड़ा झटका, क्या बनी फ्रेंचाइजी की सबसे खराब रेटिंग वाली फिल्म?. मार्वल की मच-अवेटेड फिल्म 'एवेंजर्स: डूम्सडे' रिलीज से पहले ही चर्चा में आ गई है। हालांकि, इस बार वजह फिल्म",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "हॉलीवुड फिल्म 'एवेंजर्स: डूम्सडे' भारतीय बॉक्स ऑफिस पर इतिहास रचने की तैयारी में है। फिल्म की एडवांस बुकिंग को दर्शकों का जबरदस्त रिस्पॉन्स मिल रहा है। जानिए फिल्म ने एडवांस बुकिंग में कितनी कमाई कर ली है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "एवेंजर्स डूम्सडे एडवांस बुकिंग: इतिहास रचने की तैयारी में फिल्म, क्या टूटेगा 'बाहुबली 2' का यह रिकॉर्ड?. हॉलीवुड फिल्म 'एवेंजर्स: डूम्सडे' भारतीय बॉक्स ऑफिस पर इतिहास रचने की तैयारी में है। फिल्म की एडवांस बुकिंग को दर्श",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "एवेंजर्स डूम्सडे: रिलीज से पहले ही फिल्म को लगा बड़ा झटका, क्या बनी फ्रेंचाइजी की सबसे खराब रेटिंग वाली फिल्म?",
+          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-becomes-lowest-rated-avengers-film-on-rotten-tomatoes-with-50-percent-score-2026-12-16",
+          "published_at": "2026-12-16T01:59:26Z",
+          "focus_summary": "मार्वल की मच-अवेटेड फिल्म 'एवेंजर्स: डूम्सडे' रिलीज से पहले ही चर्चा में आ गई है। हालांकि, इस बार वजह फिल्म का धमाकेदार एक्शन नहीं, बल्कि इसकी रेटिंग है। जानिए फिल्म को रिव्यू एग्रीगेटर वेबसाइट रॉटन टोमेटोज पर कितना स्कोर मिला है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "एवेंजर्स डूम्सडे एडवांस बुकिंग: इतिहास रचने की तैयारी में फिल्म, क्या टूटेगा 'बाहुबली 2' का यह रिकॉर्ड?",
+          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-advance-booking-crosses-rs-100-crore-eyes-baahubali-2-opening-day-record-in-india-2026-12-16",
+          "published_at": "2026-12-15T22:19:03Z",
+          "focus_summary": "हॉलीवुड फिल्म 'एवेंजर्स: डूम्सडे' भारतीय बॉक्स ऑफिस पर इतिहास रचने की तैयारी में है। फिल्म की एडवांस बुकिंग को दर्शकों का जबरदस्त रिस्पॉन्स मिल रहा है। जानिए फिल्म ने एडवांस बुकिंग में कितनी कमाई कर ली है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:47:44.812790Z"
+    },
+    {
+      "event_id": "evt_d143258ff4",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "राहुल बोले- आदिवासी जल, जंगल और जमीन के मालिक:भाजपा इनका हक छीन रही है; मुझे दिमागी नक्सली होने पर गर्व, पीएम 3 बार ये शब्द बोल चुके",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "राहुल",
+        "भाजपा",
+        "दिमागी",
+        "पीएम",
+        "बोले",
+        "आदिवासी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "राहुल गांधी ने छत्तीसगढ़ विधानसभा में हुए प्रदर्शन को लेकर दिल्ली में प्रेस कॉन्फ्रेंस की। एक प्रेजेंटेशन भी दिखाई। उन्होंने कहा- आदिवासी जल, जंगल और जमीन के असली मालिक हैं। भाजपा इनका हक छीन रही है। कल छत्तीसगढ़ में क्या हुआ, सभी ने देखा। राहुल ने आगे कहा कि जो अडाणी के आगे नही...",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "राहुल बोले- आदिवासी जल, जंगल और जमीन के मालिक:भाजपा इनका हक छीन रही है; मुझे दिमागी नक्सली होने पर गर्व, पीएम 3 बार ये शब्द बोल चुके. राहुल गांधी ने छत्तीसगढ़ विधानसभा में हुए प्रदर्शन को लेकर दिल्ली में प्रेस कॉन्फ्रेंस",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "'आखिर राहुल गांधी हैं कौन?': छत्तीसगढ़ विधानसभा हिंसा को लेकर भाजपा का राहुल गांधी पर हमला, 2008 के किस फैसले की याद दिलाई?",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "'दिमागी नक्सल कभी देश का पीएम नहीं बन सकता': राहुल गांधी पर क्यों बरसी भाजपा, 2008 के किस फैसले की याद दिलाई?. 'आखिर राहुल गांधी हैं कौन?': छत्तीसगढ़ विधानसभा हिंसा को लेकर भाजपा का राहुल गांधी पर हमला, 2008 के किस फैसले",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "राहुल बोले- आदिवासी जल, जंगल और जमीन के मालिक:भाजपा इनका हक छीन रही है; मुझे दिमागी नक्सली होने पर गर्व, पीएम 3 बार ये शब्द बोल चुके",
+          "canonical_url": "https://www.bhaskar.com/g/national/news/rahul-gandhi-press-conference-delhi-india-us-trade-deal-statement-140003671.html",
+          "published_at": "2026-12-16T09:35:04Z",
+          "focus_summary": "राहुल गांधी ने छत्तीसगढ़ विधानसभा में हुए प्रदर्शन को लेकर दिल्ली में प्रेस कॉन्फ्रेंस की। एक प्रेजेंटेशन भी दिखाई। उन्होंने कहा- आदिवासी जल, जंगल और जमीन के असली मालिक हैं। भाजपा इनका हक छीन रही है। कल छत्तीसगढ़ में क्या हुआ, सभी ने देखा। राहुल ने आगे कहा कि...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "'दिमागी नक्सल कभी देश का पीएम नहीं बन सकता': राहुल गांधी पर क्यों बरसी भाजपा, 2008 के किस फैसले की याद दिलाई?",
+          "canonical_url": "https://www.amarujala.com/india-news/bjp-sambit-patra-target-rahul-gandhi-over-chhattisgarh-assembly-violence-delimitation-tribal-seats-2026-12-16",
+          "published_at": "2026-12-16T01:08:44Z",
+          "focus_summary": "'आखिर राहुल गांधी हैं कौन?': छत्तीसगढ़ विधानसभा हिंसा को लेकर भाजपा का राहुल गांधी पर हमला, 2008 के किस फैसले की याद दिलाई?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:47:44.444317Z"
+    },
+    {
+      "event_id": "evt_7d2d646f6d",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "मथीशा पथिराना: आईपीएल के इतिहास में सबसे महंगे बिकने वाले खिलाड़ी कौन हैं?",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "इतिहास और संस्कृति",
+        "पथिराना",
+        "आईपीएल",
+        "बिकने",
+        "मथीशा",
+        "इतिहास"
+      ],
+      "consensus_brief": [
+        {
+          "text": "आईपीएल 2027 के लिए खिलाड़ियों की मिनी नीलामी 16 दिसंबर को गोवा में होगी. 10 फ्रेंचाइज़ी 66 खाली स्लॉट भरने के लिए कुल 297.95 करोड़ रुपये खर्च कर सकेंगी.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "मथीशा पथिराना: आईपीएल के इतिहास में सबसे महंगे बिकने वाले खिलाड़ी कौन हैं?. आईपीएल 2027 के लिए खिलाड़ियों की मिनी नीलामी 16 दिसंबर को गोवा में होगी. 10 फ्रेंचाइज़ी 66 खाली स्लॉट भरने के लिए कुल 297.95 करोड़ रुपये खर्च कर",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "आईपीएल 2027 नीलामी: रिकॉर्ड कीमत पर बिकने के बावजूद कटेगी पथिराना और बेकर की सैलरी, जानिए क्या है BCCI का नियम",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "आईपीएल 2027 नीलामी: रिकॉर्ड कीमत पर बिकने के बावजूद कटेगी पथिराना और बेकर की सैलरी, जानिए क्या है BCCI का नियम. आईपीएल 2027 नीलामी: रिकॉर्ड कीमत पर बिकने के बावजूद कटेगी पथिराना और बेकर की सैलरी, जानिए क्या है BCCI का नि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "मथीशा पथिराना: आईपीएल के इतिहास में सबसे महंगे बिकने वाले खिलाड़ी कौन हैं?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c63egl0dyk75o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T07:47:27Z",
+          "focus_summary": "आईपीएल 2027 के लिए खिलाड़ियों की मिनी नीलामी 16 दिसंबर को गोवा में होगी. 10 फ्रेंचाइज़ी 66 खाली स्लॉट भरने के लिए कुल 297.95 करोड़ रुपये खर्च कर सकेंगी.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "आईपीएल 2027 नीलामी: रिकॉर्ड कीमत पर बिकने के बावजूद कटेगी पथिराना और बेकर की सैलरी, जानिए क्या है BCCI का नियम",
+          "canonical_url": "https://www.amarujala.com/cricket/cricket-news/why-pathirana-and-sonny-baker-will-not-receive-their-full-ipl-2027-auction-fees-2026-12-16",
+          "published_at": "2026-12-16T00:51:50Z",
+          "focus_summary": "आईपीएल 2027 नीलामी: रिकॉर्ड कीमत पर बिकने के बावजूद कटेगी पथिराना और बेकर की सैलरी, जानिए क्या है BCCI का नियम",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:47:43.258642Z"
+    },
+    {
+      "event_id": "evt_c3b83c52ff",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "बलूचिस्तान लिबरेशन फ्रंट का बड़ा दावा, पाकिस्तान कोस्ट गार्ड मुख्यालय पर हमले में 53 सैनिक ढेर",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बलूचिस्तान",
+        "पाकिस्तान कोस्ट गार्ड",
+        "बीएलएफ",
+        "पाकिस्तानी सैनिक"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बलूचिस्तान लिबरेशन फ्रंट (बीएलएफ) ने पाकिस्तान कोस्ट गार्ड मुख्यालय पर हमले का दावा किया है, जिसमें 53 पाकिस्तानी सैनिकों के मारे जाने की बात कही गई है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "बलूचिस्तान में बीएलएफ का बड़ा दावा: पाकिस्तान कोस्ट गार्ड मुख्यालय पर हमला, मार गिराए 53 पाकिस्तानी सैनिक.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "बलूचिस्तान में बीएलएफ का बड़ा दावा: पाकिस्तान कोस्ट गार्ड मुख्यालय पर हमला, मार गिराए 53 पाकिस्तानी सैनिक",
+          "canonical_url": "https://www.amarujala.com/world/balochistan-blf-claim-killed-many-pakistan-soldiers-attack-on-coast-guard-headquarter-2026-12-16",
+          "published_at": "2026-12-15T20:17:21Z",
+          "focus_summary": "बीएलएफ द्वारा पाकिस्तान कोस्ट गार्ड मुख्यालय पर किए गए हमले और उसमें 53 सैनिकों के मारे जाने की जानकारी दी गई है।",
+          "unique_detail": "हमले में 53 पाकिस्तानी सैनिकों के मारे जाने का विशिष्ट दावा किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-16T15:16:58.058368Z"
     },
     {
       "event_id": "evt_6fa7ce0a1c",
@@ -3078,211 +4117,6 @@
       "updated_at": "2026-12-16T15:15:32.193681Z"
     },
     {
-      "event_id": "evt_76996d2d66",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "ब्रिस्बेन ओलंपिक 2032: 38 खेल हुए चयनित, क्रिकेट भी हो सकता है शामिल; हॉकी की भागीदारी पर छाए संकट के बादल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ब्रिस्बेन",
-        "ओलंपिक",
-        "खेल",
-        "हुए",
-        "चयनित",
-        "क्रिकेट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अंतरराष्ट्रीय ओलंपिक समिति (आईओसी) ने ब्रिस्बेन 2032 ओलंपिक के लिए 38 खेल स्पर्धाओं की सिफारिश की है। हालांकि, क्रिकेट, गोल्फ, हॉकी और सर्फिंग को शुरुआती सूची में जगह नहीं मिली है, लेकिन ये खेल अभी भी ओलंपिक में शामिल होने की दौड़ में बने हुए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "ब्रिस्बेन ओलंपिक 2032: 38 खेल हुए चयनित, क्रिकेट भी हो सकता है शामिल; हॉकी की भागीदारी पर छाए संकट के बादल. अंतरराष्ट्रीय ओलंपिक समिति (आईओसी) ने ब्रिस्बेन 2032 ओलंपिक के लिए 38 खेल स्पर्धाओं की सिफारिश की है। हालांकि, क",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "ब्रिस्बेन ओलंपिक 2032: 38 खेल हुए चयनित, क्रिकेट भी हो सकता है शामिल; हॉकी की भागीदारी पर छाए संकट के बादल",
-          "canonical_url": "https://www.amarujala.com/sports/38-disciplines-shortlisted-for-inclusion-in-brisbane-2032-olympics-cricket-golf-hockey-still-in-race-2026-12-15",
-          "published_at": "2026-12-15T05:13:09Z",
-          "focus_summary": "अंतरराष्ट्रीय ओलंपिक समिति (आईओसी) ने ब्रिस्बेन 2032 ओलंपिक के लिए 38 खेल स्पर्धाओं की सिफारिश की है। हालांकि, क्रिकेट, गोल्फ, हॉकी और सर्फिंग को शुरुआती सूची में जगह नहीं मिली है, लेकिन ये खेल अभी भी ओलंपिक में शामिल होने की दौड़ में बने हुए हैं।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:32.099108Z"
-    },
-    {
-      "event_id": "evt_351d7499c8",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "विनेश फोगाट को बड़ा झटका: हरियाणा राज्य कुश्ती ट्रायल के क्वार्टर फाइनल में हारीं, युवा पहलवान काजल ने दी मात",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "विनेश",
-        "फोगाट",
-        "बड़ा",
-        "झटका",
-        "हरियाणा",
-        "राज्य"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारत की अनुभवी पहलवान विनेश फोगाट को हरियाणा राज्य कुश्ती ट्रायल्स में झटका लगा है। विनेश क्वार्टर फाइनल में हार गई हैं जिससे वह अब सीनियर राष्ट्रीय कुश्ती चैंपियनशिप में हिस्सा नहीं ले पाएंगी।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "विनेश फोगाट को बड़ा झटका: हरियाणा राज्य कुश्ती ट्रायल के क्वार्टर फाइनल में हारीं, युवा पहलवान काजल ने दी मात. भारत की अनुभवी पहलवान विनेश फोगाट को हरियाणा राज्य कुश्ती ट्रायल्स में झटका लगा है। विनेश क्वार्टर फाइनल में",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "विनेश फोगाट को बड़ा झटका: हरियाणा राज्य कुश्ती ट्रायल के क्वार्टर फाइनल में हारीं, युवा पहलवान काजल ने दी मात",
-          "canonical_url": "https://www.amarujala.com/sports/vinesh-phogat-loses-to-kajal-in-haryana-state-wrestling-trials-quater-final-match-highlights-and-updates-2026-12-16",
-          "published_at": "2026-12-15T19:48:30Z",
-          "focus_summary": "भारत की अनुभवी पहलवान विनेश फोगाट को हरियाणा राज्य कुश्ती ट्रायल्स में झटका लगा है। विनेश क्वार्टर फाइनल में हार गई हैं जिससे वह अब सीनियर राष्ट्रीय कुश्ती चैंपियनशिप में हिस्सा नहीं ले पाएंगी।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:28.711534Z"
-    },
-    {
-      "event_id": "evt_1b57039ddc",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "hockey",
-      "headline": "अमर उजाला संवाद 2026 में भारतीय महिला हॉकी टीम की उपकप्तान नवनीत कौर ने अपने खेल करियर पर की चर्चा",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारतीय हॉकी टीम",
-        "नवनीत कौर",
-        "अमर उजाला संवाद"
-      ],
-      "consensus_brief": [
-        {
-          "text": "नवनीत कौर ने नौ साल की उम्र में हॉकी स्टिक थाम ली थी और वर्तमान में वह भारतीय हॉकी टीम की उपकप्तान हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "नौ साल की उम्र में थामी थी हॉकी स्टिक, आज भारतीय टीम की उपकप्तान हैं नवनीत कौर",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "अमर उजाला संवाद 2026: नौ साल की उम्र में थामी थी हॉकी स्टिक, आज भारतीय टीम की उपकप्तान हैं नवनीत कौर; करियर",
-          "canonical_url": "https://www.amarujala.com/sports/hockey/navneet-kaur-journey-career-and-achievements-of-indian-women-s-hockey-vice-captain-amar-ujala-samwad-2026-12-16",
-          "published_at": "2026-12-16T03:06:09Z",
-          "focus_summary": "अमर उजाला संवाद 2026 के दौरान भारतीय हॉकी टीम की उपकप्तान नवनीत कौर के बचपन से लेकर अब तक के करियर सफर पर प्रकाश डाला गया है।",
-          "unique_detail": "उन्होंने नौ साल की कम उम्र में ही हॉकी स्टिक थाम ली थी।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:23.785661Z"
-    },
-    {
-      "event_id": "evt_84a2b843f4",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "क्या पाकिस्तान सुपर लीग IPL की बादशाहत को चुनौती दे पाएगी?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "पाकिस्तान",
-        "सुपर",
-        "लीग",
-        "बादशाहत",
-        "चुनौती",
-        "पाएगी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "आईपीएल को दुनिया की सबसे बड़ी क्रिकेट लीग माना जाता है, लेकिन अब कुछ बड़े खिलाड़ी इससे किनारा कर पीएसएल का रुख कर रहे हैं. इसके पीछे क्या वजहें हैं और इस बदलाव का दोनों लीगों पर क्या असर पड़ सकता है?",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "क्या पाकिस्तान सुपर लीग IPL की बादशाहत को चुनौती दे पाएगी?. आईपीएल को दुनिया की सबसे बड़ी क्रिकेट लीग माना जाता है, लेकिन अब कुछ बड़े खिलाड़ी इससे किनारा कर पीएसएल का रुख कर रहे हैं. इसके पीछे क्या वजहें हैं और इस बदलाव",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "क्या पाकिस्तान सुपर लीग IPL की बादशाहत को चुनौती दे पाएगी?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cqx2x8d74pr2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T07:21:44Z",
-          "focus_summary": "आईपीएल को दुनिया की सबसे बड़ी क्रिकेट लीग माना जाता है, लेकिन अब कुछ बड़े खिलाड़ी इससे किनारा कर पीएसएल का रुख कर रहे हैं. इसके पीछे क्या वजहें हैं और इस बदलाव का दोनों लीगों पर क्या असर पड़ सकता है?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:14.892504Z"
-    },
-    {
       "event_id": "evt_422e012473",
       "language": "hi",
       "section": "national",
@@ -3333,317 +4167,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-16T15:15:14.806900Z"
-    },
-    {
-      "event_id": "evt_e1fc44cfcf",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "कॉफ़ी विद करण: विवादों में रहने के बाद भी क्यों है 'खास'?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कॉफ़ी",
-        "करण",
-        "विवादों",
-        "रहने",
-        "खास"
-      ],
-      "consensus_brief": [
-        {
-          "text": "'कॉफ़ी विद करण' हर सीज़न में ऐसी कोई बात हो ही जाती है कि ये शो सुर्खियों में छाने के साथ सोशल मीडिया पर बहस खड़ी कर देता है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "कॉफ़ी विद करण: विवादों में रहने के बाद भी क्यों है 'खास'?. 'कॉफ़ी विद करण' हर सीज़न में ऐसी कोई बात हो ही जाती है कि ये शो सुर्खियों में छाने के साथ सोशल मीडिया पर बहस खड़ी कर देता है.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "कॉफ़ी विद करण: विवादों में रहने के बाद भी क्यों है 'खास'?",
-          "canonical_url": "https://www.bbc.com/hindi/watch/c8r4gy7k6xezo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T12:14:00Z",
-          "focus_summary": "'कॉफ़ी विद करण' हर सीज़न में ऐसी कोई बात हो ही जाती है कि ये शो सुर्खियों में छाने के साथ सोशल मीडिया पर बहस खड़ी कर देता है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:05.122886Z"
-    },
-    {
-      "event_id": "evt_2b5664aeb4",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "जम्मू-कश्मीर एलजी के इस फ़ैसले से क्या उमर अब्दुल्लाह सरकार 'ख़तरे' में पड़ चुकी है?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "जम्मू",
-        "कश्मीर",
-        "एलजी",
-        "फ़ैसले",
-        "उमर",
-        "अब्दुल्लाह"
-      ],
-      "consensus_brief": [
-        {
-          "text": "इस फ़ैसले को लेकर नेशनल कॉन्फ़्रेंस के सहयोगियों कांग्रेस और कम्युनिस्ट पार्टी ऑफ़ इंडिया (मार्क्सवादी) के साथ-साथ पूर्व अलगाववादी सज्जाद लोन ने भी उप राज्यपाल की आलोचना की है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "जम्मू-कश्मीर एलजी के इस फ़ैसले से क्या उमर अब्दुल्लाह सरकार 'ख़तरे' में पड़ चुकी है?. इस फ़ैसले को लेकर नेशनल कॉन्फ़्रेंस के सहयोगियों कांग्रेस और कम्युनिस्ट पार्टी ऑफ़ इंडिया (मार्क्सवादी) के साथ-साथ पूर्व अलगाववादी सज्जा",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "जम्मू-कश्मीर एलजी के इस फ़ैसले से क्या उमर अब्दुल्लाह सरकार 'ख़तरे' में पड़ चुकी है?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cqy0er2znj5po?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T09:57:00Z",
-          "focus_summary": "इस फ़ैसले को लेकर नेशनल कॉन्फ़्रेंस के सहयोगियों कांग्रेस और कम्युनिस्ट पार्टी ऑफ़ इंडिया (मार्क्सवादी) के साथ-साथ पूर्व अलगाववादी सज्जाद लोन ने भी उप राज्यपाल की आलोचना की है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:04.294498Z"
-    },
-    {
-      "event_id": "evt_1f78ecc5fc",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "दुनिया भर में घटे विरोध प्रदर्शन, भारत में बढ़े: कैसे बना 'विरोध प्रदर्शनों की राजधानी'?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "विरोध",
-        "दुनिया",
-        "घटे",
-        "प्रदर्शन",
-        "बढ़े"
-      ],
-      "consensus_brief": [
-        {
-          "text": "पेपर लीक से लेकर वोटर लिस्ट, रोज़गार और महंगाई तक, किन मुद्दों पर लोग सड़कों पर उतरे? और सोशल मीडिया से निकली प्रदर्शनकारियों की नई पीढ़ी ने विरोध का तरीक़ा कैसे बदला?",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "दुनिया भर में घटे विरोध प्रदर्शन, भारत में बढ़े: कैसे बना 'विरोध प्रदर्शनों की राजधानी'?. पेपर लीक से लेकर वोटर लिस्ट, रोज़गार और महंगाई तक, किन मुद्दों पर लोग सड़कों पर उतरे? और सोशल मीडिया से निकली प्रदर्शनकारियों की न",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "दुनिया भर में घटे विरोध प्रदर्शन, भारत में बढ़े: कैसे बना 'विरोध प्रदर्शनों की राजधानी'?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/c68x0zqrkj8eo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T12:10:53Z",
-          "focus_summary": "पेपर लीक से लेकर वोटर लिस्ट, रोज़गार और महंगाई तक, किन मुद्दों पर लोग सड़कों पर उतरे? और सोशल मीडिया से निकली प्रदर्शनकारियों की नई पीढ़ी ने विरोध का तरीक़ा कैसे बदला?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:03.137320Z"
-    },
-    {
-      "event_id": "evt_031d090f27",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "इसराइल: आइज़नकोट की सरकार बनते ही हिंसक प्रदर्शन क्यों शुरू हुए, नेतन्याहू बोले- 'अभी तो शुरुआत है'",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "इसराइल",
-        "आइज़नकोट",
-        "सरकार",
-        "बनते",
-        "हिंसक",
-        "प्रदर्शन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "इसराइली पीएम गादी आइज़नकोट ने बताया कि उन्होंने सार्वजनिक सुरक्षा मंत्री यायर गोलान से बात की है. गोलान ने क़ानूनी एजेंसियों को हिंसा में शामिल सभी लोगों की पहचान करने और उनके ख़िलाफ़ सख़्त कार्रवाई के निर्देश दिए हैं.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "इसराइल: आइज़नकोट की सरकार बनते ही हिंसक प्रदर्शन क्यों शुरू हुए, नेतन्याहू बोले- 'अभी तो शुरुआत है'. इसराइली पीएम गादी आइज़नकोट ने बताया कि उन्होंने सार्वजनिक सुरक्षा मंत्री यायर गोलान से बात की है. गोलान ने क़ानूनी एजेंसि",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "इसराइल: आइज़नकोट की सरकार बनते ही हिंसक प्रदर्शन क्यों शुरू हुए, नेतन्याहू बोले- 'अभी तो शुरुआत है'",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cwp9dgldy7d8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T13:23:26Z",
-          "focus_summary": "इसराइली पीएम गादी आइज़नकोट ने बताया कि उन्होंने सार्वजनिक सुरक्षा मंत्री यायर गोलान से बात की है. गोलान ने क़ानूनी एजेंसियों को हिंसा में शामिल सभी लोगों की पहचान करने और उनके ख़िलाफ़ सख़्त कार्रवाई के निर्देश दिए हैं.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:01.839018Z"
-    },
-    {
-      "event_id": "evt_bf64d38b6b",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "एआई का कमाल: अब कागज के टुकड़े करके भी नहीं छिपा पाएंगे राज! एआई ने 20 मिनट में जोड़ दिए 4 फटे दस्तावेज",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "एआई",
-        "कमाल",
-        "कागज",
-        "टुकड़े",
-        "करके",
-        "छिपा"
-      ],
-      "consensus_brief": [
-        {
-          "text": "openai gpt 6 3 astra reconstructs four shredded documents in 20 minutes cyber security concerns ओपनएआई के GPT-6.3 एस्ट्रा मॉडल ने एक प्रयोग में सैकड़ों छोटे टुकड़ों से महज 20 मिनट में चार अलग-अलग दस्तावेज दोबारा तैयार कर दिए।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "एआई का कमाल: अब कागज के टुकड़े करके भी नहीं छिपा पाएंगे राज! एआई ने 20 मिनट में जोड़ दिए 4 फटे दस्तावेज. openai gpt 6 3 astra reconstructs four shredded documents in 20 minutes cyber security concerns ओपनएआई के GPT-6.3 ए",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "एआई का कमाल: अब कागज के टुकड़े करके भी नहीं छिपा पाएंगे राज! एआई ने 20 मिनट में जोड़ दिए 4 फटे दस्तावेज",
-          "canonical_url": "https://www.amarujala.com/technology/social-network/openai-gpt-6-3-astra-reconstructs-four-shredded-documents-in-20-minutes-cyber-security-concerns-2026-12-16",
-          "published_at": "2026-12-15T23:09:58Z",
-          "focus_summary": "openai gpt 6 3 astra reconstructs four shredded documents in 20 minutes cyber security concerns ओपनएआई के GPT-6.3 एस्ट्रा मॉडल ने एक प्रयोग में सैकड़ों छोटे टुकड़ों से महज 20 मिनट में चार अलग-अलग दस्तावेज दोबारा तैयार कर दिए।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:00.842915Z"
-    },
-    {
-      "event_id": "evt_b91379e1ec",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "विनेश फोगाट को राहत: दिल्ली हाई कोर्ट ने डब्ल्यूएफआई के प्रतिबंध के फैसले को किया निलंबित, कब तक रहेगी रोक?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "विनेश",
-        "फोगाट",
-        "डब्ल्यूएफआई",
-        "राहत",
-        "दिल्ली",
-        "हाई"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारतीय पहलवान विनेश फोगाट को दिल्ली हाईकोर्ट से बड़ी राहत मिली है। मंगलवार को अदालत ने स्पष्ट किया कि भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) की ओर से विनेश फोगाट पर लगाए गए छह महीने के प्रतिबंध पर लगी रोक 20 जनवरी तक जारी रहेगी।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "विनेश फोगाट को राहत: दिल्ली हाई कोर्ट ने डब्ल्यूएफआई के प्रतिबंध के फैसले को किया निलंबित, कब तक रहेगी रोक?. भारतीय पहलवान विनेश फोगाट को दिल्ली हाईकोर्ट से बड़ी राहत मिली है। मंगलवार को अदालत ने स्पष्ट किया कि भारतीय कु",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "विनेश फोगाट को राहत: दिल्ली हाई कोर्ट ने डब्ल्यूएफआई के प्रतिबंध के फैसले को किया निलंबित, कब तक रहेगी रोक?",
-          "canonical_url": "https://www.amarujala.com/sports/delhi-high-court-suspended-grappler-vinesh-phogat-6-month-ban-by-wrestling-federation-of-india-2026-12-15",
-          "published_at": "2026-12-15T01:03:31Z",
-          "focus_summary": "भारतीय पहलवान विनेश फोगाट को दिल्ली हाईकोर्ट से बड़ी राहत मिली है। मंगलवार को अदालत ने स्पष्ट किया कि भारतीय कुश्ती महासंघ (डब्ल्यूएफआई) की ओर से विनेश फोगाट पर लगाए गए छह महीने के प्रतिबंध पर लगी रोक 20 जनवरी तक जारी रहेगी।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:15:00.270831Z"
     },
     {
       "event_id": "evt_65ecbb29a4",
@@ -3744,237 +4267,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-16T15:14:50.095142Z"
-    },
-    {
-      "event_id": "evt_e3242691ce",
-      "language": "hi",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "एवेंजर्स डूम्सडे: रिलीज से पहले ही फिल्म को लगा बड़ा झटका, क्या बनी फ्रेंचाइजी की सबसे खराब रेटिंग वाली फिल्म?",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "इतिहास और संस्कृति",
-        "फिल्म",
-        "एवेंजर्स",
-        "डूम्सडे",
-        "रिलीज",
-        "पहले"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मार्वल की मच-अवेटेड फिल्म 'एवेंजर्स: डूम्सडे' रिलीज से पहले ही चर्चा में आ गई है। हालांकि, इस बार वजह फिल्म का धमाकेदार एक्शन नहीं, बल्कि इसकी रेटिंग है। जानिए फिल्म को रिव्यू एग्रीगेटर वेबसाइट रॉटन टोमेटोज पर कितना स्कोर मिला है।",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "एवेंजर्स डूम्सडे: रिलीज से पहले ही फिल्म को लगा बड़ा झटका, क्या बनी फ्रेंचाइजी की सबसे खराब रेटिंग वाली फिल्म?. मार्वल की मच-अवेटेड फिल्म 'एवेंजर्स: डूम्सडे' रिलीज से पहले ही चर्चा में आ गई है। हालांकि, इस बार वजह फिल्म",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "हॉलीवुड फिल्म 'एवेंजर्स: डूम्सडे' भारतीय बॉक्स ऑफिस पर इतिहास रचने की तैयारी में है। फिल्म की एडवांस बुकिंग को दर्शकों का जबरदस्त रिस्पॉन्स मिल रहा है। जानिए फिल्म ने एडवांस बुकिंग में कितनी कमाई कर ली है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "एवेंजर्स डूम्सडे एडवांस बुकिंग: इतिहास रचने की तैयारी में फिल्म, क्या टूटेगा 'बाहुबली 2' का यह रिकॉर्ड?. हॉलीवुड फिल्म 'एवेंजर्स: डूम्सडे' भारतीय बॉक्स ऑफिस पर इतिहास रचने की तैयारी में है। फिल्म की एडवांस बुकिंग को दर्श",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "एवेंजर्स डूम्सडे: रिलीज से पहले ही फिल्म को लगा बड़ा झटका, क्या बनी फ्रेंचाइजी की सबसे खराब रेटिंग वाली फिल्म?",
-          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-becomes-lowest-rated-avengers-film-on-rotten-tomatoes-with-50-percent-score-2026-12-16",
-          "published_at": "2026-12-16T01:59:26Z",
-          "focus_summary": "मार्वल की मच-अवेटेड फिल्म 'एवेंजर्स: डूम्सडे' रिलीज से पहले ही चर्चा में आ गई है। हालांकि, इस बार वजह फिल्म का धमाकेदार एक्शन नहीं, बल्कि इसकी रेटिंग है। जानिए फिल्म को रिव्यू एग्रीगेटर वेबसाइट रॉटन टोमेटोज पर कितना स्कोर मिला है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "एवेंजर्स डूम्सडे एडवांस बुकिंग: इतिहास रचने की तैयारी में फिल्म, क्या टूटेगा 'बाहुबली 2' का यह रिकॉर्ड?",
-          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-advance-booking-crosses-rs-100-crore-eyes-baahubali-2-opening-day-record-in-india-2026-12-16",
-          "published_at": "2026-12-15T22:19:03Z",
-          "focus_summary": "हॉलीवुड फिल्म 'एवेंजर्स: डूम्सडे' भारतीय बॉक्स ऑफिस पर इतिहास रचने की तैयारी में है। फिल्म की एडवांस बुकिंग को दर्शकों का जबरदस्त रिस्पॉन्स मिल रहा है। जानिए फिल्म ने एडवांस बुकिंग में कितनी कमाई कर ली है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:14:48.906407Z"
-    },
-    {
-      "event_id": "evt_7d2d646f6d",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "मथीशा पथिराना: आईपीएल के इतिहास में सबसे महंगे बिकने वाले खिलाड़ी कौन हैं?",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "इतिहास और संस्कृति",
-        "पथिराना",
-        "आईपीएल",
-        "बिकने",
-        "मथीशा",
-        "इतिहास"
-      ],
-      "consensus_brief": [
-        {
-          "text": "आईपीएल 2027 के लिए खिलाड़ियों की मिनी नीलामी 16 दिसंबर को गोवा में होगी. 10 फ्रेंचाइज़ी 66 खाली स्लॉट भरने के लिए कुल 297.95 करोड़ रुपये खर्च कर सकेंगी.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "मथीशा पथिराना: आईपीएल के इतिहास में सबसे महंगे बिकने वाले खिलाड़ी कौन हैं?. आईपीएल 2027 के लिए खिलाड़ियों की मिनी नीलामी 16 दिसंबर को गोवा में होगी. 10 फ्रेंचाइज़ी 66 खाली स्लॉट भरने के लिए कुल 297.95 करोड़ रुपये खर्च कर",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "आईपीएल 2027 नीलामी: रिकॉर्ड कीमत पर बिकने के बावजूद कटेगी पथिराना और बेकर की सैलरी, जानिए क्या है BCCI का नियम",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "आईपीएल 2027 नीलामी: रिकॉर्ड कीमत पर बिकने के बावजूद कटेगी पथिराना और बेकर की सैलरी, जानिए क्या है BCCI का नियम. आईपीएल 2027 नीलामी: रिकॉर्ड कीमत पर बिकने के बावजूद कटेगी पथिराना और बेकर की सैलरी, जानिए क्या है BCCI का नि",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "मथीशा पथिराना: आईपीएल के इतिहास में सबसे महंगे बिकने वाले खिलाड़ी कौन हैं?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/c63egl0dyk75o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T07:47:27Z",
-          "focus_summary": "आईपीएल 2027 के लिए खिलाड़ियों की मिनी नीलामी 16 दिसंबर को गोवा में होगी. 10 फ्रेंचाइज़ी 66 खाली स्लॉट भरने के लिए कुल 297.95 करोड़ रुपये खर्च कर सकेंगी.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "आईपीएल 2027 नीलामी: रिकॉर्ड कीमत पर बिकने के बावजूद कटेगी पथिराना और बेकर की सैलरी, जानिए क्या है BCCI का नियम",
-          "canonical_url": "https://www.amarujala.com/cricket/cricket-news/why-pathirana-and-sonny-baker-will-not-receive-their-full-ipl-2027-auction-fees-2026-12-16",
-          "published_at": "2026-12-16T00:51:50Z",
-          "focus_summary": "आईपीएल 2027 नीलामी: रिकॉर्ड कीमत पर बिकने के बावजूद कटेगी पथिराना और बेकर की सैलरी, जानिए क्या है BCCI का नियम",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:14:48.332585Z"
-    },
-    {
-      "event_id": "evt_d143258ff4",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "राहुल बोले- आदिवासी जल, जंगल और जमीन के मालिक:भाजपा इनका हक छीन रही है; मुझे दिमागी नक्सली होने पर गर्व, पीएम 3 बार ये शब्द बोल चुके",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "राहुल",
-        "भाजपा",
-        "दिमागी",
-        "पीएम",
-        "बोले",
-        "आदिवासी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "राहुल गांधी ने छत्तीसगढ़ विधानसभा में हुए प्रदर्शन को लेकर दिल्ली में प्रेस कॉन्फ्रेंस की। एक प्रेजेंटेशन भी दिखाई। उन्होंने कहा- आदिवासी जल, जंगल और जमीन के असली मालिक हैं। भाजपा इनका हक छीन रही है। कल छत्तीसगढ़ में क्या हुआ, सभी ने देखा। राहुल ने आगे कहा कि जो अडाणी के आगे नही...",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "राहुल बोले- आदिवासी जल, जंगल और जमीन के मालिक:भाजपा इनका हक छीन रही है; मुझे दिमागी नक्सली होने पर गर्व, पीएम 3 बार ये शब्द बोल चुके. राहुल गांधी ने छत्तीसगढ़ विधानसभा में हुए प्रदर्शन को लेकर दिल्ली में प्रेस कॉन्फ्रेंस",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "'आखिर राहुल गांधी हैं कौन?': छत्तीसगढ़ विधानसभा हिंसा को लेकर भाजपा का राहुल गांधी पर हमला, 2008 के किस फैसले की याद दिलाई?",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "'दिमागी नक्सल कभी देश का पीएम नहीं बन सकता': राहुल गांधी पर क्यों बरसी भाजपा, 2008 के किस फैसले की याद दिलाई?. 'आखिर राहुल गांधी हैं कौन?': छत्तीसगढ़ विधानसभा हिंसा को लेकर भाजपा का राहुल गांधी पर हमला, 2008 के किस फैसले",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "राहुल बोले- आदिवासी जल, जंगल और जमीन के मालिक:भाजपा इनका हक छीन रही है; मुझे दिमागी नक्सली होने पर गर्व, पीएम 3 बार ये शब्द बोल चुके",
-          "canonical_url": "https://www.bhaskar.com/g/national/news/rahul-gandhi-press-conference-delhi-india-us-trade-deal-statement-140003671.html",
-          "published_at": "2026-12-16T09:35:04Z",
-          "focus_summary": "राहुल गांधी ने छत्तीसगढ़ विधानसभा में हुए प्रदर्शन को लेकर दिल्ली में प्रेस कॉन्फ्रेंस की। एक प्रेजेंटेशन भी दिखाई। उन्होंने कहा- आदिवासी जल, जंगल और जमीन के असली मालिक हैं। भाजपा इनका हक छीन रही है। कल छत्तीसगढ़ में क्या हुआ, सभी ने देखा। राहुल ने आगे कहा कि...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "'दिमागी नक्सल कभी देश का पीएम नहीं बन सकता': राहुल गांधी पर क्यों बरसी भाजपा, 2008 के किस फैसले की याद दिलाई?",
-          "canonical_url": "https://www.amarujala.com/india-news/bjp-sambit-patra-target-rahul-gandhi-over-chhattisgarh-assembly-violence-delimitation-tribal-seats-2026-12-16",
-          "published_at": "2026-12-16T01:08:44Z",
-          "focus_summary": "'आखिर राहुल गांधी हैं कौन?': छत्तीसगढ़ विधानसभा हिंसा को लेकर भाजपा का राहुल गांधी पर हमला, 2008 के किस फैसले की याद दिलाई?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T15:14:43.958194Z"
     },
     {
       "event_id": "evt_9bad5ff20b",
@@ -4313,61 +4605,6 @@
       "updated_at": "2026-12-16T12:49:55.236337Z"
     },
     {
-      "event_id": "evt_331906e964",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "चंडीगढ़ में पंजाब कांग्रेस भवन के पास फायरिंग, जिला कांग्रेस अध्यक्ष कमल किशोर शर्मा की मौत",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "चंडीगढ़",
-        "पंजाब कांग्रेस",
-        "कमल किशोर शर्मा",
-        "पीजीआई अस्पताल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "चंडीगढ़ के सेक्टर-15 में पंजाब कांग्रेस भवन के पास हुई गोलीबारी में मोहाली जिला कांग्रेस अध्यक्ष कमल किशोर शर्मा की मौत हो गई।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "चंडीगढ़ के सेक्टर-15 में पंजाब कांग्रेस भवन के पास फायरिंग हुई. इसमें मोहाली ज़िला कांग्रेस अध्यक्ष कमल किशोर शर्मा को गोली लगी.",
-              "verified": true
-            },
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "PGI अस्पताल में डॉक्टरों ने उन्हें मृत घोषित कर दिया.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "चंडीगढ़ में फ़ायरिंग से कांग्रेस नेता की मौत",
-          "canonical_url": "https://www.bbc.co.uk/hindi/live/cv702p96l466t?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T12:46:19.931155Z",
-          "focus_summary": "चंडीगढ़ में पंजाब कांग्रेस भवन के पास गोलीबारी में मोहाली जिला कांग्रेस अध्यक्ष की हत्या",
-          "unique_detail": "घटना चंडीगढ़ के सेक्टर-15 में पंजाब कांग्रेस भवन के पास हुई और उन्हें PGI अस्पताल में मृत घोषित किया गया।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T12:48:53.372767Z"
-    },
-    {
       "event_id": "evt_aac9c79047",
       "language": "hi",
       "section": "sports",
@@ -4415,106 +4652,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-16T12:48:45.003745Z"
-    },
-    {
-      "event_id": "evt_ec8c0a8d99",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "एआईएफएफ चुनाव में प्रफुल्ल पटेल का अध्यक्ष बनना तय, कल्याण चौबे ने वापस लिया नामांकन",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अखिल भारतीय फुटबॉल महासंघ",
-        "प्रफुल्ल पटेल",
-        "कल्याण चौबे",
-        "एआईएफएफ चुनाव"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारतीय फुटबॉल महासंघ के आगामी चुनावों में प्रफुल्ल पटेल का अध्यक्ष बनना तय हो गया है क्योंकि मौजूदा अध्यक्ष कल्याण चौबे ने अपना नामांकन वापस ले लिया है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "मौजूदा अध्यक्ष कल्याण चौबे ने अपना नामांकन वापस ले लिया, जिसके बाद पटेल इस पद के एकमात्र उम्मीदवार रह गए।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "एआईएफएफ चुनाव: प्रफुल्ल पटेल का अध्यक्ष बनना तय, निर्विरोध होगा चयन; कल्याण चौबे ने वापस लिया नामांकन",
-          "canonical_url": "https://www.amarujala.com/sports/football/aiff-election-praful-patel-return-as-aiff-chief-confirmed-kalyan-chaubey-withdrew-his-candidature-2026-12-15",
-          "published_at": "2026-12-15T00:07:47Z",
-          "focus_summary": "प्रफुल्ल पटेल के एआईएफएफ अध्यक्ष बनने का मार्ग प्रशस्त हुआ क्योंकि कल्याण चौबे ने अपना नामांकन वापस ले लिया।",
-          "unique_detail": "कल्याण चौबे के नाम वापसी के बाद प्रफुल्ल पटेल इस पद के एकमात्र उम्मीदवार बचे हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T12:48:39.376636Z"
-    },
-    {
-      "event_id": "evt_802f6efcbe",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "badminton",
-      "headline": "भारतीय बैडमिंटन संघ के अध्यक्ष पद के लिए हिमंत बिस्वा सरमा ने दाखिल किया नामांकन",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "हिमंत बिस्वा सरमा",
-        "भारतीय बैडमिंटन संघ",
-        "असम के मुख्यमंत्री",
-        "बीएफआई चुनाव"
-      ],
-      "consensus_brief": [
-        {
-          "text": "असम के मुख्यमंत्री और बीएफआई अध्यक्ष हिमंत बिस्वा सरमा ने भारतीय बैडमिंटन संघ के अध्यक्ष पद के लिए नामांकन दाखिल किया है। वह 2017 से इस पद पर बने हुए हैं और आगामी 26 दिसंबर को चुनाव होने वाले हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "असम के मुख्यमंत्री हिमंत बिस्वा सरमा ने भारतीय बैडमिंटन संघ (बीएआई) के अध्यक्ष पद के लिए नामांकन भरा है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "बीएफआई चुनाव: हिमंत बिस्वा सरमा ने अध्यक्ष पद के लिए किया नामांकन, क्या मिलेगी कोई चुनौती? 26 दिसंबर को चुनाव",
-          "canonical_url": "https://www.amarujala.com/sports/badminton/badminton-association-of-india-president-himanta-biswa-sarma-files-nomination-know-all-details-2026-12-15",
-          "published_at": "2026-12-15T02:18:55Z",
-          "focus_summary": "हिमंत बिस्वा सरमा ने भारतीय बैडमिंटन संघ के अध्यक्ष पद के लिए नामांकन भरा है।",
-          "unique_detail": "वह 2017 से बीएआई अध्यक्ष हैं और चुनाव 26 दिसंबर को होना तय है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T12:48:29.075318Z"
     },
     {
       "event_id": "evt_caa912510f",
