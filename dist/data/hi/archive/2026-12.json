@@ -1,21 +1,19 @@
 {
   "month": "2026-12",
   "language": "hi",
-  "generated_at": "2026-12-17T15:52:49.617643Z",
+  "generated_at": "2026-12-17T17:51:11.938008Z",
   "top_keywords": [
     {
       "keyword": "भारत",
-      "mention_count": 112,
+      "mention_count": 110,
       "event_ids": [
         "evt_90af58e75a",
-        "evt_f6bbb9225a",
-        "evt_b2b7288f37",
-        "evt_ecfae48d12",
+        "evt_6d1e68c0e7",
+        "evt_49a457f562",
+        "evt_73ec54ace7",
         "evt_4daf2bfe15",
-        "evt_7f25e99c54",
         "evt_dea5b97df1",
         "evt_ecfcdb9513",
-        "evt_49a457f562",
         "evt_0eb294f50a",
         "evt_7075577a95",
         "evt_eb48df791f",
@@ -183,9 +181,10 @@
     },
     {
       "keyword": "भू-राजनीति",
-      "mention_count": 46,
+      "mention_count": 47,
       "event_ids": [
-        "evt_f6bbb9225a",
+        "evt_73ec54ace7",
+        "evt_e56e42a706",
         "evt_ecfcdb9513",
         "evt_961748c121",
         "evt_3477f704a9",
@@ -235,8 +234,10 @@
     },
     {
       "keyword": "पीएम",
-      "mention_count": 31,
+      "mention_count": 33,
       "event_ids": [
+        "evt_625d1abfd1",
+        "evt_e56e42a706",
         "evt_0b4f35cbfc",
         "evt_0c9fd77268",
         "evt_ebf1dfc5ee",
@@ -272,8 +273,10 @@
     },
     {
       "keyword": "मोदी",
-      "mention_count": 30,
+      "mention_count": 32,
       "event_ids": [
+        "evt_625d1abfd1",
+        "evt_e56e42a706",
         "evt_0b4f35cbfc",
         "evt_0c9fd77268",
         "evt_9939c4fbb0",
@@ -336,10 +339,36 @@
       ]
     },
     {
-      "keyword": "चीन",
-      "mention_count": 20,
+      "keyword": "बांग्लादेश",
+      "mention_count": 21,
       "event_ids": [
-        "evt_08fc1a5095",
+        "evt_f6bbb9225a",
+        "evt_73ec54ace7",
+        "evt_0846cdb4ee",
+        "evt_ecfcdb9513",
+        "evt_65661f7be8",
+        "evt_73121e755c",
+        "evt_25dca0467d",
+        "evt_7a333cec61",
+        "evt_bd0e6e85d5",
+        "evt_3c1adc5d4d",
+        "evt_d4db4b05fe",
+        "evt_4af62dad33",
+        "evt_5d0c328285",
+        "evt_aec71df2a0",
+        "evt_d192aef55e",
+        "evt_80239fcd6a",
+        "evt_80cce065ee",
+        "evt_008a45347f",
+        "evt_cb4a3dbf19",
+        "evt_f9aa15a896",
+        "evt_6158f94e90"
+      ]
+    },
+    {
+      "keyword": "चीन",
+      "mention_count": 19,
+      "event_ids": [
         "evt_efa3bbe625",
         "evt_3477f704a9",
         "evt_9308eba332",
@@ -363,10 +392,9 @@
     },
     {
       "keyword": "नीति और चुनाव",
-      "mention_count": 20,
+      "mention_count": 19,
       "event_ids": [
-        "evt_80243c53f0",
-        "evt_1a99ec29e2",
+        "evt_6a73edf9e3",
         "evt_3d875be216",
         "evt_6b195c9500",
         "evt_f0a3baa785",
@@ -385,32 +413,6 @@
         "evt_ca8fbdfc87",
         "evt_c45a42dcb0",
         "evt_0825cfe8cd"
-      ]
-    },
-    {
-      "keyword": "बांग्लादेश",
-      "mention_count": 20,
-      "event_ids": [
-        "evt_0846cdb4ee",
-        "evt_f6bbb9225a",
-        "evt_ecfcdb9513",
-        "evt_65661f7be8",
-        "evt_73121e755c",
-        "evt_25dca0467d",
-        "evt_7a333cec61",
-        "evt_bd0e6e85d5",
-        "evt_3c1adc5d4d",
-        "evt_d4db4b05fe",
-        "evt_4af62dad33",
-        "evt_5d0c328285",
-        "evt_aec71df2a0",
-        "evt_d192aef55e",
-        "evt_80239fcd6a",
-        "evt_80cce065ee",
-        "evt_008a45347f",
-        "evt_cb4a3dbf19",
-        "evt_f9aa15a896",
-        "evt_6158f94e90"
       ]
     },
     {
@@ -462,6 +464,29 @@
       ]
     },
     {
+      "keyword": "रूस",
+      "mention_count": 17,
+      "event_ids": [
+        "evt_e56e42a706",
+        "evt_599d66a59c",
+        "evt_961748c121",
+        "evt_bd0e6e85d5",
+        "evt_250bf78bb8",
+        "evt_c9e7e98ae9",
+        "evt_69536ba1c3",
+        "evt_93fca84a3f",
+        "evt_c3e68a8d94",
+        "evt_351e5bd480",
+        "evt_7a0525e8d5",
+        "evt_3a32f4bcee",
+        "evt_184015336a",
+        "evt_c67de10ccb",
+        "evt_a322ff2e3d",
+        "evt_8da57a8375",
+        "evt_91a74b1760"
+      ]
+    },
+    {
       "keyword": "ऑफिस",
       "mention_count": 16,
       "event_ids": [
@@ -481,28 +506,6 @@
         "evt_ffcba71062",
         "evt_774cc27d35",
         "evt_0a371d7254"
-      ]
-    },
-    {
-      "keyword": "रूस",
-      "mention_count": 16,
-      "event_ids": [
-        "evt_599d66a59c",
-        "evt_961748c121",
-        "evt_bd0e6e85d5",
-        "evt_250bf78bb8",
-        "evt_c9e7e98ae9",
-        "evt_69536ba1c3",
-        "evt_93fca84a3f",
-        "evt_c3e68a8d94",
-        "evt_351e5bd480",
-        "evt_7a0525e8d5",
-        "evt_3a32f4bcee",
-        "evt_184015336a",
-        "evt_c67de10ccb",
-        "evt_a322ff2e3d",
-        "evt_8da57a8375",
-        "evt_91a74b1760"
       ]
     },
     {
@@ -528,9 +531,8 @@
     },
     {
       "keyword": "युद्ध और शांति",
-      "mention_count": 15,
+      "mention_count": 14,
       "event_ids": [
-        "evt_08fc1a5095",
         "evt_2837471478",
         "evt_599d66a59c",
         "evt_961748c121",
@@ -551,7 +553,7 @@
       "keyword": "ट्रंप",
       "mention_count": 13,
       "event_ids": [
-        "evt_9591a9b239",
+        "evt_6a73edf9e3",
         "evt_3d875be216",
         "evt_51b9f7f2f2",
         "evt_c4e24b23b0",
@@ -622,24 +624,6 @@
       ]
     },
     {
-      "keyword": "बीच",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_8a256f5a49",
-        "evt_f6bbb9225a",
-        "evt_45730be5a9",
-        "evt_ab708e3512",
-        "evt_08b48065bc",
-        "evt_6fa7ce0a1c",
-        "evt_72013345f1",
-        "evt_a5da733378",
-        "evt_b80b434afe",
-        "evt_981a3d3a80",
-        "evt_7357302af3",
-        "evt_de24762284"
-      ]
-    },
-    {
       "keyword": "बॉक्स",
       "mention_count": 12,
       "event_ids": [
@@ -689,6 +673,23 @@
         "evt_a55f880264",
         "evt_0aff8cbf4a",
         "evt_4a7e301d61"
+      ]
+    },
+    {
+      "keyword": "डोनाल्ड ट्रंप",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_9591a9b239",
+        "evt_49a457f562",
+        "evt_bd4d617268",
+        "evt_864c790320",
+        "evt_ab20787ff9",
+        "evt_3b53155f60",
+        "evt_e3629317ed",
+        "evt_8d1a6e3426",
+        "evt_3b5c018336",
+        "evt_6cc96c3121",
+        "evt_0971324229"
       ]
     },
     {
@@ -743,6 +744,40 @@
       ]
     },
     {
+      "keyword": "बीच",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_8a256f5a49",
+        "evt_45730be5a9",
+        "evt_ab708e3512",
+        "evt_08b48065bc",
+        "evt_6fa7ce0a1c",
+        "evt_72013345f1",
+        "evt_a5da733378",
+        "evt_b80b434afe",
+        "evt_981a3d3a80",
+        "evt_7357302af3",
+        "evt_de24762284"
+      ]
+    },
+    {
+      "keyword": "माइक्रोसॉफ्ट",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_e2cdf99237",
+        "evt_9591a9b239",
+        "evt_aa132459c1",
+        "evt_c4dc05a24b",
+        "evt_9b4944a59b",
+        "evt_bfc19c5565",
+        "evt_a6b6faf695",
+        "evt_e2792d296b",
+        "evt_b8a0f5b3d5",
+        "evt_8a63bb666e",
+        "evt_be2ed1c584"
+      ]
+    },
+    {
       "keyword": "मेटा",
       "mention_count": 11,
       "event_ids": [
@@ -757,6 +792,23 @@
         "evt_cadb032259",
         "evt_a6b6faf695",
         "evt_076c355f34"
+      ]
+    },
+    {
+      "keyword": "यूक्रेन",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_e56e42a706",
+        "evt_961748c121",
+        "evt_c9e7e98ae9",
+        "evt_93fca84a3f",
+        "evt_c3e68a8d94",
+        "evt_351e5bd480",
+        "evt_7a0525e8d5",
+        "evt_3a32f4bcee",
+        "evt_184015336a",
+        "evt_2cca404d90",
+        "evt_db6884ebab"
       ]
     },
     {
@@ -875,22 +927,6 @@
       ]
     },
     {
-      "keyword": "माइक्रोसॉफ्ट",
-      "mention_count": 10,
-      "event_ids": [
-        "evt_e2cdf99237",
-        "evt_aa132459c1",
-        "evt_c4dc05a24b",
-        "evt_9b4944a59b",
-        "evt_bfc19c5565",
-        "evt_a6b6faf695",
-        "evt_e2792d296b",
-        "evt_b8a0f5b3d5",
-        "evt_8a63bb666e",
-        "evt_be2ed1c584"
-      ]
-    },
-    {
       "keyword": "मातृभूमि",
       "mention_count": 10,
       "event_ids": [
@@ -904,38 +940,6 @@
         "evt_ffcba71062",
         "evt_e2601723a1",
         "evt_cb389f995f"
-      ]
-    },
-    {
-      "keyword": "यूक्रेन",
-      "mention_count": 10,
-      "event_ids": [
-        "evt_961748c121",
-        "evt_c9e7e98ae9",
-        "evt_93fca84a3f",
-        "evt_c3e68a8d94",
-        "evt_351e5bd480",
-        "evt_7a0525e8d5",
-        "evt_3a32f4bcee",
-        "evt_184015336a",
-        "evt_2cca404d90",
-        "evt_db6884ebab"
-      ]
-    },
-    {
-      "keyword": "समझौता",
-      "mention_count": 10,
-      "event_ids": [
-        "evt_9591a9b239",
-        "evt_3b61320d00",
-        "evt_0568ba42c7",
-        "evt_e1dd4e8691",
-        "evt_2c9df630a7",
-        "evt_510a311138",
-        "evt_559f5edff0",
-        "evt_47fd238b20",
-        "evt_cb4a3dbf19",
-        "evt_4bf3275c87"
       ]
     },
     {
@@ -1000,21 +1004,6 @@
       ]
     },
     {
-      "keyword": "डोनाल्ड ट्रंप",
-      "mention_count": 9,
-      "event_ids": [
-        "evt_49a457f562",
-        "evt_864c790320",
-        "evt_ab20787ff9",
-        "evt_3b53155f60",
-        "evt_e3629317ed",
-        "evt_8d1a6e3426",
-        "evt_3b5c018336",
-        "evt_6cc96c3121",
-        "evt_0971324229"
-      ]
-    },
-    {
       "keyword": "दिल्ली",
       "mention_count": 9,
       "event_ids": [
@@ -1075,17 +1064,18 @@
       ]
     },
     {
-      "keyword": "अमर",
-      "mention_count": 8,
+      "keyword": "समझौता",
+      "mention_count": 9,
       "event_ids": [
-        "evt_4daf2bfe15",
-        "evt_85af7809f4",
-        "evt_75bff19985",
-        "evt_e16a4b0755",
-        "evt_3d9454a07b",
-        "evt_aca39f412c",
-        "evt_b3d150e594",
-        "evt_09828f976a"
+        "evt_3b61320d00",
+        "evt_0568ba42c7",
+        "evt_e1dd4e8691",
+        "evt_2c9df630a7",
+        "evt_510a311138",
+        "evt_559f5edff0",
+        "evt_47fd238b20",
+        "evt_cb4a3dbf19",
+        "evt_4bf3275c87"
       ]
     },
     {
@@ -1145,20 +1135,6 @@
       ]
     },
     {
-      "keyword": "पश्चिम बंगाल",
-      "mention_count": 8,
-      "event_ids": [
-        "evt_84c9b88660",
-        "evt_34f0baa695",
-        "evt_60d370ff01",
-        "evt_cde7592bac",
-        "evt_63bee22b0e",
-        "evt_20888b9c7a",
-        "evt_e59a15a085",
-        "evt_7829af4609"
-      ]
-    },
-    {
       "keyword": "फोगाट",
       "mention_count": 8,
       "event_ids": [
@@ -1198,20 +1174,6 @@
         "evt_913c8d061d",
         "evt_5f3454e4e7",
         "evt_35c3f0f25d"
-      ]
-    },
-    {
-      "keyword": "वर्ल्ड",
-      "mention_count": 8,
-      "event_ids": [
-        "evt_ecfae48d12",
-        "evt_4a2bb7e83f",
-        "evt_599d66a59c",
-        "evt_1d9d257ee5",
-        "evt_d4b0405b7b",
-        "evt_de25052f97",
-        "evt_057dd5eea1",
-        "evt_4a1ccc41e2"
       ]
     },
     {
@@ -1257,20 +1219,6 @@
       ]
     },
     {
-      "keyword": "संवाद",
-      "mention_count": 8,
-      "event_ids": [
-        "evt_4daf2bfe15",
-        "evt_85af7809f4",
-        "evt_75bff19985",
-        "evt_e16a4b0755",
-        "evt_3d9454a07b",
-        "evt_aca39f412c",
-        "evt_09828f976a",
-        "evt_8128ca4fb7"
-      ]
-    },
-    {
       "keyword": "सलमान खान",
       "mention_count": 8,
       "event_ids": [
@@ -1298,6 +1246,32 @@
       ]
     },
     {
+      "keyword": "अमर",
+      "mention_count": 7,
+      "event_ids": [
+        "evt_4daf2bfe15",
+        "evt_75bff19985",
+        "evt_e16a4b0755",
+        "evt_3d9454a07b",
+        "evt_aca39f412c",
+        "evt_b3d150e594",
+        "evt_09828f976a"
+      ]
+    },
+    {
+      "keyword": "आसनसोल",
+      "mention_count": 7,
+      "event_ids": [
+        "evt_70deca1895",
+        "evt_310d79eb89",
+        "evt_cc0e4da409",
+        "evt_60d370ff01",
+        "evt_cde7592bac",
+        "evt_400044ca54",
+        "evt_63bee22b0e"
+      ]
+    },
+    {
       "keyword": "इंस्टाग्राम",
       "mention_count": 7,
       "event_ids": [
@@ -1308,19 +1282,6 @@
         "evt_c63ecff8a9",
         "evt_46483b8734",
         "evt_36aadbf64c"
-      ]
-    },
-    {
-      "keyword": "उजाला",
-      "mention_count": 7,
-      "event_ids": [
-        "evt_4daf2bfe15",
-        "evt_85af7809f4",
-        "evt_75bff19985",
-        "evt_e16a4b0755",
-        "evt_3d9454a07b",
-        "evt_aca39f412c",
-        "evt_09828f976a"
       ]
     },
     {
@@ -1337,6 +1298,32 @@
       ]
     },
     {
+      "keyword": "खदान",
+      "mention_count": 7,
+      "event_ids": [
+        "evt_70deca1895",
+        "evt_3139bb6e55",
+        "evt_e6820c9ba5",
+        "evt_3be460a6dc",
+        "evt_6e22530a91",
+        "evt_1da2c4bfdc",
+        "evt_8cad831cd3"
+      ]
+    },
+    {
+      "keyword": "पश्चिम बंगाल",
+      "mention_count": 7,
+      "event_ids": [
+        "evt_34f0baa695",
+        "evt_60d370ff01",
+        "evt_cde7592bac",
+        "evt_63bee22b0e",
+        "evt_20888b9c7a",
+        "evt_e59a15a085",
+        "evt_7829af4609"
+      ]
+    },
+    {
       "keyword": "फंसे",
       "mention_count": 7,
       "event_ids": [
@@ -1347,6 +1334,32 @@
         "evt_570e5f66af",
         "evt_3edbd3ddef",
         "evt_2e3bbe6a38"
+      ]
+    },
+    {
+      "keyword": "बिना",
+      "mention_count": 7,
+      "event_ids": [
+        "evt_35bbe2790c",
+        "evt_28480c7520",
+        "evt_0b2197c52f",
+        "evt_c4e24b23b0",
+        "evt_60761d0332",
+        "evt_59c3c4bf95",
+        "evt_6d3cd7ff96"
+      ]
+    },
+    {
+      "keyword": "बॉक्स ऑफिस",
+      "mention_count": 7,
+      "event_ids": [
+        "evt_c1a6c96098",
+        "evt_620c4be81a",
+        "evt_22a4c94af6",
+        "evt_322b14d712",
+        "evt_58ebd0162c",
+        "evt_da15fed02d",
+        "evt_b011effc6c"
       ]
     },
     {
@@ -1376,16 +1389,29 @@
       ]
     },
     {
-      "keyword": "हमला",
+      "keyword": "वर्ल्ड",
       "mention_count": 7,
       "event_ids": [
-        "evt_5336219408",
-        "evt_51b9f7f2f2",
-        "evt_e16ac42b01",
-        "evt_167da7c057",
-        "evt_3077824715",
-        "evt_adc68925a2",
-        "evt_f9aa15a896"
+        "evt_4a2bb7e83f",
+        "evt_599d66a59c",
+        "evt_1d9d257ee5",
+        "evt_d4b0405b7b",
+        "evt_de25052f97",
+        "evt_057dd5eea1",
+        "evt_4a1ccc41e2"
+      ]
+    },
+    {
+      "keyword": "संवाद",
+      "mention_count": 7,
+      "event_ids": [
+        "evt_4daf2bfe15",
+        "evt_75bff19985",
+        "evt_e16a4b0755",
+        "evt_3d9454a07b",
+        "evt_aca39f412c",
+        "evt_09828f976a",
+        "evt_8128ca4fb7"
       ]
     },
     {
@@ -1411,18 +1437,6 @@
         "evt_1773d80bc3",
         "evt_16bbe0f6ce",
         "evt_91a74b1760"
-      ]
-    },
-    {
-      "keyword": "आसनसोल",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_310d79eb89",
-        "evt_cc0e4da409",
-        "evt_60d370ff01",
-        "evt_cde7592bac",
-        "evt_400044ca54",
-        "evt_63bee22b0e"
       ]
     },
     {
@@ -1459,6 +1473,18 @@
         "evt_b281c8dc28",
         "evt_86aaf953eb",
         "evt_4bf3275c87"
+      ]
+    },
+    {
+      "keyword": "उजाला",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_4daf2bfe15",
+        "evt_75bff19985",
+        "evt_e16a4b0755",
+        "evt_3d9454a07b",
+        "evt_aca39f412c",
+        "evt_09828f976a"
       ]
     },
     {
@@ -1522,18 +1548,6 @@
       ]
     },
     {
-      "keyword": "खदान",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_3139bb6e55",
-        "evt_e6820c9ba5",
-        "evt_3be460a6dc",
-        "evt_6e22530a91",
-        "evt_1da2c4bfdc",
-        "evt_8cad831cd3"
-      ]
-    },
-    {
       "keyword": "गोविंदा",
       "mention_count": 6,
       "event_ids": [
@@ -1570,6 +1584,18 @@
       ]
     },
     {
+      "keyword": "नियम",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_28480c7520",
+        "evt_62ab9e3913",
+        "evt_234c5e4b51",
+        "evt_e2406aac75",
+        "evt_a5da733378",
+        "evt_84f329596d"
+      ]
+    },
+    {
       "keyword": "पिता",
       "mention_count": 6,
       "event_ids": [
@@ -1603,54 +1629,6 @@
         "evt_4fb94eb47e",
         "evt_69db1334b3",
         "evt_1458d0aab2"
-      ]
-    },
-    {
-      "keyword": "बिना",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_35bbe2790c",
-        "evt_0b2197c52f",
-        "evt_c4e24b23b0",
-        "evt_60761d0332",
-        "evt_59c3c4bf95",
-        "evt_6d3cd7ff96"
-      ]
-    },
-    {
-      "keyword": "बॉक्स ऑफिस",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_620c4be81a",
-        "evt_22a4c94af6",
-        "evt_322b14d712",
-        "evt_58ebd0162c",
-        "evt_da15fed02d",
-        "evt_b011effc6c"
-      ]
-    },
-    {
-      "keyword": "भारतीय",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_b2b7288f37",
-        "evt_ecfae48d12",
-        "evt_0471138a7b",
-        "evt_340b47bf7b",
-        "evt_30b3b5dc78",
-        "evt_566d14aad4"
-      ]
-    },
-    {
-      "keyword": "मुंबई",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_2009ce973a",
-        "evt_caa912510f",
-        "evt_f6d912305a",
-        "evt_15cb960f60",
-        "evt_7249f99403",
-        "evt_f9a933691f"
       ]
     },
     {
@@ -1702,6 +1680,18 @@
       ]
     },
     {
+      "keyword": "हमला",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_51b9f7f2f2",
+        "evt_e16ac42b01",
+        "evt_167da7c057",
+        "evt_3077824715",
+        "evt_adc68925a2",
+        "evt_f9aa15a896"
+      ]
+    },
+    {
       "keyword": "हुआ",
       "mention_count": 6,
       "event_ids": [
@@ -1745,6 +1735,17 @@
         "evt_ac08578300",
         "evt_4a7e301d61"
       ]
+    },
+    {
+      "keyword": "आईपीएल",
+      "mention_count": 5,
+      "event_ids": [
+        "evt_9fa28e2e1f",
+        "evt_7d2d646f6d",
+        "evt_cb97811673",
+        "evt_e81adb9751",
+        "evt_a4c152c28b"
+      ]
     }
   ],
   "archived_stories": [
@@ -1753,26 +1754,28 @@
       "language": "hi",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "पिक्सल 11 प्रो एक्सएल और गैलेक्सी एस26 अल्ट्रा की कीमत और फीचर्स की तुलना",
+      "headline": "पिक्सल 11 प्रो एक्सएल बनाम गैलेक्सी एस26 अल्ट्रा: कौन है 2026 का असली फ्लैगशिप किंग?",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "गूगल पिक्सल",
-        "सैमसंग गैलेक्सी",
-        "फ्लैगशिप स्मार्टफोन",
-        "स्मार्टफोन तुलना"
+        "पिक्सल",
+        "प्रो",
+        "एक्सएल",
+        "बनाम",
+        "गैलेक्सी",
+        "अल्ट्रा"
       ],
       "consensus_brief": [
         {
-          "text": "गूगल पिक्सल 11 प्रो एक्सएल और सैमसंग गैलेक्सी एस26 अल्ट्रा के बीच फीचर्स और कीमत को लेकर तुलना की जा रही है।",
+          "text": "google pixel 11 pro xl vs samsung galaxy s26 ultra price features comparison",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "पिक्सल 11 प्रो एक्सएल बनाम गैलेक्सी एस26 अल्ट्रा: कौन है 2026 का असली फ्लैगशिप किंग?",
+              "verbatim_quote": "पिक्सल 11 प्रो एक्सएल बनाम गैलेक्सी एस26 अल्ट्रा: कौन है 2026 का असली फ्लैगशिप किंग?. google pixel 11 pro xl vs samsung galaxy s26 ultra price features comparison",
               "verified": true
             }
           ]
@@ -1788,15 +1791,15 @@
           "article_title": "पिक्सल 11 प्रो एक्सएल बनाम गैलेक्सी एस26 अल्ट्रा: कौन है 2026 का असली फ्लैगशिप किंग?",
           "canonical_url": "https://www.amarujala.com/technology/tech-diary/google-pixel-11-pro-xl-vs-samsung-galaxy-s26-ultra-price-features-comparison-2026-12-17",
           "published_at": "2026-12-16T21:38:59Z",
-          "focus_summary": "गूगल पिक्सल 11 प्रो एक्सएल और सैमसंग गैलेक्सी एस26 अल्ट्रा की तुलना।",
-          "unique_detail": "2026 के फ्लैगशिप किंग के रूप में दोनों स्मार्टफोन्स की तुलना की गई है।",
+          "focus_summary": "google pixel 11 pro xl vs samsung galaxy s26 ultra price features comparison",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:52:39.438732Z"
+      "updated_at": "2026-12-17T17:51:06.914227Z"
     },
     {
       "event_id": "evt_90af58e75a",
@@ -1848,7 +1851,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:52:30.216874Z"
+      "updated_at": "2026-12-17T17:51:05.949915Z"
     },
     {
       "event_id": "evt_35bbe2790c",
@@ -1900,7 +1903,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:52:29.497192Z"
+      "updated_at": "2026-12-17T17:51:05.864866Z"
     },
     {
       "event_id": "evt_e2cdf99237",
@@ -1952,14 +1955,14 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:52:28.767787Z"
+      "updated_at": "2026-12-17T17:51:05.801257Z"
     },
     {
       "event_id": "evt_e4d7a1e16c",
       "language": "hi",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "कृत्रिम बुद्धिमत्ता के नियंत्रण से बाहर होने पर ब्रिटेन में बैंकिंग और स्वास्थ्य सेवाएं ठप होने की आशंका",
+      "headline": "कृत्रिम बुद्धिमत्ता के बेकाबू होने पर ब्रिटेन में बैंकों और अस्पतालों की सेवाएं ठप होने का खतरा",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
@@ -1967,12 +1970,11 @@
         "कृत्रिम बुद्धिमत्ता",
         "ब्रिटेन",
         "साइबर संकट",
-        "अस्पताल",
-        "बैंक"
+        "अमेरिकी टेक कंपनियां"
       ],
       "consensus_brief": [
         {
-          "text": "ब्रिटेन में एक सिम्युलेशन प्रैक्टिस के दौरान यह सामने आया है कि यदि कृत्रिम बुद्धिमत्ता नियंत्रण से बाहर हो जाती है, तो बैंकों से लेकर अस्पतालों तक की सेवाएं ठप हो सकती हैं।",
+          "text": "ब्रिटेन में हुए एक सिमुलेशन अभ्यास से यह बात सामने आई है कि कृत्रिम बुद्धिमत्ता के नियंत्रण से बाहर होने पर बैंकों और अस्पतालों जैसी महत्वपूर्ण सेवाएं ठप हो सकती हैं।",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
@@ -1980,6 +1982,24 @@
             {
               "source_id": "amar_ujala_tech_hi",
               "verbatim_quote": "ब्रिटेन में एक सिम्युलेशन प्रैक्टिस AI से होने वाले बड़े साइबर संकट की आशंका दिखाई है।",
+              "verified": true
+            },
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "सिमुलेशन में AI के नियंत्रण से बाहर होने पर अस्पतालों और बैंकों की सेवाएं प्रभावित हुईं।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "इस संभावित संकट के दौरान ब्रिटेन को अमेरिकी प्रौद्योगिकी कंपनियों पर निर्भर रहना पड़ सकता है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "ब्रिटेन को अमेरिकी टेक कंपनियों पर निर्भर रहना पड़ सकता है।",
               "verified": true
             }
           ]
@@ -1995,33 +2015,34 @@
           "article_title": "AI हुआ बेकाबू तो मचेगी तबाही: ब्रिटेन में बैंक से लेकर अस्पताल तक ठप, सिमुलेशन में सामने आया डरावना सच?",
           "canonical_url": "https://www.amarujala.com/technology/tech-diary/rogue-ai-simulation-britain-fails-cybersecurity-test-as-hospitals-and-banks-face-threat-2026-12-17",
           "published_at": "2026-12-16T23:27:01Z",
-          "focus_summary": "ब्रिटेन में आयोजित एक सिमुलेशन अभ्यास में कृत्रिम बुद्धिमत्ता के अनियंत्रित होने पर बड़े पैमाने पर साइबर संकट और सेवाओं के ठप होने की चेतावनी दी गई है।",
-          "unique_detail": "इस संकट की स्थिति में ब्रिटेन को अमेरिकी टेक कंपनियों पर निर्भर रहना पड़ सकता है।",
+          "focus_summary": "ब्रिटेन के सिमुलेशन में कृत्रिम बुद्धिमत्ता के बेकाबू होने से बैंकिंग और स्वास्थ्य सेवाओं पर पड़ने वाले गंभीर प्रभावों का खुलासा हुआ है।",
+          "unique_detail": "सिमुलेशन अभ्यास में यह भी सामने आया कि ऐसी स्थिति में ब्रिटेन को अमेरिकी टेक कंपनियों पर निर्भर होना पड़ सकता है।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:52:27.043804Z"
+      "updated_at": "2026-12-17T17:51:04.921568Z"
     },
     {
       "event_id": "evt_6d1e68c0e7",
       "language": "hi",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "वर्ष 2026 में लॉन्च हुए प्रमुख फोल्डेबल स्मार्टफोन, आईफोन डुओ से वीवो एक्स फोल्ड6 तक ने खींचा सबका ध्यान",
-      "status_flag": "CONFIRMED",
+      "headline": "वर्ष 2026 में लॉन्च होने वाले पांच प्रमुख फोल्डेबल स्मार्टफोन ने खींचा सबका ध्यान",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "फोल्डेबल स्मार्टफोन",
         "आईफोन डुओ",
-        "वीवो एक्स फोल्ड6"
+        "वीवो एक्स फोल्ड6",
+        "भारत"
       ],
       "consensus_brief": [
         {
-          "text": "वर्ष 2026 में कई बेहतरीन फोल्डेबल स्मार्टफोन लॉन्च किए गए हैं, जिनमें आईफोन डुओ और वीवो एक्स फोल्ड6 जैसे चर्चित फोन शामिल हैं।",
+          "text": "वर्ष 2026 के दौरान पांच प्रमुख फोल्डेबल स्मार्टफोन ने बाजार में अपनी विशेष जगह बनाई और सबका ध्यान आकर्षित किया।",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
@@ -2044,43 +2065,41 @@
           "article_title": "आईफोन डुओ से वीवो एक्स फोल्ड6 तक: 2026 में इन पांच फोल्डेबल फोन ने मचाया गदर, देखें पूरी लिस्ट",
           "canonical_url": "https://www.amarujala.com/photo-gallery/technology/tech-diary/best-foldable-smartphones-launched-india-2026-iphone-duo-samsung-vivo-x-fold-6-2026-12-17",
           "published_at": "2026-12-17T00:17:07Z",
-          "focus_summary": "वर्ष 2026 के पांच प्रमुख फोल्डेबल स्मार्टफोन और उनकी सूची के बारे में जानकारी दी गई है।",
-          "unique_detail": "इसमें विशेष रूप से आईफोन डुओ और वीवो एक्स फोल्ड6 का उल्लेख किया गया है।",
+          "focus_summary": "वर्ष 2026 में लॉन्च हुए पांच प्रमुख फोल्डेबल स्मार्टफोन की सूची और उनके बाजार में प्रभाव का विवरण।",
+          "unique_detail": "आईफोन डुओ और वीवो एक्स फोल्ड6 जैसे फोल्डेबल फोन का विशेष रूप से उल्लेख किया गया है।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:52:20.112919Z"
+      "updated_at": "2026-12-17T17:51:00.201516Z"
     },
     {
       "event_id": "evt_9591a9b239",
       "language": "hi",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "क्या है ट्रंप का सुपर इंटेलिजेंस सुरक्षा समझौता?: अमेजन और माइक्रोसॉफ्ट भी हुए शामिल, एआई को लेकर क्या बदलेगा?",
-      "status_flag": "DEVELOPING",
+      "headline": "अमेजन और माइक्रोसॉफ्ट हुए डोनाल्ड ट्रंप के आर्टिफिशियल इंटेलिजेंस सुरक्षा समझौते में शामिल",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "ट्रंप",
-        "सुपर",
-        "इंटेलिजेंस",
-        "सुरक्षा",
-        "समझौता",
-        "अमेजन"
+        "डोनाल्ड ट्रंप",
+        "अमेजन",
+        "माइक्रोसॉफ्ट",
+        "आर्टिफिशियल इंटेलिजेंस"
       ],
       "consensus_brief": [
         {
-          "text": "अमेजन और माइक्रोसॉफ्ट ट्रंप प्रशासन के AI सुरक्षा समझौते में शामिल हो गए हैं। इस समझौते में AI कंपनियों के लिए सुरक्षा के चार स्तर तय किए गए हैं। कंपनियों को AI मॉडल की निगरानी, आंतरिक जांच और स्वतंत्र ऑडिट कराना होगा।",
+          "text": "अमेजन और माइक्रोसॉफ्ट जैसी बड़ी तकनीकी कंपनियां ट्रंप प्रशासन के आर्टिफिशियल इंटेलिजेंस सुरक्षा समझौते में शामिल हो गई हैं, जिसके तहत सुरक्षा के चार स्तर तय किए गए हैं।",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "क्या है ट्रंप का सुपर इंटेलिजेंस सुरक्षा समझौता?: अमेजन और माइक्रोसॉफ्ट भी हुए शामिल, एआई को लेकर क्या बदलेगा?. अमेजन और माइक्रोसॉफ्ट ट्रंप प्रशासन के AI सुरक्षा समझौते में शामिल हो गए हैं। इस समझौते में AI कंपनियों के ल",
+              "verbatim_quote": "अमेजन और माइक्रोसॉफ्ट ट्रंप प्रशासन के AI सुरक्षा समझौते में शामिल हो गए हैं।",
               "verified": true
             }
           ]
@@ -2096,40 +2115,43 @@
           "article_title": "क्या है ट्रंप का सुपर इंटेलिजेंस सुरक्षा समझौता?: अमेजन और माइक्रोसॉफ्ट भी हुए शामिल, एआई को लेकर क्या बदलेगा?",
           "canonical_url": "https://www.amarujala.com/technology/tech-diary/amazon-and-microsoft-have-joined-trumps-super-intelligence-security-agreement-what-will-change-2026-12-17",
           "published_at": "2026-12-17T00:27:05Z",
-          "focus_summary": "अमेजन और माइक्रोसॉफ्ट ट्रंप प्रशासन के AI सुरक्षा समझौते में शामिल हो गए हैं। इस समझौते में AI कंपनियों के लिए सुरक्षा के चार स्तर तय किए गए हैं। कंपनियों को AI मॉडल की निगरानी, आंतरिक जांच और स्वतंत्र ऑडिट कराना होगा।",
-          "unique_detail": null,
+          "focus_summary": "अमेजन और माइक्रोसॉफ्ट के ट्रंप प्रशासन के एआई सुरक्षा समझौते में शामिल होने की जानकारी।",
+          "unique_detail": "इस समझौते के तहत एआई कंपनियों के लिए सुरक्षा के चार स्तर तय किए गए हैं और स्वतंत्र ऑडिट कराना होगा।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:52:11.252671Z"
+      "updated_at": "2026-12-17T17:50:56.504507Z"
     },
     {
       "event_id": "evt_28480c7520",
       "language": "hi",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "गूगल ने सर्च रिजल्ट देखने के लिए लागू किया नया नियम, 30 से आगे के परिणाम देखने के लिए साइन-इन अनिवार्य",
-      "status_flag": "CONFIRMED",
+      "headline": "गूगल का नया नियम: बिना साइन-इन नहीं दिखेंगे 30 से आगे के सर्च रिजल्ट, चौथे पेज पर क्यों मांग रहा लॉगिन?",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "गूगल",
-        "सर्च रिजल्ट",
-        "गूगल अकाउंट"
+        "नया",
+        "नियम",
+        "बिना",
+        "साइन",
+        "दिखेंगे"
       ],
       "consensus_brief": [
         {
-          "text": "गूगल ने बिना साइन-इन सर्च करने वाले यूजर्स के लिए नया नियम लागू किया है, जिसके तहत 30 से आगे के सर्च रिजल्ट देखने के लिए लॉगिन करना होगा।",
+          "text": "गूगल ने बिना साइन-इन सर्च करने वाले यूजर्स के लिए नई पाबंदी लगाई है। अब पहले 30 सर्च रिजल्ट देखने के बाद लॉगिन का मैसेज दिखाई दे रहा है। चौथे पेज पर जाने पर गूगल अकाउंट से साइन-इन और इंसान होने की पुष्टि करनी होगी।",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "गूगल ने बिना साइन-इन सर्च करने वाले यूजर्स के लिए नई पाबंदी लगाई है। अब पहले 30 सर्च रिजल्ट देखने के बाद लॉगिन का मैसेज दिखाई दे रहा है।",
+              "verbatim_quote": "गूगल का नया नियम: बिना साइन-इन नहीं दिखेंगे 30 से आगे के सर्च रिजल्ट, चौथे पेज पर क्यों मांग रहा लॉगिन?. गूगल ने बिना साइन-इन सर्च करने वाले यूजर्स के लिए नई पाबंदी लगाई है। अब पहले 30 सर्च रिजल्ट देखने के बाद लॉगिन का म",
               "verified": true
             }
           ]
@@ -2145,43 +2167,41 @@
           "article_title": "गूगल का नया नियम: बिना साइन-इन नहीं दिखेंगे 30 से आगे के सर्च रिजल्ट, चौथे पेज पर क्यों मांग रहा लॉगिन?",
           "canonical_url": "https://www.amarujala.com/technology/tech-diary/google-search-login-why-users-need-to-sign-in-beyond-30-results-2026-12-17",
           "published_at": "2026-12-17T01:25:28Z",
-          "focus_summary": "गूगल द्वारा सर्च परिणामों के लिए नए लॉगिन नियम लागू करने की जानकारी।",
-          "unique_detail": "चौथे पेज पर जाने पर गूगल अकाउंट से साइन-इन और इंसान होने की पुष्टि करनी होती है।",
+          "focus_summary": "गूगल ने बिना साइन-इन सर्च करने वाले यूजर्स के लिए नई पाबंदी लगाई है। अब पहले 30 सर्च रिजल्ट देखने के बाद लॉगिन का मैसेज दिखाई दे रहा है। चौथे पेज पर जाने पर गूगल अकाउंट से साइन-इन और इंसान होने की पुष्टि करनी होगी।",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:52:09.244153Z"
+      "updated_at": "2026-12-17T17:50:47.346502Z"
     },
     {
       "event_id": "evt_5336219408",
       "language": "hi",
       "section": "war_peace",
       "sport_tag": null,
-      "headline": "सऊदी अरब: हूतियों का मिसाइल हमला नाकाम, होर्मुज में जहाज को बनाया निशाना; लगातार हमलों से कैसे बढ़ा टेंशन?",
-      "status_flag": "DEVELOPING",
+      "headline": "सऊदी अरब में हूतियों का मिसाइल हमला नाकाम, होर्मुज जलडमरूमध्य में जहाज को बनाया गया निशाना",
+      "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "सऊदी",
-        "अरब",
-        "हूतियों",
-        "मिसाइल",
-        "हमला",
-        "नाकाम"
+        "सऊदी अरब",
+        "हूति विद्रोहियों",
+        "मिसाइल हमला",
+        "होर्मुज जलडमरूमध्य"
       ],
       "consensus_brief": [
         {
-          "text": "सऊदी अरब: हूतियों का मिसाइल हमला नाकाम, होर्मुज में जहाज को बनाया निशाना; लगातार हमलों से कैसे बढ़ा टेंशन?- Houthi missile attack thwarted Saudi Arabia vessel targeted in Hormuz Strait these attacks escalated tensions",
+          "text": "सऊदी अरब में हूतियों का मिसाइल हमला नाकाम कर दिया गया है और होर्मुज में एक जहाज को निशाना बनाया गया है।",
           "supporting_source_ids": [
             "amar_ujala_world_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "सऊदी अरब: हूतियों का मिसाइल हमला नाकाम, होर्मुज में जहाज को बनाया निशाना; लगातार हमलों से कैसे बढ़ा टेंशन?. सऊदी अरब: हूतियों का मिसाइल हमला नाकाम, होर्मुज में जहाज को बनाया निशाना; लगातार हमलों से कैसे बढ़ा टेंशन?- Hout",
+              "verbatim_quote": "सऊदी अरब: हूतियों का मिसाइल हमला नाकाम, होर्मुज में जहाज को बनाया निशाना; लगातार हमलों से कैसे बढ़ा टेंशन?",
               "verified": true
             }
           ]
@@ -2197,43 +2217,41 @@
           "article_title": "सऊदी अरब: हूतियों का मिसाइल हमला नाकाम, होर्मुज में जहाज को बनाया निशाना; लगातार हमलों से कैसे बढ़ा टेंशन?",
           "canonical_url": "https://www.amarujala.com/world/houthi-missile-attack-thwarted-saudi-arabia-vessel-targeted-in-hormuz-strait-these-attacks-escalated-tensions-2026-12-17",
           "published_at": "2026-12-16T21:42:18Z",
-          "focus_summary": "सऊदी अरब: हूतियों का मिसाइल हमला नाकाम, होर्मुज में जहाज को बनाया निशाना; लगातार हमलों से कैसे बढ़ा टेंशन?- Houthi missile attack thwarted Saudi Arabia vessel targeted in Hormuz Strait these attacks escalated tensions",
-          "unique_detail": null,
+          "focus_summary": "सऊदी अरब के खिलाफ हूतियों के मिसाइल हमले और होर्मुज में जहाज को निशाना बनाए जाने की घटना से बढ़ी टेंशन की जानकारी।",
+          "unique_detail": "हूतियों का मिसाइल हमला नाकाम होने और होर्मुज में जहाज को निशाना बनाए जाने का विशेष उल्लेख।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:52:05.303599Z"
+      "updated_at": "2026-12-17T17:50:45.766383Z"
     },
     {
       "event_id": "evt_08fc1a5095",
       "language": "hi",
       "section": "war_peace",
       "sport_tag": null,
-      "headline": "चीनी पुर्जों से बन रहे स्वदेशी हथियार नहीं खरीदेगी सेना:दावा- विदेशी पुर्जों से सैन्य डेटा खतरे में रहेगा, संकट में सप्लाई भी रुक सकती है",
-      "status_flag": "DEVELOPING",
+      "headline": "भारतीय सेना ने स्वदेशी हथियारों और ड्रोनों में चीनी पुर्जों के इस्तेमाल पर लगाई रोक, मांगा गैर-चीनी मूल का प्रमाण",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "चीन",
-        "युद्ध और शांति",
-        "पुर्जों",
-        "चीनी",
-        "स्वदेशी",
-        "हथियार"
+        "भारतीय सेना",
+        "मेड इन इंडिया",
+        "ड्रोन टेंडर",
+        "राष्ट्रीय सुरक्षा"
       ],
       "consensus_brief": [
         {
-          "text": "ड्रोन, हथियार या फिर दूसरे सैन्य साजो-सामान खरीदते समय सेना अब सिर्फ स्वदेशी या ‘मेड इन इंडिया’ देखकर फैसला नहीं करेगी। खरीदने से पहले जांच की जाएगी कि उसके कलपुर्जे कहां बने हैं। सेना ने 180 विशेष उपकरणों वाले ड्रोन की खरीद के टेंडर में कंपनियों से गैर-चीनी मूल के कलपुर्जों क...",
+          "text": "भारतीय सेना ने सैन्य साजो-सामान और ड्रोनों की खरीद के लिए नए नियम लागू किए हैं, जिसके तहत अब केवल स्वदेशी होना ही पर्याप्त नहीं होगा बल्कि उपकरणों और कलपुर्जों के गैर-चीनी मूल का होने का प्रमाण भी देना होगा।",
           "supporting_source_ids": [
             "dainik_bhaskar_hi"
           ],
           "quotes": [
             {
               "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "चीनी पुर्जों से बन रहे स्वदेशी हथियार नहीं खरीदेगी सेना:दावा- विदेशी पुर्जों से सैन्य डेटा खतरे में रहेगा, संकट में सप्लाई भी रुक सकती है. ड्रोन, हथियार या फिर दूसरे सैन्य साजो-सामान खरीदते समय सेना अब सिर्फ स्वदेशी या ‘",
+              "verbatim_quote": "सेना ने 180 विशेष उपकरणों वाले ड्रोन की खरीद के टेंडर में कंपनियों से गैर-चीनी मूल के कलपुर्जों का सर्टिफिकेट मांगा है।",
               "verified": true
             }
           ]
@@ -2249,7 +2267,222 @@
           "article_title": "चीनी पुर्जों से बन रहे स्वदेशी हथियार नहीं खरीदेगी सेना:दावा- विदेशी पुर्जों से सैन्य डेटा खतरे में रहेगा, संकट में सप्लाई भी रुक सकती है",
           "canonical_url": "https://www.bhaskar.com/g/national/news/indian-army-bans-chinese-parts-weapons-make-in-india-policy-140010852.html",
           "published_at": "2026-12-16T23:45:00Z",
-          "focus_summary": "ड्रोन, हथियार या फिर दूसरे सैन्य साजो-सामान खरीदते समय सेना अब सिर्फ स्वदेशी या ‘मेड इन इंडिया’ देखकर फैसला नहीं करेगी। खरीदने से पहले जांच की जाएगी कि उसके कलपुर्जे कहां बने हैं। सेना ने 180 विशेष उपकरणों वाले ड्रोन की खरीद के टेंडर में कंपनियों से गैर-चीन...",
+          "focus_summary": "सेना ने हथियारों और ड्रोनों की खरीद में चीनी कलपुर्जों के इस्तेमाल पर प्रतिबंध कड़ा करते हुए गैर-चीनी मूल का सर्टिफिकेट अनिवार्य कर दिया है।",
+          "unique_detail": "5 नवंबर को जारी 125 एफपीवी कामिकाजे ड्रोन के टेंडर में हार्डवेयर और सॉफ्टवेयर में नुकसानदेह कोड न होने का सर्टिफिकेट अनिवार्य किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:50:43.669345Z"
+    },
+    {
+      "event_id": "evt_b2b7288f37",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "badminton",
+      "headline": "बैडमिंटन खिलाड़ी पीवी सिंधू के कोच इरवानस्याह 31 दिसंबर को अनुबंध समाप्त होने के बाद छोड़ेंगे साथ",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "पीवी सिंधू",
+        "इरवानस्याह",
+        "भारतीय बैडमिंटन टीम",
+        "इंडोनेशिया"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पीवी सिंधू के कोच इरवानस्याह 31 दिसंबर को अपना अनुबंध समाप्त होने के बाद भारतीय बैडमिंटन टीम का साथ छोड़ देंगे।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "पीवी सिंधू के कोच इंडोनेशिया के इरवानस्याह 31 दिसंबर को अनुबंध समाप्त होने के बाद भारतीय टीम का साथ छोड़ देंगे।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "सिंधू के कोच इरवानस्याह छोड़ेंगे साथ: भारतीय बैडमिंटन टीम से होंगे अलग, कब खत्म हो रहा है कार्यकाल? जानें",
+          "canonical_url": "https://www.amarujala.com/sports/badminton/star-shuttler-p-v-sindhu-s-indonesian-coach-irwansyah-will-leave-the-indian-set-up-as-contract-ends-2026-12-17",
+          "published_at": "2026-12-16T21:11:50Z",
+          "focus_summary": "पीवी सिंधू के कोच इरवानस्याह 31 दिसंबर को कार्यकाल पूरा होने पर भारतीय टीम से अलग हो रहे हैं।",
+          "unique_detail": "इरवानस्याह के मार्गदर्शन में सिंधू ने जापान और हाइलो ओपन खिताब जीते थे और अब उनकी टीम नए कोच की तलाश कर रही है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:50:41.313961Z"
+    },
+    {
+      "event_id": "evt_ecfae48d12",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "वर्ल्ड स्क्वॉश टीम चैंपियनशिप में भारतीय पुरुष टीम ने सेमीफाइनल में पहुंचकर ऐतिहासिक पहला पदक पक्का किया",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "वर्ल्ड स्क्वॉश टीम चैंपियनशिप",
+        "भारतीय पुरुष स्क्वॉश टीम",
+        "रमित टंडन",
+        "अभय सिंह",
+        "स्विट्जरलैंड"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में प्रवेश करते हुए अपना पहला पदक पक्का कर लिया है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "भारत ने क्वार्टर फाइनल मुकाबले में स्विट्जरलैंड को 2-0 से हराया, जिसमें रमित टंडन और अभय सिंह ने जीत दर्ज की।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "भारत ने क्वार्टर फाइनल में स्विट्जरलैंड को 2-0 से हराया। रमित टंडन और अभय सिंह ने जीत दिलाई।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "वर्ल्ड स्क्वॉश टीम चैंपियनशिप: भारतीय पुरुष टीम सेमीफाइनल में पहुंची, पहला पदक पक्का किया; महिला टीम भी जीती",
+          "canonical_url": "https://www.amarujala.com/sports/indian-men-team-storm-into-world-squash-team-championship-semi-final-match-highlights-and-analysis-2026-12-17",
+          "published_at": "2026-12-17T01:39:05Z",
+          "focus_summary": "भारतीय पुरुष और महिला स्क्वॉश टीमों का वर्ल्ड स्क्वॉश टीम चैंपियनशिप में शानदार प्रदर्शन, पुरुष टीम सेमीफाइनल में पहुंची।",
+          "unique_detail": "भारत ने क्वार्टर फाइनल में स्विट्जरलैंड को 2-0 से हराया और शुक्रवार को सेमीफाइनल में उसका मुकाबला फ्रांस से होगा।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:50:39.048952Z"
+    },
+    {
+      "event_id": "evt_615a6dd0ac",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "बेंगलुरु एफसी और ईस्ट बंगाल का मुकाबला तीन-तीन की बराबरी पर छूटा, शानदार वापसी",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बेंगलुरु एफसी",
+        "ईस्ट बंगाल",
+        "आईएसएल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "आईएसएल मुकाबले में बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद शानदार वापसी करते हुए ईस्ट बंगाल के खिलाफ मैच तीन-तीन से ड्रॉ कराया।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
+          "canonical_url": "https://www.amarujala.com/sports/football/bengaluru-fc-fight-back-from-two-goals-down-to-hold-east-bengal-fc-to-a-3-3-draw-in-isl-2026-12-17",
+          "published_at": "2026-12-17T05:37:16Z",
+          "focus_summary": "बेंगलुरु एफसी और ईस्ट बंगाल के बीच आईएसएल का मुकाबला तीन-तीन की बराबरी पर समाप्त हुआ।",
+          "unique_detail": "बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद वापसी की।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:50:36.661264Z"
+    },
+    {
+      "event_id": "evt_c859295efc",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "आमिर खान: 'आप मुझे परेशान कर रही हैं, सेल्फी लेने पहुंची फैन पर भड़के अभिनेता, वीडियो हो रहा जमकर वायरल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "आमिर",
+        "खान",
+        "मुझे",
+        "परेशान",
+        "सेल्फी",
+        "लेने"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बॉलीवुड अभिनेता आमिर खान का एक वीडियो इन दिनों सोशल मीडिया पर चर्चा में है। हाल ही में एयरपोर्ट पर कुछ ऐसा हुआ, जो सोशल मीडिया पर काफी सुर्खियां बटोर रहा है। जानिए क्या है पूरा मामला।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "आमिर खान: 'आप मुझे परेशान कर रही हैं, सेल्फी लेने पहुंची फैन पर भड़के अभिनेता, वीडियो हो रहा जमकर वायरल. बॉलीवुड अभिनेता आमिर खान का एक वीडियो इन दिनों सोशल मीडिया पर चर्चा में है। हाल ही में एयरपोर्ट पर कुछ ऐसा हुआ, जो",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "आमिर खान: 'आप मुझे परेशान कर रही हैं, सेल्फी लेने पहुंची फैन पर भड़के अभिनेता, वीडियो हो रहा जमकर वायरल",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/aamir-khan-gets-irritated-as-fan-approaches-him-for-selfie-at-airport-video-goes-viral-2026-12-17",
+          "published_at": "2026-12-17T01:29:55Z",
+          "focus_summary": "बॉलीवुड अभिनेता आमिर खान का एक वीडियो इन दिनों सोशल मीडिया पर चर्चा में है। हाल ही में एयरपोर्ट पर कुछ ऐसा हुआ, जो सोशल मीडिया पर काफी सुर्खियां बटोर रहा है। जानिए क्या है पूरा मामला।",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -2257,7 +2490,1168 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:52:05.210200Z"
+      "updated_at": "2026-12-17T17:50:26.646522Z"
+    },
+    {
+      "event_id": "evt_56c67ab994",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "रणबीर कपूर की फिल्म रामायण का ओटीटी एक्सटेंडेड कट रिलीज, जोड़े गए पांच नए दृश्य",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "रामायण",
+        "रणबीर कपूर",
+        "ओटीटी प्लेटफॉर्म"
+      ],
+      "consensus_brief": [
+        {
+          "text": "रणबीर कपूर की फिल्म 'रामायण' ओटीटी प्लेटफॉर्म पर रिलीज हो चुकी है और इसके एक्सटेंडेड कट में पांच नए सीन्स जोड़े गए हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "रणबीर कपूर की फिल्म 'रामायण' आखिरकार ओटीटी पर रिलीज हो गई है। 17 दिसंबर को फिल्म ने ओटीटी प्लेटफॉर्म पर दस्तक दी। अब फिल्म के एक्सटेंडेड कट में 5 और सीन्स जोड़े गए हैं।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "रामायण: एक्सटेंडेड कट में जुड़े 5 और सीन्स, फेरों से उर्मिला के त्याग तक; थिएटर में क्या नहीं देख पाए आप?",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/ramayana-ott-extended-cut-5-new-scenes-added-from-ram-sita-to-lakshman-urmila-emotional-moments-2026-12-17",
+          "published_at": "2026-12-17T02:43:11Z",
+          "focus_summary": "रणबीर कपूर की फिल्म रामायण के ओटीटी रिलीज और एक्सटेंडेड कट में नए सीन्स जोड़े जाने की जानकारी दी गई है।",
+          "unique_detail": "17 दिसंबर को फिल्म ने ओटीटी प्लेटफॉर्म पर दस्तक दी और इसके एक्सटेंडेड कट में फेरों से उर्मिला के त्याग तक के पांच सीन्स जोड़े गए हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:50:24.772943Z"
+    },
+    {
+      "event_id": "evt_2009ce973a",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "सितारों का जमावड़ा: ऐश्वर्या-अभिषेक से करीना तक, अंबानी स्कूल के एनुअल डे में लगा सितारों का मेला; देखें फोटोज",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सितारों",
+        "जमावड़ा",
+        "ऐश्वर्या",
+        "अभिषेक",
+        "करीना",
+        "अंबानी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मुंबई में धीरूभाई अंबानी इंटरनेशनल स्कूल का एनुअल डे इवेंट आयोजित किया गया। इस खास मौके पर बॉलीवुड के कई सितारे अपने बच्चों और परिवार के साथ पहुंचे। जानिए इस बीच क्या कुछ रहा खास।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "सितारों का जमावड़ा: ऐश्वर्या-अभिषेक से करीना तक, अंबानी स्कूल के एनुअल डे में लगा सितारों का मेला; देखें फोटोज. मुंबई में धीरूभाई अंबानी इंटरनेशनल स्कूल का एनुअल डे इवेंट आयोजित किया गया। इस खास मौके पर बॉलीवुड के कई सित",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "सितारों का जमावड़ा: ऐश्वर्या-अभिषेक से करीना तक, अंबानी स्कूल के एनुअल डे में लगा सितारों का मेला; देखें फोटोज",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/bollywood-celebrities-attend-dhirubhai-ambani-international-school-annual-day-in-mumbai-2026-12-17",
+          "published_at": "2026-12-17T03:30:09Z",
+          "focus_summary": "मुंबई में धीरूभाई अंबानी इंटरनेशनल स्कूल का एनुअल डे इवेंट आयोजित किया गया। इस खास मौके पर बॉलीवुड के कई सितारे अपने बच्चों और परिवार के साथ पहुंचे। जानिए इस बीच क्या कुछ रहा खास।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:50:23.652812Z"
+    },
+    {
+      "event_id": "evt_625d1abfd1",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "रजनीकांत: पीएम मोदी और स्टालिन के साथ पोस्टर देख भड़के थलाइवा, फैन को फोन कर लगाई फटकार; ऑडियो हुआ वायरल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "रजनीकांत",
+        "पीएम",
+        "मोदी",
+        "स्टालिन",
+        "पोस्टर",
+        "देख"
+      ],
+      "consensus_brief": [
+        {
+          "text": "साउथ सिनेमा के सुपरस्टार रजनीकांत एक बार फिर चर्चा में हैं। इस बार वजह उनका एक वायरल ऑडियो है। इस ऑडियो में रजनीकांत अपने एक फैन को फटकार लगाते सुनाई दे रहे हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "रजनीकांत: पीएम मोदी और स्टालिन के साथ पोस्टर देख भड़के थलाइवा, फैन को फोन कर लगाई फटकार; ऑडियो हुआ वायरल. साउथ सिनेमा के सुपरस्टार रजनीकांत एक बार फिर चर्चा में हैं। इस बार वजह उनका एक वायरल ऑडियो है। इस ऑडियो में रजनीका",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "रजनीकांत: पीएम मोदी और स्टालिन के साथ पोस्टर देख भड़के थलाइवा, फैन को फोन कर लगाई फटकार; ऑडियो हुआ वायरल",
+          "canonical_url": "https://www.amarujala.com/entertainment/south-cinema/rajinikanth-reprimands-fan-over-morphed-poster-featuring-pm-modi-and-mk-stalin-audio-goes-viral-2026-12-17",
+          "published_at": "2026-12-17T05:20:42Z",
+          "focus_summary": "साउथ सिनेमा के सुपरस्टार रजनीकांत एक बार फिर चर्चा में हैं। इस बार वजह उनका एक वायरल ऑडियो है। इस ऑडियो में रजनीकांत अपने एक फैन को फटकार लगाते सुनाई दे रहे हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:50:22.980589Z"
+    },
+    {
+      "event_id": "evt_c1a6c96098",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "एवेंजर्स डूम्सडे ने सिनेमाघरों में दस्तक दी, भारत में तीसरी सबसे बड़ी ओपनिंग वाली फिल्म बनी",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "एवेंजर्स डूम्सडे",
+        "सिनेमाघर",
+        "बॉक्स ऑफिस"
+      ],
+      "consensus_brief": [
+        {
+          "text": "'एवेंजर्स डूम्सडे' फिल्म ने सिनेमाघरों में रिलीज होते ही पहले दिन रिकॉर्ड बनाते हुए भारत में तीसरी सबसे बड़ी ओपनिंग हासिल की है।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "'एवेंजर्स डूम्सडे' ने आज सिनेमाघरों में दस्तक दे दी है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "एवेंजर्स डूम्सडे: पहले दिन ही बनाया रिकॉर्ड, बनी भारत में तीसरी सबसे बड़ी ओपनिंग वाली फिल्म; कमाए इतने करोड़",
+          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-will-break-the-dhurandhar-2-baahubali-2-kgf-2-2026-12-17",
+          "published_at": "2026-12-17T04:37:49Z",
+          "focus_summary": "एवेंजर्स डूम्सडे फिल्म की रिलीज और उसकी पहले दिन की बंपर ओपनिंग के बारे में बताया गया है।",
+          "unique_detail": "फिल्म भारत में तीसरी सबसे बड़ी ओपनिंग वाली फिल्म बन गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:50:21.383922Z"
+    },
+    {
+      "event_id": "evt_84c9b88660",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "एकता कपूर के दफ़्तर के बाहर फ़ायरिंग मामले में मुख्य शूटर समेत दो लोग हिरासत में लिए गए",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "एकता कपूर",
+        "बालाजी टेलीफ़िल्म्स",
+        "राजस्थान पुलिस",
+        "एंटी गैंगस्टर टास्क फ़ोर्स"
+      ],
+      "consensus_brief": [
+        {
+          "text": "राजस्थान पुलिस की एंटी गैंगस्टर टास्क फ़ोर्स ने फ़िल्म निर्माता एकता कपूर के मुंबई दफ़्तर के बाहर हुई फ़ायरिंग के मामले में मुख्य शूटर समेत दो अभियुक्तों को हिरासत में लिया है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "एकता कपूर के दफ़्तर के बाहर फ़ायरिंग मामले में मुख्य शूटर समेत दो हिरासत में.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "एकता कपूर के दफ़्तर के बाहर फ़ायरिंग मामले में मुख्य शूटर समेत दो हिरासत में",
+          "canonical_url": "https://www.bbc.co.uk/hindi/live/c8zx99v4zzdxt?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T17:46:45.575922Z",
+          "focus_summary": "एकता कपूर के मुंबई स्थित दफ़्तर के बाहर हुई फ़ायरिंग की घटना में राजस्थान पुलिस की एजीटीएफ़ द्वारा मुख्य शूटर सहित दो लोगों को हिरासत में लिए जाने की खबर।",
+          "unique_detail": "राजस्थान पुलिस की एंटी गैंगस्टर टास्क फ़ोर्स (एजीटीएफ़) ने इस कार्रवाई को अंजाम दिया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:50:11.804739Z"
+    },
+    {
+      "event_id": "evt_49a457f562",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "भारत ने एक सप्ताह में पूरी कीं तीन बड़ी ट्रेड डील, सरकार और विशेषज्ञों ने जताई फ़ायदे की उम्मीद",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "ट्रेड डील",
+        "डोनाल्ड ट्रंप"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत ने हाल ही में एक सप्ताह के भीतर तीन ट्रेड डील पूरी की हैं, जिन्हें सरकार और विशेषज्ञ दोनों ही बड़े फ़ायदे के रूप में देख रहे हैं।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "भारत ने एक हफ़्ते में तीन ट्रेड डील कीं, एक्सपर्ट इसे कैसे देख रहे हैं?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "भारत ने एक हफ़्ते में तीन ट्रेड डील कीं, एक्सपर्ट इसे कैसे देख रहे हैं?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cqdj11d1evxro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T10:23:26Z",
+          "focus_summary": "डोनाल्ड ट्रंप के टैरिफ़ के बाद वैश्विक कारोबार में उथल-पुथल के बीच भारत द्वारा एक सप्ताह में तीन ट्रेड डील करने और इसके प्रभावों का विश्लेषण।",
+          "unique_detail": "डोनाल्ड ट्रंप के टैरिफ़ के बाद दुनिया भर के कारोबार में उथल-पुथल मची हुई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:50:06.621092Z"
+    },
+    {
+      "event_id": "evt_c34f73a6a0",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "शारीरिक गतिविधियों के दौरान घुटनों के स्वास्थ्य की रक्षा और दर्द से बचाव के उपाय",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "घुटनों का दर्द",
+        "शारीरिक गतिविधियां",
+        "ट्रेकिंग"
+      ],
+      "consensus_brief": [
+        {
+          "text": "दौड़ना, चलना और ट्रेकिंग जैसी शारीरिक गतिविधियों के दौरान घुटनों पर पड़ने वाले दबाव और उससे होने वाले नुकसान से बचने के लिए विशेषज्ञों की सलाह ली गई है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "लेकिन क्या आपने कभी सोचा है कि इन शारीरिक गतिविधियों के दौरान आपके घुटनों पर कितना दबाव पड़ता है? घुटनों में दर्द से बचने के लिए क्या सावधानियां बरतनी चाहिए, आइए विशेषज्ञों से जानते हैं.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "कैसे चलें, दौड़ें और ट्रेकिंग करें ताकि घुटनों को नुक़सान न हो?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cjy5x6d0zzd2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T12:46:38Z",
+          "focus_summary": "चलने, दौड़ने और ट्रेकिंग जैसी गतिविधियों के दौरान घुटनों पर पड़ने वाले दबाव और दर्द से बचाव के उपायों पर चर्चा।",
+          "unique_detail": "विशेषज्ञों से यह जानने का प्रयास किया गया है कि घुटनों को नुकसान से कैसे बचाया जाए।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:50:04.514185Z"
+    },
+    {
+      "event_id": "evt_70deca1895",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "आसनसोल खदान हादसा: धनबाद के इन परिवारों के लोग लापता",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "आसनसोल",
+        "खदान",
+        "हादसा",
+        "धनबाद",
+        "परिवारों",
+        "लोग"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बीबीसी हिन्दी के लिए सरताज आलम ने ऐसे परिवारों से बात की है जिनके परिजन लापता हैं.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "आसनसोल खदान हादसा: धनबाद के इन परिवारों के लोग लापता. बीबीसी हिन्दी के लिए सरताज आलम ने ऐसे परिवारों से बात की है जिनके परिजन लापता हैं.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "आसनसोल खदान हादसा: धनबाद के इन परिवारों के लोग लापता",
+          "canonical_url": "https://www.bbc.com/hindi/watch/c6pw44v5yxy1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T16:17:34Z",
+          "focus_summary": "बीबीसी हिन्दी के लिए सरताज आलम ने ऐसे परिवारों से बात की है जिनके परिजन लापता हैं.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:49:52.560412Z"
+    },
+    {
+      "event_id": "evt_efa3bbe625",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "पत्रकारों को जेल में डालने के मामले में चीन लगातार चौथे वर्ष दुनिया भर में पहले स्थान पर",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "चीन",
+        "पत्रकार",
+        "मीडिया रिपोर्ट",
+        "सलाखों के पीछे"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एक नई रिपोर्ट के अनुसार चीन पत्रकारों को जेल में बंद करने के मामले में दुनिया भर में पहले स्थान पर बना हुआ है और वह लगातार चौथे वर्ष इस सूची में शीर्ष पर है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "पत्रकारों को जेल में डालने में चीन फिर दुनिया में अव्वल",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "खबर लिखने की मिली सजा: पत्रकारों को जेल में डालने में चीन फिर दुनिया में अव्वल; कितने पत्रकार सलाखों के पीछे?",
+          "canonical_url": "https://www.amarujala.com/world/china-worlds-top-jailer-of-journalists-fourth-year-cpj-report-2026-2026-12-17",
+          "published_at": "2026-12-16T22:03:17Z",
+          "focus_summary": "सीपीजे रिपोर्ट 2026 के अनुसार चीन लगातार चौथे साल पत्रकारों को जेल में डालने में दुनिया में अव्वल है।",
+          "unique_detail": "चीन पत्रकारों को सलाखों के पीछे डालने के मामले में चौथे साल भी दुनिया में शीर्ष पर है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:49:44.164253Z"
+    },
+    {
+      "event_id": "evt_4c77998490",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अदन की खाड़ी में सऊदी अरब से जुड़े टैंकर पर हमला, जहाज डूबने से 12 भारतीय नागरिक सवार थे और बचाव अभियान जारी है",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अदन की खाड़ी",
+        "सऊदी अरब",
+        "भारतीय नाविक",
+        "बचाव अभियान"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अदन की खाड़ी में सऊदी अरब से जुड़े एक टैंकर पर हमला हुआ, जिसके बाद जहाज डूब गया। इस जहाज पर 12 भारतीय नागरिक सवार थे और उनका बचाव अभियान जारी है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "सऊदी से जुड़े टैंकर पर हमला: अदन की खाड़ी में डूबा जहाज; 12 भारतीय थे सवार, बचाव अभियान जारी; कितने लोग लापता?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "सऊदी से जुड़े टैंकर पर हमला: अदन की खाड़ी में डूबा जहाज; 12 भारतीय थे सवार, बचाव अभियान जारी; कितने लोग लापता?",
+          "canonical_url": "https://www.amarujala.com/world/djibouti-vessel-attack-mt-lilac-indians-missing-at-sea-navy-search-and-rescue-mea-statement-2026-12-17",
+          "published_at": "2026-12-16T22:05:05Z",
+          "focus_summary": "अदन की खाड़ी में सऊदी से जुड़े टैंकर पर हमला होने और जहाज के डूबने की घटना, जिसमें 12 भारतीय सवार थे और बचाव अभियान चल रहा है।",
+          "unique_detail": "जहाज पर 12 भारतीय नाविकों के सवार होने की पुष्टि की गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:49:32.454498Z"
+    },
+    {
+      "event_id": "evt_80243c53f0",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "फिलीपींस की उपराष्ट्रपति सारा अवैध संपत्ति मामले में दोषी करार, पद और भविष्य के चुनावों पर संकट",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "फिलीपींस",
+        "उपराष्ट्रपति सारा",
+        "अवैध संपत्ति मामला"
+      ],
+      "consensus_brief": [
+        {
+          "text": "फिलीपींस की उपराष्ट्रपति सारा को अवैध संपत्ति मामले में दोषी पाया गया है, जिससे उनके पद से हटने और भविष्य में चुनाव लड़ने पर संकट मंडरा रहा है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "फिलीपींस: उपराष्ट्रपति सारा अवैध संपत्ति मामले में दोषी, पद से हटने का खतरा; क्या अब चुनाव लड़ने पर भी संकट?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "फिलीपींस: उपराष्ट्रपति सारा अवैध संपत्ति मामले में दोषी, पद से हटने का खतरा; क्या अब चुनाव लड़ने पर भी संकट?",
+          "canonical_url": "https://www.amarujala.com/world/philippines-vice-president-sara-duterte-found-guilty-in-unexplained-wealth-case-faces-removal-from-office-2026-12-17",
+          "published_at": "2026-12-16T23:02:27Z",
+          "focus_summary": "फिलीपींस की उपराष्ट्रपति सारा के अवैध संपत्ति मामले में दोषी पाए जाने और उनके राजनीतिक भविष्य पर आए संकट की जानकारी।",
+          "unique_detail": "मामले के कारण उन पर पद से हटने का खतरा और चुनाव लड़ने पर रोक का संकट पैदा हो गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:49:30.383136Z"
+    },
+    {
+      "event_id": "evt_f6bbb9225a",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "भारत और बांग्लादेश के बीच तनाव के बाद संबंध सुधारने की दिशा में राजनयिक प्रयास तेज",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बांग्लादेश",
+        "भारतीय कूटनीति",
+        "विदेश मंत्री रहमान"
+      ],
+      "consensus_brief": [
+        {
+          "text": "तनावपूर्ण दौर के बाद बांग्लादेश भारत के साथ अपने द्विपक्षीय संबंधों को बेहतर बनाने का प्रयास कर रहा है, जिस पर विदेश मंत्री रहमान ने विशेष जोर दिया है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "कूटनीति: तनाव के बीच भारत से संबंध सुधारना चाहता है बांग्लादेश, विदेश मंत्री रहमान ने किस बात पर दिया जोर?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "कूटनीति: तनाव के बीच भारत से संबंध सुधारना चाहता है बांग्लादेश, विदेश मंत्री रहमान ने किस बात पर दिया जोर?",
+          "canonical_url": "https://www.amarujala.com/world/diplomacy-bangladesh-seeks-to-improve-ties-with-india-amid-tensions-what-foreign-minister-rahman-emphasise-2026-12-17",
+          "published_at": "2026-12-17T01:40:32Z",
+          "focus_summary": "बांग्लादेश द्वारा भारत के साथ तनाव कम करने और कूटनीतिक संबंध सुधारने की इच्छा पर प्रकाश डाला गया है।",
+          "unique_detail": "विदेश मंत्री रहमान द्वारा संबंधों को सुधारने के लिए दिए गए जोर को रेखांकित किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:49:28.259633Z"
+    },
+    {
+      "event_id": "evt_bd4d617268",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका: राष्ट्रपति ट्रंप ने संयुक्त राष्ट्र में उप राजदूत टैमी ब्रूस को तत्काल प्रभाव से पद से हटाया",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "डोनाल्ड ट्रंप",
+        "टैमी ब्रूस",
+        "संयुक्त राष्ट्र",
+        "अमेरिकी प्रशासन",
+        "माइक वाल्ट्ज"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका में ट्रंप प्रशासन ने संयुक्त राष्ट्र में अमेरिकी उप राजदूत टैमी ब्रूस को तत्काल प्रभाव से उनके पद से बर्खास्त कर दिया है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "अमेरिका: ट्रंप ने संयुक्त राष्ट्र में अपनी उप राजदूत टैमी ब्रूस को पद से हटाया, तत्काल प्रभाव से की बर्खास्तगी.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "पूर्व विदेश मंत्रालय की प्रवक्ता रहीं टैमी ब्रूस को अधिकारियों के साथ टकराव और माइक वाल्ट्ज के खिलाफ शिकायतों के चलते हटाया गया है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "पूर्व विदेश मंत्रालय प्रवक्ता को अधिकारियों से टकराव और माइक वाल्ट्ज के खिलाफ शिकायतों के बाद पद से हटाया गया।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "अमेरिका: ट्रंप ने संयुक्त राष्ट्र में अपनी उप राजदूत टैमी ब्रूस को पद से हटाया, तत्काल प्रभाव से की बर्खास्तगी",
+          "canonical_url": "https://www.amarujala.com/world/trump-fires-un-deputy-ambassador-tammy-bruce-with-immediate-effect-amid-mission-tensions-2026-12-17",
+          "published_at": "2026-12-17T04:24:57Z",
+          "focus_summary": "संयुक्त राष्ट्र में अमेरिका की उप राजदूत टैमी ब्रूस की बर्खास्तगी और उसके कारण।",
+          "unique_detail": "उन्हें अधिकारियों के साथ टकराव और माइक वाल्ट्ज के खिलाफ शिकायतों के बाद हटाया गया।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:49:17.257642Z"
+    },
+    {
+      "event_id": "evt_73ec54ace7",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "गंगा जल संधि: पानी पर भारत से क्यों नया समझौता चाहता है बांग्लादेश, क्या बढ़ सकती है दोनों देशों की मुश्किलें?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "बांग्लादेश",
+        "भू-राजनीति",
+        "गंगा",
+        "संधि",
+        "पानी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "गंगा जल संधि: पानी पर भारत से क्यों नया समझौता चाहता है बांग्लादेश, क्या बढ़ सकती है दोनों देशों की मुश्किलें?",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "गंगा जल संधि: पानी पर भारत से क्यों नया समझौता चाहता है बांग्लादेश, क्या बढ़ सकती है दोनों देशों की मुश्किलें?. गंगा जल संधि: पानी पर भारत से क्यों नया समझौता चाहता है बांग्लादेश, क्या बढ़ सकती है दोनों देशों की मुश्किले",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "गंगा जल संधि: पानी पर भारत से क्यों नया समझौता चाहता है बांग्लादेश, क्या बढ़ सकती है दोनों देशों की मुश्किलें?",
+          "canonical_url": "https://www.amarujala.com/world/ganges-water-treaty-why-bangladesh-want-a-new-water-sharing-agreement-with-india-2026-12-17",
+          "published_at": "2026-12-17T05:23:05Z",
+          "focus_summary": "गंगा जल संधि: पानी पर भारत से क्यों नया समझौता चाहता है बांग्लादेश, क्या बढ़ सकती है दोनों देशों की मुश्किलें?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:49:15.572910Z"
+    },
+    {
+      "event_id": "evt_7f25e99c54",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "hockey",
+      "headline": "2032 ओलंपिक में हॉकी को शामिल नहीं किए जाने पर गोलकीपर पीआर श्रीजेश ने जताई हैरानी",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ब्रिस्बेन ओलंपिक",
+        "भारतीय हॉकी",
+        "पीआर श्रीजेश"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ब्रिस्बेन ओलंपिक 2032 की शॉर्टलिस्ट सूची से हॉकी को बाहर किए जाने पर भारतीय खेल जगत में निराशा और हैरानी जताई गई है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "'सच में बहुत निराशा हुई': 2032 ओलंपिक में हॉकी को शामिल न करने पर श्रीजेश ने जताई हैरानी, आयोजकों से क्या कहा?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "'सच में बहुत निराशा हुई': 2032 ओलंपिक में हॉकी को शामिल न करने पर श्रीजेश ने जताई हैरानी, आयोजकों से क्या कहा?",
+          "canonical_url": "https://www.amarujala.com/sports/hockey/brisbane-olympics-2032-truly-disappointed-sreejesh-slams-ioc-over-hockey-exclusion-from-shortlisted-sports-2026-12-17",
+          "published_at": "2026-12-17T06:34:47Z",
+          "focus_summary": "ब्रिस्बेन ओलंपिक 2032 की सूची से हॉकी को बाहर किए जाने पर श्रीजेश की प्रतिक्रिया।",
+          "unique_detail": "भारत ने ओलंपिक इतिहास में हॉकी में कुल 13 मेडल जीते हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:49:14.353516Z"
+    },
+    {
+      "event_id": "evt_85af7809f4",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "चंडीगढ़ में अमर उजाला संवाद हरियाणा का आयोजन, खेल और राजनीति जगत की हस्तियां ले रहीं हिस्सा",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमर उजाला संवाद",
+        "मैरी कॉम",
+        "सुजीत कलकल",
+        "चंडीगढ़"
+      ],
+      "consensus_brief": [
+        {
+          "text": "चंडीगढ़ में अमर उजाला संवाद हरियाणा का आयोजन किया जा रहा है, जिसमें राजनीति, मनोरंजन और खेल जगत की दिग्गज हस्तियां शामिल हो रही हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "अमर उजाला संवाद हरियाणा का आयोजन चंडीगढ़ में हो रहा है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "अमर उजाला संवाद: रिंग में वापसी पर क्या बोलीं मैरी कॉम? पहलवान सुजीत कलकल ने बताई एशियाड गोल्ड जीतने की कहानी",
+          "canonical_url": "https://www.amarujala.com/sports/amar-ujala-haryana-samwad-2026-live-updates-mary-kom-sujeet-kalkal-navneet-kaur-and-kuldeep-singh-2026-12-17",
+          "published_at": "2026-12-16T22:22:40Z",
+          "focus_summary": "चंडीगढ़ में आयोजित अमर उजाला संवाद हरियाणा में खेल और राजनीति की हस्तियों की मौजूदगी।",
+          "unique_detail": "कार्यक्रम में मैरी कॉम की रिंग में वापसी और पहलवान सुजीत कलकल के एशियाड गोल्ड जीतने की कहानी पर चर्चा हुई।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:49:12.386725Z"
+    },
+    {
+      "event_id": "evt_3818d0328a",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "एवेंजर्स डूम्सडे फिल्म में कई सुपरहीरो की मौत से मार्वल फैंस हुए हैरान",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "एवेंजर्स डूम्सडे",
+        "मार्वल फैंस",
+        "सीक्रेट वॉर्स"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मार्वल फैंस लंबे समय से 'एवेंजर्स: डूम्सडे' का इंतजार कर रहे हैं, और फिल्म में कई अवेंजर्स के सफर के खत्म होने की खबरें हैं जिससे फैंस हैरान हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "मार्वल फैंस लंबे समय से 'एवेंजर्स: डूम्सडे' का इंतजार कर रहे थे।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "एवेंजर्स डूम्सडे: क्या मर गया ‘थॉर’? इन अवेंजर्स की मौत से फैंस हुए हैरान; क्या 'सीक्रेट वॉर्स' में लौटेंगे?",
+          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-reportedly-kills-thor-loki-ant-man-and-spider-man-who-could-return-in-secret-wars-2026-12-17",
+          "published_at": "2026-12-16T23:19:27Z",
+          "focus_summary": "एवेंजर्स डूम्सडे फिल्म में किरदारों की मौत और उनकी वापसी को लेकर फैंस के बीच चर्चा और हैरानी।",
+          "unique_detail": "फिल्म में कई अवेंजर्स का सफर खत्म होने और 'सीक्रेट वॉर्स' में उनकी वापसी की संभावना पर चर्चा।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:49:04.280241Z"
+    },
+    {
+      "event_id": "evt_e56e42a706",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "ब्रसेल्स में पीएम मोदी-जेलेंस्की की मुलाकात: रूस-यूक्रेन तनाव के बीच मिले दोनों नेता, क्या-क्या हुई बात?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "रूस",
+        "यूक्रेन",
+        "भू-राजनीति",
+        "ब्रसेल्स",
+        "पीएम",
+        "मोदी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ब्रसेल्स में पीएम मोदी-जेलेंस्की की मुलाकात: रूस-यूक्रेन तनाव के बीच मिले दोनों नेता, क्या- क्या हुई बात? pm modi meets ukraine president zelenskyy in brussels amid russia ukraine war",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "ब्रसेल्स में पीएम मोदी-जेलेंस्की की मुलाकात: रूस-यूक्रेन तनाव के बीच मिले दोनों नेता, क्या-क्या हुई बात?. ब्रसेल्स में पीएम मोदी-जेलेंस्की की मुलाकात: रूस-यूक्रेन तनाव के बीच मिले दोनों नेता, क्या- क्या हुई बात? pm modi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "ब्रसेल्स में पीएम मोदी-जेलेंस्की की मुलाकात: रूस-यूक्रेन तनाव के बीच मिले दोनों नेता, क्या-क्या हुई बात?",
+          "canonical_url": "https://www.amarujala.com/world/pm-modi-meets-ukraine-president-zelenskyy-in-brussels-amid-russia-ukraine-war-2026-12-17",
+          "published_at": "2026-12-16T22:43:32Z",
+          "focus_summary": "ब्रसेल्स में पीएम मोदी-जेलेंस्की की मुलाकात: रूस-यूक्रेन तनाव के बीच मिले दोनों नेता, क्या- क्या हुई बात? pm modi meets ukraine president zelenskyy in brussels amid russia ukraine war",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:49:03.011006Z"
+    },
+    {
+      "event_id": "evt_1a99ec29e2",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "उत्तर प्रदेश मतदाता सूची विवाद पर विपक्ष का हमला, योगी आदित्यनाथ के हिंदू वोटर गायब होने के दावे पर आयोग की सफाई",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "योगी आदित्यनाथ",
+        "निर्वाचन आयोग",
+        "उत्तर प्रदेश",
+        "समाजवादी पार्टी",
+        "कांग्रेस"
+      ],
+      "consensus_brief": [
+        {
+          "text": "उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ द्वारा मतदाता सूची से 1.27 करोड़ हिंदू वोटरों के नाम गायब होने का दावा किया गया था, जिसके बाद राजनीतिक सरगर्मी बढ़ गई है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "उत्तर प्रदेश के सीएम योगी आदित्यनाथ ने दावा किया था कि राज्य की वोटर लिस्ट से 1.27 करोड़ हिंदू वोटरों के नाम गायब हैं.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "मुख्य निर्वाचन अधिकारी नवदीप रिणवा ने स्पष्ट किया है कि चुनाव आयोग धर्म के आधार पर वोटरों का कोई डेटा नहीं रखता है और फर्जी या डुप्लीकेट मतदाताओं के दावे खारिज कर दिए गए हैं।",
+          "supporting_source_ids": [
+            "bbc_hindi",
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "लेकिन यूपी के मुख्य निर्वाचन अधिकारी नवदीप रिणवा का कहना है कि चुनाव आयोग धर्म के आधार पर वोटरों का कोई डेटा नहीं रखता.",
+              "verified": true
+            },
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "मुख्य निर्वाचन अधिकारी नवदीप रिणवा ने प्रदेश की मतदाता सूची में 89.29 लाख डुप्लीकेट मतदाताओं के नाम शामिल किए जाने के समाजवादी पार्टी व वोटर रिसर्च ग्रुप के दावों को खारिज कर दिया है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "मतदाता सूची में विसंगतियों के आंकड़े और प्रकृति",
+          "description": "एक पक्ष ने 1.27 करोड़ हिंदू मतदाताओं के नाम गायब होने का दावा किया है, जबकि दूसरी चर्चा में समाजवादी पार्टी और वोटर रिसर्च ग्रुप द्वारा 89.29 लाख डुप्लीकेट मतदाताओं के नाम शामिल होने का आरोप लगाया गया है।",
+          "outlets_involved": [
+            "bbc_hindi",
+            "amar_ujala_hi"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "योगी आदित्यनाथ के 1.27 करोड़ हिंदू वोटर ग़ायब होने के दावे और निर्वाचन आयोग के जवाब पर विपक्ष हमलावर",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cx8dvqdm1489o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-11-17T16:32:06Z",
+          "focus_summary": "योगी आदित्यनाथ के हिंदू वोटर गायब होने के दावे और निर्वाचन आयोग के जवाब पर कांग्रेस और समाजवादी पार्टी द्वारा बीजेपी पर हमला बोलने की खबर।",
+          "unique_detail": "निर्वाचन अधिकारी नवदीप रिणवा का यह बयान कि चुनाव आयोग धर्म के आधार पर वोटरों का डेटा नहीं रखता।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "यूपी चुनाव 2027: निर्वाचन अधिकारी ने फर्जी वोटर होने के आरोपों को नकारा, बोले- अभी तक कई दावे फर्जी निकले",
+          "canonical_url": "https://www.amarujala.com/lucknow/up-elections-2027-election-official-dismisses-allegations-of-fake-voters-2026-12-17",
+          "published_at": "2026-12-17T03:04:38Z",
+          "focus_summary": "मुख्य निर्वाचन अधिकारी द्वारा मतदाता सूची में फर्जी और डुप्लीकेट वोटर होने के आरोपों को नकारे जाने से संबंधित विवरण।",
+          "unique_detail": "समाजवादी पार्टी और वोटर रिसर्च ग्रुप द्वारा 89.29 लाख डुप्लीकेट मतदाताओं के नाम शामिल किए जाने के दावों का खारिज होना।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:48:47.985593Z"
+    },
+    {
+      "event_id": "evt_edf667508b",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "जिन्ना",
+        "राहुल",
+        "आडवाणी",
+        "कब्र",
+        "हाथ",
+        "जोड़े"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?. मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "राहुल गांधी ने गुरुवार को यूपी के सहारनपुर में कहा कि उनकी पार्टी के एक नेता ने ‘जिन्नाजी’ कहा तो माफी मांग ली, जबकि लालकृष्ण आडवाणी जिन्ना की मजार पर हाथ जोड़कर आए थे, लेकिन भाजपा ने उन्हें प्रधानमंत्री पद का उम्मीदवार बनाया था। राहुल ने यूपी कांग्रेस प्रभारी राजेंद्र पाल गौत...",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "राहुल ने कहा-हमारे नेता ने जिन्नाजी कहा तो माफी मांगी:आडवाणी ने जिन्ना की कब्र पर हाथ जोड़े, भाजपा ने उन्हें पीएम कैंडिडेट बनाया था. राहुल गांधी ने गुरुवार को यूपी के सहारनपुर में कहा कि उनकी पार्टी के एक नेता ने ‘जिन्ना",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmy0x7ylpdelo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T06:54:04Z",
+          "focus_summary": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "राहुल ने कहा-हमारे नेता ने जिन्नाजी कहा तो माफी मांगी:आडवाणी ने जिन्ना की कब्र पर हाथ जोड़े, भाजपा ने उन्हें पीएम कैंडिडेट बनाया था",
+          "canonical_url": "https://www.bhaskar.com/local/uttar-pradesh/saharanpur/news/saharanpur-visit-rahul-gandhi-priyanka-gandhi-congress-jan-sabha-140007619.html",
+          "published_at": "2026-12-17T00:52:00Z",
+          "focus_summary": "राहुल गांधी ने गुरुवार को यूपी के सहारनपुर में कहा कि उनकी पार्टी के एक नेता ने ‘जिन्नाजी’ कहा तो माफी मांग ली, जबकि लालकृष्ण आडवाणी जिन्ना की मजार पर हाथ जोड़कर आए थे, लेकिन भाजपा ने उन्हें प्रधानमंत्री पद का उम्मीदवार बनाया था। राहुल ने यूपी कांग्रेस प्रभ...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:48:38.463761Z"
+    },
+    {
+      "event_id": "evt_6a73edf9e3",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "एपस्टीन फ़ाइल: ट्रंप को झटका, वीटो के ख़िलाफ़ 415 वोट, राष्ट्रपति के समर्थन में पड़े सिर्फ़ 5 वोट",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नीति और चुनाव",
+        "एपस्टीन",
+        "ट्रंप",
+        "वीटो",
+        "झटका",
+        "वोट"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिकी प्रतिनिधि सभा ने ट्रंप के वीटो को पलटने के पक्ष में भारी बहुमत से वोट दिया. अब फ़ैसला सीनेट को करना है. अगर वहां भी दो-तिहाई बहुमत मिला, तो एपस्टीन से जुड़ी फ़ाइलें सार्वजनिक करने का रास्ता साफ़ हो जाएगा.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "एपस्टीन फ़ाइल: ट्रंप को झटका, वीटो के ख़िलाफ़ 415 वोट, राष्ट्रपति के समर्थन में पड़े सिर्फ़ 5 वोट. अमेरिकी प्रतिनिधि सभा ने ट्रंप के वीटो को पलटने के पक्ष में भारी बहुमत से वोट दिया. अब फ़ैसला सीनेट को करना है. अगर वहां",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "एपस्टीन फाइल्स पर ट्रंप को बड़ा झटका: अमेरिकी संसद ने 415-5 से वीटो पलटा, दस्तावेज जारी करने का रास्ता साफ",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "एपस्टीन फाइल्स पर ट्रंप को बड़ा झटका: अमेरिकी संसद ने 415-5 से वीटो पलटा, क्या अब जारी होंगे सभी दस्तावेज?. एपस्टीन फाइल्स पर ट्रंप को बड़ा झटका: अमेरिकी संसद ने 415-5 से वीटो पलटा, दस्तावेज जारी करने का रास्ता साफ",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "एपस्टीन फ़ाइल: ट्रंप को झटका, वीटो के ख़िलाफ़ 415 वोट, राष्ट्रपति के समर्थन में पड़े सिर्फ़ 5 वोट",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c8lyddk6pz6go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T16:08:37Z",
+          "focus_summary": "अमेरिकी प्रतिनिधि सभा ने ट्रंप के वीटो को पलटने के पक्ष में भारी बहुमत से वोट दिया. अब फ़ैसला सीनेट को करना है. अगर वहां भी दो-तिहाई बहुमत मिला, तो एपस्टीन से जुड़ी फ़ाइलें सार्वजनिक करने का रास्ता साफ़ हो जाएगा.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "एपस्टीन फाइल्स पर ट्रंप को बड़ा झटका: अमेरिकी संसद ने 415-5 से वीटो पलटा, क्या अब जारी होंगे सभी दस्तावेज?",
+          "canonical_url": "https://www.amarujala.com/world/us-house-votes-415-5-to-over-donald-trump-veto-epstein-files-clearing-way-for-document-release-2026-12-17",
+          "published_at": "2026-12-17T04:23:49Z",
+          "focus_summary": "एपस्टीन फाइल्स पर ट्रंप को बड़ा झटका: अमेरिकी संसद ने 415-5 से वीटो पलटा, दस्तावेज जारी करने का रास्ता साफ",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T17:48:37.473107Z"
     },
     {
       "event_id": "evt_8a256f5a49",
@@ -2364,105 +3758,6 @@
       "updated_at": "2026-12-17T15:52:04.559980Z"
     },
     {
-      "event_id": "evt_efa3bbe625",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "पत्रकारों को जेल में डालने के मामले में चीन दुनिया में लगातार चौथे साल शीर्ष पर बरकरार",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "चीन",
-        "पत्रकार",
-        "सीपीजे रिपोर्ट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "सीपीजे रिपोर्ट 2026 के अनुसार चीन पत्रकारों को जेल में डालने के मामले में दुनिया में लगातार चौथे साल पहले स्थान पर है।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "पत्रकारों को जेल में डालने में चीन फिर दुनिया में अव्वल",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "खबर लिखने की मिली सजा: पत्रकारों को जेल में डालने में चीन फिर दुनिया में अव्वल; कितने पत्रकार सलाखों के पीछे?",
-          "canonical_url": "https://www.amarujala.com/world/china-worlds-top-jailer-of-journalists-fourth-year-cpj-report-2026-2026-12-17",
-          "published_at": "2026-12-16T22:03:17Z",
-          "focus_summary": "सीपीजे रिपोर्ट के आधार पर चीन में जेल में बंद पत्रकारों की स्थिति और दुनिया में उसके शीर्ष पर होने की जानकारी।",
-          "unique_detail": "चीन पत्रकारों को जेल में बंद करने के मामले में लगातार चौथे साल दुनिया में अव्वल है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:52:02.345837Z"
-    },
-    {
-      "event_id": "evt_4c77998490",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "अदन की खाड़ी में सऊदी अरब से जुड़े तेल टैंकर पर हमला, जहाज डूबा और बचाव अभियान जारी",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अदन की खाड़ी",
-        "सऊदी अरब",
-        "भारतीय नाविक",
-        "बचाव अभियान"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अदन की खाड़ी में सऊदी अरब से जुड़े एक टैंकर पर हमला हुआ जिसके परिणामस्वरूप जहाज डूब गया और उस पर 12 भारतीय सवार थे।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "सऊदी से जुड़े टैंकर पर हमला: अदन की खाड़ी में डूबा जहाज; 12 भारतीय थे सवार, बचाव अभियान जारी",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "सऊदी से जुड़े टैंकर पर हमला: अदन की खाड़ी में डूबा जहाज; 12 भारतीय थे सवार, बचाव अभियान जारी; कितने लोग लापता?",
-          "canonical_url": "https://www.amarujala.com/world/djibouti-vessel-attack-mt-lilac-indians-missing-at-sea-navy-search-and-rescue-mea-statement-2026-12-17",
-          "published_at": "2026-12-16T22:05:05Z",
-          "focus_summary": "अदन की खाड़ी में सऊदी से जुड़े जहाज पर हमले और डूबने की घटना की जानकारी दी गई है।",
-          "unique_detail": "जहाज पर 12 भारतीय सवार थे और वर्तमान में बचाव अभियान जारी है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:51:51.886939Z"
-    },
-    {
       "event_id": "evt_3a2181c230",
       "language": "hi",
       "section": "international",
@@ -2511,162 +3806,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-17T15:51:46.929756Z"
-    },
-    {
-      "event_id": "evt_80243c53f0",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "फिलीपींस: उपराष्ट्रपति सारा अवैध संपत्ति मामले में दोषी, पद से हटने का खतरा; क्या अब चुनाव लड़ने पर भी संकट?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "नीति और चुनाव",
-        "फिलीपींस",
-        "उपराष्ट्रपति",
-        "सारा",
-        "अवैध",
-        "संपत्ति"
-      ],
-      "consensus_brief": [
-        {
-          "text": "फिलीपींस: उपराष्ट्रपति सारा अवैध संपत्ति मामले में दोषी, पद से हटने का खतरा; क्या अब चुनाव लड़ने पर भी संकट?",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "फिलीपींस: उपराष्ट्रपति सारा अवैध संपत्ति मामले में दोषी, पद से हटने का खतरा; क्या अब चुनाव लड़ने पर भी संकट?. फिलीपींस: उपराष्ट्रपति सारा अवैध संपत्ति मामले में दोषी, पद से हटने का खतरा; क्या अब चुनाव लड़ने पर भी संकट?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "फिलीपींस: उपराष्ट्रपति सारा अवैध संपत्ति मामले में दोषी, पद से हटने का खतरा; क्या अब चुनाव लड़ने पर भी संकट?",
-          "canonical_url": "https://www.amarujala.com/world/philippines-vice-president-sara-duterte-found-guilty-in-unexplained-wealth-case-faces-removal-from-office-2026-12-17",
-          "published_at": "2026-12-16T23:02:27Z",
-          "focus_summary": "फिलीपींस: उपराष्ट्रपति सारा अवैध संपत्ति मामले में दोषी, पद से हटने का खतरा; क्या अब चुनाव लड़ने पर भी संकट?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:51:36.084754Z"
-    },
-    {
-      "event_id": "evt_f6bbb9225a",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "कूटनीति: तनाव के बीच भारत से संबंध सुधारना चाहता है बांग्लादेश, विदेश मंत्री रहमान ने किस बात पर दिया जोर?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "बांग्लादेश",
-        "भू-राजनीति",
-        "कूटनीति",
-        "तनाव",
-        "बीच"
-      ],
-      "consensus_brief": [
-        {
-          "text": "कूटनीति: तनाव के बीच भारत से संबंध सुधारना चाहता है बांग्लादेश, विदेश मंत्री रहमान ने किस बात पर दिया जोर?",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "कूटनीति: तनाव के बीच भारत से संबंध सुधारना चाहता है बांग्लादेश, विदेश मंत्री रहमान ने किस बात पर दिया जोर?. कूटनीति: तनाव के बीच भारत से संबंध सुधारना चाहता है बांग्लादेश, विदेश मंत्री रहमान ने किस बात पर दिया जोर?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "कूटनीति: तनाव के बीच भारत से संबंध सुधारना चाहता है बांग्लादेश, विदेश मंत्री रहमान ने किस बात पर दिया जोर?",
-          "canonical_url": "https://www.amarujala.com/world/diplomacy-bangladesh-seeks-to-improve-ties-with-india-amid-tensions-what-foreign-minister-rahman-emphasise-2026-12-17",
-          "published_at": "2026-12-17T01:40:32Z",
-          "focus_summary": "कूटनीति: तनाव के बीच भारत से संबंध सुधारना चाहता है बांग्लादेश, विदेश मंत्री रहमान ने किस बात पर दिया जोर?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:51:35.744220Z"
-    },
-    {
-      "event_id": "evt_b2b7288f37",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "badminton",
-      "headline": "सिंधू के कोच इरवानस्याह छोड़ेंगे साथ: भारतीय बैडमिंटन टीम से होंगे अलग, कब खत्म हो रहा है कार्यकाल? जानें",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "सिंधू",
-        "कोच",
-        "इरवानस्याह",
-        "छोड़ेंगे",
-        "भारतीय"
-      ],
-      "consensus_brief": [
-        {
-          "text": "पीवी सिंधू के कोच इंडोनेशिया के इरवानस्याह 31 दिसंबर को अनुबंध समाप्त होने के बाद भारतीय टीम का साथ छोड़ देंगे। उनके मार्गदर्शन में सिंधू ने जापान और हाइलो ओपन खिताब जीते। अब सिंधू की टीम नए कोच की तलाश में है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "सिंधू के कोच इरवानस्याह छोड़ेंगे साथ: भारतीय बैडमिंटन टीम से होंगे अलग, कब खत्म हो रहा है कार्यकाल? जानें. पीवी सिंधू के कोच इंडोनेशिया के इरवानस्याह 31 दिसंबर को अनुबंध समाप्त होने के बाद भारतीय टीम का साथ छोड़ देंगे। उ",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "सिंधू के कोच इरवानस्याह छोड़ेंगे साथ: भारतीय बैडमिंटन टीम से होंगे अलग, कब खत्म हो रहा है कार्यकाल? जानें",
-          "canonical_url": "https://www.amarujala.com/sports/badminton/star-shuttler-p-v-sindhu-s-indonesian-coach-irwansyah-will-leave-the-indian-set-up-as-contract-ends-2026-12-17",
-          "published_at": "2026-12-16T21:11:50Z",
-          "focus_summary": "पीवी सिंधू के कोच इंडोनेशिया के इरवानस्याह 31 दिसंबर को अनुबंध समाप्त होने के बाद भारतीय टीम का साथ छोड़ देंगे। उनके मार्गदर्शन में सिंधू ने जापान और हाइलो ओपन खिताब जीते। अब सिंधू की टीम नए कोच की तलाश में है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:51:24.710845Z"
     },
     {
       "event_id": "evt_12c331b699",
@@ -2719,58 +3858,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-17T15:51:24.088241Z"
-    },
-    {
-      "event_id": "evt_ecfae48d12",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "वर्ल्ड स्क्वॉश टीम चैंपियनशिप: भारतीय पुरुष टीम सेमीफाइनल में पहुंची, पहला पदक पक्का किया; महिला टीम भी जीती",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "टीम",
-        "वर्ल्ड",
-        "स्क्वॉश",
-        "चैंपियनशिप",
-        "भारतीय"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया। भारत ने क्वार्टर फाइनल में स्विट्जरलैंड को 2-0 से हराया। रमित टंडन और अभय सिंह ने जीत दिलाई। अब शुक्रवार को भारत का मुकाबला फ्रांस से होगा।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "वर्ल्ड स्क्वॉश टीम चैंपियनशिप: भारतीय पुरुष टीम सेमीफाइनल में पहुंची, पहला पदक पक्का किया; महिला टीम भी जीती. भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया। भार",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "वर्ल्ड स्क्वॉश टीम चैंपियनशिप: भारतीय पुरुष टीम सेमीफाइनल में पहुंची, पहला पदक पक्का किया; महिला टीम भी जीती",
-          "canonical_url": "https://www.amarujala.com/sports/indian-men-team-storm-into-world-squash-team-championship-semi-final-match-highlights-and-analysis-2026-12-17",
-          "published_at": "2026-12-17T01:39:05Z",
-          "focus_summary": "भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया। भारत ने क्वार्टर फाइनल में स्विट्जरलैंड को 2-0 से हराया। रमित टंडन और अभय सिंह ने जीत दिलाई। अब शुक्रवार को भारत का मुकाबला फ्रांस से होगा।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:51:23.494066Z"
     },
     {
       "event_id": "evt_20c797621f",
@@ -2874,258 +3961,6 @@
       "updated_at": "2026-12-17T15:51:15.771040Z"
     },
     {
-      "event_id": "evt_c859295efc",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "आमिर खान: 'आप मुझे परेशान कर रही हैं, सेल्फी लेने पहुंची फैन पर भड़के अभिनेता, वीडियो हो रहा जमकर वायरल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "आमिर",
-        "खान",
-        "मुझे",
-        "परेशान",
-        "सेल्फी",
-        "लेने"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बॉलीवुड अभिनेता आमिर खान का एक वीडियो इन दिनों सोशल मीडिया पर चर्चा में है। हाल ही में एयरपोर्ट पर कुछ ऐसा हुआ, जो सोशल मीडिया पर काफी सुर्खियां बटोर रहा है। जानिए क्या है पूरा मामला।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "आमिर खान: 'आप मुझे परेशान कर रही हैं, सेल्फी लेने पहुंची फैन पर भड़के अभिनेता, वीडियो हो रहा जमकर वायरल. बॉलीवुड अभिनेता आमिर खान का एक वीडियो इन दिनों सोशल मीडिया पर चर्चा में है। हाल ही में एयरपोर्ट पर कुछ ऐसा हुआ, जो",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "आमिर खान: 'आप मुझे परेशान कर रही हैं, सेल्फी लेने पहुंची फैन पर भड़के अभिनेता, वीडियो हो रहा जमकर वायरल",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/aamir-khan-gets-irritated-as-fan-approaches-him-for-selfie-at-airport-video-goes-viral-2026-12-17",
-          "published_at": "2026-12-17T01:29:55Z",
-          "focus_summary": "बॉलीवुड अभिनेता आमिर खान का एक वीडियो इन दिनों सोशल मीडिया पर चर्चा में है। हाल ही में एयरपोर्ट पर कुछ ऐसा हुआ, जो सोशल मीडिया पर काफी सुर्खियां बटोर रहा है। जानिए क्या है पूरा मामला।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:51:14.380947Z"
-    },
-    {
-      "event_id": "evt_56c67ab994",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "रणबीर कपूर की फिल्म रामायण का एक्सटेंडेड कट ओटीटी प्लेटफॉर्म पर रिलीज, जोड़े गए पांच नए दृश्य",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "रामायण",
-        "रणबीर कपूर",
-        "ओटीटी प्लेटफॉर्म",
-        "एक्सटेंडेड कट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "रणबीर कपूर की फिल्म 'रामायण' का एक्सटेंडेड कट ओटीटी पर रिलीज कर दिया गया है, जिसमें पांच नए सीन्स जोड़े गए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "रणबीर कपूर की फिल्म 'रामायण' आखिरकार ओटीटी पर रिलीज हो गई है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "रामायण: एक्सटेंडेड कट में जुड़े 5 और सीन्स, फेरों से उर्मिला के त्याग तक; थिएटर में क्या नहीं देख पाए आप?",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/ramayana-ott-extended-cut-5-new-scenes-added-from-ram-sita-to-lakshman-urmila-emotional-moments-2026-12-17",
-          "published_at": "2026-12-17T02:43:11Z",
-          "focus_summary": "फिल्म रामायण का ओटीटी पर एक्सटेंडेड कट रिलीज होना और उसमें पांच नए सीन्स का जुड़ना।",
-          "unique_detail": "17 दिसंबर को फिल्म ने ओटीटी प्लेटफॉर्म पर दस्तक दी और फेरों से उर्मिला के त्याग तक के सीन्स शामिल हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:51:11.367821Z"
-    },
-    {
-      "event_id": "evt_2009ce973a",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "धीरूभाई अंबानी इंटरनेशनल स्कूल के एनुअल डे इवेंट में बॉलीवुड सितारों का जमावड़ा",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "धीरूभाई अंबानी इंटरनेशनल स्कूल",
-        "एनुअल डे इवेंट",
-        "बॉलीवुड सितारे",
-        "मुंबई"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मुंबई स्थित धीरूभाई अंबानी इंटरनेशनल स्कूल में एनुअल डे इवेंट का आयोजन किया गया, जिसमें बॉलीवुड के कई जाने-माने सितारे अपने बच्चों और परिवार के साथ शामिल हुए।",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "मुंबई में धीरूभाई अंबानी इंटरनेशनल स्कूल का एनुअल डे इवेंट आयोजित किया गया। इस खास मौके पर बॉलीवुड के कई सितारे अपने बच्चों और परिवार के साथ पहुंचे।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "सितारों का जमावड़ा: ऐश्वर्या-अभिषेक से करीना तक, अंबानी स्कूल के एनुअल डे में लगा सितारों का मेला; देखें फोटोज",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/bollywood-celebrities-attend-dhirubhai-ambani-international-school-annual-day-in-mumbai-2026-12-17",
-          "published_at": "2026-12-17T03:30:09Z",
-          "focus_summary": "धीरूभाई अंबानी इंटरनेशनल स्कूल के एनुअल डे में ऐश्वर्या राय, अभिषेक बच्चन और करीना कपूर समेत कई बॉलीवुड सितारे अपने परिवारों के साथ पहुंचे।",
-          "unique_detail": "ऐश्वर्या-अभिषेक से लेकर करीना तक के शामिल होने और उनकी तस्वीरों के चर्चा में रहने का जिक्र।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:51:08.644905Z"
-    },
-    {
-      "event_id": "evt_c1a6c96098",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "एवेंजर्स डूम्सडे फिल्म ने सिनेमाघरों में दी दस्तक, जानिए पहले दिन की कमाई और रिकॉर्ड्स",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "एवेंजर्स डूम्सडे",
-        "सिनेमाघर",
-        "धुरंधर 2",
-        "बाहुबली 2"
-      ],
-      "consensus_brief": [
-        {
-          "text": "'एवेंजर्स डूम्सडे' फिल्म ने आज सिनेमाघरों में दस्तक दे दी है और इसके शुरुआती रिव्यू सामने आने लगे हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "'एवेंजर्स डूम्सडे' ने आज सिनेमाघरों में दस्तक दे दी है। फिल्म के शुरुआती रिव्यू सामने आने लगे हैं।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "एवेंजर्स डूम्सडे कलेक्शन: क्या टूटेगा 'धुरंधर 2', 'बाहुबली 2' और 'केजीएफ 2' का रिकॉर्ड? जानें पहले दिन की कमाई",
-          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-will-break-the-dhurandhar-2-baahubali-2-kgf-2-2026-12-17",
-          "published_at": "2026-12-16T21:18:50Z",
-          "focus_summary": "एवेंजर्स डूम्सडे की सिनेमाघरों में रिलीज और शुरुआती रिव्यू पर चर्चा।",
-          "unique_detail": "फिल्म के बॉक्स ऑफिस कलेक्शन और रिकॉर्ड्स टूटने को लेकर कयास लगाए जा रहे हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:50:58.144490Z"
-    },
-    {
-      "event_id": "evt_c34f73a6a0",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "घुटनों को सुरक्षित रखते हुए कैसे करें वॉक, रनिंग और ट्रेकिंग?",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "घुटनों का दर्द",
-        "शारीरिक गतिविधियां",
-        "ट्रेकिंग",
-        "विशेषज्ञ सलाह"
-      ],
-      "consensus_brief": [
-        {
-          "text": "चलने, दौड़ने और ट्रेकिंग जैसी शारीरिक गतिविधियों के दौरान घुटनों पर पड़ने वाले दबाव और उनसे बचाव की सावधानियों पर विशेषज्ञों की सलाह ली गई है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "घुटनों में दर्द से बचने के लिए क्या सावधानियां बरतनी चाहिए, आइए विशेषज्ञों से जानते हैं.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "कैसे चलें, दौड़ें और ट्रेकिंग करें ताकि घुटनों को नुक़सान न हो?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cjy5x6d0zzd2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T12:46:38Z",
-          "focus_summary": "चलने, दौड़ने और ट्रेकिंग के दौरान घुटनों पर पड़ने वाले दबाव तथा उससे जुड़ी सावधानियों के बारे में जानकारी।",
-          "unique_detail": "शारीरिक गतिविधियों के दौरान घुटनों को नुकसान से बचाने के लिए विशेषज्ञों की राय लेने की बात कही गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:50:55.984082Z"
-    },
-    {
       "event_id": "evt_310d79eb89",
       "language": "hi",
       "section": "national",
@@ -3227,159 +4062,6 @@
       "updated_at": "2026-12-17T15:50:22.610823Z"
     },
     {
-      "event_id": "evt_7f25e99c54",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "hockey",
-      "headline": "'सच में बहुत निराशा हुई': 2032 ओलंपिक में हॉकी को शामिल न करने पर श्रीजेश ने जताई हैरानी, आयोजकों से क्या कहा?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "ओलंपिक",
-        "हॉकी",
-        "ब्रिस्बेन",
-        "भविष्य",
-        "लेकर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "ब्रिस्बेन ओलंपिक 2032 की शॉर्टलिस्ट लिस्ट आते ही खेल जगत में भूचाल आ गया है! जिस खेल में भारत ने 13 ओलंपिक मेडल जीते, उसे ही लिस्ट से बाहर कर दिया गया।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "'सच में बहुत निराशा हुई': 2032 ओलंपिक में हॉकी को शामिल न करने पर श्रीजेश ने जताई हैरानी, आयोजकों से क्या कहा?. ब्रिस्बेन ओलंपिक 2032 की शॉर्टलिस्ट लिस्ट आते ही खेल जगत में भूचाल आ गया है! जिस खेल में भारत ने 13 ओलंपिक म",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "'सच में बहुत निराशा हुई': 2032 ओलंपिक में हॉकी को शामिल न करने पर श्रीजेश ने जताई हैरानी, आयोजकों से क्या कहा?",
-          "canonical_url": "https://www.amarujala.com/sports/hockey/brisbane-olympics-2032-truly-disappointed-sreejesh-slams-ioc-over-hockey-exclusion-from-shortlisted-sports-2026-12-17",
-          "published_at": "2026-12-17T06:34:47Z",
-          "focus_summary": "ब्रिस्बेन ओलंपिक 2032 की शॉर्टलिस्ट लिस्ट आते ही खेल जगत में भूचाल आ गया है! जिस खेल में भारत ने 13 ओलंपिक मेडल जीते, उसे ही लिस्ट से बाहर कर दिया गया।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:50:07.559622Z"
-    },
-    {
-      "event_id": "evt_85af7809f4",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "अमर उजाला संवाद: रिंग में वापसी पर क्या बोलीं मैरी कॉम? पहलवान सुजीत कलकल ने बताई एशियाड गोल्ड जीतने की कहानी",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमर",
-        "उजाला",
-        "संवाद",
-        "सुजीत",
-        "एशियाड",
-        "आखिरी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Amar Ujala Haryana Samwad 2026 Updates: अमर उजाला संवाद हरियाणा का आयोजन चंडीगढ़ में हो रहा है। इसमें राजनीति जगत से लेकर मनोरंजन और खेल जगत की हस्तियां हिस्सा ले रही हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "अमर उजाला संवाद: रिंग में वापसी पर क्या बोलीं मैरी कॉम? पहलवान सुजीत कलकल ने बताई एशियाड गोल्ड जीतने की कहानी. Amar Ujala Haryana Samwad 2026 Updates: अमर उजाला संवाद हरियाणा का आयोजन चंडीगढ़ में हो रहा है। इसमें राजनीति",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "अमर उजाला संवाद: रिंग में वापसी पर क्या बोलीं मैरी कॉम? पहलवान सुजीत कलकल ने बताई एशियाड गोल्ड जीतने की कहानी",
-          "canonical_url": "https://www.amarujala.com/sports/amar-ujala-haryana-samwad-2026-live-updates-mary-kom-sujeet-kalkal-navneet-kaur-and-kuldeep-singh-2026-12-17",
-          "published_at": "2026-12-16T22:22:40Z",
-          "focus_summary": "Amar Ujala Haryana Samwad 2026 Updates: अमर उजाला संवाद हरियाणा का आयोजन चंडीगढ़ में हो रहा है। इसमें राजनीति जगत से लेकर मनोरंजन और खेल जगत की हस्तियां हिस्सा ले रही हैं।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:50:06.897929Z"
-    },
-    {
-      "event_id": "evt_3818d0328a",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "एवेंजर्स डूम्सडे फिल्म में कई सुपरहीरो की मौत से मार्वल फैंस हुए हैरान",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "एवेंजर्स डूम्सडे",
-        "मार्वल फैंस",
-        "थॉर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मार्वल फैंस लंबे समय से 'एवेंजर्स: डूम्सडे' का इंतजार कर रहे थे और फिल्म में कई अवेंजर्स की मौत की खबरों से फैंस हैरान हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "मार्वल फैंस लंबे समय से 'एवेंजर्स: डूम्सडे' का इंतजार कर रहे थे। हालांकि, फिल्म में दर्शकों को कई ऐसे झटके मिलने की खबर है, जिनके बारे में उन्होंने सोचा भी नहीं होगा।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "एवेंजर्स डूम्सडे: क्या मर गया ‘थॉर’? इन अवेंजर्स की मौत से फैंस हुए हैरान; क्या 'सीक्रेट वॉर्स' में लौटेंगे?",
-          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-reportedly-kills-thor-loki-ant-man-and-spider-man-who-could-return-in-secret-wars-2026-12-17",
-          "published_at": "2026-12-16T23:19:27Z",
-          "focus_summary": "एवेंजर्स डूम्सडे फिल्म में किरदारों की मौत और उनके सीक्रेट वॉर्स में लौटने को लेकर फैंस के बीच चर्चा है।",
-          "unique_detail": "फिल्म में कई अवेंजर्स का सफर खत्म होने और उनके वापस लौटने की संभावना पर सवाल उठाए जा रहे हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:49:58.962009Z"
-    },
-    {
       "event_id": "evt_6d5806e60e",
       "language": "hi",
       "section": "national",
@@ -3447,83 +4129,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-17T15:49:41.219950Z"
-    },
-    {
-      "event_id": "evt_1a99ec29e2",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "योगी आदित्यनाथ के 1.27 करोड़ हिंदू वोटर ग़ायब होने के दावे और निर्वाचन आयोग के जवाब पर विपक्ष हमलावर",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "नीति और चुनाव",
-        "वोटर",
-        "दावे",
-        "निर्वाचन",
-        "फर्जी",
-        "योगी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "उत्तर प्रदेश के सीएम योगी आदित्यनाथ ने दावा किया था कि राज्य की वोटर लिस्ट से 1.27 करोड़ हिंदू वोटरों के नाम गायब हैं. लेकिन यूपी के मुख्य निर्वाचन अधिकारी नवदीप रिणवा का कहना है कि चुनाव आयोग धर्म के आधार पर वोटरों का कोई डेटा नहीं रखता. दोनों बयानों का हवाला देते हुए कांग्रे...",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "योगी आदित्यनाथ के 1.27 करोड़ हिंदू वोटर ग़ायब होने के दावे और निर्वाचन आयोग के जवाब पर विपक्ष हमलावर. उत्तर प्रदेश के सीएम योगी आदित्यनाथ ने दावा किया था कि राज्य की वोटर लिस्ट से 1.27 करोड़ हिंदू वोटरों के नाम गायब हैं.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "मुख्य निर्वाचन अधिकारी नवदीप रिणवा ने प्रदेश की मतदाता सूची में 89.29 लाख डुप्लीकेट मतदाताओं के नाम शामिल किए जाने के समाजवादी पार्टी व वोटर रिसर्च ग्रुप के दावों को खारिज कर दिया है।",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "यूपी चुनाव 2027: निर्वाचन अधिकारी ने फर्जी वोटर होने के आरोपों को नकारा, बोले- अभी तक कई दावे फर्जी निकले. मुख्य निर्वाचन अधिकारी नवदीप रिणवा ने प्रदेश की मतदाता सूची में 89.29 लाख डुप्लीकेट मतदाताओं के नाम शामिल किए जान",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "योगी आदित्यनाथ के 1.27 करोड़ हिंदू वोटर ग़ायब होने के दावे और निर्वाचन आयोग के जवाब पर विपक्ष हमलावर",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cx8dvqdm1489o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-11-17T16:32:06Z",
-          "focus_summary": "उत्तर प्रदेश के सीएम योगी आदित्यनाथ ने दावा किया था कि राज्य की वोटर लिस्ट से 1.27 करोड़ हिंदू वोटरों के नाम गायब हैं. लेकिन यूपी के मुख्य निर्वाचन अधिकारी नवदीप रिणवा का कहना है कि चुनाव आयोग धर्म के आधार पर वोटरों का कोई डेटा नहीं रखता. दोनों बयानों का हव...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "यूपी चुनाव 2027: निर्वाचन अधिकारी ने फर्जी वोटर होने के आरोपों को नकारा, बोले- अभी तक कई दावे फर्जी निकले",
-          "canonical_url": "https://www.amarujala.com/lucknow/up-elections-2027-election-official-dismisses-allegations-of-fake-voters-2026-12-17",
-          "published_at": "2026-12-17T03:04:38Z",
-          "focus_summary": "मुख्य निर्वाचन अधिकारी नवदीप रिणवा ने प्रदेश की मतदाता सूची में 89.29 लाख डुप्लीकेट मतदाताओं के नाम शामिल किए जाने के समाजवादी पार्टी व वोटर रिसर्च ग्रुप के दावों को खारिज कर दिया है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:49:31.027646Z"
     },
     {
       "event_id": "evt_3d875be216",
@@ -3601,83 +4206,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-17T15:49:30.654181Z"
-    },
-    {
-      "event_id": "evt_edf667508b",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "जिन्ना",
-        "राहुल",
-        "आडवाणी",
-        "कब्र",
-        "हाथ",
-        "जोड़े"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?. मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "राहुल गांधी ने गुरुवार को यूपी के सहारनपुर में कहा कि उनकी पार्टी के एक नेता ने ‘जिन्नाजी’ कहा तो माफी मांग ली, जबकि लालकृष्ण आडवाणी जिन्ना की मजार पर हाथ जोड़कर आए थे, लेकिन भाजपा ने उन्हें प्रधानमंत्री पद का उम्मीदवार बनाया था। राहुल ने यूपी कांग्रेस प्रभारी राजेंद्र पाल गौत...",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "राहुल ने कहा-हमारे नेता ने जिन्नाजी कहा तो माफी मांगी:आडवाणी ने जिन्ना की कब्र पर हाथ जोड़े, भाजपा ने उन्हें पीएम कैंडिडेट बनाया था. राहुल गांधी ने गुरुवार को यूपी के सहारनपुर में कहा कि उनकी पार्टी के एक नेता ने ‘जिन्ना",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmy0x7ylpdelo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-12T06:54:04Z",
-          "focus_summary": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "राहुल ने कहा-हमारे नेता ने जिन्नाजी कहा तो माफी मांगी:आडवाणी ने जिन्ना की कब्र पर हाथ जोड़े, भाजपा ने उन्हें पीएम कैंडिडेट बनाया था",
-          "canonical_url": "https://www.bhaskar.com/local/uttar-pradesh/saharanpur/news/saharanpur-visit-rahul-gandhi-priyanka-gandhi-congress-jan-sabha-140007619.html",
-          "published_at": "2026-12-17T00:52:00Z",
-          "focus_summary": "राहुल गांधी ने गुरुवार को यूपी के सहारनपुर में कहा कि उनकी पार्टी के एक नेता ने ‘जिन्नाजी’ कहा तो माफी मांग ली, जबकि लालकृष्ण आडवाणी जिन्ना की मजार पर हाथ जोड़कर आए थे, लेकिन भाजपा ने उन्हें प्रधानमंत्री पद का उम्मीदवार बनाया था। राहुल ने यूपी कांग्रेस प्रभ...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:49:29.144443Z"
     },
     {
       "event_id": "evt_dea5b97df1",
@@ -3888,56 +4416,6 @@
       "updated_at": "2026-12-17T15:01:49.020052Z"
     },
     {
-      "event_id": "evt_49a457f562",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "भारत ने एक सप्ताह में की तीन ट्रेड डील, वैश्विक कारोबार में उथल-पुथल के बीच सरकार ने रोजगार सृजन का किया दावा",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "ट्रेड डील",
-        "डोनाल्ड ट्रंप",
-        "रोजगार के अवसर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारत ने हाल ही में एक सप्ताह के भीतर तीन ट्रेड डील पूरी की हैं, जिन्हें सरकार और विभिन्न पक्षों द्वारा बेहद फायदेमंद बताया जा रहा है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "भारत ने एक हफ़्ते में तीन ट्रेड डील कीं, एक्सपर्ट इसे कैसे देख रहे हैं?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "भारत ने एक हफ़्ते में तीन ट्रेड डील कीं, एक्सपर्ट इसे कैसे देख रहे हैं?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cqdj11d1evxro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T10:23:26Z",
-          "focus_summary": "भारत द्वारा एक सप्ताह में तीन व्यापार समझौतों पर हस्ताक्षर करने और डोनाल्ड ट्रंप के टैरिफ के संदर्भ में उनके आर्थिक प्रभावों का विश्लेषण।",
-          "unique_detail": "सरकार का दावा है कि इन समझौतों से समाज के हर वर्ग को लाभ पहुंचेगा और रोजगार के नए अवसर पैदा होंगे।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:01:09.593305Z"
-    },
-    {
       "event_id": "evt_b42734fb19",
       "language": "hi",
       "section": "national",
@@ -3988,56 +4466,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-17T15:00:52.752174Z"
-    },
-    {
-      "event_id": "evt_84c9b88660",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "पश्चिम बंगाल के आसनसोल खदान हादसे में दोबारा विस्फोट का खतरा, ऑस्ट्रेलियाई विशेषज्ञ ने दी चेतावनी",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "आसनसोल खदान हादसा",
-        "अर्नोल्ड डिक्स",
-        "पश्चिम बंगाल",
-        "बचाव अभियान"
-      ],
-      "consensus_brief": [
-        {
-          "text": "पश्चिम बंगाल के आसनसोल में खदान हादसे के बाद बचाव अभियान में मदद के लिए पहुंचे ऑस्ट्रेलियाई विशेषज्ञ प्रोफेसर अर्नोल्ड डिक्स ने दोबारा विस्फोट की आशंका जताई है और बचावकर्मियों पर दबाव न बनाने की अपील की है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "दोबारा विस्फोट का ख़तरा, हमें वक़्त दीजिए",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "खदान हादसा: ऑस्ट्रेलियाई एक्सपर्ट बोले, 'दोबारा विस्फोट का ख़तरा, हमें वक़्त दीजिए'",
-          "canonical_url": "https://www.bbc.co.uk/hindi/live/c8zx99v4zzdxt?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T14:58:12.044285Z",
-          "focus_summary": "आसनसोल खदान हादसे में बचाव कार्य और दोबारा विस्फोट के खतरे पर ऑस्ट्रेलियाई विशेषज्ञ की चेतावनी।",
-          "unique_detail": "ऑस्ट्रेलियाई विशेषज्ञ प्रोफेसर अर्नोल्ड डिक्स ने बचावकर्मियों को समय देने और दबाव न डालने की अपील की है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:00:51.208208Z"
     },
     {
       "event_id": "evt_75bff19985",
