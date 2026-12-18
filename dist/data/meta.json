@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:32:13.992101+00:00",
+  "generated_at": "2026-12-18T00:47:47.766695+00:00",
   "default_language": "en",
   "sections": [
     {
@@ -50,16 +50,16 @@
   "in_focus": {
     "en": [
       {
-        "event_id": "evt_5722cf372c",
-        "headline": "US Congress overrides Trump's veto of Epstein files bill",
-        "section": "international",
-        "source_count": 7
-      },
-      {
         "event_id": "evt_2b20d714df",
         "headline": "Israeli Strike in Syria Kills Four UN Peacekeepers, Prompting Urgent Calls for Security Deal",
         "section": "war_peace",
         "source_count": 3
+      },
+      {
+        "event_id": "evt_5722cf372c",
+        "headline": "US Congress overrides Trump's veto of Epstein files bill",
+        "section": "international",
+        "source_count": 7
       },
       {
         "event_id": "evt_5123787b22",
@@ -85,12 +85,14 @@
   },
   "daily_quotes": {
     "en": {
-      "text": "Politics is the art of looking for trouble, finding it everywhere, diagnosing it incorrectly, and applying the wrong remedies.",
-      "author": "Groucho Marx"
+      "tone": "reflection",
+      "text": "Facts do not cease to exist because they are ignored.",
+      "author": "Aldous Huxley"
     },
     "hi": {
-      "text": "उम्मीद पर दुनिया कायम है।",
-      "author": "लोकक्ति"
+      "tone": "hope",
+      "text": "जहाँ चाह है, वहाँ राह है।",
+      "author": "भारतीय लोकोक्ति"
     }
   },
   "languages": [
@@ -100,7 +102,7 @@
       "native_name": "English",
       "direction": "ltr",
       "fallback_notice": "",
-      "story_count": 149
+      "story_count": 150
     },
     {
       "code": "hi",

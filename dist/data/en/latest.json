@@ -1,9 +1,89 @@
 {
   "language": "en",
   "direction": "ltr",
-  "generated_at": "2026-12-17T20:32:13.992101Z",
-  "story_count": 149,
+  "generated_at": "2026-12-18T00:47:47.766695Z",
+  "story_count": 150,
   "stories": [
+    {
+      "event_id": "evt_2b20d714df",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Israeli Strike in Syria Kills Four UN Peacekeepers, Prompting Urgent Calls for Security Deal",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "UN peacekeepers",
+        "Israeli military",
+        "Syria",
+        "Golan Heights"
+      ],
+      "consensus_brief": [
+        {
+          "text": "An Israeli military strike in Syria resulted in the deaths of four UN peacekeepers, raising international questions and highlighting the urgent need for an Israel-Syria security agreement.",
+          "supporting_source_ids": [
+            "aljazeera_en",
+            "skynews_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+              "verified": true
+            },
+            {
+              "source_id": "skynews_optin",
+              "verbatim_quote": "Four UN peacekeepers killed by Israeli military.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Israel-Syria security deal in high demand, but details still unclear",
+          "canonical_url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-17T19:32:00Z",
+          "focus_summary": "Discusses the necessity of an Israel-Syria security deal in the wake of the UN peacekeepers' killing.",
+          "unique_detail": "Notes that the security deal is likely high on the agenda for Israel's new government despite existing obstacles.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+          "published_at": "2026-12-17T17:37:09Z",
+          "focus_summary": "Reports on the Israeli strike that killed Nepalese UN peacekeepers and the questions it raises.",
+          "unique_detail": "Specifies that the victims were Nepalese UN peacekeepers.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "Four UN peacekeepers killed by Israeli military",
+          "canonical_url": "https://news.sky.com/story/israeli-military-inadvertently-strikes-un-facility-in-syria-13621611",
+          "published_at": "2026-12-08T16:54:00Z",
+          "focus_summary": "Reports the confirmation of four UN peacekeepers being killed by the Israeli military near the buffer zone.",
+          "unique_detail": "Mentions the buffer zone separating the Israeli-occupied Golan Heights from Syria.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T20:26:20.470043Z"
+    },
     {
       "event_id": "evt_5722cf372c",
       "language": "en",
@@ -230,157 +310,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-17T20:26:46.671076Z"
-    },
-    {
-      "event_id": "evt_ecb57ac12d",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "Two Indian Nationals Missing After Tanker Sinks Following Attack Off Djibouti Coast",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Indian Navy",
-        "Gulf of Aden",
-        "MT Lilac",
-        "Djibouti Coast"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A Dominica-flagged chemical and oil products tanker, MT Lilac, was struck off the coast of Djibouti, leading to crew members going missing.",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "Two Indian nationals were among the four crew members who went missing on Wednesday after a Dominica-flagged chemical and oil products tanker came under attack off the coast of Djibouti, said Union Minister Sarbananda Sonowal.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Cause of the Incident",
-          "description": "Indian officials state the vessel was attacked and struck by an unidentified projectile, whereas Djibouti's Minister of Economy and Finance reported that a fire broke out with the cause remaining unknown.",
-          "outlets_involved": [
-            "bbc_india",
-            "scroll_in"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T14:42:20Z",
-          "focus_summary": "Reported that seven are missing after a fire broke out on a tanker off Djibouti's coast, with India confirming the vessel was attacked on Wednesday and two missing are Indian.",
-          "unique_detail": "Mentioned that a total of seven individuals are missing.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "Two Indians missing as tanker sinks after attack off Djibouti coast",
-          "canonical_url": "https://scroll.in/latest/1097820/two-indians-missing-as-tanker-sinks-after-attack-off-djibouti-coast?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-17T12:02:49Z",
-          "focus_summary": "Detailed that two Indian nationals are among the missing after the MT Lilac tanker was struck by an unidentified projectile and sank in the western Gulf of Aden.",
-          "unique_detail": "Provided specific figures that 19 of the 23 crew members were rescued and highlighted the differing account from Djibouti's Minister of Economy and Finance.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:27:47.214108Z"
-    },
-    {
-      "event_id": "evt_2b20d714df",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Israeli Strike in Syria Kills Four UN Peacekeepers, Prompting Urgent Calls for Security Deal",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "UN peacekeepers",
-        "Israeli military",
-        "Syria",
-        "Golan Heights"
-      ],
-      "consensus_brief": [
-        {
-          "text": "An Israeli military strike in Syria resulted in the deaths of four UN peacekeepers, raising international questions and highlighting the urgent need for an Israel-Syria security agreement.",
-          "supporting_source_ids": [
-            "aljazeera_en",
-            "skynews_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-              "verified": true
-            },
-            {
-              "source_id": "skynews_optin",
-              "verbatim_quote": "Four UN peacekeepers killed by Israeli military.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Israel-Syria security deal in high demand, but details still unclear",
-          "canonical_url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-17T19:32:00Z",
-          "focus_summary": "Discusses the necessity of an Israel-Syria security deal in the wake of the UN peacekeepers' killing.",
-          "unique_detail": "Notes that the security deal is likely high on the agenda for Israel's new government despite existing obstacles.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
-          "published_at": "2026-12-17T17:37:09Z",
-          "focus_summary": "Reports on the Israeli strike that killed Nepalese UN peacekeepers and the questions it raises.",
-          "unique_detail": "Specifies that the victims were Nepalese UN peacekeepers.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "Four UN peacekeepers killed by Israeli military",
-          "canonical_url": "https://news.sky.com/story/israeli-military-inadvertently-strikes-un-facility-in-syria-13621611",
-          "published_at": "2026-12-08T16:54:00Z",
-          "focus_summary": "Reports the confirmation of four UN peacekeepers being killed by the Israeli military near the buffer zone.",
-          "unique_detail": "Mentions the buffer zone separating the Israeli-occupied Golan Heights from Syria.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:26:20.470043Z"
     },
     {
       "event_id": "evt_8724b78bce",
@@ -1216,6 +1145,77 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-17T15:47:27.448843Z"
+    },
+    {
+      "event_id": "evt_ecb57ac12d",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "Two Indian Nationals Missing After Tanker Sinks Following Attack Off Djibouti Coast",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Indian Navy",
+        "Gulf of Aden",
+        "MT Lilac",
+        "Djibouti Coast"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A Dominica-flagged chemical and oil products tanker, MT Lilac, was struck off the coast of Djibouti, leading to crew members going missing.",
+          "supporting_source_ids": [
+            "scroll_in"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "Two Indian nationals were among the four crew members who went missing on Wednesday after a Dominica-flagged chemical and oil products tanker came under attack off the coast of Djibouti, said Union Minister Sarbananda Sonowal.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Cause of the Incident",
+          "description": "Indian officials state the vessel was attacked and struck by an unidentified projectile, whereas Djibouti's Minister of Economy and Finance reported that a fire broke out with the cause remaining unknown.",
+          "outlets_involved": [
+            "bbc_india",
+            "scroll_in"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_india",
+          "source_name": "BBC News India",
+          "language": "en",
+          "article_title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T14:42:20Z",
+          "focus_summary": "Reported that seven are missing after a fire broke out on a tanker off Djibouti's coast, with India confirming the vessel was attacked on Wednesday and two missing are Indian.",
+          "unique_detail": "Mentioned that a total of seven individuals are missing.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Two Indians missing as tanker sinks after attack off Djibouti coast",
+          "canonical_url": "https://scroll.in/latest/1097820/two-indians-missing-as-tanker-sinks-after-attack-off-djibouti-coast?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-17T12:02:49Z",
+          "focus_summary": "Detailed that two Indian nationals are among the missing after the MT Lilac tanker was struck by an unidentified projectile and sank in the western Gulf of Aden.",
+          "unique_detail": "Provided specific figures that 19 of the 23 crew members were rescued and highlighted the differing account from Djibouti's Minister of Economy and Finance.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T20:27:47.214108Z"
     },
     {
       "event_id": "evt_911f4a7a73",
@@ -4989,120 +4989,6 @@
       "updated_at": "2026-12-16T03:37:13.584596Z"
     },
     {
-      "event_id": "evt_e6597279f3",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Zelensky says he is ready to step down if Russia ends the war",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Russia",
-        "Ukraine",
-        "Geopolitics",
-        "War & Peace",
-        "Zelensky",
-        "Trump"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir Putin's claims that the ​Uk...",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Zelensky says he is ready to step down if Russia ends the war. Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elec",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Vlodymyr Zelenskyy says he would be willing to step down and not seek re-election if it would help end the war with Russia.",
-          "supporting_source_ids": [
-            "abc_au_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "abc_au_world",
-              "verbatim_quote": "Volodymyr Zelenskyy says he is willing to step down if it would help end war. Vlodymyr Zelenskyy says he would be willing to step down and not seek re-election if it would help end the war with Russia.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "In an interview with Reuters, Zelenskiy disputed Russian President Vladimir Putin's claims that the Ukrainian government is illegitimate, describing this as an excuse for Moscow to prolong the conflict. Putin repeated them on Monday at the G20 summit.",
-          "supporting_source_ids": [
-            "ndtv_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "Zelensky Says He Is Willing To Step Aside If Russia Ends War. In an interview with Reuters, Zelenskiy disputed Russian President Vladimir Putin's claims that the Ukrainian government is illegitimate, describing this as a",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "Zelensky says he is ready to step down if Russia ends the war",
-          "canonical_url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
-          "published_at": "2026-12-15T21:25:25Z",
-          "focus_summary": "Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir Putin's...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "abc_au_world",
-          "source_name": "ABC News (Australia)",
-          "language": "en",
-          "article_title": "Volodymyr Zelenskyy says he is willing to step down if it would help end war",
-          "canonical_url": "https://www.abc.net.au/news/2026-12-16/volodymyr-zelenskyy-willing-to-step-down/107505300",
-          "published_at": "2026-12-15T23:58:17Z",
-          "focus_summary": "Vlodymyr Zelenskyy says he would be willing to step down and not seek re-election if it would help end the war with Russia.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "Zelensky Says He Is Willing To Step Aside If Russia Ends War",
-          "canonical_url": "https://www.ndtv.com/world-news/volodymyr-zelensky-says-he-is-ready-to-step-aside-if-russia-stops-war-12469826#publisher=newsstand",
-          "published_at": "2026-12-15T21:23:50Z",
-          "focus_summary": "In an interview with Reuters, Zelenskiy disputed Russian President Vladimir Putin's claims that the Ukrainian government is illegitimate, describing this as an excuse for Moscow to prolong the conflict. Putin repeated them on Monday at the G20 summit.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "indiatoday_optin",
-          "source_name": "India Today (Opt-In)",
-          "language": "en",
-          "article_title": "Ukraine's Zelenskyy ready to step aside if Russia agrees to end war",
-          "canonical_url": "https://www.indiatoday.in/world/story/zelenskiy-says-he-is-ready-to-step-aside-and-not-seek-re-election-if-russia-ends-war-3062134-2026-12-16?utm_source=rss",
-          "published_at": "2026-12-15T21:14:57Z",
-          "focus_summary": "Ukraines Zelenskyy ready to step aside if Russia agrees to end war",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T00:46:59.954171Z"
-    },
-    {
       "event_id": "evt_695c04385a",
       "language": "en",
       "section": "sci_tech",
@@ -5715,6 +5601,183 @@
       "updated_at": "2026-12-15T04:47:07.978274Z"
     },
     {
+      "event_id": "evt_9780b1dc26",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Amnesty International Report Alleges US Military Violated War Laws by Hiding Troops in Gulf Civilian Hotels",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Amnesty International",
+        "US Military",
+        "Gulf Hotels",
+        "Iran"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A recent Amnesty International report examines how US military personnel were relocated from military bases into civilian hotels and homes across the Gulf region, raising serious concerns about civilian risks and potential violations of war laws.",
+          "supporting_source_ids": [
+            "aljazeera_en",
+            "indiatoday_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report.",
+              "verified": true
+            },
+            {
+              "source_id": "indiatoday_optin",
+              "verbatim_quote": "Iran cites Amnesty report on civilian risks",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Diplomatic Response and Regional Reactions",
+          "description": "Al Jazeera emphasizes the potential legal violation of war laws by the US, whereas India Today highlights Iran's specific response citing the report regarding civilian risks.",
+          "outlets_involved": [
+            "aljazeera_en",
+            "indiatoday_optin"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss",
+          "published_at": "2026-12-17T20:27:04Z",
+          "focus_summary": "Focuses on Amnesty International's findings that the US military most likely broke war laws by relocating personnel to civilian hotels in the Gulf.",
+          "unique_detail": "Explicitly details the mechanism of relocating personnel from established bases to hotels.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
+          "language": "en",
+          "article_title": "US troops in Gulf hotels, homes? Iran cites Amnesty report on civilian risks",
+          "canonical_url": "https://www.indiatoday.in/world/story/us-troop-relocation-iran-gulf-civilians-amnesty-report-3063702-2026-12-18?utm_source=rss",
+          "published_at": "2026-12-17T22:58:25Z",
+          "focus_summary": "Highlights Iran's referencing of the Amnesty International report concerning the dangers posed to civilians.",
+          "unique_detail": "Notes the inclusion of civilian homes alongside hotels in the deployment strategy.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:07.311335Z"
+    },
+    {
+      "event_id": "evt_355be4e61d",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Israel-Syria security deal in high demand, but details still unclear",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Israel",
+        "Syria",
+        "Geopolitics",
+        "UN"
+      ],
+      "consensus_brief": [
+        {
+          "text": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
+          "supporting_source_ids": [
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Israel-Syria security deal in high demand, but details still unclear. This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Is",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed. UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Israeli soldiers near a buffer zone which separates the Israeli-occupied Golan Heights from Syria in 2024. Pic: AP",
+          "supporting_source_ids": [
+            "skynews_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "skynews_optin",
+              "verbatim_quote": "Four UN peacekeepers killed by Israeli military. Israeli soldiers near a buffer zone which separates the Israeli-occupied Golan Heights from Syria in 2024. Pic: AP",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Israel-Syria security deal in high demand, but details still unclear",
+          "canonical_url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-17T19:32:00Z",
+          "focus_summary": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
+          "published_at": "2026-12-17T20:39:15Z",
+          "focus_summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "Four UN peacekeepers killed by Israeli military",
+          "canonical_url": "https://news.sky.com/story/israeli-military-inadvertently-strikes-un-facility-in-syria-13621611",
+          "published_at": "2026-12-08T16:54:00Z",
+          "focus_summary": "Israeli soldiers near a buffer zone which separates the Israeli-occupied Golan Heights from Syria in 2024. Pic: AP",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:19.096427Z"
+    },
+    {
       "event_id": "evt_630a9dba03",
       "language": "en",
       "section": "entertainment",
@@ -5788,7 +5851,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.578946Z"
+      "updated_at": "2026-12-18T00:47:34.449408Z"
     },
     {
       "event_id": "evt_cea6c3fe3e",
@@ -5865,7 +5928,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.579144Z"
+      "updated_at": "2026-12-18T00:47:34.449735Z"
     },
     {
       "event_id": "evt_7612876f48",
@@ -5938,7 +6001,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.578633Z"
+      "updated_at": "2026-12-18T00:47:34.448946Z"
     },
     {
       "event_id": "evt_8bebd82c00",
@@ -5985,7 +6048,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.579436Z"
+      "updated_at": "2026-12-18T00:47:34.453539Z"
     },
     {
       "event_id": "evt_00ee5859c3",
@@ -6034,7 +6097,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.582163Z"
+      "updated_at": "2026-12-18T00:47:34.459637Z"
     },
     {
       "event_id": "evt_4358036aaa",
@@ -6108,7 +6171,84 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.578822Z"
+      "updated_at": "2026-12-18T00:47:34.449219Z"
+    },
+    {
+      "event_id": "evt_c3b2fed3ac",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "‘Gilded Age’ Hits New Viewership High With Season 4 Penultimate Episode",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Gilded Age",
+        "Hits New Viewership",
+        "High With Season",
+        "Penultimate Episode",
+        "Gossip",
+        "TV"
+      ],
+      "consensus_brief": [
+        {
+          "text": "In what is almost becoming a cliche at this point, “The Gilded Age” has once again hit a new series high in viewership. Season 4 Episode 7 of the hit HBO period drama pulled in 5.4 million U.S. viewers across all platforms in its first three days of availability. That beats th...",
+          "supporting_source_ids": [
+            "variety_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "variety_ent",
+              "verbatim_quote": "‘Gilded Age’ Hits New Viewership High With Season 4 Penultimate Episode. In what is almost becoming a cliche at this point, “The Gilded Age” has once again hit a new series high in viewership. Season 4 Episode 7 of the h",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "As season four comes to an end, I’m already missing my weekly dose of Ye Olde Real Housewives The Gilded Age is a cultural contradiction. The period drama, which pulls back the curtain on a fictionalised high society New York at the end of the 19th century, has a rare quality...",
+          "supporting_source_ids": [
+            "guardian_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_culture",
+              "verbatim_quote": "Gossip, drama and 5,000 costumes: how The Gilded Age became the frothiest pleasure on TV. As season four comes to an end, I’m already missing my weekly dose of Ye Olde Real Housewives The Gilded Age is a cultural contrad",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "variety_ent",
+          "source_name": "Variety",
+          "language": "en",
+          "article_title": "‘Gilded Age’ Hits New Viewership High With Season 4 Penultimate Episode",
+          "canonical_url": "https://variety.com/2026/tv/news/gilded-age-viewership-high-season-4-episode-7-1236978487/",
+          "published_at": "2026-12-17T22:44:23Z",
+          "focus_summary": "In what is almost becoming a cliche at this point, “The Gilded Age” has once again hit a new series high in viewership. Season 4 Episode 7 of the hit HBO period drama pulled in 5.4 million U.S. viewers across all platforms in its first three days of availab...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "guardian_culture",
+          "source_name": "The Guardian Culture",
+          "language": "en",
+          "article_title": "Gossip, drama and 5,000 costumes: how The Gilded Age became the frothiest pleasure on TV",
+          "canonical_url": "https://www.theguardian.com/tv-and-radio/2026/dec/17/gilded-age-seasom-four-tv-pleasure",
+          "published_at": "2026-12-17T10:00:10Z",
+          "focus_summary": "As season four comes to an end, I’m already missing my weekly dose of Ye Olde Real Housewives The Gilded Age is a cultural contradiction. The period drama, which pulls back the curtain on a fictionalised high society New York at the end of the 19th century,...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.450163Z"
     },
     {
       "event_id": "evt_6ef43f4dbc",
@@ -6158,57 +6298,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.581934Z"
-    },
-    {
-      "event_id": "evt_f120e315de",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Au revoir, Emily in Paris! The series' economic and cultural impact on France",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "France",
-        "Au",
-        "Emily",
-        "Paris"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit has transformed an entire neighbourhood in Paris, given loc...",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Au revoir, Emily in Paris! The series' economic and cultural impact on France. Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "Au revoir, Emily in Paris! The series' economic and cultural impact on France",
-          "canonical_url": "https://www.france24.com/en/tv-shows/france-in-focus/20261217-au-revoir-emily-in-paris-the-series-economic-and-cultural-impact-on-france",
-          "published_at": "2026-12-17T16:38:27Z",
-          "focus_summary": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit has transformed an entire neighbourhood...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.582310Z"
+      "updated_at": "2026-12-18T00:47:34.459289Z"
     },
     {
       "event_id": "evt_8012bc169b",
@@ -6257,7 +6347,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.583033Z"
+      "updated_at": "2026-12-18T00:47:34.460118Z"
     },
     {
       "event_id": "evt_135a3fb8b4",
@@ -6307,7 +6397,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.583338Z"
+      "updated_at": "2026-12-18T00:47:34.460713Z"
     },
     {
       "event_id": "evt_df4ef911fd",
@@ -6355,7 +6445,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.583421Z"
+      "updated_at": "2026-12-18T00:47:34.460842Z"
     },
     {
       "event_id": "evt_7056276ef5",
@@ -6404,7 +6494,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.583261Z"
+      "updated_at": "2026-12-18T00:47:34.460577Z"
     },
     {
       "event_id": "evt_b33bec220f",
@@ -6452,7 +6542,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.583096Z"
+      "updated_at": "2026-12-18T00:47:34.460307Z"
     },
     {
       "event_id": "evt_e81a24cb49",
@@ -6503,7 +6593,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.582915Z"
+      "updated_at": "2026-12-18T00:47:34.459983Z"
     },
     {
       "event_id": "evt_ed61319ae8",
@@ -6553,31 +6643,32 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.583167Z"
+      "updated_at": "2026-12-18T00:47:34.460420Z"
     },
     {
-      "event_id": "evt_f654b07906",
+      "event_id": "evt_1b91154368",
       "language": "en",
       "section": "culture",
       "sport_tag": null,
-      "headline": "How Chennai-based Ereena is reimagining eri silk for contemporary wardrobes",
+      "headline": "Archaeologist warns additional 375,000 rock images damaged by Pilbara industry",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Chennai",
-        "Ereena"
+        "History & Culture",
+        "Archaeologist",
+        "Pilbara"
       ],
       "consensus_brief": [
         {
-          "text": "Built on over a decade of textile research with master weavers across India, Jyoti and Rukmini Reddy’s label pairs Assam’s ahimsa silk with ikat, jamdani, and kalamkari to create breathable, naturally dyed wardrobe staples",
+          "text": "Ken Mulvaney has studied Murujuga rock art for decades as a University of WA professor and Rio Tinto heritage advisor.",
           "supporting_source_ids": [
-            "the_hindu_culture"
+            "abc_au_world"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_culture",
-              "verbatim_quote": "How Chennai-based Ereena is reimagining eri silk for contemporary wardrobes. Built on over a decade of textile research with master weavers across India, Jyoti and Rukmini Reddy’s label pairs Assam’s ahimsa silk with ika",
+              "source_id": "abc_au_world",
+              "verbatim_quote": "Archaeologist warns additional 375,000 rock images damaged by Pilbara industry. Ken Mulvaney has studied Murujuga rock art for decades as a University of WA professor and Rio Tinto heritage advisor.",
               "verified": true
             }
           ]
@@ -6587,13 +6678,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "the_hindu_culture",
-          "source_name": "The Hindu Culture & Life",
+          "source_id": "abc_au_world",
+          "source_name": "ABC News (Australia)",
           "language": "en",
-          "article_title": "How Chennai-based Ereena is reimagining eri silk for contemporary wardrobes",
-          "canonical_url": "https://www.thehindu.com/life-and-style/fashion/how-chennai-based-ereena-is-reimagining-eri-silk-for-contemporary-wardrobes/article71821248.ece",
-          "published_at": "2026-12-17T05:11:38Z",
-          "focus_summary": "Built on over a decade of textile research with master weavers across India, Jyoti and Rukmini Reddy’s label pairs Assam’s ahimsa silk with ikat, jamdani, and kalamkari to create breathable, naturally dyed wardrobe staples",
+          "article_title": "Archaeologist warns additional 375,000 rock images damaged by Pilbara industry",
+          "canonical_url": "https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338",
+          "published_at": "2026-12-17T22:04:18Z",
+          "focus_summary": "Ken Mulvaney has studied Murujuga rock art for decades as a University of WA professor and Rio Tinto heritage advisor.",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -6601,46 +6692,38 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.583502Z"
+      "updated_at": "2026-12-18T00:47:34.460210Z"
     },
     {
       "event_id": "evt_3e7f06afc6",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "headline": "British Sign Language introduces new signs for deepfake and artificial intelligence terms",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Deepfake",
-        "AI",
-        "BSL",
-        "British Sign Language"
+        "British Sign Language",
+        "artificial intelligence",
+        "Deepfake"
       ],
       "consensus_brief": [
         {
-          "text": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+          "text": "One hundred new artificial intelligence terms, including deepfake and AI slop, have been developed in British Sign Language to help users avoid fingerspelling.",
           "supporting_source_ids": [
-            "bbc_tech"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_tech",
-              "verbatim_quote": "'Deepfake' among 100 new AI terms developed for BSL users. New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "The new signs will mean users of British Sign Language will not need to fingerspell many AI-related words and phrases.",
-          "supporting_source_ids": [
-            "guardian_science"
+            "guardian_science",
+            "bbc_sci_env"
           ],
           "quotes": [
             {
               "source_id": "guardian_science",
-              "verbatim_quote": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language. The new signs will mean users of British Sign Language will not need to fingerspell many AI-related words and phrases.",
+              "verbatim_quote": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language.",
+              "verified": true
+            },
+            {
+              "source_id": "bbc_sci_env",
+              "verbatim_quote": "'Deepfake' among 100 new AI terms developed for BSL users.",
               "verified": true
             }
           ]
@@ -6649,18 +6732,6 @@
       "divergences": [],
       "timeline_updates": [],
       "sources": [
-        {
-          "source_id": "bbc_tech",
-          "source_name": "BBC Technology",
-          "language": "en",
-          "article_title": "'Deepfake' among 100 new AI terms developed for BSL users",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T06:21:05Z",
-          "focus_summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
         {
           "source_id": "guardian_science",
           "source_name": "The Guardian Science",
@@ -6668,15 +6739,27 @@
           "article_title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
           "canonical_url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
           "published_at": "2026-12-16T11:08:31Z",
-          "focus_summary": "The new signs will mean users of British Sign Language will not need to fingerspell many AI-related words and phrases.",
-          "unique_detail": null,
+          "focus_summary": "Focuses on the inclusion of specific terms like 'deepfake' and 'AI slop' to prevent the need for fingerspelling.",
+          "unique_detail": "Explicitly mentions 'AI slop' alongside 'deepfake'.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_sci_env",
+          "source_name": "BBC Science & Environment",
+          "language": "en",
+          "article_title": "'Deepfake' among 100 new AI terms developed for BSL users",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T06:21:05Z",
+          "focus_summary": "Highlights the broader scope of 100 new dedicated artificial intelligence signs created for BSL users.",
+          "unique_detail": "Quantifies the total number of new AI terms developed as 100.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.577462Z"
+      "updated_at": "2026-12-18T00:47:33.645983Z"
     },
     {
       "event_id": "evt_97c302f925",
@@ -6750,39 +6833,45 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.577871Z"
+      "updated_at": "2026-12-18T00:47:34.447068Z"
     },
     {
       "event_id": "evt_b296ab0e37",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "European Space Agency Approves Funding for Independent Human Spaceflight Programme",
+      "headline": "Europe Approves Funding to Develop Independent Human Spaceflight Programme",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "European Space Agency",
         "Human Spaceflight Programme",
-        "European Space Power",
-        "Ariane 6 Rocket"
+        "Ariane 6 Rocket",
+        "Rome Summit"
       ],
       "consensus_brief": [
         {
-          "text": "European nations have agreed to fund and develop their first independent human space flight programme without reliance on NASA or SpaceX.",
+          "text": "European nations have agreed to start developing their first independent human space flight programme to reduce reliance on NASA and SpaceX.",
           "supporting_source_ids": [
-            "bbc_sci_env"
+            "bbc_sci_env",
+            "skynews_optin"
           ],
           "quotes": [
             {
               "source_id": "bbc_sci_env",
               "verbatim_quote": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
               "verified": true
+            },
+            {
+              "source_id": "skynews_optin",
+              "verbatim_quote": "Europe agrees funds to kickstart its own human spaceflight programme.",
+              "verified": true
             }
           ]
         },
         {
-          "text": "Member states of the European Space Agency meeting in Rome approved an initial €260m fund to kick off the decade-long initiative.",
+          "text": "Ministers from member states of the European Space Agency meeting in Rome approved an initial €260m fund for the project.",
           "supporting_source_ids": [
             "guardian_science"
           ],
@@ -6805,8 +6894,8 @@
           "article_title": "Europe takes €260m step towards becoming independent space power",
           "canonical_url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
           "published_at": "2026-12-15T18:24:28Z",
-          "focus_summary": "Covers the €260m initial funding agreement made by European Space Agency ministers in Rome for a decade-long human spaceflight project costing €10bn.",
-          "unique_detail": "Notes the total projected cost of the decade-long project will reach €10bn and specifies the meeting took place in Rome on Tuesday.",
+          "focus_summary": "Covers the €260m initial funding agreement approved in Rome by European Space Agency ministers for a decade-long project costing up to €10bn.",
+          "unique_detail": "Mentions the total decade-long project cost of €10bn and specifies the meeting took place in Rome on Tuesday with the UK participating.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6817,8 +6906,8 @@
           "article_title": "Europe votes to develop independent astronaut programme",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-15T16:49:01Z",
-          "focus_summary": "Reports on the European ministers' vote to establish a regional space programme independently of NASA and SpaceX.",
-          "unique_detail": "Explicitly highlights that the program is being developed without the help of NASA and SpaceX.",
+          "focus_summary": "Highlights that the regional space programme is being developed without the assistance of NASA and SpaceX.",
+          "unique_detail": "Explicitly contrasts the new European initiative with reliance on US entities NASA and SpaceX.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6829,15 +6918,15 @@
           "article_title": "Europe agrees funds to kickstart its own human spaceflight programme",
           "canonical_url": "https://news.sky.com/story/europe-agrees-funds-to-kickstart-human-spaceflight-programme-13624052",
           "published_at": "2026-12-15T11:12:00Z",
-          "focus_summary": "Announces Europe's agreement on funds to kickstart its own human spaceflight program.",
-          "unique_detail": "References Europe's Ariane 6 rocket taking off in 2024 with accompanying image details.",
+          "focus_summary": "Reports on Europe agreeing funds to kickstart its own human spaceflight programme.",
+          "unique_detail": "References the Ariane 6 rocket taking off in 2024 as part of the context.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:27:36.197420Z"
+      "updated_at": "2026-12-18T00:47:21.248199Z"
     },
     {
       "event_id": "evt_7b9a903847",
@@ -6909,88 +6998,14 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.577653Z"
-    },
-    {
-      "event_id": "evt_5f220a46c5",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Nvidia",
-        "California",
-        "India"
-      ],
-      "consensus_brief": [
-        {
-          "text": "At a time when highway thieves are increasingly targeting trucks carrying expensive data center equipment, California cops announced that they’ve recovered one of the largest thefts yet: a haul of Nvidia chips valued around $200 million. In a post on X, the Fontana Police Depa...",
-          "supporting_source_ids": [
-            "ars_technica"
-          ],
-          "quotes": [
-            {
-              "source_id": "ars_technica",
-              "verbatim_quote": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M. At a time when highway thieves are increasingly targeting trucks carrying expensive data center equipment, California cops announced that",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Two Indian truckers held for stealing Nvidia chips worth $200m",
-          "supporting_source_ids": [
-            "toi_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "toi_optin",
-              "verbatim_quote": "Two Indian truckers held for stealing Nvidia chips worth $200m.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "language": "en",
-          "article_title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-          "canonical_url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-          "published_at": "2026-12-17T16:51:38Z",
-          "focus_summary": "At a time when highway thieves are increasingly targeting trucks carrying expensive data center equipment, California cops announced that they’ve recovered one of the largest thefts yet: a haul of Nvidia chips valued around $200 million. In a post on X, the...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "toi_optin",
-          "source_name": "Times of India (Opt-In)",
-          "language": "en",
-          "article_title": "Two Indian truckers held for stealing Nvidia chips worth $200m",
-          "canonical_url": "https://timesofindia.indiatimes.com/world/us/two-indian-trucker-held-for-stealing-nvidia-chips-worth-200million-as-com-sec-lutnick-gets-grillled-by-congress/articleshow/136828681.cms",
-          "published_at": "2026-12-17T17:03:13Z",
-          "focus_summary": "Two Indian truckers held for stealing Nvidia chips worth $200m",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.578107Z"
+      "updated_at": "2026-12-18T00:47:34.446621Z"
     },
     {
       "event_id": "evt_b99e25382d",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "NASA Unveils Breathtaking First High-Resolution Images from the Nancy Grace Roman Space Telescope",
+      "headline": "NASA Unveils Breathtaking First High-Resolution Images From the Nancy Grace Roman Space Telescope",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
@@ -7002,11 +7017,17 @@
       ],
       "consensus_brief": [
         {
-          "text": "NASA has released the highly anticipated first science-quality images from the Nancy Grace Roman Space Telescope, showcasing unprecedented high-resolution panoramic views of the cosmos.",
+          "text": "NASA has released the first high-resolution panoramic images captured by the Nancy Grace Roman Space Telescope, showcasing unprecedented details of the cosmos including the Orion Nebula.",
           "supporting_source_ids": [
+            "guardian_science",
             "sciencedaily_tech"
           ],
           "quotes": [
+            {
+              "source_id": "guardian_science",
+              "verbatim_quote": "Nasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large.",
+              "verified": true
+            },
             {
               "source_id": "sciencedaily_tech",
               "verbatim_quote": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama.",
@@ -7025,7 +7046,7 @@
           "article_title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
           "canonical_url": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
           "published_at": "2026-12-17T08:55:55Z",
-          "focus_summary": "Details the immense scale and pixel density of the new cosmic panoramas stitched together by supercomputers.",
+          "focus_summary": "Discusses the high-resolution, multi-shot panoramas stitched together from the telescope's 300-megapixel camera.",
           "unique_detail": "Notes that many initial images are multiple shots stitched together by supercomputers into extremely high-resolution panoramas.",
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -7037,8 +7058,8 @@
           "article_title": "NASA's Roman Space Telescope First Images Revealed",
           "canonical_url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
           "published_at": "2026-12-07T23:13:00Z",
-          "focus_summary": "Announces the official unveiling of the Roman Space Telescope's first images at the AGU 2026 annual meeting in San Francisco.",
-          "unique_detail": "Mentions the reveal took place at the Moscone Center in San Francisco, CA.",
+          "focus_summary": "Announces the reveal of the telescope's first images at the American Geophysical Union annual meeting in San Francisco.",
+          "unique_detail": "Revealed specifically at the American Geophysical Union (AGU) 2026 annual meeting at the Moscone Center.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -7049,8 +7070,8 @@
           "article_title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
           "canonical_url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
           "published_at": "2026-12-16T21:08:26Z",
-          "focus_summary": "Promotes the public engagement campaign allowing individuals to claim a pixel from the telescope's debut images.",
-          "unique_detail": "Invites the public to claim a corner of the sky through an Adopt a Pixel campaign.",
+          "focus_summary": "Outlines the release schedule, science-quality capabilities, and the public 'Adopt a pixel' campaign.",
+          "unique_detail": "Invites the public to claim a corner of the sky through an 'Adopt a pixel' campaign.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -7061,64 +7082,15 @@
           "article_title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
           "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
           "published_at": "2026-12-15T11:21:03Z",
-          "focus_summary": "Highlights the telescope's observation of the Orion Nebula, detailing newborn stars and stellar jets.",
-          "unique_detail": "Specifies that the Orion Nebula image was captured in just 10 hours.",
+          "focus_summary": "Details the observation of the Orion Nebula within a 10-hour capture window.",
+          "unique_detail": "The image of the Orion Nebula was captured in just 10 hours, revealing newborn stars and planet-forming disks.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:27:25.497516Z"
-    },
-    {
-      "event_id": "evt_6adb18af5f",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "A Colorful View from the International Space Station",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg",
-      "keywords": [
-        "Colorful View",
-        "International Space Station",
-        "Approach Above Africa"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
-          "supporting_source_ids": [
-            "nasa_iotd"
-          ],
-          "quotes": [
-            {
-              "source_id": "nasa_iotd",
-              "verbatim_quote": "A Colorful View from the International Space Station. The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited abov",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "nasa_iotd",
-          "source_name": "NASA Image of the Day",
-          "language": "en",
-          "article_title": "A Colorful View from the International Space Station",
-          "canonical_url": "https://www.nasa.gov/image-detail/iss075e0292191/",
-          "published_at": "2026-12-09T18:52:00Z",
-          "focus_summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.579355Z"
+      "updated_at": "2026-12-18T00:47:12.239808Z"
     },
     {
       "event_id": "evt_8477bdf2df",
@@ -7169,7 +7141,106 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.580457Z"
+      "updated_at": "2026-12-18T00:47:34.455538Z"
+    },
+    {
+      "event_id": "evt_dd1c15c253",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&#038;h=1024&#038;fit=clip",
+      "keywords": [
+        "Curiosity Blog",
+        "Sols",
+        "Flaky Layers",
+        "Sprinkling",
+        "Dark Pebbles",
+        "Perseverance Update"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover...",
+          "supporting_source_ids": [
+            "nasa_breaking"
+          ],
+          "quotes": [
+            {
+              "source_id": "nasa_breaking",
+              "verbatim_quote": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles. Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "nasa_breaking",
+          "source_name": "NASA",
+          "language": "en",
+          "article_title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+          "canonical_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+          "published_at": "2026-12-17T22:05:52Z",
+          "focus_summary": "Curiosity Navigation Curiosity Home Mission Overview Where is Curiosity? Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mar...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.453163Z"
+    },
+    {
+      "event_id": "evt_43192c708e",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "The publishing industry's next chapter: How AI is transforming the sector",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "AI"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The literary world was rocked in 2026 by accusations that artificial intelligence was being used to write books. The technology is being adopted in the publishing industry, largely for operational and administrative tasks, but there are still huge concerns about its impact on...",
+          "supporting_source_ids": [
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "The publishing industry's next chapter: How AI is transforming the sector. The literary world was rocked in 2026 by accusations that artificial intelligence was being used to write books. The technology is being adopted",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "The publishing industry's next chapter: How AI is transforming the sector",
+          "canonical_url": "https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector",
+          "published_at": "2026-12-17T20:19:30Z",
+          "focus_summary": "The literary world was rocked in 2026 by accusations that artificial intelligence was being used to write books. The technology is being adopted in the publishing industry, largely for operational and administrative tasks, but there are still huge concerns...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.455676Z"
     },
     {
       "event_id": "evt_3747fa1c13",
@@ -7216,7 +7287,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.580148Z"
+      "updated_at": "2026-12-18T00:47:34.458682Z"
     },
     {
       "event_id": "evt_3e0bfec182",
@@ -7265,135 +7336,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.580072Z"
-    },
-    {
-      "event_id": "evt_68eaf47562",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Anrich Nortje busts a gut to turn opening day South Africa's way",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Anrich Nortje",
-        "South Africa",
-        "Nortje",
-        "England",
-        "Fleming"
-      ],
-      "consensus_brief": [
-        {
-          "text": "England squander 173-run start without loss in face of quick's six-wicket haul",
-          "supporting_source_ids": [
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "Anrich Nortje busts a gut to turn opening day South Africa's way. England squander 173-run start without loss in face of quick's six-wicket haul",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
-          "supporting_source_ids": [
-            "bbc_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_sport",
-              "verbatim_quote": "Nortje derails England's solid start to Fleming era. England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "Anrich Nortje busts a gut to turn opening day South Africa's way",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-17T16:16:37Z",
-          "focus_summary": "England squander 173-run start without loss in face of quick's six-wicket haul",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_sport",
-          "source_name": "BBC Sport",
-          "language": "en",
-          "article_title": "Nortje derails England's solid start to Fleming era",
-          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T15:43:03Z",
-          "focus_summary": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.577285Z"
-    },
-    {
-      "event_id": "evt_9d9e1bea65",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "basketball",
-      "headline": "🏀 2027 NBA draft rankings: Updated top 100 prospects",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "CJ",
-        "Carr",
-        "Falcons",
-        "Yates",
-        "Round",
-        "NFL"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
-          "supporting_source_ids": [
-            "espn_news"
-          ],
-          "quotes": [
-            {
-              "source_id": "espn_news",
-              "verbatim_quote": "🏀 2027 NBA draft rankings: Updated top 100 prospects. Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "espn_news",
-          "source_name": "ESPN",
-          "language": "en",
-          "article_title": "🏀 2027 NBA draft rankings: Updated top 100 prospects",
-          "canonical_url": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
-          "published_at": "2026-12-17T20:15:56Z",
-          "focus_summary": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.579266Z"
+      "updated_at": "2026-12-18T00:47:34.458318Z"
     },
     {
       "event_id": "evt_a10267972d",
@@ -7442,54 +7385,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.580275Z"
-    },
-    {
-      "event_id": "evt_f8db32a464",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "Parth learns an important lesson from a loss amid rich haul",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Parth"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The 19-year-old 10m air rifle shooter says no event can be taken lightly",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "Parth learns an important lesson from a loss amid rich haul. The 19-year-old 10m air rifle shooter says no event can be taken lightly",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "Parth learns an important lesson from a loss amid rich haul",
-          "canonical_url": "https://www.thehindu.com/sport/parth-learns-an-important-lesson-from-a-loss-amid-rich-haul/article71828242.ece",
-          "published_at": "2026-12-17T16:14:30Z",
-          "focus_summary": "The 19-year-old 10m air rifle shooter says no event can be taken lightly",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.580388Z"
+      "updated_at": "2026-12-18T00:47:34.458896Z"
     },
     {
       "event_id": "evt_34592ea2ad",
@@ -7508,7 +7404,7 @@
       ],
       "consensus_brief": [
         {
-          "text": "Asa Tribe made an unexpected entry into the England squad and scored a half-century on his Test debut in Johannesburg.",
+          "text": "Asa Tribe made an unexpected Test debut and scored a half-century in Johannesburg after initially being outside the England squad.",
           "supporting_source_ids": [
             "espncricinfo",
             "bbc_sport"
@@ -7536,9 +7432,9 @@
           "language": "en",
           "article_title": "Tribe relishes Test debut, bat raise, bruises and all",
           "canonical_url": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-17T18:04:41Z",
-          "focus_summary": "Details Tribe's personal experience of his Test debut, including his message to his family WhatsApp group before scoring his half-century.",
-          "unique_detail": "He texted his family WhatsApp group saying, 'I'm in, batting three' before going on to score a hard-fought half-century.",
+          "published_at": "2026-12-17T22:24:59Z",
+          "focus_summary": "Tribe shares his excitement with his family on WhatsApp before his Test debut and scoring a half-century.",
+          "unique_detail": "He messaged his family WhatsApp group stating 'I'm in, batting three' before going on to score a hard-fought half-century.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -7549,131 +7445,15 @@
           "article_title": "How debutant Tribe seized the day in the Bullring",
           "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T19:32:40Z",
-          "focus_summary": "Covers how Tribe transitioned from being outside the England squad to seizing the opportunity in the Bullring within 24 hours.",
-          "unique_detail": "He went from being outside the England squad to playing in Johannesburg in little more than 24 hours.",
+          "focus_summary": "Details how Tribe quickly transitioned from being outside the England squad to seizing the day in Johannesburg.",
+          "unique_detail": "He went from being outside the England squad to scoring a half-century on his Test debut in little more than 24 hours.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:26:30.825783Z"
-    },
-    {
-      "event_id": "evt_e30f0a4e96",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "International Criminal Court Unseals Arrest Warrants for Two Senior Venezuelan Security Officials",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "International Criminal Court",
-        "Venezuelan officials",
-        "Nicolás Maduro",
-        "crimes against humanity"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The International Criminal Court has unsealed arrest warrants for two high-ranking Venezuelan security officials, accusing them of crimes against humanity including torture and sexual violence against political opponents between 2017 and 2020.",
-          "supporting_source_ids": [
-            "guardian_world",
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_world",
-              "verbatim_quote": "The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly committed as part of a plan to “eradicate opposition” under the regime of the dictator Nicolás Maduro .",
-              "verified": true
-            },
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "guardian_world",
-          "source_name": "The Guardian",
-          "language": "en",
-          "article_title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-          "canonical_url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-          "published_at": "2026-12-17T19:21:42Z",
-          "focus_summary": "Details the unsealing of ICC arrest warrants for Maj Gen Iván Rafael Hernández Dala and Col Alexander Enrique Granko Arteaga, specifying the time frame of March 2017 to May 2020.",
-          "unique_detail": "Names the two specific officials targeted by the ICC warrants and mentions the warrants were issued last year prior to a US military operation.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-          "published_at": "2026-12-17T16:51:48Z",
-          "focus_summary": "Reports on the ICC issuing warrants for torture and sexual violence against former President Nicolas Maduro's political opponents.",
-          "unique_detail": "Summarizes the charges broadly as torture and sexual violence against political opponents.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:27:15.655756Z"
-    },
-    {
-      "event_id": "evt_4cebd8a993",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "chess",
-      "headline": "Checks on squares: On Sindarov’s chess victory",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Checks",
-        "Sindarov"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Sindarov is at the centre of Uzbekistan’s rise in chess",
-          "supporting_source_ids": [
-            "the_hindu_ed"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ed",
-              "verbatim_quote": "Checks on squares: On Sindarov’s chess victory. Sindarov is at the centre of Uzbekistan’s rise in chess",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ed",
-          "source_name": "The Hindu Editorial",
-          "language": "en",
-          "article_title": "Checks on squares: On Sindarov’s chess victory",
-          "canonical_url": "https://www.thehindu.com/opinion/editorial/checks-on-squares-on-sindarovs-chess-victory/article71804659.ece",
-          "published_at": "2026-12-11T18:22:40Z",
-          "focus_summary": "Sindarov is at the centre of Uzbekistan’s rise in chess",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.580213Z"
+      "updated_at": "2026-12-18T00:47:31.358799Z"
     },
     {
       "event_id": "evt_3cc36a8753",
@@ -7721,7 +7501,273 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.580331Z"
+      "updated_at": "2026-12-18T00:47:34.458986Z"
+    },
+    {
+      "event_id": "evt_0a13330238",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "ECB introduce new financial framework to guard against county overspending",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ECB"
+      ],
+      "consensus_brief": [
+        {
+          "text": "New FSF rules have been approved by counties after a consultation period",
+          "supporting_source_ids": [
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "ECB introduce new financial framework to guard against county overspending. New FSF rules have been approved by counties after a consultation period",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
+          "supporting_source_ids": [
+            "bbc_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_sport",
+              "verbatim_quote": "ECB announces new framework to protect county game. The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "ECB introduce new financial framework to guard against county overspending",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-17T18:01:29Z",
+          "focus_summary": "New FSF rules have been approved by counties after a consultation period",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_sport",
+          "source_name": "BBC Sport",
+          "language": "en",
+          "article_title": "ECB announces new framework to protect county game",
+          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T18:56:35Z",
+          "focus_summary": "The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.448714Z"
+    },
+    {
+      "event_id": "evt_3c96f6176c",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ICC",
+        "Venezuelan"
+      ],
+      "consensus_brief": [
+        {
+          "text": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly co...",
+          "supporting_source_ids": [
+            "guardian_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "ICC seeks arrest of two Venezuelan officials for crimes against humanity. International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal cou",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "guardian_world",
+          "source_name": "The Guardian",
+          "language": "en",
+          "article_title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+          "canonical_url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+          "published_at": "2026-12-17T19:21:42Z",
+          "focus_summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against h...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.458518Z"
+    },
+    {
+      "event_id": "evt_4cebd8a993",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "chess",
+      "headline": "Checks on squares: On Sindarov’s chess victory",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Checks",
+        "Sindarov"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Sindarov is at the centre of Uzbekistan’s rise in chess",
+          "supporting_source_ids": [
+            "the_hindu_ed"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ed",
+              "verbatim_quote": "Checks on squares: On Sindarov’s chess victory. Sindarov is at the centre of Uzbekistan’s rise in chess",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ed",
+          "source_name": "The Hindu Editorial",
+          "language": "en",
+          "article_title": "Checks on squares: On Sindarov’s chess victory",
+          "canonical_url": "https://www.thehindu.com/opinion/editorial/checks-on-squares-on-sindarovs-chess-victory/article71804659.ece",
+          "published_at": "2026-12-11T18:22:40Z",
+          "focus_summary": "Sindarov is at the centre of Uzbekistan’s rise in chess",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.458795Z"
+    },
+    {
+      "event_id": "evt_3dc02de16a",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "IPL auction: Chennai Super Kings believes it has filled the gaps despite a quiet show",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "IPL",
+        "Chennai Super Kings"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Super Kings grabbed the limelight in the auction last year when they spent ₹14.20 crore each on uncapped talents Kartik Sharma and Prashant Veer, moves which yielded mixed results",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "IPL auction: Chennai Super Kings believes it has filled the gaps despite a quiet show. Super Kings grabbed the limelight in the auction last year when they spent ₹14.20 crore each on uncapped talents Kartik Sharma and Pr",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "IPL auction: Chennai Super Kings believes it has filled the gaps despite a quiet show",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/ipl-auction-chennai-super-kings-believes-it-has-filled-the-gaps-despite-a-quiet-show/article71827583.ece",
+          "published_at": "2026-12-17T18:01:42Z",
+          "focus_summary": "Super Kings grabbed the limelight in the auction last year when they spent ₹14.20 crore each on uncapped talents Kartik Sharma and Prashant Veer, moves which yielded mixed results",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.459098Z"
+    },
+    {
+      "event_id": "evt_a71db618b1",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "tennis",
+      "headline": "Federer, Nadal and Djokovic took tennis to another level: Leconte",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Federer",
+        "Nadal",
+        "Djokovic",
+        "Leconte"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Federer, Nadal and Djokovic took tennis to another level: Leconte",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Federer, Nadal and Djokovic took tennis to another level: Leconte.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "Federer, Nadal and Djokovic took tennis to another level: Leconte",
+          "canonical_url": "https://www.thehindu.com/sport/federer-nadal-and-djokovic-took-tennis-to-another-level-leconte/article71827874.ece",
+          "published_at": "2026-12-17T15:18:14Z",
+          "focus_summary": "Federer, Nadal and Djokovic took tennis to another level: Leconte",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.459197Z"
     },
     {
       "event_id": "evt_90d3012dcf",
@@ -7770,7 +7816,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.582503Z"
+      "updated_at": "2026-12-18T00:47:34.455343Z"
     },
     {
       "event_id": "evt_fd414fb055",
@@ -7818,56 +7864,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.582558Z"
-    },
-    {
-      "event_id": "evt_6ad9fbca51",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Stress test: on India and the Azure outage",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India",
-        "Stress",
-        "Azure"
-      ],
-      "consensus_brief": [
-        {
-          "text": "India must adopt a mixed-ownership computing economy",
-          "supporting_source_ids": [
-            "the_hindu_ed"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ed",
-              "verbatim_quote": "Stress test: on India and the Azure outage. India must adopt a mixed-ownership computing economy",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ed",
-          "source_name": "The Hindu Editorial",
-          "language": "en",
-          "article_title": "Stress test: on India and the Azure outage",
-          "canonical_url": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece",
-          "published_at": "2026-12-16T03:54:07Z",
-          "focus_summary": "India must adopt a mixed-ownership computing economy",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.582614Z"
+      "updated_at": "2026-12-18T00:47:34.455433Z"
     },
     {
       "event_id": "evt_eb8b76160f",
@@ -7919,105 +7916,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.579791Z"
-    },
-    {
-      "event_id": "evt_7ef87636ca",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Mend the farm: on November’s retail inflation",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Economy",
-        "Mend",
-        "November"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Inflation may remain above RBI’s upper tolerance limit in the near term",
-          "supporting_source_ids": [
-            "the_hindu_ed"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ed",
-              "verbatim_quote": "Mend the farm: on November’s retail inflation. Inflation may remain above RBI’s upper tolerance limit in the near term",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ed",
-          "source_name": "The Hindu Editorial",
-          "language": "en",
-          "article_title": "Mend the farm: on November’s retail inflation",
-          "canonical_url": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece",
-          "published_at": "2026-12-16T02:39:45Z",
-          "focus_summary": "Inflation may remain above RBI’s upper tolerance limit in the near term",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.582672Z"
-    },
-    {
-      "event_id": "evt_b0bae89e87",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Man dies in St Kilda three-car collision, pedestrian dies in south-west Victoria",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Man",
-        "St Kilda",
-        "Victoria"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Victoria Police confirmed an investigation into the circumstances of the St Kilda collision was underway.",
-          "supporting_source_ids": [
-            "abc_au_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "abc_au_world",
-              "verbatim_quote": "Man dies in St Kilda three-car collision, pedestrian dies in south-west Victoria. Victoria Police confirmed an investigation into the circumstances of the St Kilda collision was underway.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "abc_au_world",
-          "source_name": "ABC News (Australia)",
-          "language": "en",
-          "article_title": "Man dies in St Kilda three-car collision, pedestrian dies in south-west Victoria",
-          "canonical_url": "https://www.abc.net.au/news/2026-12-18/st-kilda-three-vehicle-collision/107514854",
-          "published_at": "2026-12-17T19:33:14Z",
-          "focus_summary": "Victoria Police confirmed an investigation into the circumstances of the St Kilda collision was underway.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.582389Z"
+      "updated_at": "2026-12-18T00:47:34.450767Z"
     },
     {
       "event_id": "evt_45736028e9",
@@ -8066,21 +7965,194 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.582447Z"
+      "updated_at": "2026-12-18T00:47:34.455249Z"
     },
     {
-      "event_id": "evt_727f1530d6",
+      "event_id": "evt_4958743355",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Canadian Prime Minister Mark Carney Warns AI Cyberattacks Could Shut Down Entire Urban Centres",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Mark Carney",
+        "Canadian Prime Minister",
+        "AI cyberattacks",
+        "emergency preparedness"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Canadian Prime Minister Mark Carney has warned that artificial intelligence-driven cyberattacks have the potential to cut off and shut down entire urban centres.",
+          "supporting_source_ids": [
+            "aljazeera_en",
+            "skynews_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "'urban centres and others being shut off'",
+              "verified": true
+            },
+            {
+              "source_id": "skynews_optin",
+              "verbatim_quote": "Cyber attacks could cut off entire cities, warns Canadian PM.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Carney clarified that while emergency guidelines exist for natural disasters, the new warnings do not indicate an imminent attack.",
+          "supporting_source_ids": [
+            "ndtv_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "Carney said Canada has had emergency preparedness guidelines for natural disasters for more than a decade and stressed that the advice was not a warning of an imminent attack.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+          "published_at": "2026-12-17T23:28:08Z",
+          "focus_summary": "Covers Mark Carney's onstage interview highlighting the risk of AI cyberattacks shutting down cities.",
+          "unique_detail": "Notes that the warning was delivered during an onstage interview.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "Canada's Carney Says Cyberattacks Could Cut Off Cities As AI Threats Grow",
+          "canonical_url": "https://www.ndtv.com/world-news/cyberattacks-could-cut-off-cities-as-canada-urges-citizens-to-prepare-mark-carney-12480332#publisher=newsstand",
+          "published_at": "2026-12-17T19:47:03Z",
+          "focus_summary": "Details Carney's comments on growing AI threats and contrasts them with long-standing natural disaster guidelines.",
+          "unique_detail": "Mentions Canada's emergency preparedness guidelines have been in place for more than a decade.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "Cyber attacks could cut off entire cities, warns Canadian PM",
+          "canonical_url": "https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063",
+          "published_at": "2026-12-17T19:42:00Z",
+          "focus_summary": "Reports on the Canadian Prime Minister's warning regarding cyber attacks cutting off entire cities.",
+          "unique_detail": "Includes an associated press photo reference.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:00.241261Z"
+    },
+    {
+      "event_id": "evt_2a66281b4b",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Spanish police raid Vox headquarters in EU fraud investigation",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Vox",
+        "EU",
+        "Spanish",
+        "Police",
+        "HQ",
+        "Spain"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, on the same day the party joined talks on the transfer of power following last month's election.",
+          "supporting_source_ids": [
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "Spanish police raid Vox headquarters in EU fraud investigation. Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, o",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+          "supporting_source_ids": [
+            "bbc_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry. It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Spanish police raid Vox headquarters in EU fraud investigation",
+          "canonical_url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
+          "published_at": "2026-12-17T22:24:15Z",
+          "focus_summary": "Spanish police searched the Madrid headquarters of far-right party Vox on Thursday as part of an EU investigation into suspected misuse of European funds, on the same day the party joined talks on the transfer of power following last month's election.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T22:13:02Z",
+          "focus_summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:32.333184Z"
+    },
+    {
+      "event_id": "evt_b71c16e257",
       "language": "en",
       "section": "weekly_editorial",
       "sport_tag": null,
       "headline": "Occupation loop: On Israel’s Gadi Eisenkot government",
-      "status_flag": "DEVELOPING",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "Israel",
         "Occupation",
-        "Gadi Eisenkot"
+        "Gadi Eisenkot",
+        "Phone Call",
+        "Israel's Gadi Eisenkot",
+        "Zelensky Agree To"
       ],
       "consensus_brief": [
         {
@@ -8092,6 +8164,19 @@
             {
               "source_id": "the_hindu_ed",
               "verbatim_quote": "Occupation loop: On Israel’s Gadi Eisenkot government. Israel is changing, but it must also accept a two-state solution",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Eisenkot \"noted that he looks forward to the continued development of relations between Israel and Ukraine and the advancement of cooperation between the countries.",
+          "supporting_source_ids": [
+            "ndtv_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "In 1st Phone Call, Israel's Gadi Eisenkot, Zelensky Agree To Meet \"Soon\". Eisenkot \"noted that he looks forward to the continued development of relations between Israel and Ukraine and the advancement of cooperation betw",
               "verified": true
             }
           ]
@@ -8111,11 +8196,71 @@
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "In 1st Phone Call, Israel's Gadi Eisenkot, Zelensky Agree To Meet \"Soon\"",
+          "canonical_url": "https://www.ndtv.com/world-news/israel-pm-gadi-eisenkot-ukraine-president-volodymyr-zelensky-agree-to-meet-soon-12480402#publisher=newsstand",
+          "published_at": "2026-12-17T20:30:54Z",
+          "focus_summary": "Eisenkot \"noted that he looks forward to the continued development of relations between Israel and Ukraine and the advancement of cooperation between the countries.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.582727Z"
+      "updated_at": "2026-12-18T00:47:32.425921Z"
+    },
+    {
+      "event_id": "evt_667c75a107",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://globalvoices.org/wp-content/uploads/2026/12/Confident-Portrait-Against-Colorful-Branded-Backdrop-400x300.webp",
+      "keywords": [
+        "Meet Juliana Kageni",
+        "Yaakunte Language Activist"
+      ],
+      "consensus_brief": [
+        {
+          "text": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Languages Digital Activ...",
+          "supporting_source_ids": [
+            "global_voices"
+          ],
+          "quotes": [
+            {
+              "source_id": "global_voices",
+              "verbatim_quote": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist. African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A pho",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "global_voices",
+          "source_name": "Global Voices",
+          "language": "en",
+          "article_title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+          "canonical_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
+          "published_at": "2026-12-16T06:29:37Z",
+          "focus_summary": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Lan...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.454895Z"
     },
     {
       "event_id": "evt_b10f5ba673",
@@ -8188,7 +8333,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.578297Z"
+      "updated_at": "2026-12-18T00:47:34.448282Z"
     },
     {
       "event_id": "evt_0baa37af7c",
@@ -8260,26 +8405,26 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.578466Z"
+      "updated_at": "2026-12-18T00:47:34.448525Z"
     },
     {
       "event_id": "evt_bac34b6388",
       "language": "en",
       "section": "environment_climate",
       "sport_tag": null,
-      "headline": "UK Projected to Record Hottest Year in 2026 as Met Office Warns of Extraordinary Climate Trends",
+      "headline": "UK Projected to Record Hottest Year in 2026 With Temperatures Reaching Unprecedented Highs",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "UK Met Office",
-        "Climate History",
-        "Heatwaves",
-        "Average Temperature"
+        "Climate Change",
+        "Temperature Record",
+        "Heatwave"
       ],
       "consensus_brief": [
         {
-          "text": "The Met Office has predicted that 2026 will be the UK's hottest year on record, surpassing the previous record set last year.",
+          "text": "The Met Office has predicted that 2026 is likely to be the UK's hottest year on record, surpassing the previous record set last year.",
           "supporting_source_ids": [
             "guardian_env",
             "bbc_sci_env"
@@ -8308,8 +8453,8 @@
           "article_title": "2026 likely to have been UK’s hottest year on record, Met Office says",
           "canonical_url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
           "published_at": "2026-12-17T00:01:58Z",
-          "focus_summary": "The Met Office predicts 2026 will be the UK's warmest year since records began in 1884 with an average mean temperature of about 10.25C.",
-          "unique_detail": "Scientists warned of an extraordinary time in UK climate history, highlighting an unprecedented number of days above 30C over the past 11 and a half months, particularly in the south.",
+          "focus_summary": "Details the Met Office prediction that 2026 will be the warmest year since records began in 1884, with an average mean temperature of about 10.25C.",
+          "unique_detail": "Notes an unprecedented number of days above 30C over the past 11 and a half months, with heat focused in the south.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8320,15 +8465,15 @@
           "article_title": "2026 will be UK's hottest year on record",
           "canonical_url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T07:12:25Z",
-          "focus_summary": "Reports on the Met Office announcement that 2026 is set to become the hottest year on record in the UK.",
-          "unique_detail": "The Met Office warns the public to expect hotter summers, more frequent heatwaves, and additional record-breaking temperatures in coming years.",
+          "focus_summary": "Reports on the Met Office announcement regarding 2026 being the UK's hottest year.",
+          "unique_detail": "Warns of expected hotter summers, more frequent heatwaves, and more record-breaking temperatures in coming years.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:27:44.942086Z"
+      "updated_at": "2026-12-18T00:47:29.151906Z"
     },
     {
       "event_id": "evt_a998f36bd4",
@@ -8376,7 +8521,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.580712Z"
+      "updated_at": "2026-12-18T00:47:34.457252Z"
     },
     {
       "event_id": "evt_227c3747d0",
@@ -8423,7 +8568,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.581026Z"
+      "updated_at": "2026-12-18T00:47:34.457710Z"
     },
     {
       "event_id": "evt_7c78eda786",
@@ -8472,7 +8617,482 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.581322Z"
+      "updated_at": "2026-12-18T00:47:34.458138Z"
+    },
+    {
+      "event_id": "evt_d2b58a3fd5",
+      "language": "en",
+      "section": "environment_climate",
+      "sport_tag": null,
+      "headline": "Brazilian authorities arrest German citizen with more than 900 live ants at airport",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17222923/Screenshot-2026-12-17-at-4.28.52-PM-768x512.png",
+      "keywords": [
+        "Brazilian",
+        "Germany"
+      ],
+      "consensus_brief": [
+        {
+          "text": "On Dec. 15, 2026, Brazil’s Federal Police announced they arrested a German citizen attempting to board a flight from Brazil to Germany with 949 ant nests with queens of native species. The ant nests are estimated to be worth some 900,000 reais ($156,200). Authorities were init...",
+          "supporting_source_ids": [
+            "mongabay_env"
+          ],
+          "quotes": [
+            {
+              "source_id": "mongabay_env",
+              "verbatim_quote": "Brazilian authorities arrest German citizen with more than 900 live ants at airport. On Dec. 15, 2026, Brazil’s Federal Police announced they arrested a German citizen attempting to board a flight from Brazil to Germany",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "mongabay_env",
+          "source_name": "Mongabay",
+          "language": "en",
+          "article_title": "Brazilian authorities arrest German citizen with more than 900 live ants at airport",
+          "canonical_url": "https://news.mongabay.com/short-article/2026/12/brazilian-authorities-arrest-german-citizen-with-more-than-900-live-ants-at-airport/",
+          "published_at": "2026-12-17T22:30:07Z",
+          "focus_summary": "On Dec. 15, 2026, Brazil’s Federal Police announced they arrested a German citizen attempting to board a flight from Brazil to Germany with 949 ant nests with queens of native species. The ant nests are estimated to be worth some 900,000 reais ($156,200). A...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.456316Z"
+    },
+    {
+      "event_id": "evt_3eb4c881dc",
+      "language": "en",
+      "section": "environment_climate",
+      "sport_tag": null,
+      "headline": "Australian researchers use environmental DNA to detect the massive yet hard-to-find cassowary",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/16155418/3840px-Southern_Cassowary_Chester_Zoo_England-768x512.jpg",
+      "keywords": [
+        "Australian",
+        "DNA"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The southern cassowary looks like a living dinosaur. Standing at over five-and-a-half feet tall, this massive flightless bird has a flamboyant blue head splashed with orange, topped by a bony crest and framed by two dangling red wattles. Yet despite their size and conspicuous...",
+          "supporting_source_ids": [
+            "mongabay_env"
+          ],
+          "quotes": [
+            {
+              "source_id": "mongabay_env",
+              "verbatim_quote": "Australian researchers use environmental DNA to detect the massive yet hard-to-find cassowary. The southern cassowary looks like a living dinosaur. Standing at over five-and-a-half feet tall, this massive flightless bird",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "mongabay_env",
+          "source_name": "Mongabay",
+          "language": "en",
+          "article_title": "Australian researchers use environmental DNA to detect the massive yet hard-to-find cassowary",
+          "canonical_url": "https://news.mongabay.com/2026/12/australian-researchers-use-environmental-dna-to-detect-the-massive-yet-hard-to-find-cassowary/",
+          "published_at": "2026-12-17T20:45:01Z",
+          "focus_summary": "The southern cassowary looks like a living dinosaur. Standing at over five-and-a-half feet tall, this massive flightless bird has a flamboyant blue head splashed with orange, topped by a bony crest and framed by two dangling red wattles. Yet despite their s...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.456781Z"
+    },
+    {
+      "event_id": "evt_ceb8840a21",
+      "language": "en",
+      "section": "misc",
+      "sport_tag": null,
+      "headline": "This bizarre snail has been rocking the same hairdo for 99 million years",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [],
+      "consensus_brief": [
+        {
+          "text": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D scans also reveale...",
+          "supporting_source_ids": [
+            "sciencedaily_misc"
+          ],
+          "quotes": [
+            {
+              "source_id": "sciencedaily_misc",
+              "verbatim_quote": "This bizarre snail has been rocking the same hairdo for 99 million years. A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "sciencedaily_misc",
+          "source_name": "ScienceDaily Offbeat",
+          "language": "en",
+          "article_title": "This bizarre snail has been rocking the same hairdo for 99 million years",
+          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
+          "published_at": "2026-12-15T12:27:29Z",
+          "focus_summary": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.461285Z"
+    },
+    {
+      "event_id": "evt_9fba0a342f",
+      "language": "en",
+      "section": "misc",
+      "sport_tag": null,
+      "headline": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Bizarre"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer...",
+          "supporting_source_ids": [
+            "sciencedaily_misc"
+          ],
+          "quotes": [
+            {
+              "source_id": "sciencedaily_misc",
+              "verbatim_quote": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life. A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossibl",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "sciencedaily_misc",
+          "source_name": "ScienceDaily Offbeat",
+          "language": "en",
+          "article_title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
+          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+          "published_at": "2026-12-15T03:49:38Z",
+          "focus_summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.461123Z"
+    },
+    {
+      "event_id": "evt_4ab7311402",
+      "language": "en",
+      "section": "misc",
+      "sport_tag": null,
+      "headline": "A forgotten part of the female body may hold clues to infertility and cancer",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [],
+      "consensus_brief": [
+        {
+          "text": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for f...",
+          "supporting_source_ids": [
+            "sciencedaily_misc"
+          ],
+          "quotes": [
+            {
+              "source_id": "sciencedaily_misc",
+              "verbatim_quote": "A forgotten part of the female body may hold clues to infertility and cancer. Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture develop",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "sciencedaily_misc",
+          "source_name": "ScienceDaily Offbeat",
+          "language": "en",
+          "article_title": "A forgotten part of the female body may hold clues to infertility and cancer",
+          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+          "published_at": "2026-12-13T00:55:40Z",
+          "focus_summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have importan...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.460968Z"
+    },
+    {
+      "event_id": "evt_5e309e35a5",
+      "language": "en",
+      "section": "misc",
+      "sport_tag": null,
+      "headline": "Astronomers discover the first known “disappearing planet”",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Astronomers"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues abou...",
+          "supporting_source_ids": [
+            "sciencedaily_misc"
+          ],
+          "quotes": [
+            {
+              "source_id": "sciencedaily_misc",
+              "verbatim_quote": "Astronomers discover the first known “disappearing planet”. Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "sciencedaily_misc",
+          "source_name": "ScienceDaily Offbeat",
+          "language": "en",
+          "article_title": "Astronomers discover the first known “disappearing planet”",
+          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
+          "published_at": "2026-12-10T12:52:44Z",
+          "focus_summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering s...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.461427Z"
+    },
+    {
+      "event_id": "evt_3385ca83a4",
+      "language": "en",
+      "section": "misc",
+      "sport_tag": null,
+      "headline": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Man"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious...",
+          "supporting_source_ids": [
+            "sciencedaily_misc"
+          ],
+          "quotes": [
+            {
+              "source_id": "sciencedaily_misc",
+              "verbatim_quote": "Man starts seeing his cat’s eyes on human faces after brain surgery. A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "sciencedaily_misc",
+          "source_name": "ScienceDaily Offbeat",
+          "language": "en",
+          "article_title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
+          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
+          "published_at": "2026-12-09T04:22:14Z",
+          "focus_summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand th...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.461573Z"
+    },
+    {
+      "event_id": "evt_259d7f7a2d",
+      "language": "en",
+      "section": "misc",
+      "sport_tag": null,
+      "headline": "Meat-eating dinosaurs may have eaten very differently than we thought",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Meat"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings suggest that these...",
+          "supporting_source_ids": [
+            "sciencedaily_misc"
+          ],
+          "quotes": [
+            {
+              "source_id": "sciencedaily_misc",
+              "verbatim_quote": "Meat-eating dinosaurs may have eaten very differently than we thought. Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serr",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "sciencedaily_misc",
+          "source_name": "ScienceDaily Offbeat",
+          "language": "en",
+          "article_title": "Meat-eating dinosaurs may have eaten very differently than we thought",
+          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
+          "published_at": "2026-12-09T11:45:25Z",
+          "focus_summary": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The finding...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-18T00:47:34.461732Z"
+    },
+    {
+      "event_id": "evt_9d9e1bea65",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "basketball",
+      "headline": "🏀 2027 NBA draft rankings: Updated top 100 prospects",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "CJ",
+        "Carr",
+        "Falcons",
+        "Yates",
+        "Round",
+        "NFL"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
+          "supporting_source_ids": [
+            "espn_news"
+          ],
+          "quotes": [
+            {
+              "source_id": "espn_news",
+              "verbatim_quote": "🏀 2027 NBA draft rankings: Updated top 100 prospects. Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "espn_news",
+          "source_name": "ESPN",
+          "language": "en",
+          "article_title": "🏀 2027 NBA draft rankings: Updated top 100 prospects",
+          "canonical_url": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
+          "published_at": "2026-12-17T20:15:56Z",
+          "focus_summary": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T20:28:03.579266Z"
+    },
+    {
+      "event_id": "evt_b0bae89e87",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Man dies in St Kilda three-car collision, pedestrian dies in south-west Victoria",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Man",
+        "St Kilda",
+        "Victoria"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Victoria Police confirmed an investigation into the circumstances of the St Kilda collision was underway.",
+          "supporting_source_ids": [
+            "abc_au_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "abc_au_world",
+              "verbatim_quote": "Man dies in St Kilda three-car collision, pedestrian dies in south-west Victoria. Victoria Police confirmed an investigation into the circumstances of the St Kilda collision was underway.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "abc_au_world",
+          "source_name": "ABC News (Australia)",
+          "language": "en",
+          "article_title": "Man dies in St Kilda three-car collision, pedestrian dies in south-west Victoria",
+          "canonical_url": "https://www.abc.net.au/news/2026-12-18/st-kilda-three-vehicle-collision/107514854",
+          "published_at": "2026-12-17T19:33:14Z",
+          "focus_summary": "Victoria Police confirmed an investigation into the circumstances of the St Kilda collision was underway.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T20:28:03.582389Z"
     },
     {
       "event_id": "evt_92493514ff",
@@ -8570,284 +9190,6 @@
       "updated_at": "2026-12-17T20:28:03.581806Z"
     },
     {
-      "event_id": "evt_ceb8840a21",
-      "language": "en",
-      "section": "misc",
-      "sport_tag": null,
-      "headline": "This bizarre snail has been rocking the same hairdo for 99 million years",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [],
-      "consensus_brief": [
-        {
-          "text": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D scans also reveale...",
-          "supporting_source_ids": [
-            "sciencedaily_misc"
-          ],
-          "quotes": [
-            {
-              "source_id": "sciencedaily_misc",
-              "verbatim_quote": "This bizarre snail has been rocking the same hairdo for 99 million years. A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "sciencedaily_misc",
-          "source_name": "ScienceDaily Offbeat",
-          "language": "en",
-          "article_title": "This bizarre snail has been rocking the same hairdo for 99 million years",
-          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
-          "published_at": "2026-12-15T12:27:29Z",
-          "focus_summary": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.583789Z"
-    },
-    {
-      "event_id": "evt_9fba0a342f",
-      "language": "en",
-      "section": "misc",
-      "sport_tag": null,
-      "headline": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Bizarre"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer...",
-          "supporting_source_ids": [
-            "sciencedaily_misc"
-          ],
-          "quotes": [
-            {
-              "source_id": "sciencedaily_misc",
-              "verbatim_quote": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life. A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossibl",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "sciencedaily_misc",
-          "source_name": "ScienceDaily Offbeat",
-          "language": "en",
-          "article_title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
-          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
-          "published_at": "2026-12-15T03:49:38Z",
-          "focus_summary": "A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.583685Z"
-    },
-    {
-      "event_id": "evt_4ab7311402",
-      "language": "en",
-      "section": "misc",
-      "sport_tag": null,
-      "headline": "A forgotten part of the female body may hold clues to infertility and cancer",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [],
-      "consensus_brief": [
-        {
-          "text": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for f...",
-          "supporting_source_ids": [
-            "sciencedaily_misc"
-          ],
-          "quotes": [
-            {
-              "source_id": "sciencedaily_misc",
-              "verbatim_quote": "A forgotten part of the female body may hold clues to infertility and cancer. Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture develop",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "sciencedaily_misc",
-          "source_name": "ScienceDaily Offbeat",
-          "language": "en",
-          "article_title": "A forgotten part of the female body may hold clues to infertility and cancer",
-          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-          "published_at": "2026-12-13T00:55:40Z",
-          "focus_summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have importan...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.583586Z"
-    },
-    {
-      "event_id": "evt_5e309e35a5",
-      "language": "en",
-      "section": "misc",
-      "sport_tag": null,
-      "headline": "Astronomers discover the first known “disappearing planet”",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Astronomers"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues abou...",
-          "supporting_source_ids": [
-            "sciencedaily_misc"
-          ],
-          "quotes": [
-            {
-              "source_id": "sciencedaily_misc",
-              "verbatim_quote": "Astronomers discover the first known “disappearing planet”. Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "sciencedaily_misc",
-          "source_name": "ScienceDaily Offbeat",
-          "language": "en",
-          "article_title": "Astronomers discover the first known “disappearing planet”",
-          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
-          "published_at": "2026-12-10T12:52:44Z",
-          "focus_summary": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering s...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.583921Z"
-    },
-    {
-      "event_id": "evt_3385ca83a4",
-      "language": "en",
-      "section": "misc",
-      "sport_tag": null,
-      "headline": "Man starts seeing his cat’s eyes on human faces after brain surgery",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Man"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand the brain’s mysterious...",
-          "supporting_source_ids": [
-            "sciencedaily_misc"
-          ],
-          "quotes": [
-            {
-              "source_id": "sciencedaily_misc",
-              "verbatim_quote": "Man starts seeing his cat’s eyes on human faces after brain surgery. A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "sciencedaily_misc",
-          "source_name": "ScienceDaily Offbeat",
-          "language": "en",
-          "article_title": "Man starts seeing his cat’s eyes on human faces after brain surgery",
-          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm",
-          "published_at": "2026-12-09T04:22:14Z",
-          "focus_summary": "A rare neurological condition causes a man to see features of his cat on human faces, revealing a surprising way in which the brain blends memory with reality. Scientists are using AI to recreate his extraordinary visual experiences and better understand th...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.584031Z"
-    },
-    {
-      "event_id": "evt_259d7f7a2d",
-      "language": "en",
-      "section": "misc",
-      "sport_tag": null,
-      "headline": "Meat-eating dinosaurs may have eaten very differently than we thought",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Meat"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings suggest that these...",
-          "supporting_source_ids": [
-            "sciencedaily_misc"
-          ],
-          "quotes": [
-            {
-              "source_id": "sciencedaily_misc",
-              "verbatim_quote": "Meat-eating dinosaurs may have eaten very differently than we thought. Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serr",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "sciencedaily_misc",
-          "source_name": "ScienceDaily Offbeat",
-          "language": "en",
-          "article_title": "Meat-eating dinosaurs may have eaten very differently than we thought",
-          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
-          "published_at": "2026-12-09T11:45:25Z",
-          "focus_summary": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The finding...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T20:28:03.584127Z"
-    },
-    {
       "event_id": "evt_c0a5c65a77",
       "language": "en",
       "section": "environment_climate",
@@ -8943,28 +9285,42 @@
       "updated_at": "2026-12-17T17:48:36.093390Z"
     },
     {
-      "event_id": "evt_70d3da0da3",
+      "event_id": "evt_5f220a46c5",
       "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-      "status_flag": "DEVELOPING",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "ICC",
-        "Venezuelan"
+        "Nvidia",
+        "California",
+        "India"
       ],
       "consensus_brief": [
         {
-          "text": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+          "text": "At a time when highway thieves are increasingly targeting trucks carrying expensive data center equipment, California cops announced that they’ve recovered one of the largest thefts yet: a haul of Nvidia chips valued around $200 million. In a post on X, the Fontana Police Depa...",
           "supporting_source_ids": [
-            "aljazeera_en"
+            "ars_technica"
           ],
           "quotes": [
             {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes. Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+              "source_id": "ars_technica",
+              "verbatim_quote": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M. At a time when highway thieves are increasingly targeting trucks carrying expensive data center equipment, California cops announced that",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Two Indian truckers held for stealing Nvidia chips worth $200m",
+          "supporting_source_ids": [
+            "toi_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "toi_optin",
+              "verbatim_quote": "Two Indian truckers held for stealing Nvidia chips worth $200m.",
               "verified": true
             }
           ]
@@ -8974,13 +9330,75 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
           "language": "en",
-          "article_title": "ICC issues arrest warrants for two Venezuelan officials over alleged crimes",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss",
-          "published_at": "2026-12-17T16:51:48Z",
-          "focus_summary": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
+          "article_title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+          "canonical_url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+          "published_at": "2026-12-17T16:51:38Z",
+          "focus_summary": "At a time when highway thieves are increasingly targeting trucks carrying expensive data center equipment, California cops announced that they’ve recovered one of the largest thefts yet: a haul of Nvidia chips valued around $200 million. In a post on X, the...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "toi_optin",
+          "source_name": "Times of India (Opt-In)",
+          "language": "en",
+          "article_title": "Two Indian truckers held for stealing Nvidia chips worth $200m",
+          "canonical_url": "https://timesofindia.indiatimes.com/world/us/two-indian-trucker-held-for-stealing-nvidia-chips-worth-200million-as-com-sec-lutnick-gets-grillled-by-congress/articleshow/136828681.cms",
+          "published_at": "2026-12-17T17:03:13Z",
+          "focus_summary": "Two Indian truckers held for stealing Nvidia chips worth $200m",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-17T20:28:03.578107Z"
+    },
+    {
+      "event_id": "evt_f120e315de",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Au revoir, Emily in Paris! The series' economic and cultural impact on France",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "France",
+        "Au",
+        "Emily",
+        "Paris"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit has transformed an entire neighbourhood in Paris, given loc...",
+          "supporting_source_ids": [
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "Au revoir, Emily in Paris! The series' economic and cultural impact on France. Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Au revoir, Emily in Paris! The series' economic and cultural impact on France",
+          "canonical_url": "https://www.france24.com/en/tv-shows/france-in-focus/20261217-au-revoir-emily-in-paris-the-series-economic-and-cultural-impact-on-france",
+          "published_at": "2026-12-17T16:38:27Z",
+          "focus_summary": "Emily, the most American Parisienne, is back for a sixth and final season. Since it was first aired in October 2020, the series has become a global phenomenon. Behind the clichés and colourful outfits, the Netflix hit has transformed an entire neighbourhood...",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -8988,7 +9406,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T17:48:36.091997Z"
+      "updated_at": "2026-12-17T20:28:03.582310Z"
     },
     {
       "event_id": "evt_0184a8f200",
@@ -9139,97 +9557,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-17T15:49:23.721182Z"
-    },
-    {
-      "event_id": "evt_71e27d0864",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "US Commerce Secretary Howard Lutnick Faces Senate Testimony Amid Nvidia Chip Smuggling Scandal",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Howard Lutnick",
-        "Nvidia",
-        "US Senate",
-        "Megaspeed",
-        "Alice Huang"
-      ],
-      "consensus_brief": [
-        {
-          "text": "US Commerce Secretary Howard Lutnick is facing Senate testimony regarding the Nvidia chip smuggling scandal, where lawmakers are questioning how restricted advanced semiconductor technology reached China.",
-          "supporting_source_ids": [
-            "npr_news",
-            "bbc_tech"
-          ],
-          "quotes": [
-            {
-              "source_id": "npr_news",
-              "verbatim_quote": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
-              "verified": true
-            },
-            {
-              "source_id": "bbc_tech",
-              "verbatim_quote": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Megaspeed and Indictment Details",
-          "description": "NDTV highlights specific questions regarding why Singapore-based firm Megaspeed was not blacklisted sooner and notes that Alice Huang is facing imminent indictment, details not emphasized in NPR or BBC reports.",
-          "outlets_involved": [
-            "ndtv_optin",
-            "npr_news",
-            "bbc_tech"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "npr_news",
-          "source_name": "NPR",
-          "language": "en",
-          "article_title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
-          "canonical_url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
-          "published_at": "2026-12-17T10:00:00Z",
-          "focus_summary": "Covers Howard Lutnick's live Senate testimony regarding export controls and the Nvidia chip smuggling investigation.",
-          "unique_detail": "Notes that Lutnick is testifying before the Senate amid the ongoing semiconductor scandal involving Nvidia.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_tech",
-          "source_name": "BBC Technology",
-          "language": "en",
-          "article_title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T02:23:09Z",
-          "focus_summary": "Outlines the key questions US senators plan to ask Commerce Secretary Lutnick about the timing of the department's awareness of chips reaching China.",
-          "unique_detail": "Identifies Lutnick as a close Trump ally facing scrutiny over the department's timeline.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "Alice Huang, At Centre Of Nvidia Scandal, To Be Indicted Soon: US Official",
-          "canonical_url": "https://www.ndtv.com/world-news/chinese-businesswoman-alice-huang-to-be-charged-soon-in-nvidia-row-says-top-us-official-12479284#publisher=newsstand",
-          "published_at": "2026-12-17T15:14:33Z",
-          "focus_summary": "Reports on the questioning of Lutnick regarding Megaspeed and the upcoming indictment involving Alice Huang.",
-          "unique_detail": "Highlights that Alice Huang is at the centre of the scandal and is to be indicted soon, and mentions questions about why Megaspeed was not blacklisted until last month.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:47:52.094985Z"
     },
     {
       "event_id": "evt_e5b8d11592",
@@ -9761,132 +10088,6 @@
       "updated_at": "2026-12-17T12:48:08.708697Z"
     },
     {
-      "event_id": "evt_b91e15b5bc",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Robert Pattinson will be 'a rock star James Bond', director says",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Robert Pattinson",
-        "James Bond",
-        "Denis Villeneuve Says",
-        "Robert Pattinson Will",
-        "Be",
-        "Rock Star James"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
-          "supporting_source_ids": [
-            "bbc_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_ent",
-              "verbatim_quote": "Robert Pattinson will be 'a rock star James Bond', director says. Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Denis Villeneuve, the director of the next 007 movie, has said Robert Pattinson will be “a rock star James Bond.” Villeneuve, who worked with the British actor recently on “Dune: Part Three,” told the BBC that Pattinson will be “someone that will be extremely magnetic and some...",
-          "supporting_source_ids": [
-            "variety_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "variety_ent",
-              "verbatim_quote": "Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’. Denis Villeneuve, the director of the next 007 movie, has said Robert Pattinson will be “a rock star James Bond.” Villeneuve, who worked with the B",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_ent",
-          "source_name": "BBC Entertainment & Arts",
-          "language": "en",
-          "article_title": "Robert Pattinson will be 'a rock star James Bond', director says",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T01:07:04Z",
-          "focus_summary": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "variety_ent",
-          "source_name": "Variety",
-          "language": "en",
-          "article_title": "Denis Villeneuve Says Robert Pattinson Will Be a ‘Rock Star James Bond’",
-          "canonical_url": "https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/",
-          "published_at": "2026-12-17T10:24:49Z",
-          "focus_summary": "Denis Villeneuve, the director of the next 007 movie, has said Robert Pattinson will be “a rock star James Bond.” Villeneuve, who worked with the British actor recently on “Dune: Part Three,” told the BBC that Pattinson will be “someone that will be extreme...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T12:48:08.705498Z"
-    },
-    {
-      "event_id": "evt_213de7a3ec",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Manipur: NIA files chargesheet against three in Jiribam murder case",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Manipur",
-        "NIA",
-        "Jiribam"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The National Investigation Agency on Tuesday filed a supplementary chargesheet against three persons in connection with the murder of a woman in Manipur’s Jiribam district in November 2024. The agency said it has established the alleged involvement of the three persons in the...",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "Manipur: NIA files chargesheet against three in Jiribam murder case. The National Investigation Agency on Tuesday filed a supplementary chargesheet against three persons in connection with the murder of a woman in Manipu",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "Manipur: NIA files chargesheet against three in Jiribam murder case",
-          "canonical_url": "https://scroll.in/latest/1097804/manipur-nia-files-chargesheet-against-three-in-jiribam-woman-murder-case?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-17T10:05:41Z",
-          "focus_summary": "The National Investigation Agency on Tuesday filed a supplementary chargesheet against three persons in connection with the murder of a woman in Manipur’s Jiribam district in November 2024. The agency said it has established the alleged involvement of the t...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:00:19.654185Z"
-    },
-    {
       "event_id": "evt_6d060ab8be",
       "language": "en",
       "section": "culture",
@@ -9936,41 +10137,28 @@
       "updated_at": "2026-12-17T09:47:56.553420Z"
     },
     {
-      "event_id": "evt_b27449652b",
+      "event_id": "evt_f654b07906",
       "language": "en",
-      "section": "environment_climate",
+      "section": "culture",
       "sport_tag": null,
-      "headline": "2026 likely to have been UK’s hottest year on record, Met Office says",
-      "status_flag": "CONFIRMED",
+      "headline": "How Chennai-based Ereena is reimagining eri silk for contemporary wardrobes",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "UK",
-        "Met Office"
+        "Chennai",
+        "Ereena"
       ],
       "consensus_brief": [
         {
-          "text": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. In the past 11 and a...",
+          "text": "Built on over a decade of textile research with master weavers across India, Jyoti and Rukmini Reddy’s label pairs Assam’s ahimsa silk with ikat, jamdani, and kalamkari to create breathable, naturally dyed wardrobe staples",
           "supporting_source_ids": [
-            "guardian_env"
+            "the_hindu_culture"
           ],
           "quotes": [
             {
-              "source_id": "guardian_env",
-              "verbatim_quote": "2026 likely to have been UK’s hottest year on record, Met Office says. Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, th",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
-          "supporting_source_ids": [
-            "bbc_sci_env"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_sci_env",
-              "verbatim_quote": "2026 will be UK's hottest year on record. The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+              "source_id": "the_hindu_culture",
+              "verbatim_quote": "How Chennai-based Ereena is reimagining eri silk for contemporary wardrobes. Built on over a decade of textile research with master weavers across India, Jyoti and Rukmini Reddy’s label pairs Assam’s ahimsa silk with ika",
               "verified": true
             }
           ]
@@ -9980,25 +10168,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "guardian_env",
-          "source_name": "The Guardian Environment",
+          "source_id": "the_hindu_culture",
+          "source_name": "The Hindu Culture & Life",
           "language": "en",
-          "article_title": "2026 likely to have been UK’s hottest year on record, Met Office says",
-          "canonical_url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
-          "published_at": "2026-12-17T00:01:58Z",
-          "focus_summary": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. I...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_sci_env",
-          "source_name": "BBC Science & Environment",
-          "language": "en",
-          "article_title": "2026 will be UK's hottest year on record",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T07:12:25Z",
-          "focus_summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+          "article_title": "How Chennai-based Ereena is reimagining eri silk for contemporary wardrobes",
+          "canonical_url": "https://www.thehindu.com/life-and-style/fashion/how-chennai-based-ereena-is-reimagining-eri-silk-for-contemporary-wardrobes/article71821248.ece",
+          "published_at": "2026-12-17T05:11:38Z",
+          "focus_summary": "Built on over a decade of textile research with master weavers across India, Jyoti and Rukmini Reddy’s label pairs Assam’s ahimsa silk with ikat, jamdani, and kalamkari to create breathable, naturally dyed wardrobe staples",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -10006,81 +10182,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T09:47:47.772468Z"
-    },
-    {
-      "event_id": "evt_86f36998d7",
-      "language": "en",
-      "section": "environment_climate",
-      "sport_tag": null,
-      "headline": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Fragile",
-        "El Nino",
-        "Great Barrier Reef"
-      ],
-      "consensus_brief": [
-        {
-          "text": "More than 90% of tropical coral reefs off Australia and across Asia and Africa could suffer bleaching over the next six months as climate change and El Nino drive ocean temperatures higher, scientists warned on Thursday. Researchers said it was the first time a global bleachin...",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming. More than 90% of tropical coral reefs off Australia and across Asia and Africa could suffer bleaching over the next six months as climate change and",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering sever...",
-          "supporting_source_ids": [
-            "guardian_env"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_env",
-              "verbatim_quote": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event. Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
-          "canonical_url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming",
-          "published_at": "2026-12-17T02:00:14Z",
-          "focus_summary": "More than 90% of tropical coral reefs off Australia and across Asia and Africa could suffer bleaching over the next six months as climate change and El Nino drive ocean temperatures higher, scientists warned on Thursday. Researchers said it was the first ti...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "guardian_env",
-          "source_name": "The Guardian Environment",
-          "language": "en",
-          "article_title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-          "canonical_url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-          "published_at": "2026-12-17T06:45:48Z",
-          "focus_summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at ris...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T09:47:56.552375Z"
+      "updated_at": "2026-12-17T20:28:03.583502Z"
     },
     {
       "event_id": "evt_93d897b1d8",
@@ -10884,57 +10986,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-16T12:46:52.446250Z"
-    },
-    {
-      "event_id": "evt_b22dd64b91",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "🔴 Macron hosts Zelensky at Ukraine anti-ballistic missile coalition meeting",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Ukraine",
-        "Policy & Elections",
-        "War & Peace",
-        "Macron",
-        "Zelensky"
-      ],
-      "consensus_brief": [
-        {
-          "text": "🔴 Macron hosts Zelensky at Ukraine anti-ballistic missile coalition meeting",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "🔴 Macron hosts Zelensky at Ukraine anti-ballistic missile coalition meeting.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "🔴 Macron hosts Zelensky at Ukraine anti-ballistic missile coalition meeting",
-          "canonical_url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-          "published_at": "2026-12-16T12:36:10Z",
-          "focus_summary": "🔴 Macron hosts Zelensky at Ukraine anti-ballistic missile coalition meeting",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T12:47:56.211542Z"
     }
   ]
 }
