@@ -1,16 +1,17 @@
 {
   "month": "2026-12",
   "language": "hi",
-  "generated_at": "2026-12-19T04:38:54.924089Z",
+  "generated_at": "2026-12-19T06:47:42.762918Z",
   "top_keywords": [
     {
       "keyword": "भारत",
-      "mention_count": 121,
+      "mention_count": 122,
       "event_ids": [
         "evt_b2b7288f37",
         "evt_0eb294f50a",
         "evt_ecfae48d12",
         "evt_26e3236b5a",
+        "evt_e07c4e31ba",
         "evt_a91951e988",
         "evt_de1cb93c03",
         "evt_69695c25da",
@@ -132,13 +133,14 @@
     },
     {
       "keyword": "अमेरिका",
-      "mention_count": 65,
+      "mention_count": 66,
       "event_ids": [
-        "evt_fb54f96c94",
         "evt_14f2191d24",
         "evt_0f82cbccdf",
         "evt_938770905d",
         "evt_26e3236b5a",
+        "evt_2e59e5fb0a",
+        "evt_fb54f96c94",
         "evt_8b7d845b11",
         "evt_e0e77a620a",
         "evt_acd4a57783",
@@ -360,35 +362,6 @@
       ]
     },
     {
-      "keyword": "चीन",
-      "mention_count": 23,
-      "event_ids": [
-        "evt_e07c4e31ba",
-        "evt_f7d1faf263",
-        "evt_1463cfd328",
-        "evt_d56728e45b",
-        "evt_efa3bbe625",
-        "evt_3477f704a9",
-        "evt_9308eba332",
-        "evt_c0fc3af45a",
-        "evt_ee596e0d89",
-        "evt_65e62989f4",
-        "evt_e2406aac75",
-        "evt_f188fabe3b",
-        "evt_351e5bd480",
-        "evt_7a0525e8d5",
-        "evt_184015336a",
-        "evt_dbd055f647",
-        "evt_b80b434afe",
-        "evt_38e0b900ce",
-        "evt_a322ff2e3d",
-        "evt_089a882fbb",
-        "evt_ae977a5a02",
-        "evt_8c9d1752e8",
-        "evt_e7487e7c4d"
-      ]
-    },
-    {
       "keyword": "बांग्लादेश",
       "mention_count": 23,
       "event_ids": [
@@ -418,9 +391,38 @@
       ]
     },
     {
-      "keyword": "ऑफिस",
-      "mention_count": 20,
+      "keyword": "चीन",
+      "mention_count": 22,
       "event_ids": [
+        "evt_f7d1faf263",
+        "evt_1463cfd328",
+        "evt_d56728e45b",
+        "evt_efa3bbe625",
+        "evt_3477f704a9",
+        "evt_9308eba332",
+        "evt_c0fc3af45a",
+        "evt_ee596e0d89",
+        "evt_65e62989f4",
+        "evt_e2406aac75",
+        "evt_f188fabe3b",
+        "evt_351e5bd480",
+        "evt_7a0525e8d5",
+        "evt_184015336a",
+        "evt_dbd055f647",
+        "evt_b80b434afe",
+        "evt_38e0b900ce",
+        "evt_a322ff2e3d",
+        "evt_089a882fbb",
+        "evt_ae977a5a02",
+        "evt_8c9d1752e8",
+        "evt_e7487e7c4d"
+      ]
+    },
+    {
+      "keyword": "ऑफिस",
+      "mention_count": 21,
+      "event_ids": [
+        "evt_e91fecb71c",
         "evt_720913e832",
         "evt_f7d1faf263",
         "evt_d56728e45b",
@@ -441,6 +443,32 @@
         "evt_ffcba71062",
         "evt_774cc27d35",
         "evt_0a371d7254"
+      ]
+    },
+    {
+      "keyword": "ट्रंप",
+      "mention_count": 20,
+      "event_ids": [
+        "evt_68a726fbb5",
+        "evt_2e59e5fb0a",
+        "evt_d52bda90c9",
+        "evt_69695c25da",
+        "evt_9591a9b239",
+        "evt_291b833fc6",
+        "evt_4d45766733",
+        "evt_571c80c050",
+        "evt_3d875be216",
+        "evt_51b9f7f2f2",
+        "evt_c4e24b23b0",
+        "evt_4346cf44ac",
+        "evt_e2406aac75",
+        "evt_7616894bc6",
+        "evt_64a184056d",
+        "evt_4db4f0a04b",
+        "evt_f015c30c56",
+        "evt_66b38abdc9",
+        "evt_36e873898d",
+        "evt_0aff8cbf4a"
       ]
     },
     {
@@ -520,30 +548,6 @@
       ]
     },
     {
-      "keyword": "ट्रंप",
-      "mention_count": 18,
-      "event_ids": [
-        "evt_d52bda90c9",
-        "evt_69695c25da",
-        "evt_9591a9b239",
-        "evt_291b833fc6",
-        "evt_4d45766733",
-        "evt_571c80c050",
-        "evt_3d875be216",
-        "evt_51b9f7f2f2",
-        "evt_c4e24b23b0",
-        "evt_4346cf44ac",
-        "evt_e2406aac75",
-        "evt_7616894bc6",
-        "evt_64a184056d",
-        "evt_4db4f0a04b",
-        "evt_f015c30c56",
-        "evt_66b38abdc9",
-        "evt_36e873898d",
-        "evt_0aff8cbf4a"
-      ]
-    },
-    {
       "keyword": "बोले",
       "mention_count": 17,
       "event_ids": [
@@ -587,6 +591,50 @@
         "evt_f83d67a09e",
         "evt_ffcba71062",
         "evt_7960c65f34"
+      ]
+    },
+    {
+      "keyword": "ईरान",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_68a726fbb5",
+        "evt_26e3236b5a",
+        "evt_d90ef5d6f8",
+        "evt_e0e77a620a",
+        "evt_7c47adecaa",
+        "evt_a5c7648308",
+        "evt_f9dea923e0",
+        "evt_351e5bd480",
+        "evt_7a0525e8d5",
+        "evt_184015336a",
+        "evt_661c40a122",
+        "evt_595b15be25",
+        "evt_1f35d61fad",
+        "evt_a55f880264",
+        "evt_0aff8cbf4a",
+        "evt_4a7e301d61"
+      ]
+    },
+    {
+      "keyword": "डूम्सडे",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_e91fecb71c",
+        "evt_0f8c8c3970",
+        "evt_720913e832",
+        "evt_f7d1faf263",
+        "evt_d56728e45b",
+        "evt_3818d0328a",
+        "evt_3e2f1e2dc3",
+        "evt_321c249274",
+        "evt_e34eb1d97c",
+        "evt_f4e1f2500b",
+        "evt_d566233a88",
+        "evt_fe1620c369",
+        "evt_e3242691ce",
+        "evt_e12af63c95",
+        "evt_917bea5571",
+        "evt_4782381d98"
       ]
     },
     {
@@ -634,24 +682,47 @@
       ]
     },
     {
-      "keyword": "ईरान",
-      "mention_count": 15,
+      "keyword": "बॉक्स",
+      "mention_count": 16,
       "event_ids": [
-        "evt_26e3236b5a",
-        "evt_d90ef5d6f8",
-        "evt_e0e77a620a",
-        "evt_7c47adecaa",
-        "evt_a5c7648308",
-        "evt_f9dea923e0",
+        "evt_e91fecb71c",
+        "evt_720913e832",
+        "evt_f7d1faf263",
+        "evt_d56728e45b",
+        "evt_eb05f79c8b",
+        "evt_a615ef0b89",
+        "evt_db733c9d75",
+        "evt_40c25fa207",
+        "evt_de72a67f5d",
+        "evt_c48197b749",
+        "evt_1efd761fb4",
+        "evt_f6e459d5b7",
+        "evt_f83d67a09e",
+        "evt_ffcba71062",
+        "evt_774cc27d35",
+        "evt_0a371d7254"
+      ]
+    },
+    {
+      "keyword": "युद्ध और शांति",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_68a726fbb5",
+        "evt_0ef760d268",
+        "evt_2837471478",
+        "evt_599d66a59c",
+        "evt_961748c121",
+        "evt_250bf78bb8",
+        "evt_c9e7e98ae9",
+        "evt_c3e68a8d94",
         "evt_351e5bd480",
         "evt_7a0525e8d5",
+        "evt_3a32f4bcee",
         "evt_184015336a",
-        "evt_661c40a122",
-        "evt_595b15be25",
-        "evt_1f35d61fad",
-        "evt_a55f880264",
-        "evt_0aff8cbf4a",
-        "evt_4a7e301d61"
+        "evt_400044ca54",
+        "evt_fd2e0c2436",
+        "evt_008a45347f",
+        "evt_8e7aa04b85"
       ]
     },
     {
@@ -676,73 +747,48 @@
       ]
     },
     {
-      "keyword": "डूम्सडे",
-      "mention_count": 15,
+      "keyword": "हुई",
+      "mention_count": 14,
       "event_ids": [
-        "evt_0f8c8c3970",
-        "evt_720913e832",
-        "evt_f7d1faf263",
-        "evt_d56728e45b",
-        "evt_3818d0328a",
-        "evt_3e2f1e2dc3",
-        "evt_321c249274",
-        "evt_e34eb1d97c",
-        "evt_f4e1f2500b",
-        "evt_d566233a88",
-        "evt_fe1620c369",
-        "evt_e3242691ce",
-        "evt_e12af63c95",
-        "evt_917bea5571",
-        "evt_4782381d98"
+        "evt_f300c7d5cd",
+        "evt_67402f61f2",
+        "evt_3cec8ed733",
+        "evt_031cf6172a",
+        "evt_e3ec2d25af",
+        "evt_7ee0be23f6",
+        "evt_e8e1823b6d",
+        "evt_02e5f32aba",
+        "evt_dc1ecca077",
+        "evt_e93aa96af1",
+        "evt_56bba4a761",
+        "evt_981a3d3a80",
+        "evt_d192aef55e",
+        "evt_77a8c0d09e"
       ]
     },
     {
-      "keyword": "बॉक्स",
-      "mention_count": 15,
+      "keyword": "अमर उजाला",
+      "mention_count": 13,
       "event_ids": [
-        "evt_720913e832",
-        "evt_f7d1faf263",
-        "evt_d56728e45b",
-        "evt_eb05f79c8b",
-        "evt_a615ef0b89",
-        "evt_db733c9d75",
-        "evt_40c25fa207",
-        "evt_de72a67f5d",
-        "evt_c48197b749",
-        "evt_1efd761fb4",
-        "evt_f6e459d5b7",
-        "evt_f83d67a09e",
-        "evt_ffcba71062",
-        "evt_774cc27d35",
-        "evt_0a371d7254"
-      ]
-    },
-    {
-      "keyword": "युद्ध और शांति",
-      "mention_count": 15,
-      "event_ids": [
-        "evt_0ef760d268",
-        "evt_2837471478",
-        "evt_599d66a59c",
-        "evt_961748c121",
-        "evt_250bf78bb8",
-        "evt_c9e7e98ae9",
-        "evt_c3e68a8d94",
-        "evt_351e5bd480",
-        "evt_7a0525e8d5",
-        "evt_3a32f4bcee",
-        "evt_184015336a",
-        "evt_400044ca54",
-        "evt_fd2e0c2436",
-        "evt_008a45347f",
-        "evt_8e7aa04b85"
+        "evt_6ca9636992",
+        "evt_86a688eb02",
+        "evt_862dbada93",
+        "evt_c1e22e28be",
+        "evt_cd418bf182",
+        "evt_a524c41c4d",
+        "evt_134baf5e06",
+        "evt_7c33496bf6",
+        "evt_0bd492c989",
+        "evt_9398300358",
+        "evt_fc38e29822",
+        "evt_630d574842",
+        "evt_5543f03dee"
       ]
     },
     {
       "keyword": "न्यायपालिका",
-      "mention_count": 14,
+      "mention_count": 13,
       "event_ids": [
-        "evt_a8102d1c24",
         "evt_8e5c6c5147",
         "evt_9bad5ff20b",
         "evt_0a691de870",
@@ -759,79 +805,41 @@
       ]
     },
     {
-      "keyword": "अमर उजाला",
+      "keyword": "व्यापार",
       "mention_count": 13,
       "event_ids": [
-        "evt_27b8c8e823",
-        "evt_86a688eb02",
-        "evt_862dbada93",
-        "evt_c1e22e28be",
-        "evt_cd418bf182",
-        "evt_a524c41c4d",
-        "evt_134baf5e06",
-        "evt_7c33496bf6",
-        "evt_0bd492c989",
-        "evt_9398300358",
-        "evt_fc38e29822",
-        "evt_630d574842",
-        "evt_5543f03dee"
+        "evt_0b8b85e208",
+        "evt_69695c25da",
+        "evt_9308eba332",
+        "evt_fbc65299fd",
+        "evt_0568ba42c7",
+        "evt_e1dd4e8691",
+        "evt_ecafda7006",
+        "evt_1ab6007e07",
+        "evt_2c9df630a7",
+        "evt_d4eaf211f0",
+        "evt_559f5edff0",
+        "evt_47fd238b20",
+        "evt_4bf3275c87"
       ]
     },
     {
-      "keyword": "बीच",
+      "keyword": "समझौता",
       "mention_count": 13,
       "event_ids": [
-        "evt_6ca9636992",
-        "evt_26f0ce8bbc",
-        "evt_8a256f5a49",
-        "evt_45730be5a9",
-        "evt_ab708e3512",
-        "evt_08b48065bc",
-        "evt_6fa7ce0a1c",
-        "evt_72013345f1",
-        "evt_a5da733378",
-        "evt_b80b434afe",
-        "evt_981a3d3a80",
-        "evt_7357302af3",
-        "evt_de24762284"
-      ]
-    },
-    {
-      "keyword": "मेटा",
-      "mention_count": 13,
-      "event_ids": [
-        "evt_da872ffe8c",
-        "evt_a534250008",
-        "evt_35bbe2790c",
-        "evt_0d15e423bd",
-        "evt_62ab9e3913",
-        "evt_702c65c2f0",
-        "evt_90c68b4614",
-        "evt_bed8029ab5",
-        "evt_c4dc05a24b",
-        "evt_9b4944a59b",
-        "evt_cadb032259",
-        "evt_a6b6faf695",
-        "evt_076c355f34"
-      ]
-    },
-    {
-      "keyword": "हुई",
-      "mention_count": 13,
-      "event_ids": [
-        "evt_f300c7d5cd",
-        "evt_3cec8ed733",
-        "evt_031cf6172a",
-        "evt_e3ec2d25af",
-        "evt_7ee0be23f6",
-        "evt_e8e1823b6d",
-        "evt_02e5f32aba",
-        "evt_dc1ecca077",
-        "evt_e93aa96af1",
-        "evt_56bba4a761",
-        "evt_981a3d3a80",
-        "evt_d192aef55e",
-        "evt_77a8c0d09e"
+        "evt_6165254dc4",
+        "evt_0b8b85e208",
+        "evt_69695c25da",
+        "evt_9591a9b239",
+        "evt_3b61320d00",
+        "evt_0568ba42c7",
+        "evt_e1dd4e8691",
+        "evt_2c9df630a7",
+        "evt_510a311138",
+        "evt_559f5edff0",
+        "evt_47fd238b20",
+        "evt_cb4a3dbf19",
+        "evt_4bf3275c87"
       ]
     },
     {
@@ -889,6 +897,42 @@
       ]
     },
     {
+      "keyword": "बीच",
+      "mention_count": 12,
+      "event_ids": [
+        "evt_26f0ce8bbc",
+        "evt_8a256f5a49",
+        "evt_45730be5a9",
+        "evt_ab708e3512",
+        "evt_08b48065bc",
+        "evt_6fa7ce0a1c",
+        "evt_72013345f1",
+        "evt_a5da733378",
+        "evt_b80b434afe",
+        "evt_981a3d3a80",
+        "evt_7357302af3",
+        "evt_de24762284"
+      ]
+    },
+    {
+      "keyword": "मेटा",
+      "mention_count": 12,
+      "event_ids": [
+        "evt_a534250008",
+        "evt_35bbe2790c",
+        "evt_0d15e423bd",
+        "evt_62ab9e3913",
+        "evt_702c65c2f0",
+        "evt_90c68b4614",
+        "evt_bed8029ab5",
+        "evt_c4dc05a24b",
+        "evt_9b4944a59b",
+        "evt_cadb032259",
+        "evt_a6b6faf695",
+        "evt_076c355f34"
+      ]
+    },
+    {
       "keyword": "यूक्रेन",
       "mention_count": 12,
       "event_ids": [
@@ -904,42 +948,6 @@
         "evt_184015336a",
         "evt_2cca404d90",
         "evt_db6884ebab"
-      ]
-    },
-    {
-      "keyword": "व्यापार",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_69695c25da",
-        "evt_9308eba332",
-        "evt_fbc65299fd",
-        "evt_0568ba42c7",
-        "evt_e1dd4e8691",
-        "evt_ecafda7006",
-        "evt_1ab6007e07",
-        "evt_2c9df630a7",
-        "evt_d4eaf211f0",
-        "evt_559f5edff0",
-        "evt_47fd238b20",
-        "evt_4bf3275c87"
-      ]
-    },
-    {
-      "keyword": "समझौता",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_6165254dc4",
-        "evt_69695c25da",
-        "evt_9591a9b239",
-        "evt_3b61320d00",
-        "evt_0568ba42c7",
-        "evt_e1dd4e8691",
-        "evt_2c9df630a7",
-        "evt_510a311138",
-        "evt_559f5edff0",
-        "evt_47fd238b20",
-        "evt_cb4a3dbf19",
-        "evt_4bf3275c87"
       ]
     },
     {
@@ -974,6 +982,40 @@
         "evt_3077824715",
         "evt_7311ca54b1",
         "evt_7ca81df8a0"
+      ]
+    },
+    {
+      "keyword": "बिग",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_2b9ffe943a",
+        "evt_cb9fec102b",
+        "evt_e02c0a21a4",
+        "evt_a8a67514ed",
+        "evt_cc3a4c1e3d",
+        "evt_b22400edb4",
+        "evt_1c3baa1667",
+        "evt_bbe6dca186",
+        "evt_8f0d92db22",
+        "evt_77a8c0d09e",
+        "evt_7f8df29bf8"
+      ]
+    },
+    {
+      "keyword": "बॉस",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_2b9ffe943a",
+        "evt_cb9fec102b",
+        "evt_e02c0a21a4",
+        "evt_a8a67514ed",
+        "evt_cc3a4c1e3d",
+        "evt_b22400edb4",
+        "evt_1c3baa1667",
+        "evt_bbe6dca186",
+        "evt_8f0d92db22",
+        "evt_77a8c0d09e",
+        "evt_7f8df29bf8"
       ]
     },
     {
@@ -1044,6 +1086,22 @@
       ]
     },
     {
+      "keyword": "ट्रेड",
+      "mention_count": 10,
+      "event_ids": [
+        "evt_0b8b85e208",
+        "evt_49a457f562",
+        "evt_7075577a95",
+        "evt_71fc4fa660",
+        "evt_0568ba42c7",
+        "evt_d23fb54945",
+        "evt_831bda48a1",
+        "evt_f56e2eff64",
+        "evt_981a3d3a80",
+        "evt_b122c3328b"
+      ]
+    },
+    {
       "keyword": "दुनिया",
       "mention_count": 10,
       "event_ids": [
@@ -1076,35 +1134,19 @@
       ]
     },
     {
-      "keyword": "बिग",
+      "keyword": "फोन",
       "mention_count": 10,
       "event_ids": [
-        "evt_cb9fec102b",
-        "evt_e02c0a21a4",
-        "evt_a8a67514ed",
-        "evt_cc3a4c1e3d",
-        "evt_b22400edb4",
-        "evt_1c3baa1667",
-        "evt_bbe6dca186",
-        "evt_8f0d92db22",
-        "evt_77a8c0d09e",
-        "evt_7f8df29bf8"
-      ]
-    },
-    {
-      "keyword": "बॉस",
-      "mention_count": 10,
-      "event_ids": [
-        "evt_cb9fec102b",
-        "evt_e02c0a21a4",
-        "evt_a8a67514ed",
-        "evt_cc3a4c1e3d",
-        "evt_b22400edb4",
-        "evt_1c3baa1667",
-        "evt_bbe6dca186",
-        "evt_8f0d92db22",
-        "evt_77a8c0d09e",
-        "evt_7f8df29bf8"
+        "evt_e07c4e31ba",
+        "evt_a91951e988",
+        "evt_e3c0646688",
+        "evt_35d7c21a8d",
+        "evt_4cb2e050c9",
+        "evt_e8ad1ad1cc",
+        "evt_7aa9e2a0a3",
+        "evt_e2601723a1",
+        "evt_e48717567d",
+        "evt_1324c5fc1b"
       ]
     },
     {
@@ -1200,36 +1242,6 @@
       ]
     },
     {
-      "keyword": "करोड़",
-      "mention_count": 9,
-      "event_ids": [
-        "evt_b8ae8622a2",
-        "evt_7807fe07f6",
-        "evt_a3a4c069c4",
-        "evt_65661f7be8",
-        "evt_b1e877ddc3",
-        "evt_db733c9d75",
-        "evt_40c25fa207",
-        "evt_917bea5571",
-        "evt_a342c2fec9"
-      ]
-    },
-    {
-      "keyword": "ट्रेड",
-      "mention_count": 9,
-      "event_ids": [
-        "evt_49a457f562",
-        "evt_7075577a95",
-        "evt_71fc4fa660",
-        "evt_0568ba42c7",
-        "evt_d23fb54945",
-        "evt_831bda48a1",
-        "evt_f56e2eff64",
-        "evt_981a3d3a80",
-        "evt_b122c3328b"
-      ]
-    },
-    {
       "keyword": "दिल्ली",
       "mention_count": 9,
       "event_ids": [
@@ -1272,21 +1284,6 @@
         "evt_8a287bb078",
         "evt_ca8fbdfc87",
         "evt_7f8df29bf8"
-      ]
-    },
-    {
-      "keyword": "फोन",
-      "mention_count": 9,
-      "event_ids": [
-        "evt_a91951e988",
-        "evt_e3c0646688",
-        "evt_35d7c21a8d",
-        "evt_4cb2e050c9",
-        "evt_e8ad1ad1cc",
-        "evt_7aa9e2a0a3",
-        "evt_e2601723a1",
-        "evt_e48717567d",
-        "evt_1324c5fc1b"
       ]
     },
     {
@@ -1395,6 +1392,35 @@
       ]
     },
     {
+      "keyword": "हुआ",
+      "mention_count": 9,
+      "event_ids": [
+        "evt_3bf8f6524c",
+        "evt_0b8b85e208",
+        "evt_2e59e5fb0a",
+        "evt_ef6f2b740c",
+        "evt_dae744f0e5",
+        "evt_8f0d92db22",
+        "evt_0d568396f7",
+        "evt_cb4a3dbf19",
+        "evt_f9a933691f"
+      ]
+    },
+    {
+      "keyword": "आरोप",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_2835aca5d1",
+        "evt_463a05e2e4",
+        "evt_b6005b8700",
+        "evt_8b140523da",
+        "evt_1da2c4bfdc",
+        "evt_1773d80bc3",
+        "evt_16bbe0f6ce",
+        "evt_91a74b1760"
+      ]
+    },
+    {
       "keyword": "आसनसोल",
       "mention_count": 8,
       "event_ids": [
@@ -1406,6 +1432,34 @@
         "evt_cde7592bac",
         "evt_400044ca54",
         "evt_63bee22b0e"
+      ]
+    },
+    {
+      "keyword": "कपूर",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_e6a46ca949",
+        "evt_9ca44e066e",
+        "evt_e13dc54afc",
+        "evt_caa912510f",
+        "evt_3d96473408",
+        "evt_8615c08a03",
+        "evt_a322ff2e3d",
+        "evt_e2601723a1"
+      ]
+    },
+    {
+      "keyword": "करोड़",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_7807fe07f6",
+        "evt_a3a4c069c4",
+        "evt_65661f7be8",
+        "evt_b1e877ddc3",
+        "evt_db733c9d75",
+        "evt_40c25fa207",
+        "evt_917bea5571",
+        "evt_a342c2fec9"
       ]
     },
     {
@@ -1507,17 +1561,17 @@
       ]
     },
     {
-      "keyword": "रुपये",
+      "keyword": "लॉन्च",
       "mention_count": 8,
       "event_ids": [
-        "evt_b8ae8622a2",
-        "evt_17a6bca76b",
-        "evt_f0e28b91a6",
-        "evt_6b58dda34a",
-        "evt_a374ab1e56",
-        "evt_014894ed45",
-        "evt_a342c2fec9",
-        "evt_f9a933691f"
+        "evt_da872ffe8c",
+        "evt_a91e3c8d75",
+        "evt_de1cb93c03",
+        "evt_90af58e75a",
+        "evt_0d15e423bd",
+        "evt_665696dbf0",
+        "evt_018d5e2a11",
+        "evt_4ea558ac6a"
       ]
     },
     {
@@ -1591,19 +1645,6 @@
       ]
     },
     {
-      "keyword": "आरोप",
-      "mention_count": 7,
-      "event_ids": [
-        "evt_463a05e2e4",
-        "evt_b6005b8700",
-        "evt_8b140523da",
-        "evt_1da2c4bfdc",
-        "evt_1773d80bc3",
-        "evt_16bbe0f6ce",
-        "evt_91a74b1760"
-      ]
-    },
-    {
       "keyword": "इंस्टाग्राम",
       "mention_count": 7,
       "event_ids": [
@@ -1643,16 +1684,16 @@
       ]
     },
     {
-      "keyword": "कपूर",
+      "keyword": "कलेक्शन",
       "mention_count": 7,
       "event_ids": [
-        "evt_9ca44e066e",
-        "evt_e13dc54afc",
-        "evt_caa912510f",
-        "evt_3d96473408",
-        "evt_8615c08a03",
-        "evt_a322ff2e3d",
-        "evt_e2601723a1"
+        "evt_e91fecb71c",
+        "evt_720913e832",
+        "evt_e34eb1d97c",
+        "evt_f4e1f2500b",
+        "evt_d566233a88",
+        "evt_a615ef0b89",
+        "evt_f83d67a09e"
       ]
     },
     {
@@ -1685,7 +1726,7 @@
       "keyword": "कोर्ट",
       "mention_count": 7,
       "event_ids": [
-        "evt_a8102d1c24",
+        "evt_67402f61f2",
         "evt_d235d3f213",
         "evt_422e012473",
         "evt_9bad5ff20b",
@@ -1731,6 +1772,19 @@
         "evt_bf0d652be7",
         "evt_37927136fc",
         "evt_3729048ede"
+      ]
+    },
+    {
+      "keyword": "डील",
+      "mention_count": 7,
+      "event_ids": [
+        "evt_0b8b85e208",
+        "evt_49a457f562",
+        "evt_71fc4fa660",
+        "evt_d23fb54945",
+        "evt_f56e2eff64",
+        "evt_981a3d3a80",
+        "evt_b122c3328b"
       ]
     },
     {
@@ -1812,16 +1866,16 @@
       ]
     },
     {
-      "keyword": "लॉन्च",
+      "keyword": "रुपये",
       "mention_count": 7,
       "event_ids": [
-        "evt_a91e3c8d75",
-        "evt_de1cb93c03",
-        "evt_90af58e75a",
-        "evt_0d15e423bd",
-        "evt_665696dbf0",
-        "evt_018d5e2a11",
-        "evt_4ea558ac6a"
+        "evt_17a6bca76b",
+        "evt_f0e28b91a6",
+        "evt_6b58dda34a",
+        "evt_a374ab1e56",
+        "evt_014894ed45",
+        "evt_a342c2fec9",
+        "evt_f9a933691f"
       ]
     },
     {
@@ -1860,45 +1914,2220 @@
         "evt_e427e2b36c",
         "evt_1b3089ce0b"
       ]
-    },
-    {
-      "keyword": "ईयू",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_7075577a95",
-        "evt_976c379baf",
-        "evt_4c338765d2",
-        "evt_b281c8dc28",
-        "evt_86aaf953eb",
-        "evt_4bf3275c87"
-      ]
-    },
-    {
-      "keyword": "एपस्टीन",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_fb54f96c94",
-        "evt_d52bda90c9",
-        "evt_291b833fc6",
-        "evt_4d45766733",
-        "evt_571c80c050",
-        "evt_3d875be216"
-      ]
-    },
-    {
-      "keyword": "कलेक्शन",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_720913e832",
-        "evt_e34eb1d97c",
-        "evt_f4e1f2500b",
-        "evt_d566233a88",
-        "evt_a615ef0b89",
-        "evt_f83d67a09e"
-      ]
     }
   ],
   "archived_stories": [
+    {
+      "event_id": "evt_b2b7288f37",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "badminton",
+      "headline": "सिंधू के कोच इरवानस्याह छोड़ेंगे साथ: भारतीय बैडमिंटन टीम से होंगे अलग, कब खत्म हो रहा है कार्यकाल? जानें",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "सिंधू",
+        "कोच",
+        "इरवानस्याह",
+        "छोड़ेंगे",
+        "भारतीय"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पीवी सिंधू के कोच इंडोनेशिया के इरवानस्याह 31 दिसंबर को अनुबंध समाप्त होने के बाद भारतीय टीम का साथ छोड़ देंगे। उनके मार्गदर्शन में सिंधू ने जापान और हाइलो ओपन खिताब जीते। अब सिंधू की टीम नए कोच की तलाश में है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "सिंधू के कोच इरवानस्याह छोड़ेंगे साथ: भारतीय बैडमिंटन टीम से होंगे अलग, कब खत्म हो रहा है कार्यकाल? जानें. पीवी सिंधू के कोच इंडोनेशिया के इरवानस्याह 31 दिसंबर को अनुबंध समाप्त होने के बाद भारतीय टीम का साथ छोड़ देंगे। उ",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "सिंधू के कोच इरवानस्याह छोड़ेंगे साथ: भारतीय बैडमिंटन टीम से होंगे अलग, कब खत्म हो रहा है कार्यकाल? जानें",
+          "canonical_url": "https://www.amarujala.com/sports/badminton/star-shuttler-p-v-sindhu-s-indonesian-coach-irwansyah-will-leave-the-indian-set-up-as-contract-ends-2026-12-17",
+          "published_at": "2026-12-16T21:11:50Z",
+          "focus_summary": "पीवी सिंधू के कोच इंडोनेशिया के इरवानस्याह 31 दिसंबर को अनुबंध समाप्त होने के बाद भारतीय टीम का साथ छोड़ देंगे। उनके मार्गदर्शन में सिंधू ने जापान और हाइलो ओपन खिताब जीते। अब सिंधू की टीम नए कोच की तलाश में है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:42.170807Z"
+    },
+    {
+      "event_id": "evt_0eb294f50a",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "hockey",
+      "headline": "ब्रिस्बेन 2032 ओलंपिक: हॉकी के भविष्य को लेकर आश्वस्त हैं आरपी सिंह, भारत के विशाल फैन बेस को बताया बड़ी ताकत",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "ब्रिस्बेन",
+        "ओलंपिक",
+        "हॉकी",
+        "भविष्य",
+        "लेकर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ब्रिस्बेन 2032 ओलंपिक में हॉकी की जगह को लेकर चर्चाओं के बीच हॉकी इंडिया के अध्यक्ष आरपी सिंह आश्वस्त हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "ब्रिस्बेन 2032 ओलंपिक: हॉकी के भविष्य को लेकर आश्वस्त हैं आरपी सिंह, भारत के विशाल फैन बेस को बताया बड़ी ताकत. ब्रिस्बेन 2032 ओलंपिक में हॉकी की जगह को लेकर चर्चाओं के बीच हॉकी इंडिया के अध्यक्ष आरपी सिंह आश्वस्त हैं।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ब्रिस्बेन 2032 ओलंपिक: हॉकी के भविष्य को लेकर आश्वस्त हैं आरपी सिंह, भारत के विशाल फैन बेस को बताया बड़ी ताकत",
+          "canonical_url": "https://www.amarujala.com/sports/hockey/rp-singh-confident-about-hockey-future-at-brisbane-2032-olympics-says-india-huge-fan-base-is-a-major-strength-2026-12-17",
+          "published_at": "2026-12-16T22:39:19Z",
+          "focus_summary": "ब्रिस्बेन 2032 ओलंपिक में हॉकी की जगह को लेकर चर्चाओं के बीच हॉकी इंडिया के अध्यक्ष आरपी सिंह आश्वस्त हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:42.065125Z"
+    },
+    {
+      "event_id": "evt_ecfae48d12",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "वर्ल्ड स्क्वॉश टीम चैंपियनशिप: भारतीय पुरुष टीम सेमीफाइनल में पहुंची, पहला पदक पक्का किया; महिला टीम भी जीती",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "टीम",
+        "वर्ल्ड",
+        "स्क्वॉश",
+        "चैंपियनशिप",
+        "भारतीय"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया। भारत ने क्वार्टर फाइनल में स्विट्जरलैंड को 2-0 से हराया। रमित टंडन और अभय सिंह ने जीत दिलाई। अब शुक्रवार को भारत का मुकाबला फ्रांस से होगा।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "वर्ल्ड स्क्वॉश टीम चैंपियनशिप: भारतीय पुरुष टीम सेमीफाइनल में पहुंची, पहला पदक पक्का किया; महिला टीम भी जीती. भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया। भार",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "वर्ल्ड स्क्वॉश टीम चैंपियनशिप: भारतीय पुरुष टीम सेमीफाइनल में पहुंची, पहला पदक पक्का किया; महिला टीम भी जीती",
+          "canonical_url": "https://www.amarujala.com/sports/indian-men-team-storm-into-world-squash-team-championship-semi-final-match-highlights-and-analysis-2026-12-17",
+          "published_at": "2026-12-17T01:39:05Z",
+          "focus_summary": "भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया। भारत ने क्वार्टर फाइनल में स्विट्जरलैंड को 2-0 से हराया। रमित टंडन और अभय सिंह ने जीत दिलाई। अब शुक्रवार को भारत का मुकाबला फ्रांस से होगा।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:41.974774Z"
+    },
+    {
+      "event_id": "evt_2835aca5d1",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "कॉमनवेल्थ गेम्स 2010 घोटाला: 13 साल बाद भी आरोप साबित नहीं कर पाई सीबीआई, सभी आरोपी बरी; क्या है मामला?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कॉमनवेल्थ",
+        "गेम्स",
+        "घोटाला",
+        "आरोप",
+        "साबित",
+        "पाई"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कॉमनवेल्थ गेम्स 2010 घोटाला: 13 साल बाद भी आरोप साबित नहीं कर पाई सीबीआई, सभी आरोपी बरी; क्या है मामला?",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "कॉमनवेल्थ गेम्स 2010 घोटाला: 13 साल बाद भी आरोप साबित नहीं कर पाई सीबीआई, सभी आरोपी बरी; क्या है मामला?. कॉमनवेल्थ गेम्स 2010 घोटाला: 13 साल बाद भी आरोप साबित नहीं कर पाई सीबीआई, सभी आरोपी बरी; क्या है मामला?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "कॉमनवेल्थ गेम्स 2010 घोटाला: 13 साल बाद भी आरोप साबित नहीं कर पाई सीबीआई, सभी आरोपी बरी; क्या है मामला?",
+          "canonical_url": "https://www.amarujala.com/sports/delhi-court-acquits-three-former-cwg-officials-in-2010-corruption-case-2026-12-17",
+          "published_at": "2026-12-17T04:15:16Z",
+          "focus_summary": "कॉमनवेल्थ गेम्स 2010 घोटाला: 13 साल बाद भी आरोप साबित नहीं कर पाई सीबीआई, सभी आरोपी बरी; क्या है मामला?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:41.856524Z"
+    },
+    {
+      "event_id": "evt_615a6dd0ac",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "आईएसएल",
+        "बेंगलुरु",
+        "एफसी",
+        "गोल",
+        "पिछड़ने",
+        "शानदार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला. आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
+          "canonical_url": "https://www.amarujala.com/sports/football/bengaluru-fc-fight-back-from-two-goals-down-to-hold-east-bengal-fc-to-a-3-3-draw-in-isl-2026-12-17",
+          "published_at": "2026-12-17T05:37:16Z",
+          "focus_summary": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:41.768957Z"
+    },
+    {
+      "event_id": "evt_80ec9096dc",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "chess",
+      "headline": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कौन",
+        "कॉराचोन्यी",
+        "कॉतॉ",
+        "गुकेश",
+        "तस्वीरों",
+        "इंटरनेट"
+      ],
+      "consensus_brief": [
+        {
+          "text": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा. विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट क",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/who-is-kata-karacsonyi-hungarian-chess-star-seen-with-d-gukesh-in-viral-instagram-post-dating-rumors-2026-12-18",
+          "published_at": "2026-12-18T03:41:29Z",
+          "focus_summary": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:41.667552Z"
+    },
+    {
+      "event_id": "evt_f300c7d5cd",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "tennis",
+      "headline": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "शुरू",
+        "हुई",
+        "महेश",
+        "भूपति",
+        "लारा",
+        "दत्ता"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले. कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/mahesh-bhupathi-reveals-how-romance-with-lara-dutta-began-during-first-divorce-2026-12-18",
+          "published_at": "2026-12-17T22:26:46Z",
+          "focus_summary": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:41.584540Z"
+    },
+    {
+      "event_id": "evt_6ca9636992",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "आठ टीमों के बीच आज से शुरू होगा रोमांचक क्रिकेट मुकाबला",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "क्रिकेट मुकाबला",
+        "आठ टीमें",
+        "अमर उजाला"
+      ],
+      "consensus_brief": [
+        {
+          "text": "आठ टीमों के बीच आज से क्रिकेट का रोमांच शुरू हो रहा है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
+          "canonical_url": "https://www.amarujala.com/video/sports/video-the-excitement-of-cricket-begins-today-among-eight-teams-2026-12-18",
+          "published_at": "2026-12-18T02:50:02Z",
+          "focus_summary": "आज से आठ टीमों के बीच क्रिकेट प्रतियोगिता की शुरुआत हो रही है।",
+          "unique_detail": "प्रतियोगिता में कुल आठ टीमें हिस्सा ले रही हैं और इसकी शुरुआत आज से हो रही है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:40.688276Z"
+    },
+    {
+      "event_id": "evt_8f30c580e2",
+      "language": "hi",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "क्रिसमस में घर नहीं पहुंच पा रहे केरलम के प्रवासी:खाड़ी से आने वाली फ्लाइट का टिकट 4 गुना तक महंगा; सफर भी 3 गुना लंबा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "गुना",
+        "क्रिसमस",
+        "पहुंच",
+        "केरलम",
+        "प्रवासी",
+        "खाड़ी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "केरलम के मलप्पुरम जिले के वझयूर में 70 साल की बी. फातिमा दिनभर टीवी पर युद्ध की खबरें देखती हैं। उनका 35 साल का बेटा फजरू सादिक कतर में काम करता है। फातिमा और बहू सराबी बार-बार फोन कर उसकी सलामती पूछती हैं। वहीं, पथनमथिट्टा के सुरेश थॉमस सऊदी अरब के जीजान में काम करते हैं। उन्...",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "क्रिसमस में घर नहीं पहुंच पा रहे केरलम के प्रवासी:खाड़ी से आने वाली फ्लाइट का टिकट 4 गुना तक महंगा; सफर भी 3 गुना लंबा. केरलम के मलप्पुरम जिले के वझयूर में 70 साल की बी. फातिमा दिनभर टीवी पर युद्ध की खबरें देखती हैं। उनक",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "क्रिसमस में घर नहीं पहुंच पा रहे केरलम के प्रवासी:खाड़ी से आने वाली फ्लाइट का टिकट 4 गुना तक महंगा; सफर भी 3 गुना लंबा",
+          "canonical_url": "https://www.bhaskar.com/g/national/news/kerala-migrants-gulf-flight-tickets-price-hike-christmas-travel-140031052.html",
+          "published_at": "2026-12-18T22:00:06Z",
+          "focus_summary": "केरलम के मलप्पुरम जिले के वझयूर में 70 साल की बी. फातिमा दिनभर टीवी पर युद्ध की खबरें देखती हैं। उनका 35 साल का बेटा फजरू सादिक कतर में काम करता है। फातिमा और बहू सराबी बार-बार फोन कर उसकी सलामती पूछती हैं। वहीं, पथनमथिट्टा के सुरेश थॉमस सऊदी अरब के जीजान म...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:39.374844Z"
+    },
+    {
+      "event_id": "evt_68a726fbb5",
+      "language": "hi",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "सोने की 65 टन सिल्लियां: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ईरान",
+        "युद्ध और शांति",
+        "सोने",
+        "सिल्लियां",
+        "ट्रंप",
+        "आर्थिक"
+      ],
+      "consensus_brief": [
+        {
+          "text": "न्यूयॉर्क टाइम्स की एक खोजी रिपोर्ट के मुताबिक़, ईरान सोने का इस्तेमाल अमेरिका के दबाव और प्रतिबंधों से निपटने के लिए कर रहा है. जनवरी 2025 से अगस्त 2026 के बीच क़रीब 65 टन सोना ईरान पहुंचा. इनकी क़ीमत 5.8 अरब डॉलर से ज़्यादा थी.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "सोने की 65 टन सिल्लियां: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार. न्यूयॉर्क टाइम्स की एक खोजी रिपोर्ट के मुताबिक़, ईरान सोने का इस्तेमाल अमेरिका के दबाव और प्रतिबंधों से निपटने के लिए कर रहा है. जनव",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "सोने की 65 टन सिल्लियां: ट्रंप की 'आर्थिक नाकाबंदी' के ख़िलाफ़ ईरान का छिपा हुआ हथियार",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c6z9d9knpj78o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T06:08:07Z",
+          "focus_summary": "न्यूयॉर्क टाइम्स की एक खोजी रिपोर्ट के मुताबिक़, ईरान सोने का इस्तेमाल अमेरिका के दबाव और प्रतिबंधों से निपटने के लिए कर रहा है. जनवरी 2025 से अगस्त 2026 के बीच क़रीब 65 टन सोना ईरान पहुंचा. इनकी क़ीमत 5.8 अरब डॉलर से ज़्यादा थी.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:39.267948Z"
+    },
+    {
+      "event_id": "evt_dc015d0881",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "ओपनएआई का पहला गैजेट: डोनट जैसा होगा डिजाइन, बिना स्क्रीन के करेगा काम; जानें कब होगी लॉन्चिंग",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ओपनएआई",
+        "पहला",
+        "गैजेट",
+        "डोनट",
+        "जैसा",
+        "डिजाइन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "OpenAI First AI Speaker ChatGPT Device Launch Date Price Jony Ive 2027",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "ओपनएआई का पहला गैजेट: डोनट जैसा होगा डिजाइन, बिना स्क्रीन के करेगा काम; जानें कब होगी लॉन्चिंग. OpenAI First AI Speaker ChatGPT Device Launch Date Price Jony Ive 2027",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "ओपनएआई का पहला गैजेट: डोनट जैसा होगा डिजाइन, बिना स्क्रीन के करेगा काम; जानें कब होगी लॉन्चिंग",
+          "canonical_url": "https://www.amarujala.com/technology/gadgets/openai-first-hardware-ai-device-speaker-design-price-launch-timeline-details-unveiled-2026-12-18",
+          "published_at": "2026-12-17T22:31:59Z",
+          "focus_summary": "OpenAI First AI Speaker ChatGPT Device Launch Date Price Jony Ive 2027",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:39.181094Z"
+    },
+    {
+      "event_id": "evt_da872ffe8c",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "व्हाट्सएप पर कंपनी की मनमानी: म्यूज को लॉन्च कर रोका दूसरे एआई एजेंट्स का रास्ता, मेटा को बुलाएगी सरकार",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "व्हाट्सएप",
+        "कंपनी",
+        "मनमानी",
+        "म्यूज",
+        "लॉन्च",
+        "रोका"
+      ],
+      "consensus_brief": [
+        {
+          "text": "सरकार व्हाट्सएप पर दूसरी कंपनियों के एआई असिस्टेंट रोकने के मामले में मेटा को बुलाएगी। आईटी मंत्री अश्विनी वैष्णव ने कंपनी की नीति को 'प्रतिबंधात्मक' बताया। मेटा ने बुधवार को भारत में अपना एआई एजेंट 'म्यूज' लॉन्च किया।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "व्हाट्सएप पर कंपनी की मनमानी: म्यूज को लॉन्च कर रोका दूसरे एआई एजेंट्स का रास्ता, मेटा को बुलाएगी सरकार. सरकार व्हाट्सएप पर दूसरी कंपनियों के एआई असिस्टेंट रोकने के मामले में मेटा को बुलाएगी। आईटी मंत्री अश्विनी वैष्णव न",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "व्हाट्सएप पर कंपनी की मनमानी: म्यूज को लॉन्च कर रोका दूसरे एआई एजेंट्स का रास्ता, मेटा को बुलाएगी सरकार",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/whatsapp-ai-ban-govt-to-question-meta-over-rival-ai-agents-2026-12-18",
+          "published_at": "2026-12-17T23:19:12Z",
+          "focus_summary": "सरकार व्हाट्सएप पर दूसरी कंपनियों के एआई असिस्टेंट रोकने के मामले में मेटा को बुलाएगी। आईटी मंत्री अश्विनी वैष्णव ने कंपनी की नीति को 'प्रतिबंधात्मक' बताया। मेटा ने बुधवार को भारत में अपना एआई एजेंट 'म्यूज' लॉन्च किया।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:38.904670Z"
+    },
+    {
+      "event_id": "evt_a91e3c8d75",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस एप: एआई बताएगा शेयर बाजार का हाल, एपल स्टॉक से कैसे है अलग?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "गूगल",
+        "आईफोन",
+        "लॉन्च",
+        "फाइनेंस",
+        "एआई",
+        "बताएगा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Google Finance App iOS Launch AI Stock Market Research difference apple stocks गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस एप: एआई बताएगा किस शेयर में क्या हो रहा है, एपल स्टॉक से कैसे है अलग?",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस एप: एआई बताएगा शेयर बाजार का हाल, एपल स्टॉक से कैसे है अलग?. Google Finance App iOS Launch AI Stock Market Research difference apple stocks गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस एप: एआई बताएगा शेयर बाजार का हाल, एपल स्टॉक से कैसे है अलग?",
+          "canonical_url": "https://www.amarujala.com/technology/mobile-apps/google-finance-app-ios-launch-ai-stock-market-research-difference-apple-stocks-2026-12-18",
+          "published_at": "2026-12-18T00:12:49Z",
+          "focus_summary": "Google Finance App iOS Launch AI Stock Market Research difference apple stocks गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस एप: एआई बताएगा किस शेयर में क्या हो रहा है, एपल स्टॉक से कैसे है अलग?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:38.811440Z"
+    },
+    {
+      "event_id": "evt_3aa9987f18",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "क्लाउड से निकलकर फर्श पर उतरा AI: लास वेगास में नाचते, डिब्बे उठाते और ड्रिंक पहुंचाते दिखे रोबोट",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "क्लाउड",
+        "निकलकर",
+        "फर्श",
+        "उतरा",
+        "लास",
+        "वेगास"
+      ],
+      "consensus_brief": [
+        {
+          "text": "लास वेगास के AWS re:Invent में रोबोट चलते, नाचते और काम करते दिखे। इस बार सम्मेलन का सबसे बड़ा विषय 'फिजिकल एआई' रहा। रोबोट डिब्बे उठाते, ड्रिंक पहुंचाते और लोगों से बात करते नजर आए। विशेषज्ञ मानते हैं कि फैक्ट्री और गोदाम का काम इससे बदल सकता है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "क्लाउड से निकलकर फर्श पर उतरा AI: लास वेगास में नाचते, डिब्बे उठाते और ड्रिंक पहुंचाते दिखे रोबोट. लास वेगास के AWS re:Invent में रोबोट चलते, नाचते और काम करते दिखे। इस बार सम्मेलन का सबसे बड़ा विषय 'फिजिकल एआई' रहा। रोब",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "क्लाउड से निकलकर फर्श पर उतरा AI: लास वेगास में नाचते, डिब्बे उठाते और ड्रिंक पहुंचाते दिखे रोबोट",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/physical-ai-robots-walk-dance-and-work-at-aws-re-invent-2026-12-18",
+          "published_at": "2026-12-18T01:08:21Z",
+          "focus_summary": "लास वेगास के AWS re:Invent में रोबोट चलते, नाचते और काम करते दिखे। इस बार सम्मेलन का सबसे बड़ा विषय 'फिजिकल एआई' रहा। रोबोट डिब्बे उठाते, ड्रिंक पहुंचाते और लोगों से बात करते नजर आए। विशेषज्ञ मानते हैं कि फैक्ट्री और गोदाम का काम इससे बदल सकता है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:38.710382Z"
+    },
+    {
+      "event_id": "evt_27b8c8e823",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "साइबर अटैक 2026: इस साल बैंक, अस्पताल और टेक कंपनियां बनीं हैकर्स का निशाना, इन हमलों से कितना हुआ नुकसान?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "साइबर",
+        "अटैक",
+        "बैंक",
+        "अस्पताल",
+        "टेक",
+        "कंपनियां"
+      ],
+      "consensus_brief": [
+        {
+          "text": "year ender 2026 biggest cyber attacks and data breaches in india and world साल 2026 में साइबर हमलों ने बैंक, अस्पताल, टेक कंपनियों और सरकारी सिस्टम तक को निशाना बनाया।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "साइबर अटैक 2026: इस साल बैंक, अस्पताल और टेक कंपनियां बनीं हैकर्स का निशाना, इन हमलों से कितना हुआ नुकसान?. year ender 2026 biggest cyber attacks and data breaches in india and world साल 2026 में साइबर हमलों ने बैंक, अस्",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "साइबर अटैक 2026: इस साल बैंक, अस्पताल और टेक कंपनियां बनीं हैकर्स का निशाना, इन हमलों से कितना हुआ नुकसान?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/year-ender-2026-biggest-cyber-attacks-and-data-breaches-in-india-and-world-2026-12-18",
+          "published_at": "2026-12-19T01:30:04Z",
+          "focus_summary": "year ender 2026 biggest cyber attacks and data breaches in india and world साल 2026 में साइबर हमलों ने बैंक, अस्पताल, टेक कंपनियों और सरकारी सिस्टम तक को निशाना बनाया।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:38.630287Z"
+    },
+    {
+      "event_id": "evt_c0b2515157",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "जेमिनी हीलियम: कोडिंग का खर्च घटाएगा गूगल का यह नया AI मॉडल, दोगुनी रफ्तार से करेगा काम; कैसे करें इस्तेमाल?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "जेमिनी",
+        "हीलियम",
+        "कोडिंग",
+        "खर्च",
+        "घटाएगा",
+        "गूगल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "गूगल ने जेमिनी हीलियम पेश किया है। कोडिंग खर्च 20 से 30 प्रतिशत तक घट सकता है। कोडिंग इंटरैक्शन दोगुनी तेजी से पूरे होंगे। कई काम एक साथ संभाल सकेगा एक्सेस।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "जेमिनी हीलियम: कोडिंग का खर्च घटाएगा गूगल का यह नया AI मॉडल, दोगुनी रफ्तार से करेगा काम; कैसे करें इस्तेमाल?. गूगल ने जेमिनी हीलियम पेश किया है। कोडिंग खर्च 20 से 30 प्रतिशत तक घट सकता है। कोडिंग इंटरैक्शन दोगुनी तेजी से",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "जेमिनी हीलियम: कोडिंग का खर्च घटाएगा गूगल का यह नया AI मॉडल, दोगुनी रफ्तार से करेगा काम; कैसे करें इस्तेमाल?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/google-launches-gemini-helium-cuts-coding-costs-by-up-30-works-twice-fast-2026-12-19",
+          "published_at": "2026-12-19T03:05:12Z",
+          "focus_summary": "गूगल ने जेमिनी हीलियम पेश किया है। कोडिंग खर्च 20 से 30 प्रतिशत तक घट सकता है। कोडिंग इंटरैक्शन दोगुनी तेजी से पूरे होंगे। कई काम एक साथ संभाल सकेगा एक्सेस।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:38.525312Z"
+    },
+    {
+      "event_id": "evt_6165254dc4",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "गूगल का बड़ा समझौता: अब बच्चों के लिए गूगल सर्च होगा एआई-फ्री, नहीं दिखेंगे ओवरव्यू और जेमिनी; क्या है मामला?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "गूगल",
+        "बड़ा",
+        "समझौता",
+        "बच्चों",
+        "सर्च",
+        "एआई"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अब गूगल पर बच्चों के लिए एआई-फ्री सर्च मिलेगा। गूगल और अमेरिकी एफटीसी में समझौता हुआ। कंपनी पर एक अरब डॉलर का जुर्माना भी लगा। एआई ओवरव्यू और जेमिनी का ऑप्शन अब होगा बंद।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "गूगल का बड़ा समझौता: अब बच्चों के लिए गूगल सर्च होगा एआई-फ्री, नहीं दिखेंगे ओवरव्यू और जेमिनी; क्या है मामला?. अब गूगल पर बच्चों के लिए एआई-फ्री सर्च मिलेगा। गूगल और अमेरिकी एफटीसी में समझौता हुआ। कंपनी पर एक अरब डॉलर का",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "गूगल का बड़ा समझौता: अब बच्चों के लिए गूगल सर्च होगा एआई-फ्री, नहीं दिखेंगे ओवरव्यू और जेमिनी; क्या है मामला?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/google-offer-ai-free-search-for-kids-faces-1-billion-privacy-penalty-2026-12-19",
+          "published_at": "2026-12-19T03:42:57Z",
+          "focus_summary": "अब गूगल पर बच्चों के लिए एआई-फ्री सर्च मिलेगा। गूगल और अमेरिकी एफटीसी में समझौता हुआ। कंपनी पर एक अरब डॉलर का जुर्माना भी लगा। एआई ओवरव्यू और जेमिनी का ऑप्शन अब होगा बंद।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:38.415008Z"
+    },
+    {
+      "event_id": "evt_d67c56e50b",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "वायरल वीडियो: गेमर्स से मिलने पहुंचीं काशवी को फैंस की भीड़ ने घेरा, स्काउट को लेकर हुआ सवाल तो मिला ऐसा जवाब",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "वायरल",
+        "वीडियो",
+        "गेमर्स",
+        "मिलने",
+        "पहुंचीं",
+        "काशवी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "गेमर काशवी बीते कुछ दिनों से स्काउट की वजह से चर्चा में हैं। हाल ही में स्काउट शो बिग बॉस 20 में टॉप 3 कंटेस्टेंट में अपनी जगह बना चुके हैं। अब काशवी के कुछ वीडियोज सामने आए हैं, जिनमें वे स्काउट पर बात करती नजर आ रही हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "वायरल वीडियो: गेमर्स से मिलने पहुंचीं काशवी को फैंस की भीड़ ने घेरा, स्काउट को लेकर हुआ सवाल तो मिला ऐसा जवाब. गेमर काशवी बीते कुछ दिनों से स्काउट की वजह से चर्चा में हैं। हाल ही में स्काउट शो बिग बॉस 20 में टॉप 3 कंटेस्",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "वायरल वीडियो: गेमर्स से मिलने पहुंचीं काशवी को फैंस की भीड़ ने घेरा, स्काउट को लेकर हुआ सवाल तो मिला ऐसा जवाब",
+          "canonical_url": "https://www.amarujala.com/entertainment/bigg-boss-20-scout-op-girlfriend-kashvi-mobbed-by-fans-at-event-says-he-will-win-the-show-2026-12-18",
+          "published_at": "2026-12-18T05:23:44Z",
+          "focus_summary": "गेमर काशवी बीते कुछ दिनों से स्काउट की वजह से चर्चा में हैं। हाल ही में स्काउट शो बिग बॉस 20 में टॉप 3 कंटेस्टेंट में अपनी जगह बना चुके हैं। अब काशवी के कुछ वीडियोज सामने आए हैं, जिनमें वे स्काउट पर बात करती नजर आ रही हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:38.285627Z"
+    },
+    {
+      "event_id": "evt_86260de825",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "सोहा अली खान: बेटी इनाया को क्यों लाइमलाइट से दूर रखती हैं अभिनेत्री? एआई और सोशल मीडिया को लेकर कही ये बात",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सोहा",
+        "अली",
+        "खान",
+        "बेटी",
+        "इनाया",
+        "लाइमलाइट"
+      ],
+      "consensus_brief": [
+        {
+          "text": "सोहा अली खान हाल ही में दिल्ली में हुए एक इवेंट का हिस्सा बनीं। इवेंट में अभिनेत्री मदरहुड की चुनौतियों को लेकर बात की। साथ ही सोहा ने बच्चों की प्राइवेसी को लेकर चिंता जताई।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "सोहा अली खान: बेटी इनाया को क्यों लाइमलाइट से दूर रखती हैं अभिनेत्री? एआई और सोशल मीडिया को लेकर कही ये बात. सोहा अली खान हाल ही में दिल्ली में हुए एक इवेंट का हिस्सा बनीं। इवेंट में अभिनेत्री मदरहुड की चुनौतियों को लेकर",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "सोहा अली खान: बेटी इनाया को क्यों लाइमलाइट से दूर रखती हैं अभिनेत्री? एआई और सोशल मीडिया को लेकर कही ये बात",
+          "canonical_url": "https://www.amarujala.com/entertainment/soha-ali-khan-reveals-why-she-keep-her-daughter-inaaya-away-from-public-eye-2026-12-19",
+          "published_at": "2026-12-19T03:28:29Z",
+          "focus_summary": "सोहा अली खान हाल ही में दिल्ली में हुए एक इवेंट का हिस्सा बनीं। इवेंट में अभिनेत्री मदरहुड की चुनौतियों को लेकर बात की। साथ ही सोहा ने बच्चों की प्राइवेसी को लेकर चिंता जताई।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:38.182032Z"
+    },
+    {
+      "event_id": "evt_3bf8f6524c",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "अरिजीत सिंह: गायक का अहमदाबाद कॉन्सर्ट क्यों हुआ पोस्टपोन? क्या पुराने टिकट से मिलेगी एंट्री, जानें कब होगा शो",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अरिजीत",
+        "सिंह",
+        "गायक",
+        "अहमदाबाद",
+        "कॉन्सर्ट",
+        "हुआ"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अरिजीत सिंह का अहमदाबाद कॉन्सर्ट अब जनवरी के आखिर में होगा। वाइब्रेंट गुजरात ग्लोबल समिट के चलते कॉन्सर्ट को आगे बढ़ा दिया गया। ऐसे में अब कई लोगों का सवाल है कि पुराने टिकट क्या उन्हें एंट्री मिलेगी या नहीं। आइए जानते हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "अरिजीत सिंह: गायक का अहमदाबाद कॉन्सर्ट क्यों हुआ पोस्टपोन? क्या पुराने टिकट से मिलेगी एंट्री, जानें कब होगा शो. अरिजीत सिंह का अहमदाबाद कॉन्सर्ट अब जनवरी के आखिर में होगा। वाइब्रेंट गुजरात ग्लोबल समिट के चलते कॉन्सर्ट को",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "अरिजीत सिंह: गायक का अहमदाबाद कॉन्सर्ट क्यों हुआ पोस्टपोन? क्या पुराने टिकट से मिलेगी एंट्री, जानें कब होगा शो",
+          "canonical_url": "https://www.amarujala.com/entertainment/arijit-singh-ahmedabad-concert-rescheduled-due-to-vibrant-gujarat-summit-clash-know-new-date-2026-12-19",
+          "published_at": "2026-12-19T04:05:19Z",
+          "focus_summary": "अरिजीत सिंह का अहमदाबाद कॉन्सर्ट अब जनवरी के आखिर में होगा। वाइब्रेंट गुजरात ग्लोबल समिट के चलते कॉन्सर्ट को आगे बढ़ा दिया गया। ऐसे में अब कई लोगों का सवाल है कि पुराने टिकट क्या उन्हें एंट्री मिलेगी या नहीं। आइए जानते हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:38.085953Z"
+    },
+    {
+      "event_id": "evt_d98327c6d4",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "नागार्जुन: बेटे नागा चैतन्य और सामंथा के तलाक से टूट गए थे अभिनेता? पहली बार बयां किया दर्द",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नागार्जुन",
+        "बेटे",
+        "नागा",
+        "चैतन्य",
+        "सामंथा",
+        "तलाक"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नागार्जुन अक्किनेनी ने हाल ही में अपनी पहली शादी को लेकर बात की। इसके साथ ही उन्होंने नागा चैतन्य और सामंथा के अलग होने पर भी प्रतिक्रिया दी। नागार्जुन ने बताया कि बेटे का तलाक जब फाइनल हुआ तो किसी भी पिता की तरह उन्हें भी बहुत तकलीफ हुई।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "नागार्जुन: बेटे नागा चैतन्य और सामंथा के तलाक से टूट गए थे अभिनेता? पहली बार बयां किया दर्द. नागार्जुन अक्किनेनी ने हाल ही में अपनी पहली शादी को लेकर बात की। इसके साथ ही उन्होंने नागा चैतन्य और सामंथा के अलग होने पर भी प",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "नागार्जुन: बेटे नागा चैतन्य और सामंथा के तलाक से टूट गए थे अभिनेता? पहली बार बयां किया दर्द",
+          "canonical_url": "https://www.amarujala.com/entertainment/nagarjuna-akkineni-spoke-about-naga-chaitanya-and-samantha-ruth-prabhu-divorce-2026-12-19",
+          "published_at": "2026-12-19T05:18:10Z",
+          "focus_summary": "नागार्जुन अक्किनेनी ने हाल ही में अपनी पहली शादी को लेकर बात की। इसके साथ ही उन्होंने नागा चैतन्य और सामंथा के अलग होने पर भी प्रतिक्रिया दी। नागार्जुन ने बताया कि बेटे का तलाक जब फाइनल हुआ तो किसी भी पिता की तरह उन्हें भी बहुत तकलीफ हुई।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:38.005418Z"
+    },
+    {
+      "event_id": "evt_2b9ffe943a",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "काजी तौसीफ: बिग बॉस 20 के फाइनलिस्ट काजी तौकीर के भाई को लगा करंट? वीडियो वायरल; जानें कैसे हुआ हादसा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "काजी",
+        "तौसीफ",
+        "बिग",
+        "बॉस",
+        "फाइनलिस्ट",
+        "तौकीर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "‘बिग बॉस 20’ के फिनाले का फैंस को बेसब्री से इंतजार है। सभी प्रतिभागियों के घरवाले उनके लिए वोट एकत्रित करने में लगे हैं। हाल ही में काजी तौकीर के भाई काजी तौसीफ के साथ एक फैन इवेंट के दौरान हादसा हो गया।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "काजी तौसीफ: बिग बॉस 20 के फाइनलिस्ट काजी तौकीर के भाई को लगा करंट? वीडियो वायरल; जानें कैसे हुआ हादसा. ‘बिग बॉस 20’ के फिनाले का फैंस को बेसब्री से इंतजार है। सभी प्रतिभागियों के घरवाले उनके लिए वोट एकत्रित करने में लगे",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "काजी तौसीफ: बिग बॉस 20 के फाइनलिस्ट काजी तौकीर के भाई को लगा करंट? वीडियो वायरल; जानें कैसे हुआ हादसा",
+          "canonical_url": "https://www.amarujala.com/entertainment/television/bigg-boss-20-finalist-qazi-touqeer-brother-qazi-touseef-got-electric-shock-in-a-fan-event-2026-12-19",
+          "published_at": "2026-12-19T05:40:56Z",
+          "focus_summary": "‘बिग बॉस 20’ के फिनाले का फैंस को बेसब्री से इंतजार है। सभी प्रतिभागियों के घरवाले उनके लिए वोट एकत्रित करने में लगे हैं। हाल ही में काजी तौकीर के भाई काजी तौसीफ के साथ एक फैन इवेंट के दौरान हादसा हो गया।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:37.913499Z"
+    },
+    {
+      "event_id": "evt_e6a46ca949",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "करीना कपूर: बच्चों संग एक्ट्रेस निकलीं विंटर वेकेशन मनाने, एयरपोर्ट लुक देख हैरान हुए फैंस",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "करीना",
+        "कपूर",
+        "बच्चों",
+        "संग",
+        "एक्ट्रेस",
+        "निकलीं"
+      ],
+      "consensus_brief": [
+        {
+          "text": "करीना कपूर अपने बच्चों के एनुअल फंक्शन के बाद हॉलीडे पर निकल चुकी हैं। एक्ट्रेस को पति सैफ और बच्चों के साथ एयरपोर्ट पर जाता हुआ स्पॉट किया गया। इस वायरल वीडियो पर यूजर्स ने भी मजेदार कमेंट किये।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "करीना कपूर: बच्चों संग एक्ट्रेस निकलीं विंटर वेकेशन मनाने, एयरपोर्ट लुक देख हैरान हुए फैंस. करीना कपूर अपने बच्चों के एनुअल फंक्शन के बाद हॉलीडे पर निकल चुकी हैं। एक्ट्रेस को पति सैफ और बच्चों के साथ एयरपोर्ट पर जाता हुआ",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "करीना कपूर: बच्चों संग एक्ट्रेस निकलीं विंटर वेकेशन मनाने, एयरपोर्ट लुक देख हैरान हुए फैंस",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/kareena-kapoor-spotted-in-airport-with-saif-ali-khan-and-children-video-gone-viral-2026-12-19",
+          "published_at": "2026-12-19T06:42:58Z",
+          "focus_summary": "करीना कपूर अपने बच्चों के एनुअल फंक्शन के बाद हॉलीडे पर निकल चुकी हैं। एक्ट्रेस को पति सैफ और बच्चों के साथ एयरपोर्ट पर जाता हुआ स्पॉट किया गया। इस वायरल वीडियो पर यूजर्स ने भी मजेदार कमेंट किये।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:37.767238Z"
+    },
+    {
+      "event_id": "evt_67402f61f2",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "नोरा फतेही: कोर्ट में हुई परेशानी का जिक्र करना अभिनेत्री को पड़ा भारी? अर्जी से हटाना पड़ा ये हिस्सा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "पड़ा",
+        "नोरा",
+        "फतेही",
+        "कोर्ट",
+        "हुई",
+        "परेशानी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नोरा फतेही को कोर्ट में सुनवाई के दौरान अदालत ने निर्देश दिए हैं। कोर्ट ने अभिनेत्री के वकील से अर्जी में मौजूद उस हिस्से को हटाने के लिए कहा, जिसमें अदालत परिसर में उनके साथ कथित तौर पर हुई बदसलूकी का जिक्र था।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "नोरा फतेही: कोर्ट में हुई परेशानी का जिक्र करना अभिनेत्री को पड़ा भारी? अर्जी से हटाना पड़ा ये हिस्सा. नोरा फतेही को कोर्ट में सुनवाई के दौरान अदालत ने निर्देश दिए हैं। कोर्ट ने अभिनेत्री के वकील से अर्जी में मौजूद उस हि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "नोरा फतेही: कोर्ट में हुई परेशानी का जिक्र करना अभिनेत्री को पड़ा भारी? अर्जी से हटाना पड़ा ये हिस्सा",
+          "canonical_url": "https://www.amarujala.com/entertainment/nora-fatehi-delhi-rouse-avenue-court-says-delete-portion-related-allegations-police-and-lawyers-mcoca-case-2026-12-19",
+          "published_at": "2026-12-19T06:42:14Z",
+          "focus_summary": "नोरा फतेही को कोर्ट में सुनवाई के दौरान अदालत ने निर्देश दिए हैं। कोर्ट ने अभिनेत्री के वकील से अर्जी में मौजूद उस हिस्से को हटाने के लिए कहा, जिसमें अदालत परिसर में उनके साथ कथित तौर पर हुई बदसलूकी का जिक्र था।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:37.662961Z"
+    },
+    {
+      "event_id": "evt_14f2191d24",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "बच्चे",
+        "जानकारी",
+        "स्कूल",
+        "छिपाई",
+        "मां"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये. अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
+          "canonical_url": "https://www.amarujala.com/world/us-school-kept-childs-gender-identity-secret-from-mother-after-long-legal-battle-she-wins-1-80-crore-2026-12-19",
+          "published_at": "2026-12-19T02:09:29Z",
+          "focus_summary": "अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:37.542379Z"
+    },
+    {
+      "event_id": "evt_0f82cbccdf",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका: बीमा कंपनी के सीईओ की हत्या के दोषी लुइगी मैंगियोन को 35 साल की जेल, कोर्ट में भावुक हुआ परिवार",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "बीमा",
+        "कंपनी",
+        "सीईओ",
+        "हत्या",
+        "दोषी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका की एक संघीय अदालत ने यूनाइटेडहेल्थकेयर के सीईओ ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और पांच महीने जेल की सजा सुनाई है। जानें सुनवाई के दौरान कोर्ट में क्या हुआ।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "अमेरिका: बीमा कंपनी के सीईओ की हत्या के दोषी लुइगी मैंगियोन को 35 साल की जेल, कोर्ट में भावुक हुआ परिवार. अमेरिका की एक संघीय अदालत ने यूनाइटेडहेल्थकेयर के सीईओ ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "अमेरिका: बीमा कंपनी के सीईओ की हत्या के दोषी लुइगी मैंगियोन को 35 साल की जेल, कोर्ट में भावुक हुआ परिवार",
+          "canonical_url": "https://www.amarujala.com/world/us-news-unitedhealthcare-ceo-brian-thompson-murder-luigi-mangione-gets-35-years-in-prison-2026-12-19",
+          "published_at": "2026-12-19T02:10:31Z",
+          "focus_summary": "अमेरिका की एक संघीय अदालत ने यूनाइटेडहेल्थकेयर के सीईओ ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और पांच महीने जेल की सजा सुनाई है। जानें सुनवाई के दौरान कोर्ट में क्या हुआ।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:37.431601Z"
+    },
+    {
+      "event_id": "evt_938770905d",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "नौकरी",
+        "निकाले",
+        "फुटबॉल",
+        "कोच",
+        "बिना"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?. अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
+          "canonical_url": "https://www.amarujala.com/world/fired-college-football-coaches-to-earn-433-crore-rupees-without-working-after-getting-buyout-payouts-2026-12-19",
+          "published_at": "2026-12-19T02:33:59Z",
+          "focus_summary": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:37.327262Z"
+    },
+    {
+      "event_id": "evt_0b8b85e208",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "ट्रेड डील: 'व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक', ट्रंप ने क्यों दी ये चेतावनी?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ट्रेड",
+        "डील",
+        "व्यापार",
+        "समझौता",
+        "हुआ",
+        "दक्षिण"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ट्रेड डील: व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक? ट्रंप ने दी चेतावनी",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "ट्रेड डील: 'व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक', ट्रंप ने क्यों दी ये चेतावनी?. ट्रेड डील: व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक? ट्रंप ने दी चेतावनी",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "ट्रेड डील: 'व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक', ट्रंप ने क्यों दी ये चेतावनी?",
+          "canonical_url": "https://www.amarujala.com/world/donald-trump-threatens-to-pull-us-troops-from-south-korea-unless-two-countries-reach-on-trade-deal-2026-12-19",
+          "published_at": "2026-12-19T02:37:07Z",
+          "focus_summary": "ट्रेड डील: व्यापार समझौता नहीं हुआ तो दक्षिण कोरिया छोड़ देंगे अमेरिकी सैनिक? ट्रंप ने दी चेतावनी",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:37.217193Z"
+    },
+    {
+      "event_id": "evt_caf1b00f98",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "कौन संभालेगा यूएन की कमान?: गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कौन",
+        "संभालेगा",
+        "यूएन",
+        "कमान",
+        "गुटेरेस",
+        "महासचिव"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कौन संभालेगा यूएन की कमान?: गुतारेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख? UN Security Council agrees to senior UN official as caretaker after failing to pick new leader",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "कौन संभालेगा यूएन की कमान?: गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?. कौन संभालेगा यूएन की कमान?: गुतारेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख? U",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "कौन संभालेगा यूएन की कमान?: गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?",
+          "canonical_url": "https://www.amarujala.com/world/un-security-council-agrees-to-senior-un-official-as-caretaker-after-failing-to-pick-new-leader-2026-12-19",
+          "published_at": "2026-12-19T02:40:24Z",
+          "focus_summary": "कौन संभालेगा यूएन की कमान?: गुतारेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख? UN Security Council agrees to senior UN official as caretaker after failing to pick new leader",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:37.106998Z"
+    },
+    {
+      "event_id": "evt_ac636916f4",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "इस्राइल",
+        "आइजेनकोट",
+        "बोले",
+        "हमास",
+        "इस्लामिक",
+        "जिहाद"
+      ],
+      "consensus_brief": [
+        {
+          "text": "'War objective to dismantle Hamas, Islamic Jihad not yet achieved': Israeli PM Eisenkot; IDF struck suspects - इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?. 'War objective to dismantle Hamas, Islamic Jihad not yet achieved': Israeli PM Eisenkot; IDF struck suspects",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?",
+          "canonical_url": "https://www.amarujala.com/world/war-objective-to-dismantle-hamas-islamic-jihad-not-yet-achieved-israeli-pm-eisenkot-idf-struck-suspects-2026-12-19",
+          "published_at": "2026-12-19T02:47:23Z",
+          "focus_summary": "'War objective to dismantle Hamas, Islamic Jihad not yet achieved': Israeli PM Eisenkot; IDF struck suspects - इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:36.995195Z"
+    },
+    {
+      "event_id": "evt_26e3236b5a",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "यूएसए: ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "अमेरिका",
+        "ईरान",
+        "भू-राजनीति",
+        "यूएसए",
+        "शिकंजा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका: ईरान से तेल व्यापार को लेकर यूएस का कड़ा रुख, भारत-चीन और पाकिस्तान की कंपनियों पर लगाया प्रतिबंध",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "यूएसए: ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?. अमेरिका: ईरान से तेल व्यापार को लेकर यूएस का कड़ा रुख, भारत-चीन और पाकिस्तान की कंपनियों पर लगाया प्रतिबंध",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "यूएसए: ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?",
+          "canonical_url": "https://www.amarujala.com/world/usa-sanctions-firms-of-india-china-pakistan-for-iran-oil-trade-2026-12-19",
+          "published_at": "2026-12-19T03:14:35Z",
+          "focus_summary": "अमेरिका: ईरान से तेल व्यापार को लेकर यूएस का कड़ा रुख, भारत-चीन और पाकिस्तान की कंपनियों पर लगाया प्रतिबंध",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:36.890990Z"
+    },
+    {
+      "event_id": "evt_76ca04c609",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "शोएब अख़्तर ने विराट कोहली से की 100 शतक बनाने की अपील, बताया- सचिन के बारे में ड्रेसिंग रूम में क्या हिदायत थी?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "शोएब",
+        "अख़्तर",
+        "विराट",
+        "कोहली",
+        "शतक",
+        "अपील"
+      ],
+      "consensus_brief": [
+        {
+          "text": "सचिन तेंदुलकर के लिए पाकिस्तानी ड्रेसिंग रूम में थी ख़ास हिदायत, विराट कोहली को 100 शतक बनाने की सलाह और जसप्रीत बुमराह पर शोएब अख़्तर की राय. दुबई में उन्होंने और क्या-क्या कहा?",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "शोएब अख़्तर ने विराट कोहली से की 100 शतक बनाने की अपील, बताया- सचिन के बारे में ड्रेसिंग रूम में क्या हिदायत थी?. सचिन तेंदुलकर के लिए पाकिस्तानी ड्रेसिंग रूम में थी ख़ास हिदायत, विराट कोहली को 100 शतक बनाने की सलाह और ज",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "शोएब अख़्तर ने विराट कोहली से की 100 शतक बनाने की अपील, बताया- सचिन के बारे में ड्रेसिंग रूम में क्या हिदायत थी?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c87525n9qpgdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T15:28:51Z",
+          "focus_summary": "सचिन तेंदुलकर के लिए पाकिस्तानी ड्रेसिंग रूम में थी ख़ास हिदायत, विराट कोहली को 100 शतक बनाने की सलाह और जसप्रीत बुमराह पर शोएब अख़्तर की राय. दुबई में उन्होंने और क्या-क्या कहा?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:36.773671Z"
+    },
+    {
+      "event_id": "evt_1e14b1fdad",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "दुनिया",
+        "अनोखी",
+        "सर्जरी",
+        "तीन",
+        "बच्चे",
+        "फेफड़ा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बच्ची जन्म से ही सांस लेने के लिए संघर्ष कर रही थी. पांच महीने से डॉक्टरों को एक ऐसे डोनर की तलाश थी जिसका फेफड़ा लगाया जा सके.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया. बच्ची जन्म से ही सांस लेने के लिए संघर्ष कर रही थी. पांच महीने से डॉक्टरों को एक ऐसे डोनर की तलाश थी जिसका फेफड़ा लगाया जा सके.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c6n909lqp4g5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T02:14:35Z",
+          "focus_summary": "बच्ची जन्म से ही सांस लेने के लिए संघर्ष कर रही थी. पांच महीने से डॉक्टरों को एक ऐसे डोनर की तलाश थी जिसका फेफड़ा लगाया जा सके.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:36.677743Z"
+    },
+    {
+      "event_id": "evt_463a05e2e4",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "तमिलनाडु के सीएम विजय पर भ्रष्टाचार का आरोप, एक फ़ोन कॉल जिस पर बढ़ा सियासी घमासान",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "तमिलनाडु",
+        "सीएम",
+        "विजय",
+        "भ्रष्टाचार",
+        "आरोप",
+        "फ़ोन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "तमिलनाडु के मुख्यमंत्री विजय सरकार बनाने के छह महीने के भीतर ही एक विवाद में घिर गए हैं. चेन्नई के पोरूर में उनकी ज़मीन के लिए नो ऑब्जेक्शन सर्टिफ़िकेट (एनओसी) दिए जाने पर अदालत ने कुछ टिप्पणियां की हैं. इसके बाद विपक्षी दल आरोप लगा रहे हैं.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "तमिलनाडु के सीएम विजय पर भ्रष्टाचार का आरोप, एक फ़ोन कॉल जिस पर बढ़ा सियासी घमासान. तमिलनाडु के मुख्यमंत्री विजय सरकार बनाने के छह महीने के भीतर ही एक विवाद में घिर गए हैं. चेन्नई के पोरूर में उनकी ज़मीन के लिए नो ऑब्जेक",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "तमिलनाडु के सीएम विजय पर भ्रष्टाचार का आरोप, एक फ़ोन कॉल जिस पर बढ़ा सियासी घमासान",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmy0ee0zedn9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T02:59:36Z",
+          "focus_summary": "तमिलनाडु के मुख्यमंत्री विजय सरकार बनाने के छह महीने के भीतर ही एक विवाद में घिर गए हैं. चेन्नई के पोरूर में उनकी ज़मीन के लिए नो ऑब्जेक्शन सर्टिफ़िकेट (एनओसी) दिए जाने पर अदालत ने कुछ टिप्पणियां की हैं. इसके बाद विपक्षी दल आरोप लगा रहे हैं.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:36.578089Z"
+    },
+    {
+      "event_id": "evt_a8102d1c24",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "सोहराबुद्दीन शेख़ कथित फ़र्ज़ी एनकाउंटर मामला: सुप्रीम कोर्ट में सुनवाई और गवाहों के पलटने का असर",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सोहराबुद्दीन शेख़",
+        "सुप्रीम कोर्ट",
+        "फ़र्ज़ी एनकाउंटर",
+        "बीबीसी हिंदी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "सोहराबुद्दीन शेख़ के कथित फ़र्ज़ी एनकाउंटर का मामला क़रीब 21 साल तक चला, जिसमें सुप्रीम कोर्ट ने हाल ही में जांच पर कड़ी टिप्पणियां करते हुए अपना फ़ैसला सुरक्षित रख लिया है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "सोहराबुद्दीन शेख़ के कथित फ़र्ज़ी एनकाउंटर का मामला क़रीब 21 साल तक चला.",
+              "verified": true
+            },
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "हाल ही में सुप्रीम कोर्ट ने जांच पर सख़्त मौखिक टिप्पणियां कीं और अपना फ़ैसला सुरक्षित रख लिया.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "सोहराबुद्दीन मामला: सुप्रीम कोर्ट के सवाल और 92 गवाहों के अपने बयान से पलटने का अभियुक्तों के बरी होने में क्या असर पड़ा",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cm4gngdnwy83o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T01:24:12Z",
+          "focus_summary": "सोहराबुद्दीन शेख़ के 21 साल पुराने कथित फ़र्ज़ी एनकाउंटर मामले में सुप्रीम कोर्ट की टिप्पणियों और गवाहों के बरी होने पर प्रभाव की पड़ताल।",
+          "unique_detail": "92 गवाहों के अपने बयान से पलटने का अभियुक्तों के बरी होने पर पड़े असर की जांच की गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:35.681813Z"
+    },
+    {
+      "event_id": "evt_f3069765f6",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "मोहन भागवत ने शादी और बच्चे पैदा करने को लेकर ऐसा क्या कहा कि विपक्षी नेताओं ने उठाए सवाल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मोहन",
+        "भागवत",
+        "शादी",
+        "बच्चे",
+        "पैदा",
+        "लेकर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "शादी और बच्चे पैदा करने को लेकर आरएसएस प्रमुख मोहन भागवत ने एक कार्यक्रम में सलाह दी जिस पर विपक्षी पार्टियों ने सवाल खड़े किए हैं.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "मोहन भागवत ने शादी और बच्चे पैदा करने को लेकर ऐसा क्या कहा कि विपक्षी नेताओं ने उठाए सवाल. शादी और बच्चे पैदा करने को लेकर आरएसएस प्रमुख मोहन भागवत ने एक कार्यक्रम में सलाह दी जिस पर विपक्षी पार्टियों ने सवाल खड़े किए है",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "मोहन भागवत ने शादी और बच्चे पैदा करने को लेकर ऐसा क्या कहा कि विपक्षी नेताओं ने उठाए सवाल",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cwvg2gdp9k81o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T04:31:26Z",
+          "focus_summary": "शादी और बच्चे पैदा करने को लेकर आरएसएस प्रमुख मोहन भागवत ने एक कार्यक्रम में सलाह दी जिस पर विपक्षी पार्टियों ने सवाल खड़े किए हैं.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:34.354627Z"
+    },
+    {
+      "event_id": "evt_b8ae8622a2",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "पंजाब में कांग्रेस नेता कमल किशोर शर्मा की हत्या के मामले में नाबालिग समेत दो लोग गिरफ़्तार",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कमल किशोर शर्मा",
+        "पंजाब पुलिस",
+        "वरुण शर्मा",
+        "मोहाली"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कांग्रेस नेता कमल किशोर शर्मा की हत्या के मामले में पुलिस ने एक नाबालिग समेत दो लोगों को गिरफ़्तार कर लिया है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "पंजाब: कांग्रेस नेता कमल किशोर शर्मा की हत्या के मामले में नाबालिग समेत दो लोग गिरफ़्तार.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "मोहाली के एसएसपी वरुण शर्मा के अनुसार, गिरफ़्तार किया गया शूटर नाबालिग है और वह फिरोज़पुर ज़िले का रहने वाला है जिसे उत्तर प्रदेश के ग़ाज़ियाबाद से पकड़ा गया।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "मोहाली के एसएसपी वरुण शर्मा के मुताबिक़, गिरफ़्तार शूटर नाबालिग है और फिरोज़पुर ज़िले का रहने वाला है. पुलिस ने उसे यूपी के ग़ाज़ियाबाद से गिरफ़्तार किया है.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "पंजाब: कांग्रेस नेता कमल किशोर शर्मा की हत्या के मामले में नाबालिग समेत दो लोग गिरफ़्तार",
+          "canonical_url": "https://www.bbc.co.uk/hindi/live/cke898401r7vt?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T06:46:22.740196Z",
+          "focus_summary": "कांग्रेस नेता कमल किशोर शर्मा की हत्या के मामले में मोहाली पुलिस द्वारा दो आरोपियों की गिरफ़्तारी की जानकारी दी गई है।",
+          "unique_detail": "मुख्य शूटर नाबालिग है जो फिरोज़पुर का रहने वाला है और उसे यूपी के ग़ाज़ियाबाद से गिरफ़्तार किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:33.448662Z"
+    },
+    {
+      "event_id": "evt_e07c4e31ba",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "वनप्लस टर्बो 7 सीरीज लॉन्च: कूलिंग फैन, 10,000mAh बैटरी और 185Hz डिस्प्ले से लैस, भारत में कब होगी लॉन्चिंग?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "वनप्लस",
+        "लॉन्चिंग",
+        "आएंगे",
+        "फ्लैगशिप",
+        "फोन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "OnePlus Turbo 7 Pro Turbo 7 Launch Price Specifications 10000mAh Battery चीन में 17 दिसंबर 2026 कोवनप्लस टर्बो 7 और वनप्लस टर्बो 7 प्रो स्मार्टफोन लॉन्च हो गए हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "वनप्लस टर्बो 7 सीरीज लॉन्च: कूलिंग फैन, 10,000mAh बैटरी और 185Hz डिस्प्ले से लैस, भारत में कब होगी लॉन्चिंग?. OnePlus Turbo 7 Pro Turbo 7 Launch Price Specifications 10000mAh Battery चीन में 17 दिसंबर 2026 कोवनप्लस टर्बो",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "वनप्लस टर्बो 7 सीरीज लॉन्च: कूलिंग फैन, 10,000mAh बैटरी और 185Hz डिस्प्ले से लैस, भारत में कब होगी लॉन्चिंग?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/oneplus-turbo-7-pro-turbo-7-launch-price-specifications-10000mah-battery-2026-12-18",
+          "published_at": "2026-12-17T20:42:05Z",
+          "focus_summary": "OnePlus Turbo 7 Pro Turbo 7 Launch Price Specifications 10000mAh Battery चीन में 17 दिसंबर 2026 कोवनप्लस टर्बो 7 और वनप्लस टर्बो 7 प्रो स्मार्टफोन लॉन्च हो गए हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:31.974791Z"
+    },
+    {
+      "event_id": "evt_e91fecb71c",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "बॉक्स ऑफिस कलेक्शन: 'ड्यून 3' को पछाड़ 'डूम्सडे' ने पार किया 200 करोड़ का आंकड़ा, 'ईठा' ने कमाए 100 करोड़",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बॉक्स",
+        "ऑफिस",
+        "कलेक्शन",
+        "ड्यून",
+        "डूम्सडे",
+        "करोड़"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हॉलीवुड फिल्म 'एवेंजर्स डूम्सडे' भारत में अच्छा कलेक्शन कर रही है। वहीं, 'ड्यून 3' ने पहले दिन भारतीय बॉक्स ऑफिस पर बेहद धीमी शुरुआत की। इनके अलावा श्रद्धा कपूर की 'ईठा' ने 15 दिनों में 109 करोड़ कमा लिए हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "बॉक्स ऑफिस कलेक्शन: 'ड्यून 3' को पछाड़ 'डूम्सडे' ने पार किया 200 करोड़ का आंकड़ा, 'ईठा' ने कमाए 100 करोड़. हॉलीवुड फिल्म 'एवेंजर्स डूम्सडे' भारत में अच्छा कलेक्शन कर रही है। वहीं, 'ड्यून 3' ने पहले दिन भारतीय बॉक्स ऑफिस पर",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "बॉक्स ऑफिस कलेक्शन: 'ड्यून 3' को पछाड़ 'डूम्सडे' ने पार किया 200 करोड़ का आंकड़ा, 'ईठा' ने कमाए 100 करोड़",
+          "canonical_url": "https://www.amarujala.com/entertainment/box-office-collection-avengers-doomsday-day-2-dune-3-ramayana-maatrubhumi-eetha-report-2026-12-19",
+          "published_at": "2026-12-19T02:50:44Z",
+          "focus_summary": "हॉलीवुड फिल्म 'एवेंजर्स डूम्सडे' भारत में अच्छा कलेक्शन कर रही है। वहीं, 'ड्यून 3' ने पहले दिन भारतीय बॉक्स ऑफिस पर बेहद धीमी शुरुआत की। इनके अलावा श्रद्धा कपूर की 'ईठा' ने 15 दिनों में 109 करोड़ कमा लिए हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:31.866757Z"
+    },
+    {
+      "event_id": "evt_2e59e5fb0a",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "हुआ",
+        "ट्रंप",
+        "प्रशासन",
+        "वापस",
+        "लौटे"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा- How Nvidia decision flip in 11 days Jensen Huang returns as CEO following talks with Trump administration",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा. अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा- Ho",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा",
+          "canonical_url": "https://www.amarujala.com/world/how-nvidia-decision-flip-in-11-days-jensen-huang-returns-as-ceo-following-talks-with-trump-administration-2026-12-19",
+          "published_at": "2026-12-19T02:28:38Z",
+          "focus_summary": "अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा- How Nvidia decision flip in 11 days Jensen Huang returns as CEO following talks with Trump administration",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:31.765908Z"
+    },
+    {
+      "event_id": "evt_1ee12ac231",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "जिन्ना",
+        "विवाद",
+        "राहुल",
+        "गांधी",
+        "बीजेपी",
+        "पलटवार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?. मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmy0x7ylpdelo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T06:54:04Z",
+          "focus_summary": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:31.664326Z"
+    },
+    {
+      "event_id": "evt_80e7e4453c",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "दिल्ली में भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी की बैठक शुरू, पांच राज्यों के विधानसभा चुनावों की रणनीति पर रहेगा विशेष फोकस",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारतीय जनता पार्टी",
+        "राष्ट्रीय कार्यकारिणी",
+        "नितिन नवीन",
+        "विधानसभा चुनाव"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारतीय जनता पार्टी की दो दिवसीय राष्ट्रीय कार्यकारिणी की बैठक दिल्ली में शुरू हो गई है, जिसमें पांच राज्यों के चुनावों की रणनीति पर चर्चा की जा रही है।",
+          "supporting_source_ids": [
+            "amar_ujala_hi",
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "दिल्ली: भाजपा की राष्ट्रीय कार्यकारिणी की दो दिवसीय बैठक शुरू, पांच राज्यों के चुनाव पर फोकस.",
+              "verified": true
+            },
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "मीटिंग में पांच राज्यों के चुनावों की रणनीति बनेगी।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "नितिन नवीन ने भाजपा पदाधिकारियों के साथ मीटिंग की:शाम 5 बजे राष्ट्रीय कार्यकारिणी की बैठक होगी; 5 राज्यों के चुनावों की रणनीति बनेगी",
+          "canonical_url": "https://www.bhaskar.com/national/news/bjp-national-executive-meeting-delhi-pm-modi-election-strategy-140028423.html",
+          "published_at": "2026-12-18T23:28:53Z",
+          "focus_summary": "नितिन नवीन की अध्यक्षता में पार्टी मुख्यालय में पदाधिकारियों की बैठक हुई और राष्ट्रीय कार्यकारिणी की बैठकों की विस्तृत जानकारी दी गई।",
+          "unique_detail": "बैठक में प्रधानमंत्री नरेंद्र मोदी, गृह मंत्री अमित शाह, सभी राज्यों के प्रदेश अध्यक्ष सहित करीब 361 प्रतिनिधि शामिल होंगे और महिला आरक्षण के लिए प्रधानमंत्री का सम्मान किया जा सकता है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "दिल्ली: भाजपा की राष्ट्रीय कार्यकारिणी की दो दिवसीय बैठक शुरू, पांच राज्यों के चुनाव पर फोकस",
+          "canonical_url": "https://www.amarujala.com/india-news/bjp-to-hold-first-national-executive-meeting-under-nitin-nabin-on-december-19-20-news-in-hindi-2026-12-19",
+          "published_at": "2026-12-19T05:35:21Z",
+          "focus_summary": "दिल्ली में भाजपा की राष्ट्रीय कार्यकारिणी की दो दिवसीय बैठक के शुरू होने की सूचना दी गई है।",
+          "unique_detail": "इस बैठक का मुख्य फोकस पांच राज्यों के चुनावों पर है और यह नितिन नवीन के नेतृत्व में होने वाली पहली राष्ट्रीय कार्यकारिणी है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:30.750626Z"
+    },
     {
       "event_id": "evt_27c6450ad9",
       "language": "hi",
@@ -2002,470 +4231,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T04:38:54.318180Z"
-    },
-    {
-      "event_id": "evt_8f30c580e2",
-      "language": "hi",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "क्रिसमस में घर नहीं पहुंच पा रहे केरलम के प्रवासी:खाड़ी से आने वाली फ्लाइट का टिकट 4 गुना तक महंगा; सफर भी 3 गुना लंबा",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "गुना",
-        "क्रिसमस",
-        "पहुंच",
-        "केरलम",
-        "प्रवासी",
-        "खाड़ी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "केरलम के मलप्पुरम जिले के वझयूर में 70 साल की बी. फातिमा दिनभर टीवी पर युद्ध की खबरें देखती हैं। उनका 35 साल का बेटा फजरू सादिक कतर में काम करता है। फातिमा और बहू सराबी बार-बार फोन कर उसकी सलामती पूछती हैं। वहीं, पथनमथिट्टा के सुरेश थॉमस सऊदी अरब के जीजान में काम करते हैं। उन्...",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "क्रिसमस में घर नहीं पहुंच पा रहे केरलम के प्रवासी:खाड़ी से आने वाली फ्लाइट का टिकट 4 गुना तक महंगा; सफर भी 3 गुना लंबा. केरलम के मलप्पुरम जिले के वझयूर में 70 साल की बी. फातिमा दिनभर टीवी पर युद्ध की खबरें देखती हैं। उनक",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "क्रिसमस में घर नहीं पहुंच पा रहे केरलम के प्रवासी:खाड़ी से आने वाली फ्लाइट का टिकट 4 गुना तक महंगा; सफर भी 3 गुना लंबा",
-          "canonical_url": "https://www.bhaskar.com/g/national/news/kerala-migrants-gulf-flight-tickets-price-hike-christmas-travel-140031052.html",
-          "published_at": "2026-12-18T22:00:06Z",
-          "focus_summary": "केरलम के मलप्पुरम जिले के वझयूर में 70 साल की बी. फातिमा दिनभर टीवी पर युद्ध की खबरें देखती हैं। उनका 35 साल का बेटा फजरू सादिक कतर में काम करता है। फातिमा और बहू सराबी बार-बार फोन कर उसकी सलामती पूछती हैं। वहीं, पथनमथिट्टा के सुरेश थॉमस सऊदी अरब के जीजान म...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:54.248357Z"
-    },
-    {
-      "event_id": "evt_b2b7288f37",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "badminton",
-      "headline": "सिंधू के कोच इरवानस्याह छोड़ेंगे साथ: भारतीय बैडमिंटन टीम से होंगे अलग, कब खत्म हो रहा है कार्यकाल? जानें",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "सिंधू",
-        "कोच",
-        "इरवानस्याह",
-        "छोड़ेंगे",
-        "भारतीय"
-      ],
-      "consensus_brief": [
-        {
-          "text": "पीवी सिंधू के कोच इंडोनेशिया के इरवानस्याह 31 दिसंबर को अनुबंध समाप्त होने के बाद भारतीय टीम का साथ छोड़ देंगे। उनके मार्गदर्शन में सिंधू ने जापान और हाइलो ओपन खिताब जीते। अब सिंधू की टीम नए कोच की तलाश में है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "सिंधू के कोच इरवानस्याह छोड़ेंगे साथ: भारतीय बैडमिंटन टीम से होंगे अलग, कब खत्म हो रहा है कार्यकाल? जानें. पीवी सिंधू के कोच इंडोनेशिया के इरवानस्याह 31 दिसंबर को अनुबंध समाप्त होने के बाद भारतीय टीम का साथ छोड़ देंगे। उ",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "सिंधू के कोच इरवानस्याह छोड़ेंगे साथ: भारतीय बैडमिंटन टीम से होंगे अलग, कब खत्म हो रहा है कार्यकाल? जानें",
-          "canonical_url": "https://www.amarujala.com/sports/badminton/star-shuttler-p-v-sindhu-s-indonesian-coach-irwansyah-will-leave-the-indian-set-up-as-contract-ends-2026-12-17",
-          "published_at": "2026-12-16T21:11:50Z",
-          "focus_summary": "पीवी सिंधू के कोच इंडोनेशिया के इरवानस्याह 31 दिसंबर को अनुबंध समाप्त होने के बाद भारतीय टीम का साथ छोड़ देंगे। उनके मार्गदर्शन में सिंधू ने जापान और हाइलो ओपन खिताब जीते। अब सिंधू की टीम नए कोच की तलाश में है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:54.172926Z"
-    },
-    {
-      "event_id": "evt_0eb294f50a",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "hockey",
-      "headline": "ब्रिस्बेन 2032 ओलंपिक: हॉकी के भविष्य को लेकर आश्वस्त हैं आरपी सिंह, भारत के विशाल फैन बेस को बताया बड़ी ताकत",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "ब्रिस्बेन",
-        "ओलंपिक",
-        "हॉकी",
-        "भविष्य",
-        "लेकर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "ब्रिस्बेन 2032 ओलंपिक में हॉकी की जगह को लेकर चर्चाओं के बीच हॉकी इंडिया के अध्यक्ष आरपी सिंह आश्वस्त हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "ब्रिस्बेन 2032 ओलंपिक: हॉकी के भविष्य को लेकर आश्वस्त हैं आरपी सिंह, भारत के विशाल फैन बेस को बताया बड़ी ताकत. ब्रिस्बेन 2032 ओलंपिक में हॉकी की जगह को लेकर चर्चाओं के बीच हॉकी इंडिया के अध्यक्ष आरपी सिंह आश्वस्त हैं।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "ब्रिस्बेन 2032 ओलंपिक: हॉकी के भविष्य को लेकर आश्वस्त हैं आरपी सिंह, भारत के विशाल फैन बेस को बताया बड़ी ताकत",
-          "canonical_url": "https://www.amarujala.com/sports/hockey/rp-singh-confident-about-hockey-future-at-brisbane-2032-olympics-says-india-huge-fan-base-is-a-major-strength-2026-12-17",
-          "published_at": "2026-12-16T22:39:19Z",
-          "focus_summary": "ब्रिस्बेन 2032 ओलंपिक में हॉकी की जगह को लेकर चर्चाओं के बीच हॉकी इंडिया के अध्यक्ष आरपी सिंह आश्वस्त हैं।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:54.097963Z"
-    },
-    {
-      "event_id": "evt_ecfae48d12",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "वर्ल्ड स्क्वॉश टीम चैंपियनशिप: भारतीय पुरुष टीम सेमीफाइनल में पहुंची, पहला पदक पक्का किया; महिला टीम भी जीती",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "टीम",
-        "वर्ल्ड",
-        "स्क्वॉश",
-        "चैंपियनशिप",
-        "भारतीय"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया। भारत ने क्वार्टर फाइनल में स्विट्जरलैंड को 2-0 से हराया। रमित टंडन और अभय सिंह ने जीत दिलाई। अब शुक्रवार को भारत का मुकाबला फ्रांस से होगा।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "वर्ल्ड स्क्वॉश टीम चैंपियनशिप: भारतीय पुरुष टीम सेमीफाइनल में पहुंची, पहला पदक पक्का किया; महिला टीम भी जीती. भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया। भार",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "वर्ल्ड स्क्वॉश टीम चैंपियनशिप: भारतीय पुरुष टीम सेमीफाइनल में पहुंची, पहला पदक पक्का किया; महिला टीम भी जीती",
-          "canonical_url": "https://www.amarujala.com/sports/indian-men-team-storm-into-world-squash-team-championship-semi-final-match-highlights-and-analysis-2026-12-17",
-          "published_at": "2026-12-17T01:39:05Z",
-          "focus_summary": "भारतीय पुरुष स्क्वॉश टीम ने वर्ल्ड स्क्वॉश टीम चैंपियनशिप के सेमीफाइनल में पहुंचकर पहला पदक पक्का कर लिया। भारत ने क्वार्टर फाइनल में स्विट्जरलैंड को 2-0 से हराया। रमित टंडन और अभय सिंह ने जीत दिलाई। अब शुक्रवार को भारत का मुकाबला फ्रांस से होगा।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:54.027269Z"
-    },
-    {
-      "event_id": "evt_2835aca5d1",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "कॉमनवेल्थ गेम्स 2010 घोटाला: 13 साल बाद भी आरोप साबित नहीं कर पाई सीबीआई, सभी आरोपी बरी",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कॉमनवेल्थ गेम्स",
-        "सीबीआई",
-        "भ्रष्टाचार मामला"
-      ],
-      "consensus_brief": [
-        {
-          "text": "कॉमनवेल्थ गेम्स 2010 घोटाले के मामले में 13 साल बीत जाने के बाद भी सीबीआई अदालत में आरोप साबित नहीं कर पाई, जिसके चलते सभी आरोपियों को बरी कर दिया गया है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "कॉमनवेल्थ गेम्स 2010 घोटाला: 13 साल बाद भी आरोप साबित नहीं कर पाई सीबीआई, सभी आरोपी बरी; क्या है मामला?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "कॉमनवेल्थ गेम्स 2010 घोटाला: 13 साल बाद भी आरोप साबित नहीं कर पाई सीबीआई, सभी आरोपी बरी; क्या है मामला?",
-          "canonical_url": "https://www.amarujala.com/sports/delhi-court-acquits-three-former-cwg-officials-in-2010-corruption-case-2026-12-17",
-          "published_at": "2026-12-17T04:15:16Z",
-          "focus_summary": "सीबीआई कॉमनवेल्थ गेम्स 2010 घोटाले में 13 साल तक आरोप साबित करने में असफल रही और सभी आरोपियों को बरी कर दिया गया।",
-          "unique_detail": "मामले में 13 साल की लंबी अवधि के बाद भी सबूतों के अभाव में बरी किए जाने की बात कही गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:53.164954Z"
-    },
-    {
-      "event_id": "evt_615a6dd0ac",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "आईएसएल",
-        "बेंगलुरु",
-        "एफसी",
-        "गोल",
-        "पिछड़ने",
-        "शानदार"
-      ],
-      "consensus_brief": [
-        {
-          "text": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला. आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
-          "canonical_url": "https://www.amarujala.com/sports/football/bengaluru-fc-fight-back-from-two-goals-down-to-hold-east-bengal-fc-to-a-3-3-draw-in-isl-2026-12-17",
-          "published_at": "2026-12-17T05:37:16Z",
-          "focus_summary": "आईएसएल: बेंगलुरु एफसी ने दो गोल से पिछड़ने के बाद की शानदार वापसी, ईस्ट बंगाल के साथ 3-3 से ड्रॉ रहा मुकाबला",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:52.003856Z"
-    },
-    {
-      "event_id": "evt_80ec9096dc",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "chess",
-      "headline": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कौन",
-        "कॉराचोन्यी",
-        "कॉतॉ",
-        "गुकेश",
-        "तस्वीरों",
-        "इंटरनेट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा. विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट क",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा",
-          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/who-is-kata-karacsonyi-hungarian-chess-star-seen-with-d-gukesh-in-viral-instagram-post-dating-rumors-2026-12-18",
-          "published_at": "2026-12-18T03:41:29Z",
-          "focus_summary": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:51.935857Z"
-    },
-    {
-      "event_id": "evt_f300c7d5cd",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "tennis",
-      "headline": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "शुरू",
-        "हुई",
-        "महेश",
-        "भूपति",
-        "लारा",
-        "दत्ता"
-      ],
-      "consensus_brief": [
-        {
-          "text": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले. कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
-          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/mahesh-bhupathi-reveals-how-romance-with-lara-dutta-began-during-first-divorce-2026-12-18",
-          "published_at": "2026-12-17T22:26:46Z",
-          "focus_summary": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:51.868993Z"
-    },
-    {
-      "event_id": "evt_6ca9636992",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "टीमों",
-        "बीच",
-        "सजेगा",
-        "क्रिकेट",
-        "रोमांच"
-      ],
-      "consensus_brief": [
-        {
-          "text": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच. आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
-          "canonical_url": "https://www.amarujala.com/video/sports/video-the-excitement-of-cricket-begins-today-among-eight-teams-2026-12-18",
-          "published_at": "2026-12-18T02:50:02Z",
-          "focus_summary": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:51.820616Z"
     },
     {
       "event_id": "evt_083320a97d",
@@ -2572,739 +4337,6 @@
       "updated_at": "2026-12-19T04:38:51.668226Z"
     },
     {
-      "event_id": "evt_14f2191d24",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमेरिका",
-        "बच्चे",
-        "जानकारी",
-        "स्कूल",
-        "छिपाई",
-        "मां"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये. अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
-          "canonical_url": "https://www.amarujala.com/world/us-school-kept-childs-gender-identity-secret-from-mother-after-long-legal-battle-she-wins-1-80-crore-2026-12-19",
-          "published_at": "2026-12-19T02:09:29Z",
-          "focus_summary": "अमेरिका: बच्चे की जानकारी स्कूल ने छिपाई, मां ने लड़ी लंबी कानूनी लड़ाई; मिलेंगे 1.80 करोड़ रुपये",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:51.596838Z"
-    },
-    {
-      "event_id": "evt_0f82cbccdf",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "अमेरिका: बीमा कंपनी के सीईओ की हत्या के दोषी लुइगी मैंगियोन को 35 साल की जेल, कोर्ट में भावुक हुआ परिवार",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमेरिका",
-        "बीमा",
-        "कंपनी",
-        "सीईओ",
-        "हत्या",
-        "दोषी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिका की एक संघीय अदालत ने यूनाइटेडहेल्थकेयर के सीईओ ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और पांच महीने जेल की सजा सुनाई है। जानें सुनवाई के दौरान कोर्ट में क्या हुआ।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "अमेरिका: बीमा कंपनी के सीईओ की हत्या के दोषी लुइगी मैंगियोन को 35 साल की जेल, कोर्ट में भावुक हुआ परिवार. अमेरिका की एक संघीय अदालत ने यूनाइटेडहेल्थकेयर के सीईओ ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "अमेरिका: बीमा कंपनी के सीईओ की हत्या के दोषी लुइगी मैंगियोन को 35 साल की जेल, कोर्ट में भावुक हुआ परिवार",
-          "canonical_url": "https://www.amarujala.com/world/us-news-unitedhealthcare-ceo-brian-thompson-murder-luigi-mangione-gets-35-years-in-prison-2026-12-19",
-          "published_at": "2026-12-19T02:10:31Z",
-          "focus_summary": "अमेरिका की एक संघीय अदालत ने यूनाइटेडहेल्थकेयर के सीईओ ब्रायन थॉम्पसन की हत्या के दोषी लुइगी मैंगियोन को 35 साल और पांच महीने जेल की सजा सुनाई है। जानें सुनवाई के दौरान कोर्ट में क्या हुआ।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:51.520475Z"
-    },
-    {
-      "event_id": "evt_938770905d",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमेरिका",
-        "नौकरी",
-        "निकाले",
-        "फुटबॉल",
-        "कोच",
-        "बिना"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?. अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
-          "canonical_url": "https://www.amarujala.com/world/fired-college-football-coaches-to-earn-433-crore-rupees-without-working-after-getting-buyout-payouts-2026-12-19",
-          "published_at": "2026-12-19T02:33:59Z",
-          "focus_summary": "अमेरिका: नौकरी से निकाले गए फुटबॉल कोच, बिना काम किए कमाएंगे 433 करोड़ रुपये; कैसे?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:51.460015Z"
-    },
-    {
-      "event_id": "evt_caf1b00f98",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "कौन संभालेगा यूएन की कमान?: गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कौन",
-        "संभालेगा",
-        "यूएन",
-        "कमान",
-        "गुटेरेस",
-        "महासचिव"
-      ],
-      "consensus_brief": [
-        {
-          "text": "कौन संभालेगा यूएन की कमान?: गुतारेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख? UN Security Council agrees to senior UN official as caretaker after failing to pick new leader",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "कौन संभालेगा यूएन की कमान?: गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?. कौन संभालेगा यूएन की कमान?: गुतारेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख? U",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "कौन संभालेगा यूएन की कमान?: गुटेरेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख?",
-          "canonical_url": "https://www.amarujala.com/world/un-security-council-agrees-to-senior-un-official-as-caretaker-after-failing-to-pick-new-leader-2026-12-19",
-          "published_at": "2026-12-19T02:40:24Z",
-          "focus_summary": "कौन संभालेगा यूएन की कमान?: गुतारेस के बाद नए महासचिव पर नहीं बनी सहमति, जानें किसे बनाया गया अंतरिम प्रमुख? UN Security Council agrees to senior UN official as caretaker after failing to pick new leader",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:51.382409Z"
-    },
-    {
-      "event_id": "evt_ac636916f4",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "इस्राइल",
-        "आइजेनकोट",
-        "बोले",
-        "हमास",
-        "इस्लामिक",
-        "जिहाद"
-      ],
-      "consensus_brief": [
-        {
-          "text": "'War objective to dismantle Hamas, Islamic Jihad not yet achieved': Israeli PM Eisenkot; IDF struck suspects - इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?. 'War objective to dismantle Hamas, Islamic Jihad not yet achieved': Israeli PM Eisenkot; IDF struck suspects",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?",
-          "canonical_url": "https://www.amarujala.com/world/war-objective-to-dismantle-hamas-islamic-jihad-not-yet-achieved-israeli-pm-eisenkot-idf-struck-suspects-2026-12-19",
-          "published_at": "2026-12-19T02:47:23Z",
-          "focus_summary": "'War objective to dismantle Hamas, Islamic Jihad not yet achieved': Israeli PM Eisenkot; IDF struck suspects - इस्राइल: आइजेनकोट बोले- हमास और इस्लामिक जिहाद को खत्म करने का लक्ष्य अभी पूरा नहीं; आईडीएफ ने कहां किया हमला?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:51.302181Z"
-    },
-    {
-      "event_id": "evt_26e3236b5a",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "यूएसए: ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "अमेरिका",
-        "ईरान",
-        "भू-राजनीति",
-        "यूएसए",
-        "शिकंजा"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिका: ईरान से तेल व्यापार को लेकर यूएस का कड़ा रुख, भारत-चीन और पाकिस्तान की कंपनियों पर लगाया प्रतिबंध",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "यूएसए: ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?. अमेरिका: ईरान से तेल व्यापार को लेकर यूएस का कड़ा रुख, भारत-चीन और पाकिस्तान की कंपनियों पर लगाया प्रतिबंध",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "यूएसए: ईरान पर अमेरिका का शिकंजा और कसा, भारत समेत कई देशों की कंपनियों पर प्रतिबंध क्यों लगाए?",
-          "canonical_url": "https://www.amarujala.com/world/usa-sanctions-firms-of-india-china-pakistan-for-iran-oil-trade-2026-12-19",
-          "published_at": "2026-12-19T03:14:35Z",
-          "focus_summary": "अमेरिका: ईरान से तेल व्यापार को लेकर यूएस का कड़ा रुख, भारत-चीन और पाकिस्तान की कंपनियों पर लगाया प्रतिबंध",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:51.228583Z"
-    },
-    {
-      "event_id": "evt_b8ae8622a2",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "विराट कोहली को पीएसएल खेलने के लिए 450 करोड़ रुपये से ज़्यादा देने का ऑफ़र?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "विराट",
-        "कोहली",
-        "पीएसएल",
-        "खेलने",
-        "करोड़",
-        "रुपये"
-      ],
-      "consensus_brief": [
-        {
-          "text": "हैदराबाद किंग्समेन के मालिक फवाद सरवर ने कहा यह एक ऐसी काल्पनिक स्थिति है, जिसमें भारत और पाकिस्तान के खिलाड़ियों को एक-दूसरे की लीग में खेलने की अनुमति हो.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "विराट कोहली को पीएसएल खेलने के लिए 450 करोड़ रुपये से ज़्यादा देने का ऑफ़र?. हैदराबाद किंग्समेन के मालिक फवाद सरवर ने कहा यह एक ऐसी काल्पनिक स्थिति है, जिसमें भारत और पाकिस्तान के खिलाड़ियों को एक-दूसरे की लीग में खेलने",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "विराट कोहली को पीएसएल खेलने के लिए 450 करोड़ रुपये से ज़्यादा देने का ऑफ़र?",
-          "canonical_url": "https://www.bbc.co.uk/hindi/live/cke898401r7vt?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T04:37:34.647429Z",
-          "focus_summary": "हैदराबाद किंग्समेन के मालिक फवाद सरवर ने कहा यह एक ऐसी काल्पनिक स्थिति है, जिसमें भारत और पाकिस्तान के खिलाड़ियों को एक-दूसरे की लीग में खेलने की अनुमति हो.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:51.142815Z"
-    },
-    {
-      "event_id": "evt_dc015d0881",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "ओपनएआई का पहला गैजेट: डोनट जैसा होगा डिजाइन, बिना स्क्रीन के करेगा काम; जानें कब होगी लॉन्चिंग",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ओपनएआई",
-        "पहला",
-        "गैजेट",
-        "डोनट",
-        "जैसा",
-        "डिजाइन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "OpenAI First AI Speaker ChatGPT Device Launch Date Price Jony Ive 2027",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "ओपनएआई का पहला गैजेट: डोनट जैसा होगा डिजाइन, बिना स्क्रीन के करेगा काम; जानें कब होगी लॉन्चिंग. OpenAI First AI Speaker ChatGPT Device Launch Date Price Jony Ive 2027",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "ओपनएआई का पहला गैजेट: डोनट जैसा होगा डिजाइन, बिना स्क्रीन के करेगा काम; जानें कब होगी लॉन्चिंग",
-          "canonical_url": "https://www.amarujala.com/technology/gadgets/openai-first-hardware-ai-device-speaker-design-price-launch-timeline-details-unveiled-2026-12-18",
-          "published_at": "2026-12-17T22:31:59Z",
-          "focus_summary": "OpenAI First AI Speaker ChatGPT Device Launch Date Price Jony Ive 2027",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:51.049636Z"
-    },
-    {
-      "event_id": "evt_da872ffe8c",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "व्हाट्सएप पर अन्य एआई एजेंट रोकने के मामले में मेटा को समन जारी करेगी सरकार",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "व्हाट्सएप",
-        "मेटा",
-        "अश्विनी वैष्णव",
-        "कृत्रिम बुद्धिमत्ता एजेंट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मेटा द्वारा व्हाट्सएप पर अपना नया एआई एजेंट 'म्यूज' लॉन्च करने और अन्य कंपनियों के एआई असिस्टेंट्स को कथित तौर पर रोकने के मामले में भारत सरकार मेटा कंपनी को तलब करेगी।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "सरकार व्हाट्सएप पर दूसरी कंपनियों के एआई असिस्टेंट रोकने के मामले में मेटा को बुलाएगी।",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "आईटी मंत्री अश्विनी वैष्णव ने मेटा की इस नीति को 'प्रतिबंधात्मक' करार दिया है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "आईटी मंत्री अश्विनी वैष्णव ने कंपनी की नीति को 'प्रतिबंधात्मक' बताया।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "व्हाट्सएप पर कंपनी की मनमानी: म्यूज को लॉन्च कर रोका दूसरे एआई एजेंट्स का रास्ता, मेटा को बुलाएगी सरकार",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/whatsapp-ai-ban-govt-to-question-meta-over-rival-ai-agents-2026-12-18",
-          "published_at": "2026-12-17T23:19:12Z",
-          "focus_summary": "मेटा द्वारा व्हाट्सएप पर 'म्यूज' एआई एजेंट लॉन्च किए जाने और अन्य एआई असिस्टेंट्स के रास्ते रोके जाने पर केंद्र सरकार ने रुख कड़ा किया है।",
-          "unique_detail": "आईटी मंत्री अश्विनी वैष्णव ने मेटा की नीति को 'प्रतिबंधात्मक' बताया है और सरकार मेटा को इस मामले में बुलाएगी।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:50.179976Z"
-    },
-    {
-      "event_id": "evt_a91e3c8d75",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस एप: एआई बताएगा शेयर बाजार का हाल, एपल स्टॉक से कैसे है अलग?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "गूगल",
-        "आईफोन",
-        "लॉन्च",
-        "फाइनेंस",
-        "एआई",
-        "बताएगा"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Google Finance App iOS Launch AI Stock Market Research difference apple stocks गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस एप: एआई बताएगा किस शेयर में क्या हो रहा है, एपल स्टॉक से कैसे है अलग?",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस एप: एआई बताएगा शेयर बाजार का हाल, एपल स्टॉक से कैसे है अलग?. Google Finance App iOS Launch AI Stock Market Research difference apple stocks गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस एप: एआई बताएगा शेयर बाजार का हाल, एपल स्टॉक से कैसे है अलग?",
-          "canonical_url": "https://www.amarujala.com/technology/mobile-apps/google-finance-app-ios-launch-ai-stock-market-research-difference-apple-stocks-2026-12-18",
-          "published_at": "2026-12-18T00:12:49Z",
-          "focus_summary": "Google Finance App iOS Launch AI Stock Market Research difference apple stocks गूगल ने आईफोन के लिए लॉन्च किया फाइनेंस एप: एआई बताएगा किस शेयर में क्या हो रहा है, एपल स्टॉक से कैसे है अलग?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:48.773894Z"
-    },
-    {
-      "event_id": "evt_3aa9987f18",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "क्लाउड से निकलकर फर्श पर उतरा AI: लास वेगास में नाचते, डिब्बे उठाते और ड्रिंक पहुंचाते दिखे रोबोट",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "क्लाउड",
-        "निकलकर",
-        "फर्श",
-        "उतरा",
-        "लास",
-        "वेगास"
-      ],
-      "consensus_brief": [
-        {
-          "text": "लास वेगास के AWS re:Invent में रोबोट चलते, नाचते और काम करते दिखे। इस बार सम्मेलन का सबसे बड़ा विषय 'फिजिकल एआई' रहा। रोबोट डिब्बे उठाते, ड्रिंक पहुंचाते और लोगों से बात करते नजर आए। विशेषज्ञ मानते हैं कि फैक्ट्री और गोदाम का काम इससे बदल सकता है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "क्लाउड से निकलकर फर्श पर उतरा AI: लास वेगास में नाचते, डिब्बे उठाते और ड्रिंक पहुंचाते दिखे रोबोट. लास वेगास के AWS re:Invent में रोबोट चलते, नाचते और काम करते दिखे। इस बार सम्मेलन का सबसे बड़ा विषय 'फिजिकल एआई' रहा। रोब",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "क्लाउड से निकलकर फर्श पर उतरा AI: लास वेगास में नाचते, डिब्बे उठाते और ड्रिंक पहुंचाते दिखे रोबोट",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/physical-ai-robots-walk-dance-and-work-at-aws-re-invent-2026-12-18",
-          "published_at": "2026-12-18T01:08:21Z",
-          "focus_summary": "लास वेगास के AWS re:Invent में रोबोट चलते, नाचते और काम करते दिखे। इस बार सम्मेलन का सबसे बड़ा विषय 'फिजिकल एआई' रहा। रोबोट डिब्बे उठाते, ड्रिंक पहुंचाते और लोगों से बात करते नजर आए। विशेषज्ञ मानते हैं कि फैक्ट्री और गोदाम का काम इससे बदल सकता है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:48.701080Z"
-    },
-    {
-      "event_id": "evt_27b8c8e823",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "साल 2026 में साइबर हमलों का दायरा बढ़ा, बैंक और अस्पताल बने हैकर्स का मुख्य निशाना",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "साइबर अटैक",
-        "अमर उजाला",
-        "भारतीय बैंक"
-      ],
-      "consensus_brief": [
-        {
-          "text": "साल 2026 के दौरान साइबर हमलों ने दुनिया भर में बैंक, अस्पताल, तकनीकी कंपनियों और सरकारी प्रणालियों को अपने निशाने पर लिया है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "साल 2026 में साइबर हमलों ने बैंक, अस्पताल, टेक कंपनियों और सरकारी सिस्टम तक को निशाना बनाया।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "साइबर अटैक 2026: इस साल बैंक, अस्पताल और टेक कंपनियां बनीं हैकर्स का निशाना, इन हमलों से कितना हुआ नुकसान?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/year-ender-2026-biggest-cyber-attacks-and-data-breaches-in-india-and-world-2026-12-18",
-          "published_at": "2026-12-19T01:30:04Z",
-          "focus_summary": "वर्ष 2026 में हुए प्रमुख साइबर हमलों और डेटा लीक की घटनाओं पर प्रकाश डाला गया है।",
-          "unique_detail": "बैंकों और अस्पतालों के साथ-साथ सरकारी सिस्टमों को भी हैकरों द्वारा निशाना बनाए जाने की बात कही गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:47.833696Z"
-    },
-    {
-      "event_id": "evt_c0b2515157",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "गूगल ने पेश किया नया जेमिनी हीलियम एआई मॉडल, कोडिंग का खर्च घटेगा और रफ्तार होगी दोगुनी",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "गूगल",
-        "जेमिनी हीलियम",
-        "एआई मॉडल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "गूगल ने जेमिनी हीलियम नाम से नया एआई मॉडल पेश किया है जो कोडिंग के खर्च को बीस से तीस प्रतिशत तक घटाएगा और दोगुने वेग से काम करेगा।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "गूगल ने जेमिनी हीलियम पेश किया है। कोडिंग खर्च 20 से 30 प्रतिशत तक घट सकता है। कोडिंग इंटरैक्शन दोगुनी तेजी से पूरे होंगे।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "जेमिनी हीलियम: कोडिंग का खर्च घटाएगा गूगल का यह नया AI मॉडल, दोगुनी रफ्तार से करेगा काम; कैसे करें इस्तेमाल?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/google-launches-gemini-helium-cuts-coding-costs-by-up-30-works-twice-fast-2026-12-19",
-          "published_at": "2026-12-19T03:05:12Z",
-          "focus_summary": "गूगल द्वारा जेमिनी हीलियम एआई मॉडल की लॉन्चिंग और इसके फायदों की जानकारी।",
-          "unique_detail": "यह मॉडल कोडिंग खर्च को 20 से 30 प्रतिशत तक घटा सकता है और एक साथ कई काम संभाल सकता है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:45.860349Z"
-    },
-    {
-      "event_id": "evt_6165254dc4",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "गूगल का बड़ा समझौता: अब बच्चों के लिए गूगल सर्च होगा एआई-फ्री, नहीं दिखेंगे ओवरव्यू और जेमिनी; क्या है मामला?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "गूगल",
-        "बड़ा",
-        "समझौता",
-        "बच्चों",
-        "सर्च",
-        "एआई"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अब गूगल पर बच्चों के लिए एआई-फ्री सर्च मिलेगा। गूगल और अमेरिकी एफटीसी में समझौता हुआ। कंपनी पर एक अरब डॉलर का जुर्माना भी लगा। एआई ओवरव्यू और जेमिनी का ऑप्शन अब होगा बंद।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "गूगल का बड़ा समझौता: अब बच्चों के लिए गूगल सर्च होगा एआई-फ्री, नहीं दिखेंगे ओवरव्यू और जेमिनी; क्या है मामला?. अब गूगल पर बच्चों के लिए एआई-फ्री सर्च मिलेगा। गूगल और अमेरिकी एफटीसी में समझौता हुआ। कंपनी पर एक अरब डॉलर का",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "गूगल का बड़ा समझौता: अब बच्चों के लिए गूगल सर्च होगा एआई-फ्री, नहीं दिखेंगे ओवरव्यू और जेमिनी; क्या है मामला?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/google-offer-ai-free-search-for-kids-faces-1-billion-privacy-penalty-2026-12-19",
-          "published_at": "2026-12-19T03:42:57Z",
-          "focus_summary": "अब गूगल पर बच्चों के लिए एआई-फ्री सर्च मिलेगा। गूगल और अमेरिकी एफटीसी में समझौता हुआ। कंपनी पर एक अरब डॉलर का जुर्माना भी लगा। एआई ओवरव्यू और जेमिनी का ऑप्शन अब होगा बंद।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:44.892381Z"
-    },
-    {
       "event_id": "evt_92902a698c",
       "language": "hi",
       "section": "national",
@@ -3355,266 +4387,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T04:38:44.823979Z"
-    },
-    {
-      "event_id": "evt_76ca04c609",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "शोएब अख़्तर ने विराट कोहली से की 100 शतक बनाने की अपील, बताया- सचिन के बारे में ड्रेसिंग रूम में क्या हिदायत थी?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "शोएब",
-        "अख़्तर",
-        "विराट",
-        "कोहली",
-        "शतक",
-        "अपील"
-      ],
-      "consensus_brief": [
-        {
-          "text": "सचिन तेंदुलकर के लिए पाकिस्तानी ड्रेसिंग रूम में थी ख़ास हिदायत, विराट कोहली को 100 शतक बनाने की सलाह और जसप्रीत बुमराह पर शोएब अख़्तर की राय. दुबई में उन्होंने और क्या-क्या कहा?",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "शोएब अख़्तर ने विराट कोहली से की 100 शतक बनाने की अपील, बताया- सचिन के बारे में ड्रेसिंग रूम में क्या हिदायत थी?. सचिन तेंदुलकर के लिए पाकिस्तानी ड्रेसिंग रूम में थी ख़ास हिदायत, विराट कोहली को 100 शतक बनाने की सलाह और ज",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "शोएब अख़्तर ने विराट कोहली से की 100 शतक बनाने की अपील, बताया- सचिन के बारे में ड्रेसिंग रूम में क्या हिदायत थी?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/c87525n9qpgdo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T15:28:51Z",
-          "focus_summary": "सचिन तेंदुलकर के लिए पाकिस्तानी ड्रेसिंग रूम में थी ख़ास हिदायत, विराट कोहली को 100 शतक बनाने की सलाह और जसप्रीत बुमराह पर शोएब अख़्तर की राय. दुबई में उन्होंने और क्या-क्या कहा?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:44.745729Z"
-    },
-    {
-      "event_id": "evt_1e14b1fdad",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "दुनिया",
-        "अनोखी",
-        "सर्जरी",
-        "तीन",
-        "बच्चे",
-        "फेफड़ा"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बच्ची जन्म से ही सांस लेने के लिए संघर्ष कर रही थी. पांच महीने से डॉक्टरों को एक ऐसे डोनर की तलाश थी जिसका फेफड़ा लगाया जा सके.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया. बच्ची जन्म से ही सांस लेने के लिए संघर्ष कर रही थी. पांच महीने से डॉक्टरों को एक ऐसे डोनर की तलाश थी जिसका फेफड़ा लगाया जा सके.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "दुनिया की सबसे अनोखी सर्जरी, तीन दिन के बच्चे का फेफड़ा पांच महीने की बच्ची को लगाया",
-          "canonical_url": "https://www.bbc.com/hindi/articles/c6n909lqp4g5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T02:14:35Z",
-          "focus_summary": "बच्ची जन्म से ही सांस लेने के लिए संघर्ष कर रही थी. पांच महीने से डॉक्टरों को एक ऐसे डोनर की तलाश थी जिसका फेफड़ा लगाया जा सके.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:44.672372Z"
-    },
-    {
-      "event_id": "evt_463a05e2e4",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "तमिलनाडु के सीएम विजय पर भ्रष्टाचार का आरोप, एक फ़ोन कॉल जिस पर बढ़ा सियासी घमासान",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "तमिलनाडु",
-        "सीएम",
-        "विजय",
-        "भ्रष्टाचार",
-        "आरोप",
-        "फ़ोन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "तमिलनाडु के मुख्यमंत्री विजय सरकार बनाने के छह महीने के भीतर ही एक विवाद में घिर गए हैं. चेन्नई के पोरूर में उनकी ज़मीन के लिए नो ऑब्जेक्शन सर्टिफ़िकेट (एनओसी) दिए जाने पर अदालत ने कुछ टिप्पणियां की हैं. इसके बाद विपक्षी दल आरोप लगा रहे हैं.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "तमिलनाडु के सीएम विजय पर भ्रष्टाचार का आरोप, एक फ़ोन कॉल जिस पर बढ़ा सियासी घमासान. तमिलनाडु के मुख्यमंत्री विजय सरकार बनाने के छह महीने के भीतर ही एक विवाद में घिर गए हैं. चेन्नई के पोरूर में उनकी ज़मीन के लिए नो ऑब्जेक",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "तमिलनाडु के सीएम विजय पर भ्रष्टाचार का आरोप, एक फ़ोन कॉल जिस पर बढ़ा सियासी घमासान",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmy0ee0zedn9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T02:59:36Z",
-          "focus_summary": "तमिलनाडु के मुख्यमंत्री विजय सरकार बनाने के छह महीने के भीतर ही एक विवाद में घिर गए हैं. चेन्नई के पोरूर में उनकी ज़मीन के लिए नो ऑब्जेक्शन सर्टिफ़िकेट (एनओसी) दिए जाने पर अदालत ने कुछ टिप्पणियां की हैं. इसके बाद विपक्षी दल आरोप लगा रहे हैं.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:44.591745Z"
-    },
-    {
-      "event_id": "evt_a8102d1c24",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "सोहराबुद्दीन मामला: सुप्रीम कोर्ट के सवाल और 92 गवाहों के अपने बयान से पलटने का अभियुक्तों के बरी होने में क्या असर पड़ा",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "न्यायपालिका",
-        "सोहराबुद्दीन",
-        "मामला",
-        "सुप्रीम",
-        "कोर्ट",
-        "सवाल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "सोहराबुद्दीन शेख़ के कथित फ़र्ज़ी एनकाउंटर का मामला क़रीब 21 साल तक चला. हाल ही में सुप्रीम कोर्ट ने जांच पर सख़्त मौखिक टिप्पणियां कीं और अपना फ़ैसला सुरक्षित रख लिया. बीबीसी ने इस मामले की पूरी कार्यवाही की पड़ताल की है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "सोहराबुद्दीन मामला: सुप्रीम कोर्ट के सवाल और 92 गवाहों के अपने बयान से पलटने का अभियुक्तों के बरी होने में क्या असर पड़ा. सोहराबुद्दीन शेख़ के कथित फ़र्ज़ी एनकाउंटर का मामला क़रीब 21 साल तक चला. हाल ही में सुप्रीम कोर्ट",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "सोहराबुद्दीन मामला: सुप्रीम कोर्ट के सवाल और 92 गवाहों के अपने बयान से पलटने का अभियुक्तों के बरी होने में क्या असर पड़ा",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cm4gngdnwy83o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T01:24:12Z",
-          "focus_summary": "सोहराबुद्दीन शेख़ के कथित फ़र्ज़ी एनकाउंटर का मामला क़रीब 21 साल तक चला. हाल ही में सुप्रीम कोर्ट ने जांच पर सख़्त मौखिक टिप्पणियां कीं और अपना फ़ैसला सुरक्षित रख लिया. बीबीसी ने इस मामले की पूरी कार्यवाही की पड़ताल की है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:44.517701Z"
-    },
-    {
-      "event_id": "evt_f3069765f6",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "मोहन भागवत ने शादी और बच्चे पैदा करने को लेकर ऐसा क्या कहा कि विपक्षी नेताओं ने उठाए सवाल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "मोहन",
-        "भागवत",
-        "शादी",
-        "बच्चे",
-        "पैदा",
-        "लेकर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "शादी और बच्चे पैदा करने को लेकर आरएसएस प्रमुख मोहन भागवत ने एक कार्यक्रम में सलाह दी जिस पर विपक्षी पार्टियों ने सवाल खड़े किए हैं.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "मोहन भागवत ने शादी और बच्चे पैदा करने को लेकर ऐसा क्या कहा कि विपक्षी नेताओं ने उठाए सवाल. शादी और बच्चे पैदा करने को लेकर आरएसएस प्रमुख मोहन भागवत ने एक कार्यक्रम में सलाह दी जिस पर विपक्षी पार्टियों ने सवाल खड़े किए है",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "मोहन भागवत ने शादी और बच्चे पैदा करने को लेकर ऐसा क्या कहा कि विपक्षी नेताओं ने उठाए सवाल",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cwvg2gdp9k81o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T04:31:26Z",
-          "focus_summary": "शादी और बच्चे पैदा करने को लेकर आरएसएस प्रमुख मोहन भागवत ने एक कार्यक्रम में सलाह दी जिस पर विपक्षी पार्टियों ने सवाल खड़े किए हैं.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:44.434817Z"
     },
     {
       "event_id": "evt_26f0ce8bbc",
@@ -3823,343 +4595,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T04:38:44.110123Z"
-    },
-    {
-      "event_id": "evt_d67c56e50b",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "वायरल वीडियो: गेमर्स से मिलने पहुंचीं काशवी को फैंस की भीड़ ने घेरा, स्काउट को लेकर हुआ सवाल तो मिला ऐसा जवाब",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "वायरल",
-        "वीडियो",
-        "गेमर्स",
-        "मिलने",
-        "पहुंचीं",
-        "काशवी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "गेमर काशवी बीते कुछ दिनों से स्काउट की वजह से चर्चा में हैं। हाल ही में स्काउट शो बिग बॉस 20 में टॉप 3 कंटेस्टेंट में अपनी जगह बना चुके हैं। अब काशवी के कुछ वीडियोज सामने आए हैं, जिनमें वे स्काउट पर बात करती नजर आ रही हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "वायरल वीडियो: गेमर्स से मिलने पहुंचीं काशवी को फैंस की भीड़ ने घेरा, स्काउट को लेकर हुआ सवाल तो मिला ऐसा जवाब. गेमर काशवी बीते कुछ दिनों से स्काउट की वजह से चर्चा में हैं। हाल ही में स्काउट शो बिग बॉस 20 में टॉप 3 कंटेस्",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "वायरल वीडियो: गेमर्स से मिलने पहुंचीं काशवी को फैंस की भीड़ ने घेरा, स्काउट को लेकर हुआ सवाल तो मिला ऐसा जवाब",
-          "canonical_url": "https://www.amarujala.com/entertainment/bigg-boss-20-scout-op-girlfriend-kashvi-mobbed-by-fans-at-event-says-he-will-win-the-show-2026-12-18",
-          "published_at": "2026-12-18T05:23:44Z",
-          "focus_summary": "गेमर काशवी बीते कुछ दिनों से स्काउट की वजह से चर्चा में हैं। हाल ही में स्काउट शो बिग बॉस 20 में टॉप 3 कंटेस्टेंट में अपनी जगह बना चुके हैं। अब काशवी के कुछ वीडियोज सामने आए हैं, जिनमें वे स्काउट पर बात करती नजर आ रही हैं।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:44.029587Z"
-    },
-    {
-      "event_id": "evt_86260de825",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "सोहा अली खान: बेटी इनाया को क्यों लाइमलाइट से दूर रखती हैं अभिनेत्री? एआई और सोशल मीडिया को लेकर कही ये बात",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "सोहा",
-        "अली",
-        "खान",
-        "बेटी",
-        "इनाया",
-        "लाइमलाइट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "सोहा अली खान हाल ही में दिल्ली में हुए एक इवेंट का हिस्सा बनीं। इवेंट में अभिनेत्री मदरहुड की चुनौतियों को लेकर बात की। साथ ही सोहा ने बच्चों की प्राइवेसी को लेकर चिंता जताई।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "सोहा अली खान: बेटी इनाया को क्यों लाइमलाइट से दूर रखती हैं अभिनेत्री? एआई और सोशल मीडिया को लेकर कही ये बात. सोहा अली खान हाल ही में दिल्ली में हुए एक इवेंट का हिस्सा बनीं। इवेंट में अभिनेत्री मदरहुड की चुनौतियों को लेकर",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "सोहा अली खान: बेटी इनाया को क्यों लाइमलाइट से दूर रखती हैं अभिनेत्री? एआई और सोशल मीडिया को लेकर कही ये बात",
-          "canonical_url": "https://www.amarujala.com/entertainment/soha-ali-khan-reveals-why-she-keep-her-daughter-inaaya-away-from-public-eye-2026-12-19",
-          "published_at": "2026-12-19T03:28:29Z",
-          "focus_summary": "सोहा अली खान हाल ही में दिल्ली में हुए एक इवेंट का हिस्सा बनीं। इवेंट में अभिनेत्री मदरहुड की चुनौतियों को लेकर बात की। साथ ही सोहा ने बच्चों की प्राइवेसी को लेकर चिंता जताई।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:43.955559Z"
-    },
-    {
-      "event_id": "evt_3bf8f6524c",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "अरिजीत सिंह का अहमदाबाद कॉन्सर्ट वाइब्रेंट गुजरात ग्लोबल समिट के चलते जनवरी तक स्थगित",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अरिजीत सिंह",
-        "अहमदाबाद कॉन्सर्ट",
-        "वाइब्रेंट गुजरात ग्लोबल समिट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "गायक अरिजीत सिंह का अहमदाबाद में होने वाला कॉन्सर्ट वाइब्रेंट गुजरात ग्लोबल समिट के कारण स्थगित कर दिया गया है और अब यह जनवरी के अंत में आयोजित किया जाएगा।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "अरिजीत सिंह का अहमदाबाद कॉन्सर्ट अब जनवरी के आखिर में होगा। वाइब्रेंट गुजरात ग्लोबल समिट के चलते कॉन्सर्ट को आगे बढ़ा दिया गया।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "अरिजीत सिंह: गायक का अहमदाबाद कॉन्सर्ट क्यों हुआ पोस्टपोन? क्या पुराने टिकट से मिलेगी एंट्री, जानें कब होगा शो",
-          "canonical_url": "https://www.amarujala.com/entertainment/arijit-singh-ahmedabad-concert-rescheduled-due-to-vibrant-gujarat-summit-clash-know-new-date-2026-12-19",
-          "published_at": "2026-12-19T04:05:19Z",
-          "focus_summary": "अरिजीत सिंह के अहमदाबाद कॉन्सर्ट के स्थगित होने और उसके नए संभावित समय की जानकारी दी गई है।",
-          "unique_detail": "कॉन्सर्ट को आगे बढ़ाने का मुख्य कारण वाइब्रेंट गुजरात ग्लोबल समिट को बताया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:43.076184Z"
-    },
-    {
-      "event_id": "evt_e07c4e31ba",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "वनप्लस टर्बो 7 सीरीज चीन में लॉन्च, 10,000mAh बैटरी और 185Hz डिस्प्ले से है लैस",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "वनप्लस",
-        "वनप्लस टर्बो 7",
-        "वनप्लस टर्बो 7 प्रो",
-        "चीन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "चीन में 17 दिसंबर 2026 को वनप्लस टर्बो 7 और वनप्लस टर्बो 7 प्रो स्मार्टफोन लॉन्च किए गए हैं, जो कूलिंग फैन, 10,000mAh बैटरी और 185Hz डिस्प्ले जैसी सुविधाओं से लैस हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "चीन में 17 दिसंबर 2026 कोवनप्लस टर्बो 7 और वनप्लस टर्बो 7 प्रो स्मार्टफोन लॉन्च हो गए हैं।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "वनप्लस टर्बो 7 सीरीज लॉन्च: कूलिंग फैन, 10,000mAh बैटरी और 185Hz डिस्प्ले से लैस, भारत में कब होगी लॉन्चिंग?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/oneplus-turbo-7-pro-turbo-7-launch-price-specifications-10000mah-battery-2026-12-18",
-          "published_at": "2026-12-17T20:42:05Z",
-          "focus_summary": "वनप्लस टर्बो 7 सीरीज की चीन में लॉन्चिंग और उसकी प्रमुख विशेषताओं जैसे बैटरी, डिस्प्ले और कूलिंग फैन की जानकारी।",
-          "unique_detail": "यह स्मार्टफोन 10,000mAh बैटरी और 185Hz डिस्प्ले के साथ लॉन्च किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:41.239909Z"
-    },
-    {
-      "event_id": "evt_1ee12ac231",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "जिन्ना",
-        "विवाद",
-        "राहुल",
-        "गांधी",
-        "बीजेपी",
-        "पलटवार"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?. मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmy0x7ylpdelo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-12T06:54:04Z",
-          "focus_summary": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:39.873622Z"
-    },
-    {
-      "event_id": "evt_80e7e4453c",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "दिल्ली में आज से शुरू होगी भाजपा की राष्ट्रीय कार्यकारिणी की बैठक, पांच राज्यों के चुनावों और महिला आरक्षण पर होगी चर्चा",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारतीय जनता पार्टी",
-        "राष्ट्रीय कार्यकारिणी",
-        "नितिन नवीन",
-        "महिला आरक्षण",
-        "विधानसभा चुनाव"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारतीय जनता पार्टी की दो दिवसीय राष्ट्रीय कार्यकारिणी की बैठक आज से शुरू हो रही है, जिसमें पांच राज्यों के विधानसभा चुनावों की रणनीति और संगठनात्मक मुद्दों पर चर्चा की जाएगी।",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi",
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी की बैठक आज से शुरू होगी।",
-              "verified": true
-            },
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "आज से भाजपा की राष्ट्रीय कार्यकारिणी की बैठक: नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर होगी चर्चा",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "इस बैठक का नेतृत्व भाजपा अध्यक्ष नितिन नवीन करेंगे और इसमें ट्रेड डील तथा महिला आरक्षण जैसे प्रमुख प्रस्तावों पर भी विचार किया जाएगा।",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर होगी चर्चा",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "भाजपा राष्ट्रीय कार्यकारिणी की बैठक आज से शुरू होगी:ट्रेड डील, महिला आरक्षण समेत 4 प्रस्ताव आएंगे; 5 राज्यों के चुनावों की रणनीति बनेगी",
-          "canonical_url": "https://www.bhaskar.com/national/news/bjp-national-executive-meeting-delhi-pm-modi-election-strategy-140028423.html",
-          "published_at": "2026-12-18T23:28:53Z",
-          "focus_summary": "बैठक के एजेंडे, स्थान, भाग लेने वाले नेताओं और समय-सारणी का विस्तृत विवरण दिया गया है।",
-          "unique_detail": "बैठक गुरु गोबिंद सिंह इंद्रप्रस्थ यूनिवर्सिटी के ईस्ट दिल्ली कैंपस में होगी और इसमें पीएम मोदी तथा अमित शाह समेत मुख्यमंत्रियों के शामिल होने की जानकारी दी गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "आज से भाजपा की राष्ट्रीय कार्यकारिणी की बैठक: नितिन नवीन करेंगे नेतृत्व, पांच राज्यों के चुनाव पर होगी चर्चा",
-          "canonical_url": "https://www.amarujala.com/india-news/bjp-to-hold-first-national-executive-meeting-under-nitin-nabin-on-december-19-20-news-in-hindi-2026-12-19",
-          "published_at": "2026-12-18T22:55:46Z",
-          "focus_summary": "नितिन नवीन के नेतृत्व में 19-20 दिसंबर को होने वाली भाजपा की राष्ट्रीय कार्यकारिणी बैठक का संक्षिप्त समाचार।",
-          "unique_detail": "यह रेखांकित किया गया है कि यह नितिन नवीन के नेतृत्व में होने वाली पहली राष्ट्रीय कार्यकारिणी बैठक है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:38.987330Z"
     },
     {
       "event_id": "evt_720913e832",
@@ -4445,83 +4880,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T03:47:52.151791Z"
-    },
-    {
-      "event_id": "evt_2e59e5fb0a",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "अमेरिका में ट्रंप प्रशासन और एपस्टीन मामले को लेकर कानूनी लड़ाई की तैयारी, जेन्सेन हुआंग एनवीडिया के मुख्य कार्यकारी अधिकारी के रूप में लौटे",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ट्रंप प्रशासन",
-        "जेन्सेन हुआंग",
-        "एनवीडिया",
-        "एपस्टीन मामला"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिका में ट्रंप प्रशासन और एपस्टीन मामले को लेकर कानूनी लड़ाई की तैयारी चल रही है, वहीं एनवीडिया के संबंध में भी नए घटनाक्रम सामने आए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_hi",
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा.",
-              "verified": true
-            },
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "अमेरिका: एपस्टीन मामले पर कानूनी लड़ाई की तैयारी में ट्रंप प्रशासन, नए कानून को देगा चुनौती; अब क्या होगा?.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "ट्रंप प्रशासन की नीतियां और मामले",
-          "description": "एक रिपोर्ट एनवीडिया के सीईओ जेन्सेन हुआंग की वापसी और ट्रंप प्रशासन के साथ बातचीत से जुड़ी है, जबकि दूसरी रिपोर्ट एपस्टीन मामले पर कानूनी लड़ाई और नए कानून को चुनौती देने से संबंधित है।",
-          "outlets_involved": [
-            "Amar Ujala",
-            "Amar Ujala World"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "अमेरिका: 11 दिन में क्या हुआ कि वापस लौटे हुआंग? ट्रंप प्रशासन से बात के बाद दोबारा बने सीईओ, अब हुआ खुलासा",
-          "canonical_url": "https://www.amarujala.com/world/how-nvidia-decision-flip-in-11-days-jensen-huang-returns-as-ceo-following-talks-with-trump-administration-2026-12-19",
-          "published_at": "2026-12-19T02:28:38Z",
-          "focus_summary": "जेन्सेन हुआंग ट्रंप प्रशासन से बातचीत के बाद 11 दिन के भीतर एनवीडिया के सीईओ के रूप में वापस लौट आए हैं।",
-          "unique_detail": "11 दिन में निर्णय पलटने और सीईओ के रूप में वापसी का खुलासा।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "अमेरिका: एपस्टीन मामले पर कानूनी लड़ाई की तैयारी में ट्रंप प्रशासन, नए कानून को देगा चुनौती; अब क्या होगा?",
-          "canonical_url": "https://www.amarujala.com/world/trump-administration-gears-up-for-legal-fight-over-new-epstein-files-law-2026-12-19",
-          "published_at": "2026-12-19T01:37:39Z",
-          "focus_summary": "ट्रंप प्रशासन एपस्टीन मामले पर कानूनी लड़ाई की तैयारी कर रहा है और नए कानून को चुनौती देगा।",
-          "unique_detail": "एपस्टीन मामले से जुड़े नए कानून को चुनौती देने की तैयारी।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T03:47:46.675247Z"
     },
     {
       "event_id": "evt_de1cb93c03",
