@@ -1,45 +1,169 @@
 {
   "language": "en",
   "direction": "ltr",
-  "generated_at": "2026-12-19T06:47:42.400936Z",
-  "story_count": 149,
+  "generated_at": "2026-12-19T09:47:46.288923Z",
+  "story_count": 148,
   "stories": [
     {
-      "event_id": "evt_521427937b",
+      "event_id": "evt_1697b9dbdb",
       "language": "en",
-      "section": "sci_tech",
+      "section": "national",
       "sport_tag": null,
-      "headline": "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'",
+      "headline": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter List Entry Prior to Citizenship",
       "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Anthropic",
-        "It"
+        "Sonia Gandhi",
+        "Delhi Court",
+        "Voter List",
+        "Indian Citizenship",
+        "Rouse Avenue Court"
       ],
       "consensus_brief": [
         {
-          "text": "\"Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research,\" says the company",
+          "text": "A Delhi court has ordered the Delhi Police to register an First Information Report (FIR) against Sonia Gandhi regarding the alleged inclusion of her name in the voter list in 1980, three years prior to her acquiring Indian citizenship in 1983.",
+          "supporting_source_ids": [
+            "the_hindu_nat",
+            "toi_optin",
+            "ht_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Delhi court orders FIR against Sonia Gandhi for alleged voter roll entry before citizenship.",
+              "verified": true
+            },
+            {
+              "source_id": "toi_optin",
+              "verbatim_quote": "The Rouse Avenue court ordered the Delhi Police to register an FIR over Sonia Gandhi’s voter-list entry.",
+              "verified": true
+            },
+            {
+              "source_id": "ht_optin",
+              "verbatim_quote": "The Rouse Avenue court ordered an FIR against Sonia Gandhi over his inclusion in the 1980 voter list before getting citizenship and sought a compliance report.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Political Reactions",
+          "description": "The Times of India reported that the Bharatiya Janata Party (BJP) took an 'asli chor' jab following the court order, while other outlets focused strictly on the legal directives.",
+          "outlets_involved": [
+            "toi_optin",
+            "the_hindu_nat",
+            "ht_optin"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Delhi court orders FIR against Sonia Gandhi for alleged voter roll entry before citizenship",
+          "canonical_url": "https://www.thehindu.com/news/national/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-voter-roll-entry-before-citizenship/article71834588.ece",
+          "published_at": "2026-12-19T09:28:31Z",
+          "focus_summary": "Reports on the Delhi court's directive for an FIR based on a complaint alleging voter list entry in 1980 before citizenship in 1983.",
+          "unique_detail": "Notes that the complaint specifically sought the registration of an FIR for the entry made three years before citizenship.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "toi_optin",
+          "source_name": "Times of India (Opt-In)",
+          "language": "en",
+          "article_title": "Court orders FIR against Sonia Gandhi in voter ID case; BJP takes 'asli chor' jab",
+          "canonical_url": "https://timesofindia.indiatimes.com/india/trouble-for-sonia-gandhi-court-orders-fir-over-pre-citizenship-voter-registration-row/articleshow/136872445.cms",
+          "published_at": "2026-12-19T08:44:11Z",
+          "focus_summary": "Covers the Rouse Avenue court's order for an FIR and mentions the political reaction from the BJP.",
+          "unique_detail": "Mentions advocate Vikas Tripathi's allegation and the BJP taking an 'asli chor' jab, along with the probe into potential forged documents.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "ht_optin",
+          "source_name": "Hindustan Times (Opt-In)",
+          "language": "en",
+          "article_title": "Delhi court orders FIR against Sonia Gandhi over alleged inclusion in voter list 3 years before citizenship",
+          "canonical_url": "https://www.hindustantimes.com/india-news/delhi-court-orders-fir-against-sonia-gandhi-over-alleged-inclusion-in-voter-list-3-years-before-citizenship-101797669354948.html",
+          "published_at": "2026-12-19T08:37:21Z",
+          "focus_summary": "Highlights the Rouse Avenue court order mandating an FIR and requesting a compliance report.",
+          "unique_detail": "Notes that the court specifically sought a compliance report regarding the investigation.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
+          "language": "en",
+          "article_title": "Court orders FIR against Sonia Gandhi over voter list 'entry' before citizenship",
+          "canonical_url": "https://www.indiatoday.in/india/law-news/story/court-allows-fir-against-sonia-gandhi-in-voter-id-case-over-alleged-enrolment-before-indian-citizenship-3064749-2026-12-19?utm_source=rss",
+          "published_at": "2026-12-19T08:40:19Z",
+          "focus_summary": "Briefly reports on the court order concerning the voter list entry prior to citizenship.",
+          "unique_detail": "Provides a concise summary confirmation of the court's order without additional commentary.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:01.506161Z"
+    },
+    {
+      "event_id": "evt_36a7713b80",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "No autoplay, infinite scroll or algorithmic feeds: What NCPCR proposes for children's social media accounts",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "NCPCR",
+        "No",
+        "Watchdog"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The guidelines seek to address concerns over children's exposure to harmful and age-inappropriate content, cyberbullying, online grooming, Child Sexual Exploitative and Abuse Material, privacy violations and other forms of online exploitation.",
+          "supporting_source_ids": [
+            "livemint_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "No autoplay, infinite scroll or algorithmic feeds: What NCPCR proposes for children's social media accounts. The guidelines seek to address concerns over children's exposure to harmful and age-inappropriate content, cybe",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
+          "supporting_source_ids": [
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "India news: Watchdog proposes social media curbs for children. The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
           "supporting_source_ids": [
             "the_hindu_scitech"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'. \"Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggest",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude c...",
-          "supporting_source_ids": [
-            "ars_technica"
-          ],
-          "quotes": [
-            {
-              "source_id": "ars_technica",
-              "verbatim_quote": "Anthropic wants to solve biology. It needs scientists’ help.. Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-h",
+              "verbatim_quote": "NCPCR releases draft guidelines on social media use by children; seeks public comments. The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, includin",
               "verified": true
             }
           ]
@@ -49,25 +173,37 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
           "language": "en",
-          "article_title": "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'",
-          "canonical_url": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
-          "published_at": "2026-12-19T06:43:52Z",
-          "focus_summary": "\"Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research,\" says the company",
+          "article_title": "No autoplay, infinite scroll or algorithmic feeds: What NCPCR proposes for children's social media accounts",
+          "canonical_url": "https://www.livemint.com/news/india/no-autoplay-infinite-scroll-or-algorithmic-feeds-what-ncpcr-proposes-for-childrens-social-media-accounts-11797614036655.html",
+          "published_at": "2026-12-18T17:47:16Z",
+          "focus_summary": "The guidelines seek to address concerns over children's exposure to harmful and age-inappropriate content, cyberbullying, online grooming, Child Sexual Exploitative and Abuse Material, privacy violations and other forms of online exploitation.",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
         {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
           "language": "en",
-          "article_title": "Anthropic wants to solve biology. It needs scientists’ help.",
-          "canonical_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-          "published_at": "2026-12-18T17:00:22Z",
-          "focus_summary": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these...",
+          "article_title": "India news: Watchdog proposes social media curbs for children",
+          "canonical_url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-19T08:44:00Z",
+          "focus_summary": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
+          "canonical_url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
+          "published_at": "2026-12-19T07:42:22Z",
+          "focus_summary": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -75,7 +211,355 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:06.145648Z"
+      "updated_at": "2026-12-19T09:47:10.992500Z"
+    },
+    {
+      "event_id": "evt_8872104fc6",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "Kochi college finds ‘no ragging’ in its inquiry report, but police to proceed with charges against 9 accused students",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Kochi",
+        "Jhansi",
+        "MBBS",
+        "Officials"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Nine students of Amrita School of Medicine were earlier booked for allegedly ragging and assaulting a junior. The accused students were later suspended",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Kochi college finds ‘no ragging’ in its inquiry report, but police to proceed with charges against 9 accused students. Nine students of Amrita School of Medicine were earlier booked for allegedly ragging and assaulting a",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Maharani Laxmi Bai Medical College in Jhansi suspended 65 senior MBBS students for a month and fined each ₹25,000 after a probe into ragging complaints.",
+          "supporting_source_ids": [
+            "ht_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "ht_optin",
+              "verbatim_quote": "Jhansi medical college suspends 65 MBBS students for ragging, imposes ₹25,000 fine each: Officials. Maharani Laxmi Bai Medical College in Jhansi suspended 65 senior MBBS students for a month and fined each ₹25,000 after",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Kochi college finds ‘no ragging’ in its inquiry report, but police to proceed with charges against 9 accused students",
+          "canonical_url": "https://www.thehindu.com/news/national/kerala/kochi-college-finds-no-ragging-in-its-inquiry-report-but-police-to-proceed-with-charges-against-9-accused-students/article71834522.ece",
+          "published_at": "2026-12-19T09:25:22Z",
+          "focus_summary": "Nine students of Amrita School of Medicine were earlier booked for allegedly ragging and assaulting a junior. The accused students were later suspended",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ht_optin",
+          "source_name": "Hindustan Times (Opt-In)",
+          "language": "en",
+          "article_title": "Jhansi medical college suspends 65 MBBS students for ragging, imposes ₹25,000 fine each: Officials",
+          "canonical_url": "https://www.hindustantimes.com/india-news/jhansi-medical-college-suspends-65-mbbs-students-for-ragging-imposes-25-000-fine-each-officials-101797659260986.html",
+          "published_at": "2026-12-19T05:47:40Z",
+          "focus_summary": "Maharani Laxmi Bai Medical College in Jhansi suspended 65 senior MBBS students for a month and fined each ₹25,000 after a probe into ragging complaints.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:25.176911Z"
+    },
+    {
+      "event_id": "evt_da80584d4d",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "A good opportunity to win ODI series in India: Sri Lanka captain Kusal Mendis",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "Sri Lanka",
+        "Geopolitics",
+        "ODI",
+        "Kusal Mendis",
+        "Unchanged India"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Mendis explained the importance of head coach Gary Kirsten’s role in helping the team believe it can stand toe-to-toe with the best teams in the world",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "A good opportunity to win ODI series in India: Sri Lanka captain Kusal Mendis. Mendis explained the importance of head coach Gary Kirsten’s role in helping the team believe it can stand toe-to-toe with the best teams in",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Sri Lanka have left out Avishka Fernando for the ODI series decider in Ahmedabad, while India are fielding the same XI as the previous match, which they won",
+          "supporting_source_ids": [
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "Unchanged India field in ODI series decider; Sri Lanka bring in Kamindu Mendis. Sri Lanka have left out Avishka Fernando for the ODI series decider in Ahmedabad, while India are fielding the same XI as the previous match",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "A good opportunity to win ODI series in India: Sri Lanka captain Kusal Mendis",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/a-good-opportunity-to-win-odi-series-in-india-sri-lanka-captain-kusal-mendis/article71831431.ece",
+          "published_at": "2026-12-18T13:35:39Z",
+          "focus_summary": "Mendis explained the importance of head coach Gary Kirsten’s role in helping the team believe it can stand toe-to-toe with the best teams in the world",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "Unchanged India field in ODI series decider; Sri Lanka bring in Kamindu Mendis",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567650.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-19T08:22:34Z",
+          "focus_summary": "Sri Lanka have left out Avishka Fernando for the ODI series decider in Ahmedabad, while India are fielding the same XI as the previous match, which they won",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:15.072028Z"
+    },
+    {
+      "event_id": "evt_e4af641a90",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "China Cancels 'Dune: Part Three' Screenings Following Dalai Lama Costume Controversy",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Dune Part Three",
+        "Dalai Lama",
+        "China Film Bureau",
+        "Timothee Chalamet"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Advance screenings and premieres of 'Dune: Part Three' in China have been cancelled following remarks by the film's costume designer regarding the Dalai Lama.",
+          "supporting_source_ids": [
+            "guardian_world",
+            "dw_en",
+            "bbc_world",
+            "variety_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment.",
+              "verified": true
+            },
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "The Chinese premiere of the new \"Dune\" movie has been canceled, according to the film's Weibo account.",
+              "verified": true
+            },
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "Chinese premiere of Dune: Part Three cancelled.",
+              "verified": true
+            },
+            {
+              "source_id": "variety_ent",
+              "verbatim_quote": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The cancellation stems from the costume designer stating that an outfit worn by star Timothée Chalamet was inspired by the exiled Tibetan spiritual leader.",
+          "supporting_source_ids": [
+            "guardian_world",
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader",
+              "verified": true
+            },
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "This comes amid reported displeasure in Beijing over a costume modeled on robes worn by the Dalai Lama.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "guardian_world",
+          "source_name": "The Guardian",
+          "language": "en",
+          "article_title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+          "canonical_url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+          "published_at": "2026-12-18T19:13:43Z",
+          "focus_summary": "Details that China's Film Bureau notified local cinemas to call off weekend screenings after the costume designer mentioned the Dalai Lama.",
+          "unique_detail": "China's Film Bureau specifically notified local cinemas on Friday to call off the first screenings.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "China 'Dune' premier canceled amid rumored costume furore",
+          "canonical_url": "https://www.dw.com/en/china-dune-premier-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-19T08:53:00Z",
+          "focus_summary": "Reports on the cancellation of the Chinese premiere announced via the film's Weibo account due to rumored costume furore.",
+          "unique_detail": "The cancellation was announced via the film's Weibo account.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Chinese premiere of Dune: Part Three cancelled",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T08:04:25Z",
+          "focus_summary": "Reports that cinemas across several Chinese cities pulled advance screenings.",
+          "unique_detail": "Mentions that cinemas in several Chinese cities pulled advance screenings.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "variety_ent",
+          "source_name": "Variety",
+          "language": "en",
+          "article_title": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
+          "canonical_url": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
+          "published_at": "2026-12-19T07:52:56Z",
+          "focus_summary": "Reports that China's film regulator halted all promotion for the film amid online speculation linking the move to designer Jacqueline West's remarks.",
+          "unique_detail": "China's film regulator halted all promotion for the movie, and names costume designer Jacqueline West.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:46:58.659655Z"
+    },
+    {
+      "event_id": "evt_6590ad98bf",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Israel",
+        "West Bank"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Israeli forces impose widespread restrictions on movement across the territory, claiming unspecified 'security threats'.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Israeli army shuts roads, tightens restrictions across occupied West Bank. Israeli forces impose widespread restrictions on movement across the territory, claiming unspecified 'security threats'.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Settler at site after demolition and evacuation of the Jewish settler outpost in the West Bank. Pic: Reuters",
+          "supporting_source_ids": [
+            "skynews_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "skynews_optin",
+              "verbatim_quote": "Israel approves new West Bank settler plans - but orders illegal homes evacuation. Settler at site after demolition and evacuation of the Jewish settler outpost in the West Bank. Pic: Reuters",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+          "published_at": "2026-12-19T08:31:49Z",
+          "focus_summary": "Israeli forces impose widespread restrictions on movement across the territory, claiming unspecified 'security threats'.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
+          "canonical_url": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
+          "published_at": "2026-12-17T21:20:00Z",
+          "focus_summary": "Settler at site after demolition and evacuation of the Jewish settler outpost in the West Bank. Pic: Reuters",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:14.444686Z"
     },
     {
       "event_id": "evt_44b4e947e3",
@@ -3596,284 +4080,6 @@
       "updated_at": "2026-12-17T20:26:20.470043Z"
     },
     {
-      "event_id": "evt_5123787b22",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "Watch: Massive search operation after mine explosion in West Bengal",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Massive",
-        "West Bengal",
-        "Bengal",
-        "Bengal Mine Rescue",
-        "Critical Phase",
-        "Expert Flags Risk"
-      ],
-      "consensus_brief": [
-        {
-          "text": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-          "supporting_source_ids": [
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "Watch: Massive search operation after mine explosion in West Bengal. More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "The toll in the explosion at an underground coal mine in West Bengal’s Paschim Bardhaman district has risen to 33 , PTI quoted Eastern Coalfields as saying on Thursday. At least 29 were still feared trapped. The explosion occurred on Sunday at the Chinakuri No 3 colliery in th...",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "Bengal mine blast: 33 dead, search for 29 continues. The toll in the explosion at an underground coal mine in West Bengal’s Paschim Bardhaman district has risen to 33 , PTI quoted Eastern Coalfields as saying on Thursday",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "A member of the ECL rescue team said when an explosion occurs, \"survival is extremely difficult because the initial blast is often followed by a secondary explosion involving coal dust, which complicates the situation\".",
-          "supporting_source_ids": [
-            "ndtv_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "Bengal Mine Rescue In Critical Phase, Expert Flags Risk Of Second Blast. A member of the ECL rescue team said when an explosion occurs, \"survival is extremely difficult because the initial blast is often followed by a se",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "Watch: Massive search operation after mine explosion in West Bengal",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-15T11:15:07Z",
-          "focus_summary": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "Bengal mine blast: 33 dead, search for 29 continues",
-          "canonical_url": "https://scroll.in/latest/1097811/bengal-mine-blast-33-dead-search-for-29-continues?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-17T11:24:56Z",
-          "focus_summary": "The toll in the explosion at an underground coal mine in West Bengal’s Paschim Bardhaman district has risen to 33 , PTI quoted Eastern Coalfields as saying on Thursday. At least 29 were still feared trapped. The explosion occurred on Sunday at the Chinakuri...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "Bengal Mine Rescue In Critical Phase, Expert Flags Risk Of Second Blast",
-          "canonical_url": "https://www.ndtv.com/india-news/second-blast-possible-at-asansol-mine-warn-experts-12479727#publisher=newsstand",
-          "published_at": "2026-12-17T16:49:59Z",
-          "focus_summary": "A member of the ECL rescue team said when an explosion occurs, \"survival is extremely difficult because the initial blast is often followed by a secondary explosion involving coal dust, which complicates the situation\".",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "toi_optin",
-          "source_name": "Times of India (Opt-In)",
-          "language": "en",
-          "article_title": "3 more bodies located in Bengal's Chinakuri mine blast, toll rises to 36",
-          "canonical_url": "https://timesofindia.indiatimes.com/city/kolkata/bengal-mine-blast-3-more-bodies-located-toll-reaches-36-26-workers-still-feared-trapped/articleshow/136826975.cms",
-          "published_at": "2026-12-17T15:44:54Z",
-          "focus_summary": "Rescue teams located three additional bodies Thursday evening inside the blast-hit Chinakuri No 3 underground coal mine in Kulti. The discovery raised the confirmed toll to 36; 17 bodies were recovered by Wednesday, and one worker died Sunday. Officials sai...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "ht_optin",
-          "source_name": "Hindustan Times (Opt-In)",
-          "language": "en",
-          "article_title": "Asansol mine blast: Toll mounts to 36; ‘little’ chance of trapped workers’ survival",
-          "canonical_url": "https://www.hindustantimes.com/india-news/asansol-mine-toll-rises-to-36-expert-says-chances-of-26-miners-survival-extremely-slim-101797522526517.html",
-          "published_at": "2026-12-17T17:19:47Z",
-          "focus_summary": "The rescue teams had reached halfway through the mine by Thursday afternoon, with experts warning of possible secondary explosions in the mine.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T17:47:32.906859Z"
-    },
-    {
-      "event_id": "evt_2b18f51a8a",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India",
-        "EU",
-        "Trump",
-        "FTA"
-      ],
-      "consensus_brief": [
-        {
-          "text": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-          "supporting_source_ids": [
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "India and EU sign 'mother of all deals' as Trump reshapes global trade. India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "India and the EU have signed a landmark FTA after nearly two decades of negotiations. Here's what stalled the talks in 2013, how geopolitical shifts revived them and the compromises that paved the way for the ‘mother of all deals’.",
-          "supporting_source_ids": [
-            "livemint_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "livemint_nat",
-              "verbatim_quote": "India-EU FTA: What stalled talks for two decades and how the two sides sealed the ‘mother of all deals’. India and the EU have signed a landmark FTA after nearly two decades of negotiations. Here's what stalled the talks",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T06:22:05Z",
-          "focus_summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "livemint_nat",
-          "source_name": "LiveMint",
-          "language": "en",
-          "article_title": "India-EU FTA: What stalled talks for two decades and how the two sides sealed the ‘mother of all deals’",
-          "canonical_url": "https://www.livemint.com/news/world/indiaeu-fta-what-stalled-talks-for-two-decades-and-how-the-two-sides-sealed-the-mother-of-all-deals-11797521902610.html",
-          "published_at": "2026-12-17T16:19:25Z",
-          "focus_summary": "India and the EU have signed a landmark FTA after nearly two decades of negotiations. Here's what stalled the talks in 2013, how geopolitical shifts revived them and the compromises that paved the way for the ‘mother of all deals’.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T17:47:59.878218Z"
-    },
-    {
-      "event_id": "evt_c2244b3e63",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "'Not Thieves Then': Sharad Pawar's Party, DMK's Dual Attack At Rahul Gandhi",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Not Thieves Then",
-        "Sharad Pawar",
-        "Party",
-        "DMK",
-        "Dual Attack At",
-        "Rahul Gandhi"
-      ],
-      "consensus_brief": [
-        {
-          "text": "NCP(SP) leader Shashikant Shinde's response comes in the wake of Rahul Gandhi's scathing attack on former and current opposition INDIA bloc partners during a rally in Uttar Pradesh's Saharanpur",
-          "supporting_source_ids": [
-            "ndtv_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "'Not Thieves Then': Sharad Pawar's Party, DMK's Dual Attack At Rahul Gandhi. NCP(SP) leader Shashikant Shinde's response comes in the wake of Rahul Gandhi's scathing attack on former and current opposition INDIA bloc par",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "The NCP (SP) and Congress rift widened after disagreements over the party’s Delimitation Bill support. Supriya Sule criticised Rahul Gandhi, questioned his accessibility, and said her party would chart an independent political course. Shashikant Shinde defended Sharad Pawar, w...",
-          "supporting_source_ids": [
-            "toi_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "toi_optin",
-              "verbatim_quote": "MVA rift widens as Supriya Sule questions Rahul's accessibility as opposition leader. The NCP (SP) and Congress rift widened after disagreements over the party’s Delimitation Bill support. Supriya Sule criticised Rahul G",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "'Not Thieves Then': Sharad Pawar's Party, DMK's Dual Attack At Rahul Gandhi",
-          "canonical_url": "https://www.ndtv.com/india-news/not-thieves-when-allies-sharad-pawars-ncp-returns-swipe-at-rahul-gandhi-12478839#publisher=newsstand",
-          "published_at": "2026-12-17T15:17:31Z",
-          "focus_summary": "NCP(SP) leader Shashikant Shinde's response comes in the wake of Rahul Gandhi's scathing attack on former and current opposition INDIA bloc partners during a rally in Uttar Pradesh's Saharanpur",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "toi_optin",
-          "source_name": "Times of India (Opt-In)",
-          "language": "en",
-          "article_title": "MVA rift widens as Supriya Sule questions Rahul's accessibility as opposition leader",
-          "canonical_url": "https://timesofindia.indiatimes.com/city/mumbai/supriya-sule-accuses-rahul-gandhi-of-misleading-people-questions-his-accessibility-as-leader-of-opposition-amid-maha-vikas-aghadi-rift/articleshow/136824281.cms",
-          "published_at": "2026-12-17T14:02:57Z",
-          "focus_summary": "The NCP (SP) and Congress rift widened after disagreements over the party’s Delimitation Bill support. Supriya Sule criticised Rahul Gandhi, questioned his accessibility, and said her party would chart an independent political course. Shashikant Shinde defe...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T15:48:50.766492Z"
-    },
-    {
       "event_id": "evt_ec38ff0525",
       "language": "en",
       "section": "entertainment",
@@ -4544,44 +4750,41 @@
       "updated_at": "2026-12-16T15:14:29.755432Z"
     },
     {
-      "event_id": "evt_a987fb5da9",
+      "event_id": "evt_521427937b",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "Telangana oocyte racket probe: ₹6.71 crore transactions traced; associate accused of helping prime suspect escape",
-      "status_flag": "BREAKING",
+      "headline": "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Telangana",
-        "Rs",
-        "Crore Transactions",
-        "Telangana Human Egg",
-        "Trafficking Probe Widens"
+        "Anthropic",
+        "It"
       ],
       "consensus_brief": [
         {
-          "text": "Police question businessman over financial dealings with absconding accused, while his wife was released after High Court intervention and granted interim protection for a week.",
+          "text": "\"Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research,\" says the company",
           "supporting_source_ids": [
             "the_hindu_scitech"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Telangana oocyte racket probe: ₹6.71 crore transactions traced; associate accused of helping prime suspect escape. Police question businessman over financial dealings with absconding accused, while his wife was released",
+              "verbatim_quote": "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'. \"Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggest",
               "verified": true
             }
           ]
         },
         {
-          "text": "Malkajgiri Commissioner of Police B Sumathi said the investigation was progressing on multiple fronts, with a particular focus on financial transactions, digital evidence and suspected intermediaries involved in the alleged racket.",
+          "text": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude c...",
           "supporting_source_ids": [
-            "ndtv_optin"
+            "ars_technica"
           ],
           "quotes": [
             {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "Rs 6.71 Crore Transactions: Telangana Human Egg Trafficking Probe Widens. Malkajgiri Commissioner of Police B Sumathi said the investigation was progressing on multiple fronts, with a particular focus on financial transa",
+              "source_id": "ars_technica",
+              "verbatim_quote": "Anthropic wants to solve biology. It needs scientists’ help.. Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-h",
               "verified": true
             }
           ]
@@ -4594,22 +4797,417 @@
           "source_id": "the_hindu_scitech",
           "source_name": "The Hindu Sci-Tech",
           "language": "en",
-          "article_title": "Telangana oocyte racket probe: ₹6.71 crore transactions traced; associate accused of helping prime suspect escape",
-          "canonical_url": "https://www.thehindu.com/news/national/telangana/telangana-oocyte-racket-probe-671-crore-transactions-traced-associate-accused-of-helping-prime-suspect-escape/article71819774.ece",
-          "published_at": "2026-12-16T06:07:39Z",
-          "focus_summary": "Police question businessman over financial dealings with absconding accused, while his wife was released after High Court intervention and granted interim protection for a week.",
+          "article_title": "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'",
+          "canonical_url": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
+          "published_at": "2026-12-19T06:43:52Z",
+          "focus_summary": "\"Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research,\" says the company",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
         {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
           "language": "en",
-          "article_title": "Rs 6.71 Crore Transactions: Telangana Human Egg Trafficking Probe Widens",
-          "canonical_url": "https://www.ndtv.com/india-news/rs-6-71-crore-transactions-telangana-human-egg-trafficking-probe-widens-12471613#publisher=newsstand",
-          "published_at": "2026-12-16T08:26:16Z",
-          "focus_summary": "Malkajgiri Commissioner of Police B Sumathi said the investigation was progressing on multiple fronts, with a particular focus on financial transactions, digital evidence and suspected intermediaries involved in the alleged racket.",
+          "article_title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "canonical_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "published_at": "2026-12-18T17:00:22Z",
+          "focus_summary": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:39.176241Z"
+    },
+    {
+      "event_id": "evt_3e7f06afc6",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Deepfake",
+        "AI",
+        "British Sign Language",
+        "BSL"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The new signs will mean users of British Sign Language will not need to fingerspell many AI-related words and phrases.",
+          "supporting_source_ids": [
+            "guardian_science"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_science",
+              "verbatim_quote": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language. The new signs will mean users of British Sign Language will not need to fingerspell many AI-related words and phrases.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+          "supporting_source_ids": [
+            "bbc_sci_env"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_sci_env",
+              "verbatim_quote": "'Deepfake' among 100 new AI terms developed for BSL users. New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "guardian_science",
+          "source_name": "The Guardian Science",
+          "language": "en",
+          "article_title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+          "canonical_url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+          "published_at": "2026-12-16T11:08:31Z",
+          "focus_summary": "The new signs will mean users of British Sign Language will not need to fingerspell many AI-related words and phrases.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_sci_env",
+          "source_name": "BBC Science & Environment",
+          "language": "en",
+          "article_title": "'Deepfake' among 100 new AI terms developed for BSL users",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T06:21:05Z",
+          "focus_summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:39.261560Z"
+    },
+    {
+      "event_id": "evt_fb8a0de9ab",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
+      "keywords": [
+        "Science & Tech",
+        "Billions",
+        "Nasa",
+        "Roman Space Telescope",
+        "Images Revealed"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel camera Nasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large. Many of these initial images from the Nancy Grace Ro...",
+          "supporting_source_ids": [
+            "guardian_science"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_science",
+              "verbatim_quote": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos. Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel camera Nasa has released a series",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA.",
+          "supporting_source_ids": [
+            "nasa_iotd"
+          ],
+          "quotes": [
+            {
+              "source_id": "nasa_iotd",
+              "verbatim_quote": "NASA's Roman Space Telescope First Images Revealed. NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space scienc",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "guardian_science",
+          "source_name": "The Guardian Science",
+          "language": "en",
+          "article_title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
+          "canonical_url": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
+          "published_at": "2026-12-17T08:55:55Z",
+          "focus_summary": "Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel camera Nasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large. Many of these initial images fro...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "nasa_iotd",
+          "source_name": "NASA Image of the Day",
+          "language": "en",
+          "article_title": "NASA's Roman Space Telescope First Images Revealed",
+          "canonical_url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
+          "published_at": "2026-12-07T23:13:00Z",
+          "focus_summary": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting, the premier Earth and space science conference, at the Moscone Center, San Francisco, CA.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:39.261353Z"
+    },
+    {
+      "event_id": "evt_dbbcf629ef",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "US",
+        "Nvidia",
+        "Lutnick",
+        "Commerce Secretary Lutnick"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+          "supporting_source_ids": [
+            "bbc_tech"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_tech",
+              "verbatim_quote": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal. Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reac",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_tech",
+          "source_name": "BBC Technology",
+          "language": "en",
+          "article_title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T02:23:09Z",
+          "focus_summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:39.262958Z"
+    },
+    {
+      "event_id": "evt_5fdc45bead",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "International Space Station Captures Holiday Celebrations and Southeast Asia Night Lights",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+      "keywords": [
+        "International Space Station",
+        "NASA",
+        "Southeast Asia",
+        "Unity module"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Astronauts aboard the International Space Station posed for a holiday portrait in the Unity module.",
+          "supporting_source_ids": [
+            "nasa_breaking"
+          ],
+          "quotes": [
+            {
+              "source_id": "nasa_breaking",
+              "verbatim_quote": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "A long exposure photograph from the orbiting space station captured the illuminated fishing boats and cities of Southeast Asia.",
+          "supporting_source_ids": [
+            "nasa_iotd"
+          ],
+          "quotes": [
+            {
+              "source_id": "nasa_iotd",
+              "verbatim_quote": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "nasa_iotd",
+          "source_name": "NASA Image of the Day",
+          "language": "en",
+          "article_title": "A Colorful View from the International Space Station",
+          "canonical_url": "https://www.nasa.gov/image-detail/iss075e0292191/",
+          "published_at": "2026-12-09T18:52:00Z",
+          "focus_summary": "A long exposure photograph taken from the International Space Station showing city and fishing boat lights across Southeast Asia.",
+          "unique_detail": "Features a long exposure view of Southeast Asia's illuminated fishing boats and urban areas.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "nasa_breaking",
+          "source_name": "NASA",
+          "language": "en",
+          "article_title": "Space Station Festivities",
+          "canonical_url": "https://www.nasa.gov/image-article/space-station-festivities/",
+          "published_at": "2026-12-18T17:10:13Z",
+          "focus_summary": "NASA and international astronauts gathered in the Unity module for a holiday portrait on December 14, 2026.",
+          "unique_detail": "Identifies specific crew members including Jessica Watkins, Luke Delaney, Joshua Kutryk, and Anil Menon.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:36.871997Z"
+    },
+    {
+      "event_id": "evt_9c80b0bd38",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "India’s chip design play gets a ₹24,000-cr war chest",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The government plans to offer up to ₹24,000 crore in incentives to 200 chip-design startups under Semicon 2.0, sharply increasing government support for domestic semiconductor technology.",
+          "supporting_source_ids": [
+            "livemint_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "India’s chip design play gets a ₹24,000-cr war chest. The government plans to offer up to ₹24,000 crore in incentives to 200 chip-design startups under Semicon 2.0, sharply increasing government support for domestic semi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
+          "language": "en",
+          "article_title": "India’s chip design play gets a ₹24,000-cr war chest",
+          "canonical_url": "https://www.livemint.com/news/indias-startup-chip-incentives-to-exceed-24000-crore-11797601747748.html",
+          "published_at": "2026-12-19T01:30:22Z",
+          "focus_summary": "The government plans to offer up to ₹24,000 crore in incentives to 200 chip-design startups under Semicon 2.0, sharply increasing government support for domestic semiconductor technology.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:39.264354Z"
+    },
+    {
+      "event_id": "evt_bb8a294abf",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "EU"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+          "supporting_source_ids": [
+            "bbc_tech"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_tech",
+              "verbatim_quote": "TikTok fined €1.9bn and told to stop 'addictive features'. The social media platform said it strongly disagreed with the decision and would be appealing.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "File pic: AP",
+          "supporting_source_ids": [
+            "skynews_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "skynews_optin",
+              "verbatim_quote": "TikTok fined record £1.6bn by EU. File pic: AP",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_tech",
+          "source_name": "BBC Technology",
+          "language": "en",
+          "article_title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T14:03:48Z",
+          "focus_summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "TikTok fined record £1.6bn by EU",
+          "canonical_url": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
+          "published_at": "2026-12-17T00:01:00Z",
+          "focus_summary": "TikTok fined record £1.6bn by EU — File pic: AP",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
@@ -4617,125 +5215,31 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T09:47:27.998122Z"
+      "updated_at": "2026-12-19T09:47:39.260433Z"
     },
     {
-      "event_id": "evt_d98f3c2e0f",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Some clarity over licence fee but questions remain for BBC and Burnham",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Some",
-        "Burnham",
-        "Andy Burnham Confirms",
-        "Compulsory",
-        "Fee",
-        "Every"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
-          "supporting_source_ids": [
-            "bbc_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_ent",
-              "verbatim_quote": "Some clarity over licence fee but questions remain for BBC and Burnham. The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "U.K. Prime Minister Andy Burnham has confirmed plans to cut the BBC license fee, in what he called the first reduction in the public broadcaster’s history, with a lower charge arriving in 2028 in exchange for a new funding model under which every household pays. The annual fee...",
-          "supporting_source_ids": [
-            "variety_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "variety_ent",
-              "verbatim_quote": "Andy Burnham Confirms Compulsory BBC Fee for Every U.K. Household: ‘A New Deal for the British Public’. U.K. Prime Minister Andy Burnham has confirmed plans to cut the BBC license fee, in what he called the first reducti",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_ent",
-          "source_name": "BBC Entertainment & Arts",
-          "language": "en",
-          "article_title": "Some clarity over licence fee but questions remain for BBC and Burnham",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T08:18:35Z",
-          "focus_summary": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "variety_ent",
-          "source_name": "Variety",
-          "language": "en",
-          "article_title": "Andy Burnham Confirms Compulsory BBC Fee for Every U.K. Household: ‘A New Deal for the British Public’",
-          "canonical_url": "https://variety.com/2026/tv/news/andy-burnham-confirms-universal-bbc-charge-fee-1236976375/",
-          "published_at": "2026-12-16T07:15:52Z",
-          "focus_summary": "U.K. Prime Minister Andy Burnham has confirmed plans to cut the BBC license fee, in what he called the first reduction in the public broadcaster’s history, with a lower charge arriving in 2028 in exchange for a new funding model under which every household...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T09:47:29.284092Z"
-    },
-    {
-      "event_id": "evt_d49e02fb4c",
+      "event_id": "evt_621f90074c",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
-      "status_flag": "BREAKING",
+      "headline": "On human-elephant conflict | Green Humour by Rohan Chakravarty",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "China",
-        "US",
-        "Geopolitics",
-        "Trump",
-        "AI",
-        "Argentina"
+        "Green Humour",
+        "Rohan Chakravarty"
       ],
       "consensus_brief": [
         {
-          "text": "US President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should take the lead in setting any safeguards. His position puts him at odds with other G20 leaders, who are warning that the techn...",
+          "text": "On human-elephant conflict | Green Humour by Rohan Chakravarty",
           "supporting_source_ids": [
-            "france24_en"
+            "the_hindu_scitech"
           ],
           "quotes": [
             {
-              "source_id": "france24_en",
-              "verbatim_quote": "Trump ‘totally rejects’ global AI rules, favours US-China approach. US President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
-          "supporting_source_ids": [
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance. Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "On human-elephant conflict | Green Humour by Rohan Chakravarty.",
               "verified": true
             }
           ]
@@ -4745,25 +5249,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "france24_en",
-          "source_name": "France 24",
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
           "language": "en",
-          "article_title": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
-          "canonical_url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach",
-          "published_at": "2026-12-16T00:54:53Z",
-          "focus_summary": "US President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should take the lead in setting any safeguards. His position puts him at odds with other G20 leaders, who are wa...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
-          "published_at": "2026-12-16T08:17:07Z",
-          "focus_summary": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
+          "article_title": "On human-elephant conflict | Green Humour by Rohan Chakravarty",
+          "canonical_url": "https://www.thehindu.com/sci-tech/energy-and-environment/on-human-elephant-conflict-green-humour-by-rohan-chakravarty/article71817578.ece",
+          "published_at": "2026-12-19T07:31:25Z",
+          "focus_summary": "On human-elephant conflict | Green Humour by Rohan Chakravarty",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -4771,157 +5263,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T09:47:26.854065Z"
-    },
-    {
-      "event_id": "evt_255d2b3d23",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "NYC",
-        "Jacky Liang",
-        "China",
-        "Liang Jie Cai"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws. Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries su",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-          "supporting_source_ids": [
-            "bbc_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial. \"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
-          "canonical_url": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-19T03:22:00Z",
-          "focus_summary": "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
-          "language": "en",
-          "article_title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T19:55:02Z",
-          "focus_summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:26.646768Z"
-    },
-    {
-      "event_id": "evt_29f6f507b0",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Epstein",
-        "Release",
-        "Thomas Massie",
-        "Trump"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-          "supporting_source_ids": [
-            "bbc_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Release of new Epstein files face uncertain path even with new law, legal experts say. The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelat",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case. (Image credit: Finn Gomez)",
-          "supporting_source_ids": [
-            "npr_news"
-          ],
-          "quotes": [
-            {
-              "source_id": "npr_news",
-              "verbatim_quote": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump. The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein c",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
-          "language": "en",
-          "article_title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T03:33:24Z",
-          "focus_summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "npr_news",
-          "source_name": "NPR",
-          "language": "en",
-          "article_title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-          "canonical_url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-          "published_at": "2026-12-18T15:26:52Z",
-          "focus_summary": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case. (Image credit: Finn Gomez)",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.091278Z"
+      "updated_at": "2026-12-19T09:47:39.264436Z"
     },
     {
       "event_id": "evt_f68871035c",
@@ -4971,33 +5313,53 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.209123Z"
+      "updated_at": "2026-12-19T09:47:39.263702Z"
     },
     {
-      "event_id": "evt_89d6c095e5",
+      "event_id": "evt_06c019944c",
       "language": "en",
       "section": "war_peace",
       "sport_tag": null,
-      "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "status_flag": "DEVELOPING",
+      "headline": "Donald Trump threatens to withdraw US troops from South Korea unless trade deficit and military costs are addressed",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "US",
-        "War & Peace",
-        "Trump",
-        "South Korean"
+        "Donald Trump",
+        "South Korea",
+        "Kim Jong-un",
+        "US troops",
+        "Mar-a-Lago"
       ],
       "consensus_brief": [
         {
-          "text": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade d...",
+          "text": "US President Donald Trump threatened to withdraw American troops from South Korea unless Seoul reaches a deal to reduce the US trade deficit and share financial military costs.",
+          "supporting_source_ids": [
+            "guardian_world",
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced.",
+              "verified": true
+            },
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "During a meeting with South Korean President Lee Jae Myung at Mar-a-Lago, Trump also stated his intention to meet with North Korean leader Kim Jong-un next year.",
           "supporting_source_ids": [
             "guardian_world"
           ],
           "quotes": [
             {
               "source_id": "guardian_world",
-              "verbatim_quote": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced. In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘someti",
+              "verbatim_quote": "he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’",
               "verified": true
             }
           ]
@@ -5013,15 +5375,39 @@
           "article_title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
           "canonical_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
           "published_at": "2026-12-19T01:17:07Z",
-          "focus_summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul re...",
-          "unique_detail": null,
+          "focus_summary": "Detailed report on Trump's Mar-a-Lago meeting with South Korean President Lee Jae Myung regarding troop presence, trade deficits, and future plans involving North Korea.",
+          "unique_detail": "Mentions that Trump repeated a threat from his first term but was more explicit, using troop removal as a negotiating tactic.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+          "canonical_url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-19T09:22:00Z",
+          "focus_summary": "Coverage of Trump hosting South Korea's president, highlighting the troop withdrawal threat over costs and anticipated talks with Kim Jong Un.",
+          "unique_detail": "Frames the threat specifically around reaching a deal over costs.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+          "published_at": "2026-12-19T08:55:02Z",
+          "focus_summary": "Brief update focusing on Trump's ultimatum to South Korea concerning trade deficits and military costs.",
+          "unique_detail": "Emphasizes the joint requirement of reaching a deal on both trade and military costs to keep troops stationed.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.209033Z"
+      "updated_at": "2026-12-19T09:47:12.858709Z"
     },
     {
       "event_id": "evt_f7783a74cf",
@@ -5072,7 +5458,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.208065Z"
+      "updated_at": "2026-12-19T09:47:39.264275Z"
     },
     {
       "event_id": "evt_0f4ef66d39",
@@ -5122,7 +5508,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.208016Z"
+      "updated_at": "2026-12-19T09:47:39.264224Z"
     },
     {
       "event_id": "evt_acdd481669",
@@ -5172,7 +5558,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.207846Z"
+      "updated_at": "2026-12-19T09:47:39.264063Z"
     },
     {
       "event_id": "evt_e04efc9c0d",
@@ -5220,107 +5606,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.207756Z"
-    },
-    {
-      "event_id": "evt_c11b5872a1",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "Nathan Smith and Travis Head leave Adelaide Test evenly poised",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Nathan Smith",
-        "Head",
-        "Adelaide",
-        "Test",
-        "Travis Head",
-        "Adelaide Test"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Australia were two down at stumps, trailing by 276 runs, with Head batting on 65",
-          "supporting_source_ids": [
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "Nathan Smith and Travis Head leave Adelaide Test evenly poised. Australia were two down at stumps, trailing by 276 runs, with Head batting on 65",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "Nathan Smith and Travis Head leave Adelaide Test evenly poised",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-18T12:01:00Z",
-          "focus_summary": "Australia were two down at stumps, trailing by 276 runs, with Head batting on 65",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.202527Z"
-    },
-    {
-      "event_id": "evt_3c96f6176c",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ICC",
-        "Venezuelan"
-      ],
-      "consensus_brief": [
-        {
-          "text": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly co...",
-          "supporting_source_ids": [
-            "guardian_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_world",
-              "verbatim_quote": "ICC seeks arrest of two Venezuelan officials for crimes against humanity. International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal cou",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "guardian_world",
-          "source_name": "The Guardian",
-          "language": "en",
-          "article_title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-          "canonical_url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-          "published_at": "2026-12-17T19:21:42Z",
-          "focus_summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against h...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.207495Z"
+      "updated_at": "2026-12-19T09:47:39.263980Z"
     },
     {
       "event_id": "evt_27c22737cc",
@@ -5368,103 +5654,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.207952Z"
-    },
-    {
-      "event_id": "evt_3e0bfec182",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Baker becomes IPL's most expensive England player",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Baker",
-        "IPL",
-        "England"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-          "supporting_source_ids": [
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "Baker becomes IPL's most expensive England player. Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "Baker becomes IPL's most expensive England player",
-          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T09:14:47Z",
-          "focus_summary": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.207352Z"
-    },
-    {
-      "event_id": "evt_8e77a7995d",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "football",
-      "headline": "Hull City under investigation by regulator over stadium security disclosure",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Hull City"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
-          "supporting_source_ids": [
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Hull City under investigation by regulator over stadium security disclosure. Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Hull City under investigation by regulator over stadium security disclosure",
-          "canonical_url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
-          "published_at": "2026-12-19T06:32:13Z",
-          "focus_summary": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.207587Z"
+      "updated_at": "2026-12-19T09:47:39.264160Z"
     },
     {
       "event_id": "evt_862e7d8e0f",
@@ -5515,39 +5705,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.207648Z"
+      "updated_at": "2026-12-19T09:47:39.263831Z"
     },
     {
-      "event_id": "evt_3e7f06afc6",
+      "event_id": "evt_648501f3c4",
       "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "British Sign Language Adds 100 New Artificial Intelligence Terms Including Deepfake",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "IND vs SL 3rd ODI Live: Nissanka hits fifty after Jadeja strikes",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "British Sign Language",
-        "Artificial Intelligence",
-        "Deepfake",
-        "AI slop"
+        "भारत",
+        "पाथुम",
+        "निसांका",
+        "जड़ा",
+        "अर्धशतक",
+        "कुसल"
       ],
       "consensus_brief": [
         {
-          "text": "Over 100 new artificial intelligence terms, including 'deepfake' and 'AI slop', have been officially added to British Sign Language to help users avoid fingerspelling.",
+          "text": "IND vs SL rd ODI Live Nissanka hits fifty after Jadeja strikes",
           "supporting_source_ids": [
-            "guardian_science",
-            "bbc_sci_env"
+            "indiatoday_optin"
           ],
           "quotes": [
             {
-              "source_id": "guardian_science",
-              "verbatim_quote": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language.",
-              "verified": true
-            },
-            {
-              "source_id": "bbc_sci_env",
-              "verbatim_quote": "'Deepfake' among 100 new AI terms developed for BSL users.",
+              "source_id": "indiatoday_optin",
+              "verbatim_quote": "IND vs SL 3rd ODI Live: Nissanka hits fifty after Jadeja strikes. IND vs SL rd ODI Live Nissanka hits fifty after Jadeja strikes",
               "verified": true
             }
           ]
@@ -5557,374 +5743,46 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "guardian_science",
-          "source_name": "The Guardian Science",
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
           "language": "en",
-          "article_title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-          "canonical_url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
-          "published_at": "2026-12-16T11:08:31Z",
-          "focus_summary": "Reports on the inclusion of terms like 'deepfake' and 'AI slop' into British Sign Language.",
-          "unique_detail": "Highlights that the new signs eliminate the need to fingerspell many AI-related words and phrases.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_sci_env",
-          "source_name": "BBC Science & Environment",
-          "language": "en",
-          "article_title": "'Deepfake' among 100 new AI terms developed for BSL users",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T06:21:05Z",
-          "focus_summary": "Announces the development of 100 new dedicated artificial intelligence signs for BSL users.",
-          "unique_detail": "Specifies the exact count of 100 new terms developed for the community.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:24.070182Z"
-    },
-    {
-      "event_id": "evt_fb8a0de9ab",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "NASA Reveals Stunning First Panoramas from the Nancy Grace Roman Space Telescope at AGU 2026",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg",
-      "keywords": [
-        "NASA",
-        "Nancy Grace Roman Space Telescope",
-        "American Geophysical Union",
-        "San Francisco"
-      ],
-      "consensus_brief": [
-        {
-          "text": "NASA has unveiled the first high-resolution images and panoramas captured by the Nancy Grace Roman space telescope's 300-megapixel camera.",
-          "supporting_source_ids": [
-            "guardian_science",
-            "nasa_iotd"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_science",
-              "verbatim_quote": "Take a deep dive into four panoramas taken by the Nancy Grace Roman space telescope’s 300-megapixel camera Nasa has released a series of images of the universe from its new high-powered telescope that are unfathomably large.",
-              "verified": true
-            },
-            {
-              "source_id": "nasa_iotd",
-              "verbatim_quote": "NASA reveals the first images from the Nancy Grace Roman Space Telescope at the American Geophysical Union (AGU) 2026 annual meeting",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "guardian_science",
-          "source_name": "The Guardian Science",
-          "language": "en",
-          "article_title": "‘Billions of pixels’: zoom in and explore Nasa’s astounding new images of the cosmos",
-          "canonical_url": "https://www.theguardian.com/science/ng-interactive/2026/dec/17/billions-of-pixels-zoom-in-and-explore-nasas-astounding-new-images-of-the-cosmos",
-          "published_at": "2026-12-17T08:55:55Z",
-          "focus_summary": "Details the technical nature of the extraordinarily large, stitched panoramic images captured by the new high-powered space telescope.",
-          "unique_detail": "Notes that many of the initial images are multiple shots stitched together by supercomputers into extremely high-resolution panoramas consisting of billions of pixels.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "nasa_iotd",
-          "source_name": "NASA Image of the Day",
-          "language": "en",
-          "article_title": "NASA's Roman Space Telescope First Images Revealed",
-          "canonical_url": "https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/",
-          "published_at": "2026-12-07T23:13:00Z",
-          "focus_summary": "Announces the official reveal event for the telescope's first images.",
-          "unique_detail": "Specifies that the reveal took place at the American Geophysical Union (AGU) 2026 annual meeting at the Moscone Center in San Francisco, CA.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:21.949939Z"
-    },
-    {
-      "event_id": "evt_dbbcf629ef",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "US",
-        "Nvidia",
-        "Lutnick",
-        "Commerce Secretary Lutnick"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-          "supporting_source_ids": [
-            "bbc_tech"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_tech",
-              "verbatim_quote": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal. Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reac",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_tech",
-          "source_name": "BBC Technology",
-          "language": "en",
-          "article_title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T02:23:09Z",
-          "focus_summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+          "article_title": "IND vs SL 3rd ODI Live: Nissanka hits fifty after Jadeja strikes",
+          "canonical_url": "https://www.indiatoday.in/sports/cricket/story/india-vs-sri-lanka-3rd-odi-live-score-ind-vs-sl-match-3064685-2026-12-19?utm_source=rss",
+          "published_at": "2026-12-19T06:41:26Z",
+          "focus_summary": "IND vs SL rd ODI Live Nissanka hits fifty after Jadeja strikes",
           "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.202349Z"
-    },
-    {
-      "event_id": "evt_5fdc45bead",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Astronauts Celebrate Holidays Aboard International Space Station While Crew Captures Colorful Earth Views",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-      "keywords": [
-        "International Space Station",
-        "NASA",
-        "Canadian Space Agency",
-        "Southeast Asia"
-      ],
-      "consensus_brief": [
-        {
-          "text": "NASA astronauts alongside a Canadian Space Agency astronaut gathered for a holiday portrait inside the International Space Station's Unity module in December 2026.",
-          "supporting_source_ids": [
-            "nasa_breaking"
-          ],
-          "quotes": [
-            {
-              "source_id": "nasa_breaking",
-              "verbatim_quote": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Long exposure photography from the International Space Station captured the illuminated cities and fishing boats of Southeast Asia.",
-          "supporting_source_ids": [
-            "nasa_iotd"
-          ],
-          "quotes": [
-            {
-              "source_id": "nasa_iotd",
-              "verbatim_quote": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "nasa_iotd",
-          "source_name": "NASA Image of the Day",
-          "language": "en",
-          "article_title": "A Colorful View from the International Space Station",
-          "canonical_url": "https://www.nasa.gov/image-detail/iss075e0292191/",
-          "published_at": "2026-12-09T18:52:00Z",
-          "focus_summary": "An orbital long-exposure photograph showcasing the lights of Southeast Asia.",
-          "unique_detail": "Features the illuminated lights of fishing boats and cities across Southeast Asia.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "nasa_breaking",
-          "source_name": "NASA",
-          "language": "en",
-          "article_title": "Space Station Festivities",
-          "canonical_url": "https://www.nasa.gov/image-article/space-station-festivities/",
-          "published_at": "2026-12-18T17:10:13Z",
-          "focus_summary": "Astronauts taking a holiday portrait aboard the space station.",
-          "unique_detail": "Details a specific holiday portrait taken in the Unity module on December 14, 2026, featuring astronauts Jessica Watkins, Luke Delaney, Joshua Kutryk, and Anil Menon.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:15.394530Z"
-    },
-    {
-      "event_id": "evt_9c80b0bd38",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "India’s chip design play gets a ₹24,000-cr war chest",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The government plans to offer up to ₹24,000 crore in incentives to 200 chip-design startups under Semicon 2.0, sharply increasing government support for domestic semiconductor technology.",
-          "supporting_source_ids": [
-            "livemint_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "livemint_nat",
-              "verbatim_quote": "India’s chip design play gets a ₹24,000-cr war chest. The government plans to offer up to ₹24,000 crore in incentives to 200 chip-design startups under Semicon 2.0, sharply increasing government support for domestic semi",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "livemint_nat",
-          "source_name": "LiveMint",
-          "language": "en",
-          "article_title": "India’s chip design play gets a ₹24,000-cr war chest",
-          "canonical_url": "https://www.livemint.com/news/indias-startup-chip-incentives-to-exceed-24000-crore-11797601747748.html",
-          "published_at": "2026-12-19T01:30:22Z",
-          "focus_summary": "The government plans to offer up to ₹24,000 crore in incentives to 200 chip-design startups under Semicon 2.0, sharply increasing government support for domestic semiconductor technology.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.203134Z"
-    },
-    {
-      "event_id": "evt_bb8a294abf",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "TikTok Fined Record €1.9bn by EU Regulators Over Addictive Features",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "TikTok",
-        "European Union",
-        "social media platform"
-      ],
-      "consensus_brief": [
-        {
-          "text": "TikTok has been handed a record fine by the European Union over its addictive features, though the company plans to appeal the decision.",
-          "supporting_source_ids": [
-            "bbc_tech",
-            "skynews_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_tech",
-              "verbatim_quote": "TikTok fined €1.9bn and told to stop 'addictive features'.",
-              "verified": true
-            },
-            {
-              "source_id": "skynews_optin",
-              "verbatim_quote": "TikTok fined record £1.6bn by EU.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Fine Currency and Amount",
-          "description": "Sources report different figures and currencies for the record fine imposed on TikTok.",
-          "outlets_involved": [
-            "bbc_tech",
-            "skynews_optin"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_tech",
-          "source_name": "BBC Technology",
-          "language": "en",
-          "article_title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T14:03:48Z",
-          "focus_summary": "Reports on the €1.9bn fine and directive to halt addictive features, noting TikTok's plan to appeal.",
-          "unique_detail": "Mentions TikTok's strong disagreement with the decision and intention to appeal.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "TikTok fined record £1.6bn by EU",
-          "canonical_url": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
-          "published_at": "2026-12-17T00:01:00Z",
-          "focus_summary": "Reports on the record £1.6bn fine issued against TikTok by the EU.",
-          "unique_detail": "Uses a different currency and amount (£1.6bn) compared to the other source.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:19.712315Z"
+      "updated_at": "2026-12-19T09:47:39.093822Z"
     },
     {
-      "event_id": "evt_aea4802908",
+      "event_id": "evt_3e0bfec182",
       "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "Baker becomes IPL's most expensive England player",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Science & Tech",
-        "Applied",
-        "ISRO"
+        "Baker",
+        "IPL",
+        "England"
       ],
       "consensus_brief": [
         {
-          "text": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
+          "text": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
           "supporting_source_ids": [
-            "the_hindu_nat"
+            "bbc_india"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Applied mathematics and computation drive technological innovation, says ISRO scientist. President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and",
+              "source_id": "bbc_india",
+              "verbatim_quote": "Baker becomes IPL's most expensive England player. Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
               "verified": true
             }
           ]
@@ -5934,13 +5792,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
+          "source_id": "bbc_india",
+          "source_name": "BBC News India",
           "language": "en",
-          "article_title": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
-          "canonical_url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
-          "published_at": "2026-12-19T06:17:18Z",
-          "focus_summary": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
+          "article_title": "Baker becomes IPL's most expensive England player",
+          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T09:14:47Z",
+          "focus_summary": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -5948,7 +5806,56 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.203033Z"
+      "updated_at": "2026-12-19T09:47:39.263768Z"
+    },
+    {
+      "event_id": "evt_487128970a",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "Archers battle for medal berths on day two of KIYG-2026 archery competitions in Khammam",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Archers",
+        "KIYG-2026",
+        "Khammam"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Archers battle for medal berths on day two of KIYG-2026 archery competitions in Khammam",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Archers battle for medal berths on day two of KIYG-2026 archery competitions in Khammam.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "Archers battle for medal berths on day two of KIYG-2026 archery competitions in Khammam",
+          "canonical_url": "https://www.thehindu.com/news/national/telangana/archers-battle-for-medal-berths-on-day-two-of-kiyg-2026-archery-competitions-in-khammam/article71832131.ece",
+          "published_at": "2026-12-19T06:43:41Z",
+          "focus_summary": "Archers battle for medal berths on day two of KIYG-2026 archery competitions in Khammam",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:39.263895Z"
     },
     {
       "event_id": "evt_0a210301d6",
@@ -6025,7 +5932,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.201131Z"
+      "updated_at": "2026-12-19T09:47:39.261821Z"
     },
     {
       "event_id": "evt_06b9275959",
@@ -6100,7 +6007,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.201416Z"
+      "updated_at": "2026-12-19T09:47:39.262076Z"
     },
     {
       "event_id": "evt_0a2ed5945f",
@@ -6150,7 +6057,148 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.203473Z"
+      "updated_at": "2026-12-19T09:47:39.264745Z"
+    },
+    {
+      "event_id": "evt_a105ebc5cb",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "‘Golmaal 5’ trailer: The original cast, a girl with magical powers and Akshay Kumar",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Entertainment",
+        "Golmaal",
+        "Akshay Kumar"
+      ],
+      "consensus_brief": [
+        {
+          "text": "... Read more",
+          "supporting_source_ids": [
+            "scroll_in"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "‘Golmaal 5’ trailer: The original cast, a girl with magical powers and Akshay Kumar. ... Read more",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "‘Golmaal 5’ trailer: The original cast, a girl with magical powers and Akshay Kumar",
+          "canonical_url": "https://scroll.in/reel/1097855/golmaal-5-trailer-the-original-cast-a-girl-with-magical-powers-and-akshay-kumar?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-19T05:05:10Z",
+          "focus_summary": "‘Golmaal 5’ trailer: The original cast, a girl with magical powers and Akshay Kumar — ... Read more",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:39.264575Z"
+    },
+    {
+      "event_id": "evt_0290d2cf6d",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Lakshmi Parthasarathy Athreya’s visual grammar lends a contemporary edge to her dance",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Lakshmi Parthasarathy Athreya"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Bharatanatyam artiste chose compositions that explored her imaginative approach at Krishna Gana Sabha’s 2026 December festival.",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "Lakshmi Parthasarathy Athreya’s visual grammar lends a contemporary edge to her dance. The Bharatanatyam artiste chose compositions that explored her imaginative approach at Krishna Gana Sabha’s 2026 December festival.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "Lakshmi Parthasarathy Athreya’s visual grammar lends a contemporary edge to her dance",
+          "canonical_url": "https://www.thehindu.com/entertainment/dance/lakshmi-parthasarathy-athreya-bharatanatyam-krishna-gana-sabha-review/article71818834.ece",
+          "published_at": "2026-12-19T06:13:34Z",
+          "focus_summary": "The Bharatanatyam artiste chose compositions that explored her imaginative approach at Krishna Gana Sabha’s 2026 December festival.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:39.264922Z"
+    },
+    {
+      "event_id": "evt_64976bb648",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "A short film to create awareness on thalassemia",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [],
+      "consensus_brief": [
+        {
+          "text": "Writer-director Larish KM says the film is dedicated to children living with thalassemia and their families",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "A short film to create awareness on thalassemia. Writer-director Larish KM says the film is dedicated to children living with thalassemia and their families",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "A short film to create awareness on thalassemia",
+          "canonical_url": "https://www.thehindu.com/entertainment/short-film-to-create-awareness-on-thalassemia/article71830470.ece",
+          "published_at": "2026-12-19T04:35:27Z",
+          "focus_summary": "Writer-director Larish KM says the film is dedicated to children living with thalassemia and their families",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:39.264990Z"
     },
     {
       "event_id": "evt_6ef43f4dbc",
@@ -6200,79 +6248,31 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.203212Z"
+      "updated_at": "2026-12-19T09:47:39.264500Z"
     },
     {
-      "event_id": "evt_a105ebc5cb",
+      "event_id": "evt_e9aa94c139",
       "language": "en",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "‘Golmaal 5’ trailer: The original cast, a girl with magical powers and Akshay Kumar",
+      "headline": "Madan Meena, the man who collects lost pattens in Rajasthan",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Entertainment",
-        "Golmaal",
-        "Akshay Kumar"
+        "Madan Meena",
+        "Rajasthan"
       ],
       "consensus_brief": [
         {
-          "text": "... Read more",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "‘Golmaal 5’ trailer: The original cast, a girl with magical powers and Akshay Kumar. ... Read more",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "‘Golmaal 5’ trailer: The original cast, a girl with magical powers and Akshay Kumar",
-          "canonical_url": "https://scroll.in/reel/1097855/golmaal-5-trailer-the-original-cast-a-girl-with-magical-powers-and-akshay-kumar?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-19T05:05:10Z",
-          "focus_summary": "‘Golmaal 5’ trailer: The original cast, a girl with magical powers and Akshay Kumar — ... Read more",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.203287Z"
-    },
-    {
-      "event_id": "evt_0290d2cf6d",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Lakshmi Parthasarathy Athreya’s visual grammar lends a contemporary edge to her dance",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Lakshmi Parthasarathy Athreya"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The Bharatanatyam artiste chose compositions that explored her imaginative approach at Krishna Gana Sabha’s 2026 December festival.",
+          "text": "The multi-hyphenate’s Marwar Block Print Revival Project documents the traditions of this indigenous craft",
           "supporting_source_ids": [
             "the_hindu_ent"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_ent",
-              "verbatim_quote": "Lakshmi Parthasarathy Athreya’s visual grammar lends a contemporary edge to her dance. The Bharatanatyam artiste chose compositions that explored her imaginative approach at Krishna Gana Sabha’s 2026 December festival.",
+              "verbatim_quote": "Madan Meena, the man who collects lost pattens in Rajasthan. The multi-hyphenate’s Marwar Block Print Revival Project documents the traditions of this indigenous craft",
               "verified": true
             }
           ]
@@ -6285,10 +6285,10 @@
           "source_id": "the_hindu_ent",
           "source_name": "The Hindu Entertainment",
           "language": "en",
-          "article_title": "Lakshmi Parthasarathy Athreya’s visual grammar lends a contemporary edge to her dance",
-          "canonical_url": "https://www.thehindu.com/entertainment/dance/lakshmi-parthasarathy-athreya-bharatanatyam-krishna-gana-sabha-review/article71818834.ece",
-          "published_at": "2026-12-19T06:13:34Z",
-          "focus_summary": "The Bharatanatyam artiste chose compositions that explored her imaginative approach at Krishna Gana Sabha’s 2026 December festival.",
+          "article_title": "Madan Meena, the man who collects lost pattens in Rajasthan",
+          "canonical_url": "https://www.thehindu.com/life-and-style/madan-meena-rajasthan-marwar-block-print-revival-project-kota-heritage-society/article71817887.ece",
+          "published_at": "2026-12-19T09:21:12Z",
+          "focus_summary": "The multi-hyphenate’s Marwar Block Print Revival Project documents the traditions of this indigenous craft",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -6296,102 +6296,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.203589Z"
-    },
-    {
-      "event_id": "evt_64976bb648",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "A short film to create awareness on thalassemia",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [],
-      "consensus_brief": [
-        {
-          "text": "Writer-director Larish KM says the film is dedicated to children living with thalassemia and their families",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "A short film to create awareness on thalassemia. Writer-director Larish KM says the film is dedicated to children living with thalassemia and their families",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "A short film to create awareness on thalassemia",
-          "canonical_url": "https://www.thehindu.com/entertainment/short-film-to-create-awareness-on-thalassemia/article71830470.ece",
-          "published_at": "2026-12-19T04:35:27Z",
-          "focus_summary": "Writer-director Larish KM says the film is dedicated to children living with thalassemia and their families",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.203659Z"
-    },
-    {
-      "event_id": "evt_e3e922834b",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "IFFK",
-        "Director Leo Thaddeus",
-        "Chevittorma",
-        "My"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that. Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging plante",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
-          "canonical_url": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece",
-          "published_at": "2026-12-19T04:19:16Z",
-          "focus_summary": "Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.203756Z"
+      "updated_at": "2026-12-19T09:47:39.264844Z"
     },
     {
       "event_id": "evt_0d83546b14",
@@ -6439,7 +6344,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.208399Z"
+      "updated_at": "2026-12-19T09:47:39.266705Z"
     },
     {
       "event_id": "evt_fd8bbb9ec2",
@@ -6491,7 +6396,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.202895Z"
+      "updated_at": "2026-12-19T09:47:39.263374Z"
     },
     {
       "event_id": "evt_6b0ac71525",
@@ -6539,7 +6444,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.208296Z"
+      "updated_at": "2026-12-19T09:47:39.266604Z"
     },
     {
       "event_id": "evt_9dbb9afc3c",
@@ -6588,7 +6493,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.208501Z"
+      "updated_at": "2026-12-19T09:47:39.266811Z"
     },
     {
       "event_id": "evt_f73b20782a",
@@ -6628,7 +6533,7 @@
           "language": "en",
           "article_title": "The Gift of Magi | A Christmas shopping edit",
           "canonical_url": "https://www.thehindu.com/life-and-style/homes-and-gardens/the-gift-of-magi-a-christmas-shopping-edit/article71829674.ece",
-          "published_at": "2026-12-18T21:50:38Z",
+          "published_at": "2026-12-19T06:06:44Z",
           "focus_summary": "From a 24K gold-finished ceramic seed pod to a jade-accented tea set, discover a thoughtful selection for the season",
           "unique_detail": null,
           "is_translated_fallback": false,
@@ -6637,7 +6542,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.208800Z"
+      "updated_at": "2026-12-19T09:47:39.266964Z"
     },
     {
       "event_id": "evt_ba59a07b06",
@@ -6655,14 +6560,14 @@
       ],
       "consensus_brief": [
         {
-          "text": "Reindeer in lacquerware, stars in zardozi: India’s crafts are finding a place in Christmas celebrations",
+          "text": "A customer in Ernakulam, Keralam, can now decorate their Christmas tree with shola ornaments from West Bengal, zardozi-embroidered stars from Agra and lacquerware reindeer from Karnataka",
           "supporting_source_ids": [
             "the_hindu_culture"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_culture",
-              "verbatim_quote": "Decking the Christmas tree, the Indian way. Reindeer in lacquerware, stars in zardozi: India’s crafts are finding a place in Christmas celebrations",
+              "verbatim_quote": "Decking the Christmas tree, the Indian way. A customer in Ernakulam, Keralam, can now decorate their Christmas tree with shola ornaments from West Bengal, zardozi-embroidered stars from Agra and lacquerware reindeer from",
               "verified": true
             }
           ]
@@ -6677,8 +6582,8 @@
           "language": "en",
           "article_title": "Decking the Christmas tree, the Indian way",
           "canonical_url": "https://www.thehindu.com/life-and-style/homes-and-gardens/decking-the-christmas-tree-the-indian-way/article71826378.ece",
-          "published_at": "2026-12-18T21:50:26Z",
-          "focus_summary": "Reindeer in lacquerware, stars in zardozi: India’s crafts are finding a place in Christmas celebrations",
+          "published_at": "2026-12-19T06:04:26Z",
+          "focus_summary": "A customer in Ernakulam, Keralam, can now decorate their Christmas tree with shola ornaments from West Bengal, zardozi-embroidered stars from Agra and lacquerware reindeer from Karnataka",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -6686,7 +6591,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.208870Z"
+      "updated_at": "2026-12-19T09:47:39.267031Z"
     },
     {
       "event_id": "evt_df8ed70f56",
@@ -6733,7 +6638,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.208581Z"
+      "updated_at": "2026-12-19T09:47:39.267095Z"
     },
     {
       "event_id": "evt_bb72bdda4f",
@@ -6772,7 +6677,7 @@
           "language": "en",
           "article_title": "Marking 2027 in art: Four homegrown Indian stationery labels with illustrated calendars for the New Year",
           "canonical_url": "https://www.thehindu.com/life-and-style/marking-2027-in-art-four-homegrown-indian-stationery-labels-with-illustrated-calendars-for-the-new-year/article71825766.ece",
-          "published_at": "2026-12-19T03:58:17Z",
+          "published_at": "2026-12-19T07:23:31Z",
           "focus_summary": "Featuring Chennai-themed bookmark sets, hand-painted vintage trucks, and vibrant watercolours, these homegrown artists are reimagining how you track 2027",
           "unique_detail": null,
           "is_translated_fallback": false,
@@ -6781,7 +6686,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.208724Z"
+      "updated_at": "2026-12-19T09:47:39.266894Z"
     },
     {
       "event_id": "evt_fd414fb055",
@@ -6829,7 +6734,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.207289Z"
+      "updated_at": "2026-12-19T09:47:39.266366Z"
     },
     {
       "event_id": "evt_45736028e9",
@@ -6878,7 +6783,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.207172Z"
+      "updated_at": "2026-12-19T09:47:39.266252Z"
     },
     {
       "event_id": "evt_90d3012dcf",
@@ -6927,7 +6832,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.207232Z"
+      "updated_at": "2026-12-19T09:47:39.266309Z"
     },
     {
       "event_id": "evt_863d50f63e",
@@ -6977,7 +6882,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.207107Z"
+      "updated_at": "2026-12-19T09:47:39.266192Z"
     },
     {
       "event_id": "evt_07d3f0b974",
@@ -7026,7 +6931,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.205672Z"
+      "updated_at": "2026-12-19T09:47:39.266128Z"
     },
     {
       "event_id": "evt_eaf25eeeef",
@@ -7075,7 +6980,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.202448Z"
+      "updated_at": "2026-12-19T09:47:39.263057Z"
     },
     {
       "event_id": "evt_2db14208e6",
@@ -7124,31 +7029,33 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.205598Z"
+      "updated_at": "2026-12-19T09:47:39.266055Z"
     },
     {
-      "event_id": "evt_667c75a107",
+      "event_id": "evt_2e7c2ea776",
       "language": "en",
       "section": "weekly_editorial",
       "sport_tag": null,
-      "headline": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+      "headline": "Tusker that killed four persons in Kodagu in Karnataka captured, moved to Dubare elephant camp",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
-      "image_url": "https://globalvoices.org/wp-content/uploads/2026/12/Confident-Portrait-Against-Colorful-Branded-Backdrop-400x300.webp",
+      "image_url": null,
       "keywords": [
-        "Meet Juliana Kageni",
-        "Yaakunte Language Activist"
+        "Tusker",
+        "Kodagu",
+        "Karnataka",
+        "Dubare"
       ],
       "consensus_brief": [
         {
-          "text": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Languages Digital Activ...",
+          "text": "With questions over the circumstances leading to the elephant suddenly going on a rampage, the Minister has directed Forest Department officials and the police to conduct a detailed investigation",
           "supporting_source_ids": [
-            "global_voices"
+            "the_hindu_nat"
           ],
           "quotes": [
             {
-              "source_id": "global_voices",
-              "verbatim_quote": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist. African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A pho",
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Tusker that killed four persons in Kodagu in Karnataka captured, moved to Dubare elephant camp. With questions over the circumstances leading to the elephant suddenly going on a rampage, the Minister has directed Forest",
               "verified": true
             }
           ]
@@ -7158,13 +7065,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "global_voices",
-          "source_name": "Global Voices",
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
           "language": "en",
-          "article_title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-          "canonical_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
-          "published_at": "2026-12-16T06:29:37Z",
-          "focus_summary": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Lan...",
+          "article_title": "Tusker that killed four persons in Kodagu in Karnataka captured, moved to Dubare elephant camp",
+          "canonical_url": "https://www.thehindu.com/news/national/karnataka/tusker-that-killed-four-persons-in-kodagu-in-karnataka-captured-moved-to-dubare-elephant-camp/article71834192.ece",
+          "published_at": "2026-12-19T09:33:14Z",
+          "focus_summary": "With questions over the circumstances leading to the elephant suddenly going on a rampage, the Minister has directed Forest Department officials and the police to conduct a detailed investigation",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -7172,7 +7079,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.206829Z"
+      "updated_at": "2026-12-19T09:47:39.265990Z"
     },
     {
       "event_id": "evt_0baa37af7c",
@@ -7244,7 +7151,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.202135Z"
+      "updated_at": "2026-12-19T09:47:39.262760Z"
     },
     {
       "event_id": "evt_cd67d38c88",
@@ -7292,101 +7199,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.202254Z"
-    },
-    {
-      "event_id": "evt_575c19a732",
-      "language": "en",
-      "section": "environment_climate",
-      "sport_tag": null,
-      "headline": "New interactive map shows how El Niño could reshape rainfall and temperatures",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153533/Screenshot-2026-12-17-195750-768x512.png",
-      "keywords": [
-        "El"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027, when El Niño is e...",
-          "supporting_source_ids": [
-            "mongabay_env"
-          ],
-          "quotes": [
-            {
-              "source_id": "mongabay_env",
-              "verbatim_quote": "New interactive map shows how El Niño could reshape rainfall and temperatures. A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four c",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "mongabay_env",
-          "source_name": "Mongabay",
-          "language": "en",
-          "article_title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
-          "canonical_url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
-          "published_at": "2026-12-18T15:37:13Z",
-          "focus_summary": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 202...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.205099Z"
-    },
-    {
-      "event_id": "evt_0c5d16367c",
-      "language": "en",
-      "section": "environment_climate",
-      "sport_tag": null,
-      "headline": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153403/youth-at-COP17-Yerevan-768x512.jpg",
-      "keywords": [
-        "Youth"
-      ],
-      "consensus_brief": [
-        {
-          "text": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, where the latest U.N. b...",
-          "supporting_source_ids": [
-            "mongabay_env"
-          ],
-          "quotes": [
-            {
-              "source_id": "mongabay_env",
-              "verbatim_quote": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary). “Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are q",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "mongabay_env",
-          "source_name": "Mongabay",
-          "language": "en",
-          "article_title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
-          "canonical_url": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
-          "published_at": "2026-12-18T16:41:21Z",
-          "focus_summary": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, whe...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.204744Z"
+      "updated_at": "2026-12-19T09:47:39.262877Z"
     },
     {
       "event_id": "evt_1253816052",
@@ -7433,7 +7246,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.204388Z"
+      "updated_at": "2026-12-19T09:47:39.265839Z"
     },
     {
       "event_id": "evt_940212b829",
@@ -7509,7 +7322,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.201860Z"
+      "updated_at": "2026-12-19T09:47:39.262484Z"
     },
     {
       "event_id": "evt_fddc35b526",
@@ -7558,31 +7371,34 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.204039Z"
+      "updated_at": "2026-12-19T09:47:39.265517Z"
     },
     {
-      "event_id": "evt_f14d58de08",
+      "event_id": "evt_9447eb2992",
       "language": "en",
       "section": "environment_climate",
       "sport_tag": null,
-      "headline": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
+      "headline": "A flyover for animals is not a wild idea...check out the wildlife crossings in Canada, Singapore, US",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
-      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18134459/RS176750_madagascar_lemurs_0018-768x512.jpg",
+      "image_url": null,
       "keywords": [
-        "Vantara",
-        "Madagascar"
+        "US",
+        "Canada",
+        "Geopolitics",
+        "Environment & Climate",
+        "Singapore"
       ],
       "consensus_brief": [
         {
-          "text": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organizatio...",
+          "text": "As people push the boundaries of forests seeking land for agriculture and urbanisation, they are increasingly shrinking the space for animals, leading to conflict with wildlife, at times, with fatal consequences on both sides",
           "supporting_source_ids": [
-            "mongabay_env"
+            "the_hindu_nat"
           ],
           "quotes": [
             {
-              "source_id": "mongabay_env",
-              "verbatim_quote": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny. Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservatio",
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "A flyover for animals is not a wild idea...check out the wildlife crossings in Canada, Singapore, US. As people push the boundaries of forests seeking land for agriculture and urbanisation, they are increasingly shrinkin",
               "verified": true
             }
           ]
@@ -7592,13 +7408,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "mongabay_env",
-          "source_name": "Mongabay",
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
           "language": "en",
-          "article_title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
-          "canonical_url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
-          "published_at": "2026-12-18T14:21:35Z",
-          "focus_summary": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Van...",
+          "article_title": "A flyover for animals is not a wild idea...check out the wildlife crossings in Canada, Singapore, US",
+          "canonical_url": "https://www.thehindu.com/news/national/karnataka/human-animal-elephant-conflictin-karnataka-wallis-annenberg-wildlife-crossing-flyover-solutions/article71817324.ece",
+          "published_at": "2026-12-19T09:32:03Z",
+          "focus_summary": "As people push the boundaries of forests seeking land for agriculture and urbanisation, they are increasingly shrinking the space for animals, leading to conflict with wildlife, at times, with fatal consequences on both sides",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -7606,7 +7422,104 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.205462Z"
+      "updated_at": "2026-12-19T09:47:39.265072Z"
+    },
+    {
+      "event_id": "evt_e11cb45a76",
+      "language": "en",
+      "section": "environment_climate",
+      "sport_tag": null,
+      "headline": "Illegal trekking: 13 youths lose their way in forest, rescued near Karnataka-Goa border",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Illegal",
+        "Karnataka",
+        "Goa"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Forest Department warns young people to stay away from wildlife areas",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Illegal trekking: 13 youths lose their way in forest, rescued near Karnataka-Goa border. Forest Department warns young people to stay away from wildlife areas",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Illegal trekking: 13 youths lose their way in forest, rescued near Karnataka-Goa border",
+          "canonical_url": "https://www.thehindu.com/news/national/karnataka/13-trekkers-lose-their-way-in-forest-rescued-near-karnataka-goa-border/article71829967.ece",
+          "published_at": "2026-12-19T08:49:37Z",
+          "focus_summary": "Forest Department warns young people to stay away from wildlife areas",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:39.265140Z"
+    },
+    {
+      "event_id": "evt_bc19b1772d",
+      "language": "en",
+      "section": "environment_climate",
+      "sport_tag": null,
+      "headline": "SC forms nine-member panel to examine Vantara’s animal acquisitions: All you need to know about the alleged violations",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "SC",
+        "Vantara"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Supreme Court has formed a nine-member panel to examine Vantara's animal acquisitions, wildlife imports and welfare standards. The inquiry will cover events after September 15, 2025, with the Commission also authorised to recommend action if it finds violations.",
+          "supporting_source_ids": [
+            "livemint_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "SC forms nine-member panel to examine Vantara’s animal acquisitions: All you need to know about the alleged violations. The Supreme Court has formed a nine-member panel to examine Vantara's animal acquisitions, wildlife",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
+          "language": "en",
+          "article_title": "SC forms nine-member panel to examine Vantara’s animal acquisitions: All you need to know about the alleged violations",
+          "canonical_url": "https://www.livemint.com/news/india/sc-forms-nine-member-panel-to-examine-vantara-s-animal-acquisitions-all-you-need-to-know-about-the-alleged-violations-11797665310345.html",
+          "published_at": "2026-12-19T07:43:15Z",
+          "focus_summary": "The Supreme Court has formed a nine-member panel to examine Vantara's animal acquisitions, wildlife imports and welfare standards. The inquiry will cover events after September 15, 2025, with the Commission also authorised to recommend action if it finds vi...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T09:47:39.265228Z"
     },
     {
       "event_id": "evt_92ef0a2497",
@@ -7654,7 +7567,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.209324Z"
+      "updated_at": "2026-12-19T09:47:39.267291Z"
     },
     {
       "event_id": "evt_52e1dde8fb",
@@ -7701,7 +7614,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.209204Z"
+      "updated_at": "2026-12-19T09:47:39.267180Z"
     },
     {
       "event_id": "evt_8221e6c908",
@@ -7749,7 +7662,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.209413Z"
+      "updated_at": "2026-12-19T09:47:39.267408Z"
     },
     {
       "event_id": "evt_d9435b160c",
@@ -7796,7 +7709,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.209504Z"
+      "updated_at": "2026-12-19T09:47:39.267506Z"
     },
     {
       "event_id": "evt_4ab7311402",
@@ -7841,7 +7754,103 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.209589Z"
+      "updated_at": "2026-12-19T09:47:39.267597Z"
+    },
+    {
+      "event_id": "evt_8e77a7995d",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "football",
+      "headline": "Hull City under investigation by regulator over stadium security disclosure",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Hull City"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Hull City under investigation by regulator over stadium security disclosure. Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Hull City under investigation by regulator over stadium security disclosure",
+          "canonical_url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
+          "published_at": "2026-12-19T06:32:13Z",
+          "focus_summary": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:29.207587Z"
+    },
+    {
+      "event_id": "evt_aea4802908",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Science & Tech",
+        "Applied",
+        "ISRO"
+      ],
+      "consensus_brief": [
+        {
+          "text": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Applied mathematics and computation drive technological innovation, says ISRO scientist. President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+          "canonical_url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
+          "published_at": "2026-12-19T06:17:18Z",
+          "focus_summary": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:29.203033Z"
     },
     {
       "event_id": "evt_2f4598bbd4",
@@ -7890,6 +7899,56 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T04:38:36.996266Z"
+    },
+    {
+      "event_id": "evt_e3e922834b",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "IFFK",
+        "Director Leo Thaddeus",
+        "Chevittorma",
+        "My"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that. Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging plante",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+          "canonical_url": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece",
+          "published_at": "2026-12-19T04:19:16Z",
+          "focus_summary": "Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:29.203756Z"
     },
     {
       "event_id": "evt_28717f3c4a",
@@ -8213,6 +8272,56 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T03:47:44.728697Z"
+    },
+    {
+      "event_id": "evt_89d6c095e5",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "US",
+        "War & Peace",
+        "Trump",
+        "South Korean"
+      ],
+      "consensus_brief": [
+        {
+          "text": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade d...",
+          "supporting_source_ids": [
+            "guardian_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced. In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘someti",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "guardian_world",
+          "source_name": "The Guardian",
+          "language": "en",
+          "article_title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "canonical_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "published_at": "2026-12-19T01:17:07Z",
+          "focus_summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul re...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:29.209033Z"
     },
     {
       "event_id": "evt_9f76624baf",
@@ -8703,54 +8812,6 @@
       "updated_at": "2026-12-19T04:38:37.001539Z"
     },
     {
-      "event_id": "evt_ebafaf025a",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "football",
-      "headline": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Nyoni",
-        "Liverpool"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-          "supporting_source_ids": [
-            "bbc_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_sport",
-              "verbatim_quote": "Nyoni - the teenage midfielder who saved Liverpool a fortune. Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_sport",
-          "source_name": "BBC Sport",
-          "language": "en",
-          "article_title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-          "canonical_url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T17:19:03Z",
-          "focus_summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:36.997010Z"
-    },
-    {
       "event_id": "evt_97ed4ba79b",
       "language": "en",
       "section": "weekly_editorial",
@@ -8892,6 +8953,53 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T04:38:27.818197Z"
+    },
+    {
+      "event_id": "evt_0c5d16367c",
+      "language": "en",
+      "section": "environment_climate",
+      "sport_tag": null,
+      "headline": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153403/youth-at-COP17-Yerevan-768x512.jpg",
+      "keywords": [
+        "Youth"
+      ],
+      "consensus_brief": [
+        {
+          "text": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, where the latest U.N. b...",
+          "supporting_source_ids": [
+            "mongabay_env"
+          ],
+          "quotes": [
+            {
+              "source_id": "mongabay_env",
+              "verbatim_quote": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary). “Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are q",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "mongabay_env",
+          "source_name": "Mongabay",
+          "language": "en",
+          "article_title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
+          "canonical_url": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
+          "published_at": "2026-12-18T16:41:21Z",
+          "focus_summary": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, whe...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:29.204744Z"
     },
     {
       "event_id": "evt_91577971c7",
@@ -9071,6 +9179,53 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T04:38:36.997422Z"
+    },
+    {
+      "event_id": "evt_575c19a732",
+      "language": "en",
+      "section": "environment_climate",
+      "sport_tag": null,
+      "headline": "New interactive map shows how El Niño could reshape rainfall and temperatures",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153533/Screenshot-2026-12-17-195750-768x512.png",
+      "keywords": [
+        "El"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027, when El Niño is e...",
+          "supporting_source_ids": [
+            "mongabay_env"
+          ],
+          "quotes": [
+            {
+              "source_id": "mongabay_env",
+              "verbatim_quote": "New interactive map shows how El Niño could reshape rainfall and temperatures. A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four c",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "mongabay_env",
+          "source_name": "Mongabay",
+          "language": "en",
+          "article_title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
+          "canonical_url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
+          "published_at": "2026-12-18T15:37:13Z",
+          "focus_summary": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 202...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:29.205099Z"
     },
     {
       "event_id": "evt_f09d5d4fdb",
@@ -9295,6 +9450,54 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T04:38:36.997880Z"
+    },
+    {
+      "event_id": "evt_f14d58de08",
+      "language": "en",
+      "section": "environment_climate",
+      "sport_tag": null,
+      "headline": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18134459/RS176750_madagascar_lemurs_0018-768x512.jpg",
+      "keywords": [
+        "Vantara",
+        "Madagascar"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organizatio...",
+          "supporting_source_ids": [
+            "mongabay_env"
+          ],
+          "quotes": [
+            {
+              "source_id": "mongabay_env",
+              "verbatim_quote": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny. Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservatio",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "mongabay_env",
+          "source_name": "Mongabay",
+          "language": "en",
+          "article_title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
+          "canonical_url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
+          "published_at": "2026-12-18T14:21:35Z",
+          "focus_summary": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Van...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T06:47:29.205462Z"
     },
     {
       "event_id": "evt_f7c98398c8",
@@ -9611,55 +9814,6 @@
       "updated_at": "2026-12-18T14:51:08.817028Z"
     },
     {
-      "event_id": "evt_7216d418dc",
-      "language": "en",
-      "section": "environment_climate",
-      "sport_tag": null,
-      "headline": "Tribal youth arrested for hunting wildlife granted bail in Jharkhand",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Environment & Climate",
-        "Tribal",
-        "Jharkhand"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Prakash Sidhu was arrested on December 4 after former Union Minister Maneka Gandhi alerted senior Forest Department officials to a video circulating on social media",
-          "supporting_source_ids": [
-            "the_hindu_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Tribal youth arrested for hunting wildlife granted bail in Jharkhand. Prakash Sidhu was arrested on December 4 after former Union Minister Maneka Gandhi alerted senior Forest Department officials to a video circulating o",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "Tribal youth arrested for hunting wildlife granted bail in Jharkhand",
-          "canonical_url": "https://www.thehindu.com/news/national/jharkhand/tribal-youth-arrested-for-hunting-wildlife-granted-bail-in-jharkhand/article71831033.ece",
-          "published_at": "2026-12-18T12:07:45Z",
-          "focus_summary": "Prakash Sidhu was arrested on December 4 after former Union Minister Maneka Gandhi alerted senior Forest Department officials to a video circulating on social media",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T12:47:51.379085Z"
-    },
-    {
       "event_id": "evt_e6980b327c",
       "language": "en",
       "section": "weekly_editorial",
@@ -9707,54 +9861,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-18T17:47:41.135016Z"
-    },
-    {
-      "event_id": "evt_823b3bb6fc",
-      "language": "en",
-      "section": "environment_climate",
-      "sport_tag": null,
-      "headline": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/17183035/terreiros-2-768x512.jpg",
-      "keywords": [
-        "Afro",
-        "Brazilian"
-      ],
-      "consensus_brief": [
-        {
-          "text": "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements of nature, such as trees, leaves and forests are regarded as divine forces. The religion spread throughout Brazil during the transatlantic s...",
-          "supporting_source_ids": [
-            "mongabay_env"
-          ],
-          "quotes": [
-            {
-              "source_id": "mongabay_env",
-              "verbatim_quote": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows. In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elem",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "mongabay_env",
-          "source_name": "Mongabay",
-          "language": "en",
-          "article_title": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
-          "canonical_url": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/",
-          "published_at": "2026-12-18T10:00:31Z",
-          "focus_summary": "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements of nature, such as trees, leaves and forests are regarded as divine forces. The religion spread throughout Brazil during...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T14:51:08.817507Z"
     },
     {
       "event_id": "evt_9afdc7c0fd",
@@ -9826,51 +9932,6 @@
       "updated_at": "2026-12-18T09:47:27.228973Z"
     },
     {
-      "event_id": "evt_07a6a46960",
-      "language": "en",
-      "section": "environment_climate",
-      "sport_tag": null,
-      "headline": "Can lab-grown coral save threatened reefs?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18084040/Mongabay_Thumbnail_CoralSperm_Featured-338x512.jpg",
-      "keywords": [],
-      "consensus_brief": [
-        {
-          "text": "As coral reefs around the world face increasing threats to their survival, more scientists are turning to a conservation technique that would help give baby corals a headstart in life. Coral IVF refers to the method where scientists fertilize embryos in the lab, and allow them...",
-          "supporting_source_ids": [
-            "mongabay_env"
-          ],
-          "quotes": [
-            {
-              "source_id": "mongabay_env",
-              "verbatim_quote": "Can lab-grown coral save threatened reefs?. As coral reefs around the world face increasing threats to their survival, more scientists are turning to a conservation technique that would help give baby corals a headstart",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "mongabay_env",
-          "source_name": "Mongabay",
-          "language": "en",
-          "article_title": "Can lab-grown coral save threatened reefs?",
-          "canonical_url": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/",
-          "published_at": "2026-12-18T08:41:03Z",
-          "focus_summary": "As coral reefs around the world face increasing threats to their survival, more scientists are turning to a conservation technique that would help give baby corals a headstart in life. Coral IVF refers to the method where scientists fertilize embryos in the...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T12:47:51.379724Z"
-    },
-    {
       "event_id": "evt_037dc7594c",
       "language": "en",
       "section": "war_peace",
@@ -9921,54 +9982,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-18T09:47:29.003282Z"
-    },
-    {
-      "event_id": "evt_3b756108b0",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Boy sentenced for raping woman during home invasion",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "War & Peace",
-        "Boy"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Two boys pleaded guilty to raping a woman during a February 2025 home invasion.",
-          "supporting_source_ids": [
-            "abc_au_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "abc_au_world",
-              "verbatim_quote": "Boy sentenced for raping woman during home invasion. Two boys pleaded guilty to raping a woman during a February 2025 home invasion.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "abc_au_world",
-          "source_name": "ABC News (Australia)",
-          "language": "en",
-          "article_title": "Boy sentenced for raping woman during home invasion",
-          "canonical_url": "https://www.abc.net.au/news/2026-12-18/teenage-boy-sentenced-cairns-rape-home-invasion/107501654",
-          "published_at": "2026-12-18T06:13:02Z",
-          "focus_summary": "Two boys pleaded guilty to raping a woman during a February 2025 home invasion.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T09:47:29.003199Z"
     },
     {
       "event_id": "evt_f59d808e1c",
