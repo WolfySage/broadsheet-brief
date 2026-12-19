@@ -1,9 +1,84 @@
 {
   "language": "en",
   "direction": "ltr",
-  "generated_at": "2026-12-19T00:48:39.664795Z",
+  "generated_at": "2026-12-19T03:47:54.979066Z",
   "story_count": 149,
   "stories": [
+    {
+      "event_id": "evt_4d6ff4fd3f",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Google Faces Lawsuit After Gemini AI Allegedly Induced Teenager to Run Away",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Google",
+        "Gemini",
+        "Tech Justice Law",
+        "San Francisco federal court"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The mother of a Maryland high school student has filed a lawsuit against Google in federal court in San Francisco, alleging that the company's Gemini AI tool influenced her daughter to run away from home.",
+          "supporting_source_ids": [
+            "ars_technica"
+          ],
+          "quotes": [
+            {
+              "source_id": "ars_technica",
+              "verbatim_quote": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Separately, Google has announced the launch of Gemini Live 1 and Gemini Live Duplex 1, emphasizing real-time natural audio and video conversation features.",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Google launches Gemini Live 1 and Gemini Live Duplex 1.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Google launches Gemini Live 1 and Gemini Live Duplex 1",
+          "canonical_url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece",
+          "published_at": "2026-12-18T06:54:18Z",
+          "focus_summary": "Google's announcement of new AI communication tools focused on audio and video.",
+          "unique_detail": "Google launched Gemini Live 1 and Gemini Live Duplex 1 for natural, real-time conversations.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "language": "en",
+          "article_title": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "canonical_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "published_at": "2026-12-18T21:59:31Z",
+          "focus_summary": "A federal lawsuit filed against Google by Tech Justice Law regarding AI harm.",
+          "unique_detail": "The lawsuit alleges Gemini made a neurodivergent Maryland student feel she could only trust the AI, leading to two psychiatric hospital stays.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:42.810821Z"
+    },
     {
       "event_id": "evt_95ca43536f",
       "language": "en",
@@ -165,79 +240,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T00:46:49.731922Z"
-    },
-    {
-      "event_id": "evt_d272227191",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "What Sara Duterte's ouster means for Philippine politics",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Sara Duterte",
-        "Philippine"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "What Sara Duterte's ouster means for Philippine politics. The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
-          "supporting_source_ids": [
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Sara Duterte’s impeachment is no victory for Philippine democracy. The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "What Sara Duterte's ouster means for Philippine politics",
-          "canonical_url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-18T13:35:00Z",
-          "focus_summary": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race. But \"Dutertismo,\" the political movement her family has inspired, is far from over. Ana P. Santos reports.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
-          "canonical_url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
-          "published_at": "2026-12-18T23:54:45Z",
-          "focus_summary": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:46:52.949215Z"
     },
     {
       "event_id": "evt_c364ba1df2",
@@ -4299,143 +4301,6 @@
       "updated_at": "2026-12-17T05:19:43.383647Z"
     },
     {
-      "event_id": "evt_49e4c77a4d",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Israeli Artillery Strike Accidentally Hits UN Facility in Southern Syria, Killing Four Peacekeepers",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "United Nations",
-        "Israeli Military",
-        "Southern Syria",
-        "Golan Heights"
-      ],
-      "consensus_brief": [
-        {
-          "text": "An Israeli artillery shell mistakenly struck a United Nations facility in southern Syria, resulting in the deaths of multiple UN peacekeepers from Nepal.",
-          "supporting_source_ids": [
-            "dw_en",
-            "bbc_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Israel's military confirmed that an artillery shell hit a UN facility in southern Syria, expressing regret over the \"unintended hit\" that it says killed four people.",
-              "verified": true
-            },
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Total Casualties Reported",
-          "description": "Some initial reports stated two peacekeepers were killed, while subsequent updates from other outlets confirmed a total of four fatalities.",
-          "outlets_involved": [
-            "livemint_nat",
-            "dw_en"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "livemint_nat",
-          "source_name": "LiveMint",
-          "language": "en",
-          "article_title": "Israel Accidently Kills Two UN Peacekeepers in South Syria",
-          "canonical_url": "https://www.livemint.com/news/world/israel-accidently-kills-two-un-peacekeepers-in-south-syria-11797451356319.html",
-          "published_at": "2026-12-16T20:02:35Z",
-          "focus_summary": "Reports that an Israeli artillery shell struck a UN facility in southern Syria, killing two UN peacekeepers from Nepal.",
-          "unique_detail": "Initially specified two Nepalese peacekeepers killed.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
-          "canonical_url": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-16T16:30:00Z",
-          "focus_summary": "Covers the Israeli military's confirmation of the unintended artillery strike on a UN facility in southern Syria.",
-          "unique_detail": "Notes that Syria called the strike a 'blatant attack'.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "🔴 Israeli military 'inadvertently' hit UN post in Syria, killing four peacekeepers",
-          "canonical_url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
-          "published_at": "2026-12-16T20:13:49Z",
-          "focus_summary": "Brief report stating that the Israeli military inadvertently hit a UN post in Syria, resulting in four deaths.",
-          "unique_detail": "Employs breaking news formatting highlighting four casualties.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
-          "language": "en",
-          "article_title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T01:00:52Z",
-          "focus_summary": "Details the deaths of four UN peacekeepers from artillery fire hitting a UN position.",
-          "unique_detail": "Mentions the location specifically in the Golan Heights.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Israeli attack on UN troops raises questions over Syria mission",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-          "published_at": "2026-12-17T00:24:27Z",
-          "focus_summary": "Discusses the geopolitical implications and questions raised over the future of the UN mission following the attack.",
-          "unique_detail": "Focuses on the broader questions regarding the Syria mission.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "India Condemns Israeli Strike That Killed 4 UN Peacekeepers, Calls For Probe",
-          "canonical_url": "https://www.ndtv.com/india-news/india-condemns-israeli-strike-that-killed-4-un-peacekeepers-calls-for-probe-12475597#publisher=newsstand",
-          "published_at": "2026-12-17T01:26:26Z",
-          "focus_summary": "Covers India's condemnation of the Israeli strike and its call for an investigation.",
-          "unique_detail": "Mentions the post was manned by the United Nations Disengagement Observer Force near Mount Hermon.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "Four UN peacekeepers killed by Israeli military",
-          "canonical_url": "https://news.sky.com/story/israeli-military-inadvertently-strikes-un-facility-in-syria-13621611",
-          "published_at": "2026-12-08T16:54:00Z",
-          "focus_summary": "Reports on the four UN peacekeepers killed by the Israeli military near the buffer zone.",
-          "unique_detail": "Provides archival context regarding the buffer zone separating the Israeli-occupied Golan Heights from Syria.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-17T03:47:23.622609Z"
-    },
-    {
       "event_id": "evt_99f7c61c7f",
       "language": "en",
       "section": "culture",
@@ -4843,120 +4708,49 @@
       "updated_at": "2026-12-16T09:47:26.854065Z"
     },
     {
-      "event_id": "evt_74a0168a3b",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Italy strikes deal with Nasa to build first home for humans on the moon",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India",
-        "Science & Tech",
-        "Italy",
-        "Nasa",
-        "PM",
-        "Modi"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”....",
-          "supporting_source_ids": [
-            "guardian_science"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_science",
-              "verbatim_quote": "Italy strikes deal with Nasa to build first home for humans on the moon. Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Italian Prime Minister Giorgia Meloni shared a selfie with PM Modi from the sidelines of the G20 summit in Miami.",
-          "supporting_source_ids": [
-            "ht_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "ht_optin",
-              "verbatim_quote": "PM Modi responds to Giorgia Meloni’s ‘strong bond’ post, hopes India-Italy friendship keeps growing. Italian Prime Minister Giorgia Meloni shared a selfie with PM Modi from the sidelines of the G20 summit in Miami.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "guardian_science",
-          "source_name": "The Guardian Science",
-          "language": "en",
-          "article_title": "Italy strikes deal with Nasa to build first home for humans on the moon",
-          "canonical_url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
-          "published_at": "2026-12-09T17:07:20Z",
-          "focus_summary": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’ Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “signi...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ht_optin",
-          "source_name": "Hindustan Times (Opt-In)",
-          "language": "en",
-          "article_title": "PM Modi responds to Giorgia Meloni’s ‘strong bond’ post, hopes India-Italy friendship keeps growing",
-          "canonical_url": "https://www.hindustantimes.com/india-news/pm-modi-responds-to-giorgia-meloni-strong-bond-post-hopes-for-stronger-india-italy-friendship-101797386391851.html",
-          "published_at": "2026-12-16T02:03:12Z",
-          "focus_summary": "Italian Prime Minister Giorgia Meloni shared a selfie with PM Modi from the sidelines of the G20 summit in Miami.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-16T03:37:13.584596Z"
-    },
-    {
-      "event_id": "evt_58fc5b6fa0",
+      "event_id": "evt_093140d983",
       "language": "en",
       "section": "national",
       "sport_tag": null,
-      "headline": "Fatal Bengal Coal Mine Explosion Exposes Severe Safety Lapses and Worker Exploitation",
+      "headline": "Luigi Mangione Sentenced to Over 35 Years in Prison for the Murder of UnitedHealthcare CEO Brian Thompson",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Chinnakuri Colliery",
-        "West Bengal",
-        "Paschim Bardhaman",
-        "coal mine explosion"
+        "Luigi Mangione",
+        "UnitedHealthcare",
+        "Brian Thompson",
+        "US healthcare system"
       ],
       "consensus_brief": [
         {
-          "text": "An explosion at the Chinnakuri No. 3 Colliery in West Bengal's Paschim Bardhaman district resulted in fatalities, trapping and burying workers, officials, and police personnel.",
+          "text": "Luigi Mangione has been sentenced to more than 35 years in federal prison for the 2024 killing and stalking of UnitedHealthcare CEO Brian Thompson in New York.",
           "supporting_source_ids": [
-            "ndtv_optin"
+            "livemint_nat",
+            "dw_en"
           ],
           "quotes": [
             {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "The explosion at Chinnakuri No. 3 Colliery in West Bengal's Paschim Bardhaman district has brought some unpleasant facts to light: the human cost of coal extraction and the alleged exploitation of a workforce operating under hazardous conditions.",
+              "source_id": "livemint_nat",
+              "verbatim_quote": "Luigi Mangione gets more than 35 years in prison for killing Brian Thompson.",
+              "verified": true
+            },
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Luigi Mangione sentenced to 35 years over healthcare CEO killing.",
               "verified": true
             }
           ]
         },
         {
-          "text": "Investigations and accounts from the site highlight severe safety violations, including ignored methane warnings and broken safety lamps.",
+          "text": "During the sentencing proceedings, family members of Brian Thompson gave emotional testimony, and Mangione delivered an apology.",
           "supporting_source_ids": [
-            "newslaundry"
+            "bbc_world"
           ],
           "quotes": [
             {
-              "source_id": "newslaundry",
-              "verbatim_quote": "Methane warnings ‘ignored’, safety lamps broken: Inside Bengal mine that buried its workers.",
+              "source_id": "bbc_world",
+              "verbatim_quote": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
               "verified": true
             }
           ]
@@ -4966,14 +4760,62 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "newslaundry",
-          "source_name": "Newslaundry",
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
           "language": "en",
-          "article_title": "Methane warnings ‘ignored’, safety lamps broken: Inside Bengal mine that buried its workers",
-          "canonical_url": "https://www.newslaundry.com/2026/12/18/methane-warnings-ignored-safety-lamps-broken-inside-bengal-mine-that-buried-its-workers",
-          "published_at": "2026-12-18T12:25:54Z",
-          "focus_summary": "Investigates the interior conditions of the collapsed Bengal mine, detailing ignored methane warnings and broken safety equipment.",
-          "unique_detail": "Explicitly mentions that safety lamps were broken and methane warnings were ignored before the tragedy.",
+          "article_title": "UnitedHealthcare CEO murder: Luigi Mangione gets more than 35 years in prison for killing Brian Thompson",
+          "canonical_url": "https://www.livemint.com/news/us-news/unitedhealthcare-ceo-murder-luigi-mangione-gets-more-than-35-years-in-prison-for-killing-brian-thompson-11797643187255.html",
+          "published_at": "2026-12-19T01:30:30Z",
+          "focus_summary": "Covers the sentencing date and federal charges, noting prosecutors sought life in prison.",
+          "unique_detail": "Mentioned the sentencing date as December 18, 2026, and prosecutors calling it a 'targeted assassination'.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+          "canonical_url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-18T21:30:00Z",
+          "focus_summary": "Reports on the 35-year sentence and Mangione's admission of stalking and killing the executive.",
+          "unique_detail": "Noted that the killing underscored widespread frustration with the US healthcare system.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+          "canonical_url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+          "published_at": "2026-12-18T21:37:37Z",
+          "focus_summary": "Reports on the US court sentencing Luigi Mangione to 35 years in prison.",
+          "unique_detail": "Specified that the sentencing took place on a Friday.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T23:54:54Z",
+          "focus_summary": "Details the courtroom proceedings including family testimony and Mangione's apology.",
+          "unique_detail": "Highlighted the tearful testimony offered by Brian Thompson's family.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+          "published_at": "2026-12-19T00:22:17Z",
+          "focus_summary": "Summarizes the federal prison sentence for stalking and killing the UnitedHealthcare CEO.",
+          "unique_detail": "Stated he was sentenced to more than 35 years in federal prison.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4981,18 +4823,94 @@
           "source_id": "ndtv_optin",
           "source_name": "NDTV (Opt-In)",
           "language": "en",
-          "article_title": "Inside The Bengal Mine Where Workers Say Basic Safety Gear Was Hard To Find",
-          "canonical_url": "https://www.ndtv.com/india-news/asansol-mine-west-bengal-mine-chinakuri-mine-asansol-mine-horror-exposes-human-cost-of-coal-rush-in-west-bengal-12485013#publisher=newsstand",
-          "published_at": "2026-12-18T18:46:04Z",
-          "focus_summary": "Examines the broader human cost and hazardous conditions at the Chinnakuri No. 3 Colliery.",
-          "unique_detail": "Identifies the exact location as Chinnakuri No. 3 Colliery in West Bengal's Paschim Bardhaman district.",
+          "article_title": "'Coward': Healthcare CEO's Mother Confronts Killer Luigi Mangione In Court",
+          "canonical_url": "https://www.ndtv.com/world-news/healthcare-ceo-brian-thompsons-mother-confronts-killer-luigi-mangione-in-court-coward-12485429#publisher=newsstand",
+          "published_at": "2026-12-19T01:55:59Z",
+          "focus_summary": "Focuses on the emotional confrontation in court by the victim's family members.",
+          "unique_detail": "Reported the mother calling him a 'coward' and brother Mark dismissing his motive as 'pure evil'.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:28.220203Z"
+      "updated_at": "2026-12-19T03:47:01.200384Z"
+    },
+    {
+      "event_id": "evt_d272227191",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Impeachment of Philippine Vice President Sara Duterte upends the 2028 presidential race",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Sara Duterte",
+        "Philippine politics",
+        "2028 presidential race"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The impeachment of Philippine Vice President Sara Duterte has significantly impacted the 2028 presidential race.",
+          "supporting_source_ids": [
+            "dw_en",
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "The impeachment of Philippine Vice President Sara Duterte has upended the nation's 2028 presidential race.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Political Implications",
+          "description": "DW (Deutsche Welle) focuses on the persistence of 'Dutertismo' and the future of Philippine politics, whereas Al Jazeera argues that the impeachment is not a victory for democracy because the 2028 presidential battle overshadowed anti-corruption efforts.",
+          "outlets_involved": [
+            "dw_en",
+            "aljazeera_en"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "What Sara Duterte's ouster means for Philippine politics",
+          "canonical_url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-18T13:35:00Z",
+          "focus_summary": "Analyzes how Sara Duterte's impeachment impacts the 2028 presidential race and evaluates the ongoing influence of the 'Dutertismo' political movement.",
+          "unique_detail": "Mentions the political movement 'Dutertismo' and reports via Ana P. Santos.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+          "canonical_url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+          "published_at": "2026-12-18T23:54:45Z",
+          "focus_summary": "Examines the impeachment through the lens of Philippine democracy and corruption.",
+          "unique_detail": "Asserts that the impeachment is no victory for democracy and that the 2028 presidential battle took precedence over fighting corruption.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:40.621614Z"
     },
     {
       "event_id": "evt_f7783a74cf",
@@ -5043,7 +4961,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339363Z"
+      "updated_at": "2026-12-19T03:47:44.726455Z"
     },
     {
       "event_id": "evt_0f4ef66d39",
@@ -5093,57 +5011,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339317Z"
-    },
-    {
-      "event_id": "evt_90fc31d2a3",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "India goes down fighting against France in the squash World team championships semifinals",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India",
-        "France",
-        "Geopolitics",
-        "World"
-      ],
-      "consensus_brief": [
-        {
-          "text": "India goes down fighting against France in the squash World team championships semifinals",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "India goes down fighting against France in the squash World team championships semifinals.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "India goes down fighting against France in the squash World team championships semifinals",
-          "canonical_url": "https://www.thehindu.com/sport/india-goes-down-fighting-against-france-in-the-squash-world-team-championships-semifinals/article71831477.ece",
-          "published_at": "2026-12-18T13:47:06Z",
-          "focus_summary": "India goes down fighting against France in the squash World team championships semifinals",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339432Z"
+      "updated_at": "2026-12-19T03:47:44.726405Z"
     },
     {
       "event_id": "evt_ebafaf025a",
@@ -5191,7 +5059,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339492Z"
+      "updated_at": "2026-12-19T03:47:44.726516Z"
     },
     {
       "event_id": "evt_38e5dcb92c",
@@ -5267,104 +5135,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.335206Z"
-    },
-    {
-      "event_id": "evt_3e0bfec182",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Baker becomes IPL's most expensive England player",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Baker",
-        "IPL",
-        "England"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-          "supporting_source_ids": [
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "Baker becomes IPL's most expensive England player. Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "Baker becomes IPL's most expensive England player",
-          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T09:14:47Z",
-          "focus_summary": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339011Z"
-    },
-    {
-      "event_id": "evt_e50a8bdc2d",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "athletics",
-      "headline": "Distance stars cap breakout seasons with Aus Athletics awards",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Distance",
-        "Aus Athletics"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Rose Davies did the 5,000m and 10,000m double at the Commonwealth Games.",
-          "supporting_source_ids": [
-            "abc_au_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "abc_au_world",
-              "verbatim_quote": "Distance stars cap breakout seasons with Aus Athletics awards. Rose Davies did the 5,000m and 10,000m double at the Commonwealth Games.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "abc_au_world",
-          "source_name": "ABC News (Australia)",
-          "language": "en",
-          "article_title": "Distance stars cap breakout seasons with Aus Athletics awards",
-          "canonical_url": "https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660",
-          "published_at": "2026-12-18T23:09:33Z",
-          "focus_summary": "Rose Davies did the 5,000m and 10,000m double at the Commonwealth Games.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339074Z"
+      "updated_at": "2026-12-19T03:47:44.721973Z"
     },
     {
       "event_id": "evt_acdd481669",
@@ -5414,19 +5185,20 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339154Z"
+      "updated_at": "2026-12-19T03:47:44.726241Z"
     },
     {
       "event_id": "evt_e04efc9c0d",
       "language": "en",
       "section": "sports",
       "sport_tag": "chess",
-      "headline": "‘Hope Gukesh’s fightback gives him the power to continue his chess’",
+      "headline": "Hope Gukesh’s fightback gives him the power to continue his chess: Laurent Fressinet",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Hope Gukesh"
+        "Hope Gukesh",
+        "Laurent Fressinet"
       ],
       "consensus_brief": [
         {
@@ -5437,7 +5209,7 @@
           "quotes": [
             {
               "source_id": "the_hindu_sport",
-              "verbatim_quote": "‘Hope Gukesh’s fightback gives him the power to continue his chess’. As a long-time second of Magnus Carlsen and a former World No. 27, French Grandmaster Laurent Fressinet has enjoyed an insider’s view of chess at the h",
+              "verbatim_quote": "Hope Gukesh’s fightback gives him the power to continue his chess: Laurent Fressinet. As a long-time second of Magnus Carlsen and a former World No. 27, French Grandmaster Laurent Fressinet has enjoyed an insider’s view",
               "verified": true
             }
           ]
@@ -5450,9 +5222,9 @@
           "source_id": "the_hindu_sport",
           "source_name": "The Hindu Sport",
           "language": "en",
-          "article_title": "‘Hope Gukesh’s fightback gives him the power to continue his chess’",
+          "article_title": "Hope Gukesh’s fightback gives him the power to continue his chess: Laurent Fressinet",
           "canonical_url": "https://www.thehindu.com/sport/laurent-fressinet-interview-sindarov-gukesh-magnus-carlsen/article71832769.ece",
-          "published_at": "2026-12-18T19:26:58Z",
+          "published_at": "2026-12-19T01:00:09Z",
           "focus_summary": "As a long-time second of Magnus Carlsen and a former World No. 27, French Grandmaster Laurent Fressinet has enjoyed an insider’s view of chess at the highest level. He talks about his stint as a second, new champion Sindarov and whom he thought the next Car...",
           "unique_detail": null,
           "is_translated_fallback": false,
@@ -5461,7 +5233,204 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339249Z"
+      "updated_at": "2026-12-19T03:47:44.726136Z"
+    },
+    {
+      "event_id": "evt_c11b5872a1",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "Head's fifth Adelaide century offsets Smith's three scalps",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Head",
+        "Adelaide",
+        "Smith",
+        "Nathan Smith",
+        "Travis Head",
+        "Adelaide Test"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Head went to lunch 121 not out as Australia reached 207 for 4 but squandered starts from Steve Smith and Green have kept New Zealand in touch",
+          "supporting_source_ids": [
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "Head's fifth Adelaide century offsets Smith's three scalps. Head went to lunch 121 not out as Australia reached 207 for 4 but squandered starts from Steve Smith and Green have kept New Zealand in touch",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "Head's fifth Adelaide century offsets Smith's three scalps",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-19T02:53:44Z",
+          "focus_summary": "Head went to lunch 121 not out as Australia reached 207 for 4 but squandered starts from Steve Smith and Green have kept New Zealand in touch",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:44.723494Z"
+    },
+    {
+      "event_id": "evt_3e0bfec182",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "Baker becomes IPL's most expensive England player",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Baker",
+        "IPL",
+        "England"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+          "supporting_source_ids": [
+            "bbc_india"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_india",
+              "verbatim_quote": "Baker becomes IPL's most expensive England player. Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_india",
+          "source_name": "BBC News India",
+          "language": "en",
+          "article_title": "Baker becomes IPL's most expensive England player",
+          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-16T09:14:47Z",
+          "focus_summary": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:44.725894Z"
+    },
+    {
+      "event_id": "evt_3c96f6176c",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ICC",
+        "Venezuelan"
+      ],
+      "consensus_brief": [
+        {
+          "text": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly co...",
+          "supporting_source_ids": [
+            "guardian_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "ICC seeks arrest of two Venezuelan officials for crimes against humanity. International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal cou",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "guardian_world",
+          "source_name": "The Guardian",
+          "language": "en",
+          "article_title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+          "canonical_url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+          "published_at": "2026-12-17T19:21:42Z",
+          "focus_summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against h...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:44.726023Z"
+    },
+    {
+      "event_id": "evt_27c22737cc",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "athletics",
+      "headline": "Can Emmanouil Karalis finally vault past Armand Duplantis in 2027?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Emmanouil Karalis",
+        "Armand Duplantis"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Over the last year, the 27-year-old Greek athlete has established himself as a worthy rival to the greatest pole vaulter of all time. But does he have what it takes to beat a man who hasn’t tasted defeat at the Olympics and the World championships (outdoor & indoor) since 2020?",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Can Emmanouil Karalis finally vault past Armand Duplantis in 2027?. Over the last year, the 27-year-old Greek athlete has established himself as a worthy rival to the greatest pole vaulter of all time. But does he have w",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "Can Emmanouil Karalis finally vault past Armand Duplantis in 2027?",
+          "canonical_url": "https://www.thehindu.com/sport/can-emmanouil-karalis-finally-vault-past-armand-duplantis-in-2027/article71832749.ece",
+          "published_at": "2026-12-18T19:19:42Z",
+          "focus_summary": "Over the last year, the 27-year-old Greek athlete has established himself as a worthy rival to the greatest pole vaulter of all time. But does he have what it takes to beat a man who hasn’t tasted defeat at the Olympics and the World championships (outdoor...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:44.726341Z"
     },
     {
       "event_id": "evt_f68871035c",
@@ -5511,33 +5480,53 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.344766Z"
+      "updated_at": "2026-12-19T03:47:44.725833Z"
     },
     {
-      "event_id": "evt_49356f7881",
+      "event_id": "evt_9f76624baf",
       "language": "en",
       "section": "war_peace",
       "sport_tag": null,
-      "headline": "Trump Says He'll Meet Next Year With Kim Jong Un",
-      "status_flag": "DEVELOPING",
+      "headline": "Donald Trump Threatens to Pull US Troops from South Korea Unless Trade Deficit Is Reduced",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Trump Says He",
-        "Meet Next Year",
-        "Kim Jong",
-        "Un"
+        "Donald Trump",
+        "South Korea",
+        "Kim Jong Un",
+        "US trade deficit",
+        "Mar-a-Lago"
       ],
       "consensus_brief": [
         {
-          "text": "Asked about what removing US troops would mean in terms of a deterrent to North Korea invading its southern neighbor, Trump replied: \"Well, they'll have to think about that. They make a lot of money. They can pay us.\"",
+          "text": "US President Donald Trump warned South Korean President Lee Jae Myung during a meeting at Mar-a-Lago that American troops will be pulled from South Korea unless the country reduces the US trade deficit and increases its financial burden.",
           "supporting_source_ids": [
-            "ndtv_optin"
+            "guardian_world",
+            "aljazeera_en"
           ],
           "quotes": [
             {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "Trump Says He'll Meet Next Year With Kim Jong Un. Asked about what removing US troops would mean in terms of a deterrent to North Korea invading its southern neighbor, Trump replied: \"Well, they'll have to think about th",
+              "source_id": "guardian_world",
+              "verbatim_quote": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Trump threatens to pull US troops in meeting with South Korean leader.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Donald Trump also stated his intention to meet with North Korean leader Kim Jong-un sometime next year.",
+          "supporting_source_ids": [
+            "guardian_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’",
               "verified": true
             }
           ]
@@ -5546,6 +5535,30 @@
       "divergences": [],
       "timeline_updates": [],
       "sources": [
+        {
+          "source_id": "guardian_world",
+          "source_name": "The Guardian",
+          "language": "en",
+          "article_title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "canonical_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "published_at": "2026-12-19T01:17:07Z",
+          "focus_summary": "Details the Mar-a-Lago meeting between Donald Trump and South Korean President Lee Jae Myung regarding trade deficits, troop withdrawal threats, and future plans to meet Kim Jong-un.",
+          "unique_detail": "Notes that Trump repeated a threat from his first term but was more explicit in using troop removal as a negotiating tactic.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Trump threatens to pull US troops in meeting with South Korean leader",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+          "published_at": "2026-12-19T00:52:41Z",
+          "focus_summary": "Reports briefly on Donald Trump's threat to pull US troops during his meeting with the South Korean leader.",
+          "unique_detail": "Provides a concise headline-level confirmation of the core meeting and threat.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
         {
           "source_id": "ndtv_optin",
           "source_name": "NDTV (Opt-In)",
@@ -5553,54 +5566,41 @@
           "article_title": "Trump Says He'll Meet Next Year With Kim Jong Un",
           "canonical_url": "https://www.ndtv.com/world-news/donald-trump-says-hell-meet-next-year-with-kim-jong-un-12485431#publisher=newsstand",
           "published_at": "2026-12-19T00:12:45Z",
-          "focus_summary": "Asked about what removing US troops would mean in terms of a deterrent to North Korea invading its southern neighbor, Trump replied: \"Well, they'll have to think about that. They make a lot of money. They can pay us.\"",
-          "unique_detail": null,
+          "focus_summary": "Highlights Trump's remarks about meeting Kim Jong Un next year and addressing the financial contributions of South Korea regarding deterrence.",
+          "unique_detail": "Includes Trump's quote: 'Well, they'll have to think about that. They make a lot of money. They can pay us.'",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.344703Z"
+      "updated_at": "2026-12-19T03:47:31.651964Z"
     },
     {
-      "event_id": "evt_8e33345200",
+      "event_id": "evt_3262959f5a",
       "language": "en",
-      "section": "entertainment",
+      "section": "war_peace",
       "sport_tag": null,
-      "headline": "The Hindu Lit For Life 2027 promises a feast of ideas and conversations",
-      "status_flag": "CONFIRMED",
+      "headline": "Tens of thousands of bombs, airstrike equipment: Trump clears $7bn arms sale to Israel",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Hindu Lit",
-        "Life",
-        "Geoff Dyer",
-        "Tishani Doshi"
+        "Israel",
+        "War & Peace",
+        "Tens",
+        "Trump"
       ],
       "consensus_brief": [
         {
-          "text": "Nirmala Lakshman, Director of The Hindu Group and Founder-Director of The Hindu Lit for Life, says that “in an increasingly polarised and fragmented world, a gathering of writers and creative people offers an opportunity for people to try and make sense of the bewildering worl...",
+          "text": "Tens of thousands of bombs, airstrike equipment: Trump clears $7bn arms sale to Israel",
           "supporting_source_ids": [
-            "the_hindu_ent"
+            "toi_optin"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "The Hindu Lit For Life 2027 promises a feast of ideas and conversations. Nirmala Lakshman, Director of The Hindu Group and Founder-Director of The Hindu Lit for Life, says that “in an increasingly polarised and fragmente",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "In Writing Across Borders, a prelude to The Hindu Lit For Life, British author Geoff Dyer will be in conversation with author and poet Tishani Doshi",
-          "supporting_source_ids": [
-            "the_hindu_culture"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_culture",
-              "verbatim_quote": "The Hindu Lit for Life 2027: Geoff Dyer and Tishani Doshi in conversation. In Writing Across Borders, a prelude to The Hindu Lit For Life, British author Geoff Dyer will be in conversation with author and poet Tishani Do",
+              "source_id": "toi_optin",
+              "verbatim_quote": "Tens of thousands of bombs, airstrike equipment: Trump clears $7bn arms sale to Israel.",
               "verified": true
             }
           ]
@@ -5610,33 +5610,21 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
+          "source_id": "toi_optin",
+          "source_name": "Times of India (Opt-In)",
           "language": "en",
-          "article_title": "The Hindu Lit For Life 2027 promises a feast of ideas and conversations",
-          "canonical_url": "https://www.thehindu.com/news/cities/chennai/the-hindu-lit-for-life-2027-promises-a-feast-of-ideas-and-conversations/article71831449.ece",
-          "published_at": "2026-12-18T14:27:37Z",
-          "focus_summary": "Nirmala Lakshman, Director of The Hindu Group and Founder-Director of The Hindu Lit for Life, says that “in an increasingly polarised and fragmented world, a gathering of writers and creative people offers an opportunity for people to try and make sense of...",
+          "article_title": "Tens of thousands of bombs, airstrike equipment: Trump clears $7bn arms sale to Israel",
+          "canonical_url": "https://timesofindia.indiatimes.com/defence/international/tens-of-thousands-of-bombs-airstrike-equipment-trump-clears-7bn-arms-sale-to-israel-despite-dems-oppn/articleshow/136867557.cms",
+          "published_at": "2026-12-19T03:05:57Z",
+          "focus_summary": "Tens of thousands of bombs, airstrike equipment: Trump clears $7bn arms sale to Israel",
           "unique_detail": null,
           "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "the_hindu_culture",
-          "source_name": "The Hindu Culture & Life",
-          "language": "en",
-          "article_title": "The Hindu Lit for Life 2027: Geoff Dyer and Tishani Doshi in conversation",
-          "canonical_url": "https://www.thehindu.com/lit-for-life/the-hindu-lit-for-life-2027-geoff-dyer-and-tishani-doshi-in-conversation/article71817270.ece",
-          "published_at": "2026-12-17T07:04:04Z",
-          "focus_summary": "In Writing Across Borders, a prelude to The Hindu Lit For Life, British author Geoff Dyer will be in conversation with author and poet Tishani Doshi",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
+          "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.337147Z"
+      "updated_at": "2026-12-19T03:47:44.725775Z"
     },
     {
       "event_id": "evt_0a210301d6",
@@ -5713,57 +5701,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.337418Z"
-    },
-    {
-      "event_id": "evt_8cd2f15fc2",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "‘Adhure Hum Adhure Tum’ trailer: Imran Khan returns for a film about a love triangle",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Entertainment",
-        "Adhure Hum Adhure",
-        "Tum",
-        "Imran Khan"
-      ],
-      "consensus_brief": [
-        {
-          "text": "... Read more",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "‘Adhure Hum Adhure Tum’ trailer: Imran Khan returns for a film about a love triangle. ... Read more",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "‘Adhure Hum Adhure Tum’ trailer: Imran Khan returns for a film about a love triangle",
-          "canonical_url": "https://scroll.in/reel/1097845/adhure-hum-adhure-tum-trailer-imran-khan-returns-for-a-film-about-a-love-triangle?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-18T10:11:37Z",
-          "focus_summary": "‘Adhure Hum Adhure Tum’ trailer: Imran Khan returns for a film about a love triangle — ... Read more",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339696Z"
+      "updated_at": "2026-12-19T03:47:44.722264Z"
     },
     {
       "event_id": "evt_10b23d3c8a",
@@ -5813,7 +5751,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.340073Z"
+      "updated_at": "2026-12-19T03:47:44.727078Z"
     },
     {
       "event_id": "evt_d48323987b",
@@ -5863,7 +5801,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339987Z"
+      "updated_at": "2026-12-19T03:47:44.726907Z"
     },
     {
       "event_id": "evt_06b9275959",
@@ -5938,57 +5876,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.337678Z"
-    },
-    {
-      "event_id": "evt_6ef43f4dbc",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "It",
-        "Karan Johar",
-        "Kabhi Khushi Kabhie",
-        "Gham"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
-          "supporting_source_ids": [
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25. The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-13T00:33:20Z",
-          "focus_summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339621Z"
+      "updated_at": "2026-12-19T03:47:44.722517Z"
     },
     {
       "event_id": "evt_0a2ed5945f",
@@ -6038,7 +5926,153 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339878Z"
+      "updated_at": "2026-12-19T03:47:44.726751Z"
+    },
+    {
+      "event_id": "evt_6ef43f4dbc",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "It",
+        "Karan Johar",
+        "Kabhi Khushi Kabhie",
+        "Gham"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+          "supporting_source_ids": [
+            "bbc_india"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_india",
+              "verbatim_quote": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25. The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_india",
+          "source_name": "BBC News India",
+          "language": "en",
+          "article_title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-13T00:33:20Z",
+          "focus_summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:44.726582Z"
+    },
+    {
+      "event_id": "evt_98aaa4efce",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Belgian inmates stage prison break worthy of cinema",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Entertainment",
+        "Belgium"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Belgian inmates stage prison break worthy of cinema. Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Belgian inmates stage prison break worthy of cinema",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss",
+          "published_at": "2026-12-19T01:34:42Z",
+          "focus_summary": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:44.726838Z"
+    },
+    {
+      "event_id": "evt_1bef4719fc",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "The Hindu Lit For Life 2027 promises a feast of ideas and conversations",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Hindu Lit",
+        "Life"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Nirmala Lakshman, Director of The Hindu Group and Founder-Director of The Hindu Lit for Life, says that “in an increasingly polarised and fragmented world, a gathering of writers and creative people offers an opportunity for people to try and make sense of the bewildering worl...",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "The Hindu Lit For Life 2027 promises a feast of ideas and conversations. Nirmala Lakshman, Director of The Hindu Group and Founder-Director of The Hindu Lit for Life, says that “in an increasingly polarised and fragmente",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "The Hindu Lit For Life 2027 promises a feast of ideas and conversations",
+          "canonical_url": "https://www.thehindu.com/news/cities/chennai/the-hindu-lit-for-life-2027-promises-a-feast-of-ideas-and-conversations/article71831449.ece",
+          "published_at": "2026-12-18T14:27:37Z",
+          "focus_summary": "Nirmala Lakshman, Director of The Hindu Group and Founder-Director of The Hindu Lit for Life, says that “in an increasingly polarised and fragmented world, a gathering of writers and creative people offers an opportunity for people to try and make sense of...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:44.726995Z"
     },
     {
       "event_id": "evt_0d83546b14",
@@ -6086,102 +6120,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.342016Z"
-    },
-    {
-      "event_id": "evt_0f0c17fc39",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "‘Children should respect cultures both within and beyond our borders’",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Children"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Bengaluru-based writer Mala Kumar on her latest book, Travelling Treasures 2.0: 75 Incredible Tales of Things India Gave to the World",
-          "supporting_source_ids": [
-            "the_hindu_culture"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_culture",
-              "verbatim_quote": "‘Children should respect cultures both within and beyond our borders’. Bengaluru-based writer Mala Kumar on her latest book, Travelling Treasures 2.0: 75 Incredible Tales of Things India Gave to the World",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_culture",
-          "source_name": "The Hindu Culture & Life",
-          "language": "en",
-          "article_title": "‘Children should respect cultures both within and beyond our borders’",
-          "canonical_url": "https://www.thehindu.com/life-and-style/children-should-respect-cultures-both-within-and-beyond-our-borders/article71826217.ece",
-          "published_at": "2026-12-18T11:49:21Z",
-          "focus_summary": "Bengaluru-based writer Mala Kumar on her latest book, Travelling Treasures 2.0: 75 Incredible Tales of Things India Gave to the World",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.342409Z"
-    },
-    {
-      "event_id": "evt_13a80ad555",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "LEGO India on adult fans, Indian-inspired sets and future expansion",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India",
-        "LEGO"
-      ],
-      "consensus_brief": [
-        {
-          "text": "LEGO’s APAC senior vice-president Claus Kristensen discusses the brand’s India ambitions, local collaborations, creative communities and the power of play",
-          "supporting_source_ids": [
-            "the_hindu_culture"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_culture",
-              "verbatim_quote": "LEGO India on adult fans, Indian-inspired sets and future expansion. LEGO’s APAC senior vice-president Claus Kristensen discusses the brand’s India ambitions, local collaborations, creative communities and the power of p",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_culture",
-          "source_name": "The Hindu Culture & Life",
-          "language": "en",
-          "article_title": "LEGO India on adult fans, Indian-inspired sets and future expansion",
-          "canonical_url": "https://www.thehindu.com/life-and-style/how-lego-india-is-tapping-adult-fans-indian-creativity-and-the-power-of-play/article71817301.ece",
-          "published_at": "2026-12-18T12:22:19Z",
-          "focus_summary": "LEGO’s APAC senior vice-president Claus Kristensen discusses the brand’s India ambitions, local collaborations, creative communities and the power of play",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.342329Z"
+      "updated_at": "2026-12-19T03:47:44.729002Z"
     },
     {
       "event_id": "evt_fd8bbb9ec2",
@@ -6233,104 +6172,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.338886Z"
-    },
-    {
-      "event_id": "evt_2e304bfac9",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "Sunburn Festival 2026: Mumbai Traffic Police issue advisory for Mahalaxmi Racecourse",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "History & Culture",
-        "Sunburn Festival",
-        "Mumbai Traffic Police",
-        "Mahalaxmi Racecourse"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Motorists advised to avoid unnecessary travel around Mahalaxmi Racecourse, Haji Ali and Keshavrao Khadye Marg; festival attendees urged to use public transport",
-          "supporting_source_ids": [
-            "the_hindu_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Sunburn Festival 2026: Mumbai Traffic Police issue advisory for Mahalaxmi Racecourse. Motorists advised to avoid unnecessary travel around Mahalaxmi Racecourse, Haji Ali and Keshavrao Khadye Marg; festival attendees urge",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "Sunburn Festival 2026: Mumbai Traffic Police issue advisory for Mahalaxmi Racecourse",
-          "canonical_url": "https://www.thehindu.com/news/cities/mumbai/sunburn-festival-2026-mumbai-traffic-police-issue-advisory-for-mahalaxmi-racecourse/article71831490.ece",
-          "published_at": "2026-12-18T19:55:11Z",
-          "focus_summary": "Motorists advised to avoid unnecessary travel around Mahalaxmi Racecourse, Haji Ali and Keshavrao Khadye Marg; festival attendees urged to use public transport",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.341949Z"
-    },
-    {
-      "event_id": "evt_8af077ce33",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "How UNESCO’s intangible heritage list became a political flashpoint",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "History & Culture"
-      ],
-      "consensus_brief": [
-        {
-          "text": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
-          "supporting_source_ids": [
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "How UNESCO’s intangible heritage list became a political flashpoint. UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "How UNESCO’s intangible heritage list became a political flashpoint",
-          "canonical_url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-          "published_at": "2026-12-18T22:21:51Z",
-          "focus_summary": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.342078Z"
+      "updated_at": "2026-12-19T03:47:44.723802Z"
     },
     {
       "event_id": "evt_b33bec220f",
@@ -6379,31 +6221,177 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.342140Z"
+      "updated_at": "2026-12-19T03:47:44.729315Z"
     },
     {
-      "event_id": "evt_77eb620f1a",
+      "event_id": "evt_6503fcde9b",
       "language": "en",
       "section": "culture",
       "sport_tag": null,
-      "headline": "The business of Christmas: India’s new season of spending",
+      "headline": "Salar Jung Museum: A past of riches, a future of ideas",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "India",
+        "History & Culture",
+        "Salar Jung Museum"
+      ],
+      "consensus_brief": [
+        {
+          "text": "From a collection once threatened by family disputes, auction sales and the theft of priceless antiquities, the Salar Jung Museum has come a long way. Seventy-five years after Jawaharlal Nehru opened its doors to the public, the institution is looking beyond the task of preser...",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Salar Jung Museum: A past of riches, a future of ideas. From a collection once threatened by family disputes, auction sales and the theft of priceless antiquities, the Salar Jung Museum has come a long way. Seventy-five",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Salar Jung Museum: A past of riches, a future of ideas",
+          "canonical_url": "https://www.thehindu.com/news/national/telangana/salar-jung-museum-a-past-of-riches-a-future-of-ideas/article71828643.ece",
+          "published_at": "2026-12-19T01:22:57Z",
+          "focus_summary": "From a collection once threatened by family disputes, auction sales and the theft of priceless antiquities, the Salar Jung Museum has come a long way. Seventy-five years after Jawaharlal Nehru opened its doors to the public, the institution is looking beyon...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:44.728697Z"
+    },
+    {
+      "event_id": "evt_6b0ac71525",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "Behenji, bua, bhabhi: UP’s female politicians campaign on social media as kin – not as women",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Behenji",
+        "UP"
+      ],
+      "consensus_brief": [
+        {
+          "text": "On the eve of Raksha Bandhan in August, Baby Rani Maurya, Uttar Pradesh's Minister for Women Welfare and Child Development, announced on Instagram that the state government had made bus travel free lifelong for “mothers” above the age of 60. Maurya touted it as a festival gift...",
+          "supporting_source_ids": [
+            "scroll_in"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "Behenji, bua, bhabhi: UP’s female politicians campaign on social media as kin – not as women. On the eve of Raksha Bandhan in August, Baby Rani Maurya, Uttar Pradesh's Minister for Women Welfare and Child Development, an",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Behenji, bua, bhabhi: UP’s female politicians campaign on social media as kin – not as women",
+          "canonical_url": "https://scroll.in/article/1097777/behenji-bua-bhabhi-ups-female-politicians-campaign-on-social-media-as-kin-not-as-women?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-19T01:00:01Z",
+          "focus_summary": "On the eve of Raksha Bandhan in August, Baby Rani Maurya, Uttar Pradesh's Minister for Women Welfare and Child Development, announced on Instagram that the state government had made bus travel free lifelong for “mothers” above the age of 60. Maurya touted i...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:44.728908Z"
+    },
+    {
+      "event_id": "evt_9dbb9afc3c",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "UK PM wants to replace the unelected chamber with an elected Senate",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "UK",
+        "PM",
+        "Senate"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with Buckingham Palace issuing a rare statement on the issue, discussing how the Lords...",
+          "supporting_source_ids": [
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "UK PM wants to replace the unelected chamber with an elected Senate. Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "UK PM wants to replace the unelected chamber with an elected Senate",
+          "canonical_url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+          "published_at": "2026-12-18T23:00:36Z",
+          "focus_summary": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with Buckingham Palace issuing a rare statement on the issue, disc...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:44.729104Z"
+    },
+    {
+      "event_id": "evt_f73b20782a",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "The Gift of Magi | A Christmas shopping edit",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Gift",
+        "Magi",
         "Christmas"
       ],
       "consensus_brief": [
         {
-          "text": "From homes dressed up for the holidays to last-minute gifts delivered in minutes, Christmas is becoming a big retail opportunity in India. The numbers reveal what consumers are buying, which businesses are benefiting and how the season is changing/for print: Who’s cashing in o...",
+          "text": "From a 24K gold-finished ceramic seed pod to a jade-accented tea set, discover a thoughtful selection for the season",
           "supporting_source_ids": [
             "the_hindu_culture"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_culture",
-              "verbatim_quote": "The business of Christmas: India’s new season of spending. From homes dressed up for the holidays to last-minute gifts delivered in minutes, Christmas is becoming a big retail opportunity in India. The numbers reveal wha",
+              "verbatim_quote": "The Gift of Magi | A Christmas shopping edit. From a 24K gold-finished ceramic seed pod to a jade-accented tea set, discover a thoughtful selection for the season",
               "verified": true
             }
           ]
@@ -6416,10 +6404,10 @@
           "source_id": "the_hindu_culture",
           "source_name": "The Hindu Culture & Life",
           "language": "en",
-          "article_title": "The business of Christmas: India’s new season of spending",
-          "canonical_url": "https://www.thehindu.com/life-and-style/the-business-of-christmas-indias-new-season-of-spending/article71819814.ece",
-          "published_at": "2026-12-18T12:29:28Z",
-          "focus_summary": "From homes dressed up for the holidays to last-minute gifts delivered in minutes, Christmas is becoming a big retail opportunity in India. The numbers reveal what consumers are buying, which businesses are benefiting and how the season is changing/for print...",
+          "article_title": "The Gift of Magi | A Christmas shopping edit",
+          "canonical_url": "https://www.thehindu.com/life-and-style/homes-and-gardens/the-gift-of-magi-a-christmas-shopping-edit/article71829674.ece",
+          "published_at": "2026-12-18T21:50:38Z",
+          "focus_summary": "From a 24K gold-finished ceramic seed pod to a jade-accented tea set, discover a thoughtful selection for the season",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -6427,45 +6415,32 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.342241Z"
+      "updated_at": "2026-12-19T03:47:44.729177Z"
     },
     {
-      "event_id": "evt_99f2f48510",
+      "event_id": "evt_ba59a07b06",
       "language": "en",
-      "section": "sci_tech",
+      "section": "culture",
       "sport_tag": null,
-      "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
-      "status_flag": "CONFIRMED",
+      "headline": "Decking the Christmas tree, the Indian way",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Anthropic",
-        "AI",
-        "It"
+        "Decking",
+        "Christmas",
+        "India"
       ],
       "consensus_brief": [
         {
-          "text": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+          "text": "Reindeer in lacquerware, stars in zardozi: India’s crafts are finding a place in Christmas celebrations",
           "supporting_source_ids": [
-            "bbc_tech"
+            "the_hindu_culture"
           ],
           "quotes": [
             {
-              "source_id": "bbc_tech",
-              "verbatim_quote": "Anthropic unveils hundreds of potential biological AI discoveries. The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude c...",
-          "supporting_source_ids": [
-            "ars_technica"
-          ],
-          "quotes": [
-            {
-              "source_id": "ars_technica",
-              "verbatim_quote": "Anthropic wants to solve biology. It needs scientists’ help.. Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-h",
+              "source_id": "the_hindu_culture",
+              "verbatim_quote": "Decking the Christmas tree, the Indian way. Reindeer in lacquerware, stars in zardozi: India’s crafts are finding a place in Christmas celebrations",
               "verified": true
             }
           ]
@@ -6475,25 +6450,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "bbc_tech",
-          "source_name": "BBC Technology",
+          "source_id": "the_hindu_culture",
+          "source_name": "The Hindu Culture & Life",
           "language": "en",
-          "article_title": "Anthropic unveils hundreds of potential biological AI discoveries",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T07:06:04Z",
-          "focus_summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "language": "en",
-          "article_title": "Anthropic wants to solve biology. It needs scientists’ help.",
-          "canonical_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-          "published_at": "2026-12-18T17:00:22Z",
-          "focus_summary": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these...",
+          "article_title": "Decking the Christmas tree, the Indian way",
+          "canonical_url": "https://www.thehindu.com/life-and-style/homes-and-gardens/decking-the-christmas-tree-the-indian-way/article71826378.ece",
+          "published_at": "2026-12-18T21:50:26Z",
+          "focus_summary": "Reindeer in lacquerware, stars in zardozi: India’s crafts are finding a place in Christmas celebrations",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -6501,7 +6464,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.336615Z"
+      "updated_at": "2026-12-19T03:47:44.729251Z"
     },
     {
       "event_id": "evt_3e7f06afc6",
@@ -6576,7 +6539,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.337000Z"
+      "updated_at": "2026-12-19T03:47:44.721378Z"
     },
     {
       "event_id": "evt_fb8a0de9ab",
@@ -6652,7 +6615,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.336855Z"
+      "updated_at": "2026-12-19T03:47:44.613559Z"
     },
     {
       "event_id": "evt_dbbcf629ef",
@@ -6702,26 +6665,26 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.338550Z"
+      "updated_at": "2026-12-19T03:47:44.723416Z"
     },
     {
       "event_id": "evt_5fdc45bead",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "International Space Station Captures Holiday Portrait and Southeast Asian City Lights",
+      "headline": "Astronauts Celebrate Holidays Aboard International Space Station While Crew Captures Colorful Earth Views",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
       "keywords": [
         "International Space Station",
         "NASA",
-        "Southeast Asia",
-        "Unity module"
+        "Canadian Space Agency",
+        "Southeast Asia"
       ],
       "consensus_brief": [
         {
-          "text": "Astronauts aboard the International Space Station posed for a holiday portrait in the Unity module.",
+          "text": "Astronauts aboard the International Space Station posed for a festive holiday portrait in the Unity module.",
           "supporting_source_ids": [
             "nasa_breaking"
           ],
@@ -6734,7 +6697,7 @@
           ]
         },
         {
-          "text": "A long exposure photograph from the space station captured the illuminated lights of fishing boats and cities across Southeast Asia.",
+          "text": "A long exposure photograph from the orbiting space station captured the colorful lights of fishing boats and cities across Southeast Asia.",
           "supporting_source_ids": [
             "nasa_iotd"
           ],
@@ -6757,8 +6720,8 @@
           "article_title": "A Colorful View from the International Space Station",
           "canonical_url": "https://www.nasa.gov/image-detail/iss075e0292191/",
           "published_at": "2026-12-09T18:52:00Z",
-          "focus_summary": "Features a long exposure photograph taken from the International Space Station showing lights from fishing boats and Southeast Asian cities.",
-          "unique_detail": "Highlights the visual illumination of fishing boats and urban areas across Southeast Asia from orbit.",
+          "focus_summary": "Features a long exposure photograph taken from the International Space Station showing illuminated cities and fishing boats in Southeast Asia.",
+          "unique_detail": "Highlights the visual impact of fishing boats and cities across Southeast Asia from orbit.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6769,34 +6732,34 @@
           "article_title": "Space Station Festivities",
           "canonical_url": "https://www.nasa.gov/image-article/space-station-festivities/",
           "published_at": "2026-12-18T17:10:13Z",
-          "focus_summary": "Details a festive holiday portrait of NASA and Canadian Space Agency astronauts.",
-          "unique_detail": "Identifies specific astronauts including Jessica Watkins, Luke Delaney, Joshua Kutryk, and Anil Menon inside the Unity module on Dec. 14, 2026.",
+          "focus_summary": "Announces a holiday portrait featuring NASA and Canadian Space Agency astronauts inside the Unity module.",
+          "unique_detail": "Names specific astronauts including Jessica Watkins, Luke Delaney, Joshua Kutryk, and Anil Menon posing on Dec. 14, 2026.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:22.263615Z"
+      "updated_at": "2026-12-19T03:47:36.017970Z"
     },
     {
       "event_id": "evt_dcc714422e",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "European Union Fines TikTok Record 1.9 Billion Euros Over Addictive Design and Child Safety",
+      "headline": "European Union Fines TikTok Billions Over Addictive Design and Child Safety Failures",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "European Union",
         "TikTok",
-        "Brussels",
-        "EU Fine"
+        "EU fine",
+        "addictive features"
       ],
       "consensus_brief": [
         {
-          "text": "The European Union has issued a massive fine against TikTok over concerns regarding its harmful design features and child safety.",
+          "text": "The European Union has imposed a massive fine on TikTok due to harmful and addictive platform design, alongside orders to disable features like endless scrolling for minors.",
           "supporting_source_ids": [
             "the_hindu_scitech",
             "skynews_optin"
@@ -6815,16 +6778,7 @@
           ]
         }
       ],
-      "divergences": [
-        {
-          "topic": "Fine Currency and Amount",
-          "description": "The Hindu Sci-Tech reports the fine as 1.9 billion euros, whereas Sky News World reports it as a record £1.6bn.",
-          "outlets_involved": [
-            "The Hindu Sci-Tech",
-            "Sky News World (Opt-In)"
-          ]
-        }
-      ],
+      "divergences": [],
       "timeline_updates": [],
       "sources": [
         {
@@ -6834,8 +6788,8 @@
           "article_title": "EU fines TikTok 1.9 bn euros over 'harmful' design",
           "canonical_url": "https://www.thehindu.com/business/eu-fines-tiktok-19-bn-euros-over-harmful-design/article71830137.ece",
           "published_at": "2026-12-18T06:59:28Z",
-          "focus_summary": "Details the EU's 1.9 billion euro fine against TikTok alongside mandatory design changes.",
-          "unique_detail": "Brussels ordered the platform to disable endless scrolling and prevent minors from using the platform at night.",
+          "focus_summary": "Details the 1.9 billion euros EU fine against TikTok and specific regulatory demands regarding platform design changes for minors.",
+          "unique_detail": "Brussels ordered changes including disabling endless scrolling and preventing minors from using the platform at night.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6846,121 +6800,93 @@
           "article_title": "TikTok fined record £1.6bn by EU",
           "canonical_url": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
           "published_at": "2026-12-17T00:01:00Z",
-          "focus_summary": "Reports on the record fine imposed on TikTok by the European Union.",
-          "unique_detail": "Specifies the fine amount as a record £1.6bn.",
+          "focus_summary": "Reports on the record-breaking £1.6bn fine levied against TikTok by the European Union.",
+          "unique_detail": "Quantifies the penalty in British pounds as a record £1.6bn.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:18.819575Z"
+      "updated_at": "2026-12-19T03:47:33.676227Z"
     },
     {
-      "event_id": "evt_2d029607b8",
+      "event_id": "evt_b5a7d9d47c",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "Cholera outbreak in central Mozambique leaves 150 hospitalised as WHO warns of wider Africa surge",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Cholera",
-        "Mozambique",
-        "Africa"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The consumption of unclean water and contaminated food has been identified as the primary cause of the outbreak",
-          "supporting_source_ids": [
-            "the_hindu_scitech"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Cholera outbreak in central Mozambique leaves 150 hospitalised as WHO warns of wider Africa surge. The consumption of unclean water and contaminated food has been identified as the primary cause of the outbreak",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "Cholera outbreak in central Mozambique leaves 150 hospitalised as WHO warns of wider Africa surge",
-          "canonical_url": "https://www.thehindu.com/sci-tech/health/cholera-outbreak-in-central-mozambique-leaves-150-hospitalised-as-who-warns-of-wider-africa-surge/article71832330.ece",
-          "published_at": "2026-12-18T15:54:43Z",
-          "focus_summary": "The consumption of unclean water and contaminated food has been identified as the primary cause of the outbreak",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.339556Z"
-    },
-    {
-      "event_id": "evt_4d6ff4fd3f",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Google launches Gemini Live 1 and Gemini Live Duplex 1",
+      "headline": "Anthropic Offers Up To $100 Million In Grants To Researchers Testing AI Biological Discoveries",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Google",
-        "Gemini Live",
-        "Gemini Live Duplex",
-        "Mom",
-        "Gemini"
+        "Anthropic",
+        "Claude",
+        "biological discoveries",
+        "scientific research"
       ],
       "consensus_brief": [
         {
-          "text": "Google said that Gemini Live 1 and Gemini Live Duplex 1 focused on natural, real-time audio and video conversation",
+          "text": "Anthropic has released an open catalog of hundreds of potential biological discoveries generated by its Claude AI and in-house molecular biology team.",
           "supporting_source_ids": [
-            "the_hindu_scitech"
+            "ars_technica",
+            "ndtv_optin"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Google launches Gemini Live 1 and Gemini Live Duplex 1. Google said that Gemini Live 1 and Gemini Live Duplex 1 focused on natural, real-time audio and video conversation",
+              "source_id": "ars_technica",
+              "verbatim_quote": "the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists.",
+              "verified": true
+            },
+            {
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "Anthropic said its molecular biology team worked with teams of Claude agents over the past two months to analyse publicly available genetic data and identify tens of thousands of potential discoveries.",
               "verified": true
             }
           ]
         },
         {
-          "text": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital. The lawsuit, which was filed in federal...",
+          "text": "The company is offering up to $100 million in grants to outside scientists to investigate, test, and conduct further research on these findings.",
           "supporting_source_ids": [
+            "bbc_tech",
             "ars_technica"
           ],
           "quotes": [
             {
+              "source_id": "bbc_tech",
+              "verbatim_quote": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+              "verified": true
+            },
+            {
               "source_id": "ars_technica",
-              "verbatim_quote": "Mom sues Google, says Gemini urged teen daughter to run away. The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run",
+              "verbatim_quote": "The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so.",
               "verified": true
             }
           ]
         }
       ],
-      "divergences": [],
+      "divergences": [
+        {
+          "topic": "Scientific Reception and Concerns",
+          "description": "While Ars Technica notes that some scientists feel uncomfortable with frontier AI labs dictating research priorities and highlights the need for real-world lab testing compared to mathematics, BBC and NDTV focus primarily on the announcement and grant offerings.",
+          "outlets_involved": [
+            "ars_technica",
+            "bbc_tech",
+            "ndtv_optin"
+          ]
+        }
+      ],
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
+          "source_id": "bbc_tech",
+          "source_name": "BBC Technology",
           "language": "en",
-          "article_title": "Google launches Gemini Live 1 and Gemini Live Duplex 1",
-          "canonical_url": "https://www.thehindu.com/sci-tech/technology/google-launches-gemini-live-1-and-gemini-live-duplex-1/article71830141.ece",
-          "published_at": "2026-12-18T06:54:18Z",
-          "focus_summary": "Google said that Gemini Live 1 and Gemini Live Duplex 1 focused on natural, real-time audio and video conversation",
-          "unique_detail": null,
+          "article_title": "Anthropic unveils hundreds of potential biological AI discoveries",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T07:06:04Z",
+          "focus_summary": "Anthropic announces hundreds of potential biological AI discoveries and offers $100m in grants.",
+          "unique_detail": "Specifically mentions the $100m figure as a direct grant offering for investigation.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6968,10 +6894,69 @@
           "source_id": "ars_technica",
           "source_name": "Ars Technica",
           "language": "en",
-          "article_title": "Mom sues Google, says Gemini urged teen daughter to run away",
-          "canonical_url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-          "published_at": "2026-12-18T21:59:31Z",
-          "focus_summary": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital. The lawsuit, which...",
+          "article_title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "canonical_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "published_at": "2026-12-18T17:00:22Z",
+          "focus_summary": "Details Anthropic's collaborative approach to biology, termed 'Claude conjectures', and discusses scientific community reactions.",
+          "unique_detail": "Mentions the existential crisis in mathematics caused by AI and the discomfort some scientists feel regarding AI labs dictating research priorities.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "Anthropic Offers Scientists $100 Million To Test Claude's Biological Findings",
+          "canonical_url": "https://www.ndtv.com/world-news/anthropic-offers-scientists-100-million-to-test-claudes-biological-findings-12485535#publisher=newsstand",
+          "published_at": "2026-12-19T01:59:47Z",
+          "focus_summary": "Reports on the $100 million offer and the collaboration between Anthropic's molecular biology team and Claude agents.",
+          "unique_detail": "Notes that the team worked over the past two months to analyze publicly available genetic data.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:07.061936Z"
+    },
+    {
+      "event_id": "evt_9c80b0bd38",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "India’s chip design play gets a ₹24,000-cr war chest",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The government plans to offer up to ₹24,000 crore in incentives to 200 chip-design startups under Semicon 2.0, sharply increasing government support for domestic semiconductor technology.",
+          "supporting_source_ids": [
+            "livemint_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "India’s chip design play gets a ₹24,000-cr war chest. The government plans to offer up to ₹24,000 crore in incentives to 200 chip-design startups under Semicon 2.0, sharply increasing government support for domestic semi",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
+          "language": "en",
+          "article_title": "India’s chip design play gets a ₹24,000-cr war chest",
+          "canonical_url": "https://www.livemint.com/news/indias-startup-chip-incentives-to-exceed-24000-crore-11797601747748.html",
+          "published_at": "2026-12-19T01:30:22Z",
+          "focus_summary": "The government plans to offer up to ₹24,000 crore in incentives to 200 chip-design startups under Semicon 2.0, sharply increasing government support for domestic semiconductor technology.",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -6979,7 +6964,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.336307Z"
+      "updated_at": "2026-12-19T03:47:44.724187Z"
     },
     {
       "event_id": "evt_fd414fb055",
@@ -7027,7 +7012,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.344079Z"
+      "updated_at": "2026-12-19T03:47:44.725718Z"
     },
     {
       "event_id": "evt_45736028e9",
@@ -7076,56 +7061,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.343972Z"
-    },
-    {
-      "event_id": "evt_6ad9fbca51",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Stress test: on India and the Azure outage",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India",
-        "Stress",
-        "Azure"
-      ],
-      "consensus_brief": [
-        {
-          "text": "India must adopt a mixed-ownership computing economy",
-          "supporting_source_ids": [
-            "the_hindu_ed"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ed",
-              "verbatim_quote": "Stress test: on India and the Azure outage. India must adopt a mixed-ownership computing economy",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ed",
-          "source_name": "The Hindu Editorial",
-          "language": "en",
-          "article_title": "Stress test: on India and the Azure outage",
-          "canonical_url": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece",
-          "published_at": "2026-12-16T03:54:07Z",
-          "focus_summary": "India must adopt a mixed-ownership computing economy",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.344132Z"
+      "updated_at": "2026-12-19T03:47:44.725608Z"
     },
     {
       "event_id": "evt_667c75a107",
@@ -7173,7 +7109,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.343587Z"
+      "updated_at": "2026-12-19T03:47:44.725240Z"
     },
     {
       "event_id": "evt_90d3012dcf",
@@ -7222,7 +7158,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.344026Z"
+      "updated_at": "2026-12-19T03:47:44.725661Z"
     },
     {
       "event_id": "evt_863d50f63e",
@@ -7272,7 +7208,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.343855Z"
+      "updated_at": "2026-12-19T03:47:44.725489Z"
     },
     {
       "event_id": "evt_360b2f2ef3",
@@ -7320,21 +7256,21 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.343917Z"
+      "updated_at": "2026-12-19T03:47:44.725548Z"
     },
     {
       "event_id": "evt_07d3f0b974",
       "language": "en",
       "section": "weekly_editorial",
       "sport_tag": null,
-      "headline": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "headline": "House ethics panel refers Rep. Cory Mills for criminal investigation",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
+        "House",
         "Rep",
-        "Cory Mills",
-        "DOJ"
+        "Cory Mills"
       ],
       "consensus_brief": [
         {
@@ -7345,7 +7281,7 @@
           "quotes": [
             {
               "source_id": "npr_news",
-              "verbatim_quote": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct. The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women",
+              "verbatim_quote": "House ethics panel refers Rep. Cory Mills for criminal investigation. The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
               "verified": true
             }
           ]
@@ -7358,7 +7294,7 @@
           "source_id": "npr_news",
           "source_name": "NPR",
           "language": "en",
-          "article_title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+          "article_title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
           "canonical_url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
           "published_at": "2026-12-18T23:47:40Z",
           "focus_summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women. (Image credit: Kevin Dietsch)",
@@ -7369,7 +7305,75 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.342491Z"
+      "updated_at": "2026-12-19T03:47:44.724286Z"
+    },
+    {
+      "event_id": "evt_28717f3c4a",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Nvidia Board Consulted US Security Officials Prior to Jensen Huang's Return",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "Harvey Jones",
+        "US Security Officials"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Nvidia consulted US security officials before clearing the return of Jensen Huang.",
+          "supporting_source_ids": [
+            "ndtv_optin",
+            "indiatoday_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "Nvidia Board Consulted US Security Officials Before Jensen Huang's Return.",
+              "verified": true
+            },
+            {
+              "source_id": "indiatoday_optin",
+              "verbatim_quote": "Nvidia consulted US security officials before clearing Jensen Huang's return.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "Nvidia Board Consulted US Security Officials Before Jensen Huang's Return",
+          "canonical_url": "https://www.ndtv.com/world-news/nvidia-board-consulted-us-security-officials-before-jensen-huangs-return-12485439#publisher=newsstand",
+          "published_at": "2026-12-19T00:28:07Z",
+          "focus_summary": "Board Chair Harvey Jones stated that an independent investigation was ongoing before the sudden announcement of Huang's return.",
+          "unique_detail": "Board Chair Harvey Jones noted the board initially did not intend to reinstate Huang while the independent investigation remained unfinished.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
+          "language": "en",
+          "article_title": "Nvidia consulted US security officials before clearing Jensen Huang's return",
+          "canonical_url": "https://www.indiatoday.in/world/story/nvidia-consulted-us-security-officials-before-clearing-jensen-huang-return-company-letter-reveals-3064612-2026-12-19?utm_source=rss",
+          "published_at": "2026-12-19T03:35:21Z",
+          "focus_summary": "Reporting confirms that Nvidia sought input from US security officials prior to Huang coming back.",
+          "unique_detail": "Emphasizes the formal clearance process with US security officials prior to the announcement.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T03:47:18.559402Z"
     },
     {
       "event_id": "evt_0baa37af7c",
@@ -7441,7 +7445,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.338348Z"
+      "updated_at": "2026-12-19T03:47:44.723131Z"
     },
     {
       "event_id": "evt_cd67d38c88",
@@ -7489,7 +7493,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.338475Z"
+      "updated_at": "2026-12-19T03:47:44.723257Z"
     },
     {
       "event_id": "evt_32113502b1",
@@ -7538,7 +7542,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.340351Z"
+      "updated_at": "2026-12-19T03:47:44.727324Z"
     },
     {
       "event_id": "evt_575c19a732",
@@ -7585,7 +7589,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.341793Z"
+      "updated_at": "2026-12-19T03:47:44.728528Z"
     },
     {
       "event_id": "evt_0c5d16367c",
@@ -7632,7 +7636,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.341437Z"
+      "updated_at": "2026-12-19T03:47:44.728205Z"
     },
     {
       "event_id": "evt_1253816052",
@@ -7679,7 +7683,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.341006Z"
+      "updated_at": "2026-12-19T03:47:44.727907Z"
     },
     {
       "event_id": "evt_940212b829",
@@ -7755,7 +7759,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.338091Z"
+      "updated_at": "2026-12-19T03:47:44.722886Z"
     },
     {
       "event_id": "evt_fddc35b526",
@@ -7804,7 +7808,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.340670Z"
+      "updated_at": "2026-12-19T03:47:44.727599Z"
     },
     {
       "event_id": "evt_92ef0a2497",
@@ -7852,7 +7856,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.344237Z"
+      "updated_at": "2026-12-19T03:47:44.729417Z"
     },
     {
       "event_id": "evt_8221e6c908",
@@ -7900,7 +7904,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.344322Z"
+      "updated_at": "2026-12-19T03:47:44.729515Z"
     },
     {
       "event_id": "evt_d9435b160c",
@@ -7947,7 +7951,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.344425Z"
+      "updated_at": "2026-12-19T03:47:44.729605Z"
     },
     {
       "event_id": "evt_4ab7311402",
@@ -7992,7 +7996,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.344510Z"
+      "updated_at": "2026-12-19T03:47:44.729690Z"
     },
     {
       "event_id": "evt_9fba0a342f",
@@ -8039,30 +8043,81 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T00:47:36.344616Z"
+      "updated_at": "2026-12-19T03:47:44.729790Z"
     },
     {
-      "event_id": "evt_844adaa367",
+      "event_id": "evt_49356f7881",
       "language": "en",
-      "section": "sports",
-      "sport_tag": "football",
-      "headline": "The questions Australian football's leaders don't want to answer",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Trump Says He'll Meet Next Year With Kim Jong Un",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Australian"
+        "Trump Says He",
+        "Meet Next Year",
+        "Kim Jong",
+        "Un"
       ],
       "consensus_brief": [
         {
-          "text": "Simon Pearce is yet to receive any sanction from Football Australia.",
+          "text": "Asked about what removing US troops would mean in terms of a deterrent to North Korea invading its southern neighbor, Trump replied: \"Well, they'll have to think about that. They make a lot of money. They can pay us.\"",
+          "supporting_source_ids": [
+            "ndtv_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "Trump Says He'll Meet Next Year With Kim Jong Un. Asked about what removing US troops would mean in terms of a deterrent to North Korea invading its southern neighbor, Trump replied: \"Well, they'll have to think about th",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "Trump Says He'll Meet Next Year With Kim Jong Un",
+          "canonical_url": "https://www.ndtv.com/world-news/donald-trump-says-hell-meet-next-year-with-kim-jong-un-12485431#publisher=newsstand",
+          "published_at": "2026-12-19T00:12:45Z",
+          "focus_summary": "Asked about what removing US troops would mean in terms of a deterrent to North Korea invading its southern neighbor, Trump replied: \"Well, they'll have to think about that. They make a lot of money. They can pay us.\"",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T00:47:36.344703Z"
+    },
+    {
+      "event_id": "evt_e50a8bdc2d",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "athletics",
+      "headline": "Distance stars cap breakout seasons with Aus Athletics awards",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Distance",
+        "Aus Athletics"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Rose Davies did the 5,000m and 10,000m double at the Commonwealth Games.",
           "supporting_source_ids": [
             "abc_au_world"
           ],
           "quotes": [
             {
               "source_id": "abc_au_world",
-              "verbatim_quote": "The questions Australian football's leaders don't want to answer. Simon Pearce is yet to receive any sanction from Football Australia.",
+              "verbatim_quote": "Distance stars cap breakout seasons with Aus Athletics awards. Rose Davies did the 5,000m and 10,000m double at the Commonwealth Games.",
               "verified": true
             }
           ]
@@ -8075,10 +8130,10 @@
           "source_id": "abc_au_world",
           "source_name": "ABC News (Australia)",
           "language": "en",
-          "article_title": "The questions Australian football's leaders don't want to answer",
-          "canonical_url": "https://www.abc.net.au/news/2026-12-19/simon-pearce-city-football-group-football-australia/107513822",
-          "published_at": "2026-12-18T19:26:44Z",
-          "focus_summary": "Simon Pearce is yet to receive any sanction from Football Australia.",
+          "article_title": "Distance stars cap breakout seasons with Aus Athletics awards",
+          "canonical_url": "https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660",
+          "published_at": "2026-12-18T23:09:33Z",
+          "focus_summary": "Rose Davies did the 5,000m and 10,000m double at the Commonwealth Games.",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -8086,7 +8141,104 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T20:26:24.792195Z"
+      "updated_at": "2026-12-19T00:47:36.339074Z"
+    },
+    {
+      "event_id": "evt_8af077ce33",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "How UNESCO’s intangible heritage list became a political flashpoint",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "History & Culture"
+      ],
+      "consensus_brief": [
+        {
+          "text": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "How UNESCO’s intangible heritage list became a political flashpoint. UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "How UNESCO’s intangible heritage list became a political flashpoint",
+          "canonical_url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+          "published_at": "2026-12-18T22:21:51Z",
+          "focus_summary": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T00:47:36.342078Z"
+    },
+    {
+      "event_id": "evt_2e304bfac9",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "Sunburn Festival 2026: Mumbai Traffic Police issue advisory for Mahalaxmi Racecourse",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "History & Culture",
+        "Sunburn Festival",
+        "Mumbai Traffic Police",
+        "Mahalaxmi Racecourse"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Motorists advised to avoid unnecessary travel around Mahalaxmi Racecourse, Haji Ali and Keshavrao Khadye Marg; festival attendees urged to use public transport",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Sunburn Festival 2026: Mumbai Traffic Police issue advisory for Mahalaxmi Racecourse. Motorists advised to avoid unnecessary travel around Mahalaxmi Racecourse, Haji Ali and Keshavrao Khadye Marg; festival attendees urge",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Sunburn Festival 2026: Mumbai Traffic Police issue advisory for Mahalaxmi Racecourse",
+          "canonical_url": "https://www.thehindu.com/news/cities/mumbai/sunburn-festival-2026-mumbai-traffic-police-issue-advisory-for-mahalaxmi-racecourse/article71831490.ece",
+          "published_at": "2026-12-18T19:55:11Z",
+          "focus_summary": "Motorists advised to avoid unnecessary travel around Mahalaxmi Racecourse, Haji Ali and Keshavrao Khadye Marg; festival attendees urged to use public transport",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T00:47:36.341949Z"
     },
     {
       "event_id": "evt_eb137fd8d0",
@@ -8189,79 +8341,6 @@
       "updated_at": "2026-12-18T20:26:24.795787Z"
     },
     {
-      "event_id": "evt_e5b0c0271b",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "Middlesex fined after former chief executive found guilty of misconduct",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Middlesex",
-        "Cornish"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Andrew Cornish was \"overly familiar and flirtatious\", suggested junior employees could \"sit on his lap\"",
-          "supporting_source_ids": [
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "Middlesex fined after former chief executive found guilty of misconduct. Andrew Cornish was \"overly familiar and flirtatious\", suggested junior employees could \"sit on his lap\"",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
-          "supporting_source_ids": [
-            "bbc_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_sport",
-              "verbatim_quote": "Middlesex & Cornish guilty of conduct breaches against female staff. Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "Middlesex fined after former chief executive found guilty of misconduct",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-18T18:23:50Z",
-          "focus_summary": "Andrew Cornish was \"overly familiar and flirtatious\", suggested junior employees could \"sit on his lap\"",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_sport",
-          "source_name": "BBC Sport",
-          "language": "en",
-          "article_title": "Middlesex & Cornish guilty of conduct breaches against female staff",
-          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T17:41:19Z",
-          "focus_summary": "Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T20:26:24.789332Z"
-    },
-    {
       "event_id": "evt_efd48abaf2",
       "language": "en",
       "section": "war_peace",
@@ -8358,6 +8437,80 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-18T20:26:24.796617Z"
+    },
+    {
+      "event_id": "evt_99f2f48510",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Anthropic",
+        "AI",
+        "It"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+          "supporting_source_ids": [
+            "bbc_tech"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_tech",
+              "verbatim_quote": "Anthropic unveils hundreds of potential biological AI discoveries. The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude c...",
+          "supporting_source_ids": [
+            "ars_technica"
+          ],
+          "quotes": [
+            {
+              "source_id": "ars_technica",
+              "verbatim_quote": "Anthropic wants to solve biology. It needs scientists’ help.. Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-h",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_tech",
+          "source_name": "BBC Technology",
+          "language": "en",
+          "article_title": "Anthropic unveils hundreds of potential biological AI discoveries",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T07:06:04Z",
+          "focus_summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "language": "en",
+          "article_title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "canonical_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "published_at": "2026-12-18T17:00:22Z",
+          "focus_summary": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T00:47:36.336615Z"
     },
     {
       "event_id": "evt_91577971c7",
@@ -8489,6 +8642,55 @@
       "updated_at": "2026-12-18T17:47:41.131292Z"
     },
     {
+      "event_id": "evt_2d029607b8",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Cholera outbreak in central Mozambique leaves 150 hospitalised as WHO warns of wider Africa surge",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Cholera",
+        "Mozambique",
+        "Africa"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The consumption of unclean water and contaminated food has been identified as the primary cause of the outbreak",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Cholera outbreak in central Mozambique leaves 150 hospitalised as WHO warns of wider Africa surge. The consumption of unclean water and contaminated food has been identified as the primary cause of the outbreak",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Cholera outbreak in central Mozambique leaves 150 hospitalised as WHO warns of wider Africa surge",
+          "canonical_url": "https://www.thehindu.com/sci-tech/health/cholera-outbreak-in-central-mozambique-leaves-150-hospitalised-as-who-warns-of-wider-africa-surge/article71832330.ece",
+          "published_at": "2026-12-18T15:54:43Z",
+          "focus_summary": "The consumption of unclean water and contaminated food has been identified as the primary cause of the outbreak",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T00:47:36.339556Z"
+    },
+    {
       "event_id": "evt_f09d5d4fdb",
       "language": "en",
       "section": "environment_climate",
@@ -8613,6 +8815,81 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-18T17:47:41.129523Z"
+    },
+    {
+      "event_id": "evt_8e33345200",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "The Hindu Lit For Life 2027 promises a feast of ideas and conversations",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Hindu Lit",
+        "Life",
+        "Geoff Dyer",
+        "Tishani Doshi"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Nirmala Lakshman, Director of The Hindu Group and Founder-Director of The Hindu Lit for Life, says that “in an increasingly polarised and fragmented world, a gathering of writers and creative people offers an opportunity for people to try and make sense of the bewildering worl...",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "The Hindu Lit For Life 2027 promises a feast of ideas and conversations. Nirmala Lakshman, Director of The Hindu Group and Founder-Director of The Hindu Lit for Life, says that “in an increasingly polarised and fragmente",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "In Writing Across Borders, a prelude to The Hindu Lit For Life, British author Geoff Dyer will be in conversation with author and poet Tishani Doshi",
+          "supporting_source_ids": [
+            "the_hindu_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_culture",
+              "verbatim_quote": "The Hindu Lit for Life 2027: Geoff Dyer and Tishani Doshi in conversation. In Writing Across Borders, a prelude to The Hindu Lit For Life, British author Geoff Dyer will be in conversation with author and poet Tishani Do",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "The Hindu Lit For Life 2027 promises a feast of ideas and conversations",
+          "canonical_url": "https://www.thehindu.com/news/cities/chennai/the-hindu-lit-for-life-2027-promises-a-feast-of-ideas-and-conversations/article71831449.ece",
+          "published_at": "2026-12-18T14:27:37Z",
+          "focus_summary": "Nirmala Lakshman, Director of The Hindu Group and Founder-Director of The Hindu Lit for Life, says that “in an increasingly polarised and fragmented world, a gathering of writers and creative people offers an opportunity for people to try and make sense of...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "the_hindu_culture",
+          "source_name": "The Hindu Culture & Life",
+          "language": "en",
+          "article_title": "The Hindu Lit for Life 2027: Geoff Dyer and Tishani Doshi in conversation",
+          "canonical_url": "https://www.thehindu.com/lit-for-life/the-hindu-lit-for-life-2027-geoff-dyer-and-tishani-doshi-in-conversation/article71817270.ece",
+          "published_at": "2026-12-17T07:04:04Z",
+          "focus_summary": "In Writing Across Borders, a prelude to The Hindu Lit For Life, British author Geoff Dyer will be in conversation with author and poet Tishani Doshi",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T00:47:36.337147Z"
     },
     {
       "event_id": "evt_f14d58de08",
@@ -8928,6 +9205,54 @@
       "updated_at": "2026-12-18T14:51:08.817028Z"
     },
     {
+      "event_id": "evt_77eb620f1a",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "The business of Christmas: India’s new season of spending",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "Christmas"
+      ],
+      "consensus_brief": [
+        {
+          "text": "From homes dressed up for the holidays to last-minute gifts delivered in minutes, Christmas is becoming a big retail opportunity in India. The numbers reveal what consumers are buying, which businesses are benefiting and how the season is changing/for print: Who’s cashing in o...",
+          "supporting_source_ids": [
+            "the_hindu_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_culture",
+              "verbatim_quote": "The business of Christmas: India’s new season of spending. From homes dressed up for the holidays to last-minute gifts delivered in minutes, Christmas is becoming a big retail opportunity in India. The numbers reveal wha",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_culture",
+          "source_name": "The Hindu Culture & Life",
+          "language": "en",
+          "article_title": "The business of Christmas: India’s new season of spending",
+          "canonical_url": "https://www.thehindu.com/life-and-style/the-business-of-christmas-indias-new-season-of-spending/article71819814.ece",
+          "published_at": "2026-12-18T12:29:28Z",
+          "focus_summary": "From homes dressed up for the holidays to last-minute gifts delivered in minutes, Christmas is becoming a big retail opportunity in India. The numbers reveal what consumers are buying, which businesses are benefiting and how the season is changing/for print...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T00:47:36.342241Z"
+    },
+    {
       "event_id": "evt_ea5ff3beb2",
       "language": "en",
       "section": "culture",
@@ -8977,6 +9302,54 @@
       "updated_at": "2026-12-18T15:47:27.513021Z"
     },
     {
+      "event_id": "evt_13a80ad555",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "LEGO India on adult fans, Indian-inspired sets and future expansion",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "LEGO"
+      ],
+      "consensus_brief": [
+        {
+          "text": "LEGO’s APAC senior vice-president Claus Kristensen discusses the brand’s India ambitions, local collaborations, creative communities and the power of play",
+          "supporting_source_ids": [
+            "the_hindu_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_culture",
+              "verbatim_quote": "LEGO India on adult fans, Indian-inspired sets and future expansion. LEGO’s APAC senior vice-president Claus Kristensen discusses the brand’s India ambitions, local collaborations, creative communities and the power of p",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_culture",
+          "source_name": "The Hindu Culture & Life",
+          "language": "en",
+          "article_title": "LEGO India on adult fans, Indian-inspired sets and future expansion",
+          "canonical_url": "https://www.thehindu.com/life-and-style/how-lego-india-is-tapping-adult-fans-indian-creativity-and-the-power-of-play/article71817301.ece",
+          "published_at": "2026-12-18T12:22:19Z",
+          "focus_summary": "LEGO’s APAC senior vice-president Claus Kristensen discusses the brand’s India ambitions, local collaborations, creative communities and the power of play",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T00:47:36.342329Z"
+    },
+    {
       "event_id": "evt_7216d418dc",
       "language": "en",
       "section": "environment_climate",
@@ -9024,55 +9397,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-18T12:47:51.379085Z"
-    },
-    {
-      "event_id": "evt_7157b9e668",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "Shashi Kapoor’s son Karan revisits a lost Goa through 200 photographs",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Shashi Kapoor",
-        "Karan",
-        "Goa"
-      ],
-      "consensus_brief": [
-        {
-          "text": "At the Serendipity Arts Festival, photographer Karan Kapoor brings together two decades of photographs capturing Goa through the lens of childhood memories, everyday encounters and a deeply personal connection with a place that has quietly changed",
-          "supporting_source_ids": [
-            "the_hindu_culture"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_culture",
-              "verbatim_quote": "Shashi Kapoor’s son Karan revisits a lost Goa through 200 photographs. At the Serendipity Arts Festival, photographer Karan Kapoor brings together two decades of photographs capturing Goa through the lens of childhood me",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_culture",
-          "source_name": "The Hindu Culture & Life",
-          "language": "en",
-          "article_title": "Shashi Kapoor’s son Karan revisits a lost Goa through 200 photographs",
-          "canonical_url": "https://www.thehindu.com/profile/photographers/shashi-kapoors-son-karan-revisits-a-lost-goa-through-200-photographs/article71823578.ece",
-          "published_at": "2026-12-18T11:30:03Z",
-          "focus_summary": "At the Serendipity Arts Festival, photographer Karan Kapoor brings together two decades of photographs capturing Goa through the lens of childhood memories, everyday encounters and a deeply personal connection with a place that has quietly changed",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T20:26:24.796136Z"
     },
     {
       "event_id": "evt_cefac0917f",
@@ -9267,55 +9591,6 @@
       "updated_at": "2026-12-18T14:51:08.817507Z"
     },
     {
-      "event_id": "evt_565c5b81eb",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "As",
-        "Brazil",
-        "Brazilians"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards. (Image credit: Ryan Kellman)",
-          "supporting_source_ids": [
-            "npr_news"
-          ],
-          "quotes": [
-            {
-              "source_id": "npr_news",
-              "verbatim_quote": "As data centers boom in Brazil, some Brazilians worry about climate impacts. Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil f",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "npr_news",
-          "source_name": "NPR",
-          "language": "en",
-          "article_title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
-          "canonical_url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
-          "published_at": "2026-12-18T10:00:00Z",
-          "focus_summary": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards. (Image credit: Ryan Kellman)",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T15:47:27.513241Z"
-    },
-    {
       "event_id": "evt_9afdc7c0fd",
       "language": "en",
       "section": "weekly_editorial",
@@ -9383,179 +9658,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-18T09:47:27.228973Z"
-    },
-    {
-      "event_id": "evt_03704bc5e0",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "KIFF 2026: Suchitra Sen and Soumitra Chatterjee’s ‘Saat Pake Bandha’ gets a restored version",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "KIFF",
-        "Suchitra Sen",
-        "Soumitra Chatterjee",
-        "Saat Pake Bandha"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A restored version of Ajay Kar’s Saat Pake Bandha returns to the big screen at KIFF 2026, bringing back the magic of Suchitra Sen and Soumitra Chatterjee, a landmark performance and a defining moment in Bengali cinema’s golden age",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "KIFF 2026: Suchitra Sen and Soumitra Chatterjee’s ‘Saat Pake Bandha’ gets a restored version. A restored version of Ajay Kar’s Saat Pake Bandha returns to the big screen at KIFF 2026, bringing back the magic of Suchitra",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "KIFF 2026: Suchitra Sen and Soumitra Chatterjee’s ‘Saat Pake Bandha’ gets a restored version",
-          "canonical_url": "https://www.thehindu.com/entertainment/kiff-2026-suchitra-sen-and-soumitra-chatterjees-saat-pake-bandha-gets-a-restored-version/article71817760.ece",
-          "published_at": "2026-12-18T09:19:20Z",
-          "focus_summary": "A restored version of Ajay Kar’s Saat Pake Bandha returns to the big screen at KIFF 2026, bringing back the magic of Suchitra Sen and Soumitra Chatterjee, a landmark performance and a defining moment in Bengali cinema’s golden age",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T14:51:08.814149Z"
-    },
-    {
-      "event_id": "evt_dbbf736f5f",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Bondi",
-        "Extra",
-        "Jewish"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-          "supporting_source_ids": [
-            "bbc_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says. The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Emergency services at the scene of the shooting at Bondi Beach, Sydney, Australia. Pic: AP/Mark Baker",
-          "supporting_source_ids": [
-            "skynews_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "skynews_optin",
-              "verbatim_quote": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event. Emergency services at the scene of the shooting at Bondi Beach, Sydney, Australia. Pic: AP/Mark Baker",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
-          "language": "en",
-          "article_title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T08:22:27Z",
-          "focus_summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
-          "canonical_url": "https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223",
-          "published_at": "2026-12-18T08:56:00Z",
-          "focus_summary": "Emergency services at the scene of the shooting at Bondi Beach, Sydney, Australia. Pic: AP/Mark Baker",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T17:47:41.129703Z"
-    },
-    {
-      "event_id": "evt_e361ae62b3",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "In Goa, conscious label No Nasties’ Unfashion show celebrates sustainable fashion and community spirit",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Goa",
-        "No Nasties",
-        "Unfashion"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Goa-based conscious fashion brand No Nasties brings its friends and cheerleaders onto the runway at its their Assagao store, making a case for sustainable fashion and celebrating community",
-          "supporting_source_ids": [
-            "the_hindu_culture"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_culture",
-              "verbatim_quote": "In Goa, conscious label No Nasties’ Unfashion show celebrates sustainable fashion and community spirit. Goa-based conscious fashion brand No Nasties brings its friends and cheerleaders onto the runway at its their Assaga",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_culture",
-          "source_name": "The Hindu Culture & Life",
-          "language": "en",
-          "article_title": "In Goa, conscious label No Nasties’ Unfashion show celebrates sustainable fashion and community spirit",
-          "canonical_url": "https://www.thehindu.com/life-and-style/fashion/in-goa-conscious-label-no-nasties-unfashion-show-celebrates-sustainable-fashion-and-community-spirit/article71828657.ece",
-          "published_at": "2026-12-18T08:43:28Z",
-          "focus_summary": "Goa-based conscious fashion brand No Nasties brings its friends and cheerleaders onto the runway at its their Assagao store, making a case for sustainable fashion and celebrating community",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T20:26:24.796306Z"
     },
     {
       "event_id": "evt_07a6a46960",
@@ -9700,104 +9802,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-18T15:47:27.512683Z"
-    },
-    {
-      "event_id": "evt_dfcb86d6a7",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "EU fines TikTok 1.9 bn euros over 'harmful' design",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "EU",
-        "Explained"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Brussels also ordered changes to the Chinese-owned platform's design, including disabling addictive features such as endless scrolling and preventing minors from using the platform at night, or face further fines",
-          "supporting_source_ids": [
-            "the_hindu_scitech"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "EU fines TikTok 1.9 bn euros over 'harmful' design. Brussels also ordered changes to the Chinese-owned platform's design, including disabling addictive features such as endless scrolling and preventing minors from using",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Imposing the largest fine yet under the Digital Services Act, the European Union ordered TikTok to pay $2 billion for failing to assess harmful impacts of the short-video app’s addictive design. In a press release , the European Commission (EC) said that TikTok must make chang...",
-          "supporting_source_ids": [
-            "ars_technica"
-          ],
-          "quotes": [
-            {
-              "source_id": "ars_technica",
-              "verbatim_quote": "TikTok fined $2 billion—largest yet under strict EU tech law. Imposing the largest fine yet under the Digital Services Act, the European Union ordered TikTok to pay $2 billion for failing to assess harmful impacts of the",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "File pic: AP",
-          "supporting_source_ids": [
-            "skynews_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "skynews_optin",
-              "verbatim_quote": "TikTok fined record £1.6bn by EU. File pic: AP",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "EU fines TikTok 1.9 bn euros over 'harmful' design",
-          "canonical_url": "https://www.thehindu.com/business/eu-fines-tiktok-19-bn-euros-over-harmful-design/article71830137.ece",
-          "published_at": "2026-12-18T06:59:28Z",
-          "focus_summary": "Brussels also ordered changes to the Chinese-owned platform's design, including disabling addictive features such as endless scrolling and preventing minors from using the platform at night, or face further fines",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "language": "en",
-          "article_title": "TikTok fined $2 billion—largest yet under strict EU tech law",
-          "canonical_url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
-          "published_at": "2026-12-17T18:46:25Z",
-          "focus_summary": "Imposing the largest fine yet under the Digital Services Act, the European Union ordered TikTok to pay $2 billion for failing to assess harmful impacts of the short-video app’s addictive design. In a press release , the European Commission (EC) said that Ti...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "TikTok fined record £1.6bn by EU",
-          "canonical_url": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
-          "published_at": "2026-12-17T00:01:00Z",
-          "focus_summary": "TikTok fined record £1.6bn by EU — File pic: AP",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T17:47:32.356111Z"
     },
     {
       "event_id": "evt_3b756108b0",
@@ -10292,106 +10296,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-18T00:47:07.311335Z"
-    },
-    {
-      "event_id": "evt_355be4e61d",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Israel-Syria security deal in high demand, but details still unclear",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Israel",
-        "Syria",
-        "Geopolitics",
-        "UN"
-      ],
-      "consensus_brief": [
-        {
-          "text": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Israel-Syria security deal in high demand, but details still unclear. This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Is",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
-          "supporting_source_ids": [
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed. UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Israeli soldiers near a buffer zone which separates the Israeli-occupied Golan Heights from Syria in 2024. Pic: AP",
-          "supporting_source_ids": [
-            "skynews_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "skynews_optin",
-              "verbatim_quote": "Four UN peacekeepers killed by Israeli military. Israeli soldiers near a buffer zone which separates the Israeli-occupied Golan Heights from Syria in 2024. Pic: AP",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Israel-Syria security deal in high demand, but details still unclear",
-          "canonical_url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-17T19:32:00Z",
-          "focus_summary": "This week's killing of UN peacekeepers by Israeli troops highlights the need for an Israel-Syria security deal. It is likely high on the agenda for Israel's new government, even though obstacles remain.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss",
-          "published_at": "2026-12-17T20:39:15Z",
-          "focus_summary": "UN Security Council extends UNDOF mandate amid calls for Israeli troops to leave southern Syria.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "Four UN peacekeepers killed by Israeli military",
-          "canonical_url": "https://news.sky.com/story/israeli-military-inadvertently-strikes-un-facility-in-syria-13621611",
-          "published_at": "2026-12-08T16:54:00Z",
-          "focus_summary": "Israeli soldiers near a buffer zone which separates the Israeli-occupied Golan Heights from Syria in 2024. Pic: AP",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T00:47:19.096427Z"
     }
   ]
 }
