@@ -1,19 +1,20 @@
 {
   "month": "2026-12",
   "language": "en",
-  "generated_at": "2026-12-19T22:54:42.579720Z",
+  "generated_at": "2026-12-20T00:47:43.850723Z",
   "top_keywords": [
     {
       "keyword": "india",
-      "mention_count": 226,
+      "mention_count": 227,
       "event_ids": [
         "evt_ba59a07b06",
         "evt_77eb620f1a",
         "evt_86d164017e",
         "evt_48d066bab8",
         "evt_8029c8aea4",
-        "evt_a66fbfe0d6",
         "evt_a89bc41e0c",
+        "evt_a66fbfe0d6",
+        "evt_a8783e1673",
         "evt_863d50f63e",
         "evt_68a116a687",
         "evt_8331b55f41",
@@ -237,13 +238,12 @@
     },
     {
       "keyword": "geopolitics",
-      "mention_count": 120,
+      "mention_count": 119,
       "event_ids": [
         "evt_48d066bab8",
         "evt_8029c8aea4",
-        "evt_7e6b82e765",
         "evt_a843213562",
-        "evt_a89bc41e0c",
+        "evt_7e6b82e765",
         "evt_4f6bf4ed14",
         "evt_3d4e4e7f27",
         "evt_82a66c1a59",
@@ -366,8 +366,8 @@
       "mention_count": 101,
       "event_ids": [
         "evt_89d6c095e5",
-        "evt_dbbcf629ef",
         "evt_0a210301d6",
+        "evt_dbbcf629ef",
         "evt_64876406a6",
         "evt_3bfa147a28",
         "evt_cb936bcc1c",
@@ -470,8 +470,9 @@
     },
     {
       "keyword": "donald trump",
-      "mention_count": 66,
+      "mention_count": 67,
       "event_ids": [
+        "evt_20eeb682e7",
         "evt_b58299d7db",
         "evt_fd414fb055",
         "evt_06c019944c",
@@ -544,8 +545,8 @@
       "keyword": "israel",
       "mention_count": 61,
       "event_ids": [
-        "evt_7e6b82e765",
         "evt_a843213562",
+        "evt_7e6b82e765",
         "evt_8b3a3c267b",
         "evt_fe367f0fb5",
         "evt_4f6bf4ed14",
@@ -609,9 +610,10 @@
     },
     {
       "keyword": "trump",
-      "mention_count": 58,
+      "mention_count": 59,
       "event_ids": [
         "evt_89d6c095e5",
+        "evt_a66fbfe0d6",
         "evt_64876406a6",
         "evt_29f6f507b0",
         "evt_0a23856b8a",
@@ -1063,6 +1065,46 @@
       ]
     },
     {
+      "keyword": "congress",
+      "mention_count": 34,
+      "event_ids": [
+        "evt_20eeb682e7",
+        "evt_0a23856b8a",
+        "evt_6a719a1d1c",
+        "evt_6c28c8034e",
+        "evt_3cd8697ca1",
+        "evt_f71c8ab786",
+        "evt_a8476f42e8",
+        "evt_34de0bdbf4",
+        "evt_ebcde76ee0",
+        "evt_f0bfc54b61",
+        "evt_5bd8ef8578",
+        "evt_269b82ea27",
+        "evt_a59b3eeb45",
+        "evt_49a8b0f6f3",
+        "evt_5722cf372c",
+        "evt_83f2abb9b9",
+        "evt_ef0ea16674",
+        "evt_7f24777cab",
+        "evt_31e97dc57e",
+        "evt_1d49446c2e",
+        "evt_ea44b74f12",
+        "evt_25e264e7a9",
+        "evt_89d1b4e02c",
+        "evt_eb9a23e0f9",
+        "evt_d51b89a4e1",
+        "evt_5c0461d001",
+        "evt_95b85390f4",
+        "evt_2427eae0c6",
+        "evt_b8285bbb7a",
+        "evt_dd8357e2a0",
+        "evt_3b40f1f913",
+        "evt_4797cf604d",
+        "evt_a51e16a574",
+        "evt_8353dbb2bc"
+      ]
+    },
+    {
       "keyword": "g20 summit",
       "mention_count": 34,
       "event_ids": [
@@ -1181,45 +1223,6 @@
       ]
     },
     {
-      "keyword": "congress",
-      "mention_count": 33,
-      "event_ids": [
-        "evt_0a23856b8a",
-        "evt_6a719a1d1c",
-        "evt_6c28c8034e",
-        "evt_3cd8697ca1",
-        "evt_f71c8ab786",
-        "evt_a8476f42e8",
-        "evt_34de0bdbf4",
-        "evt_ebcde76ee0",
-        "evt_f0bfc54b61",
-        "evt_5bd8ef8578",
-        "evt_269b82ea27",
-        "evt_a59b3eeb45",
-        "evt_49a8b0f6f3",
-        "evt_5722cf372c",
-        "evt_83f2abb9b9",
-        "evt_ef0ea16674",
-        "evt_7f24777cab",
-        "evt_31e97dc57e",
-        "evt_1d49446c2e",
-        "evt_ea44b74f12",
-        "evt_25e264e7a9",
-        "evt_89d1b4e02c",
-        "evt_eb9a23e0f9",
-        "evt_d51b89a4e1",
-        "evt_5c0461d001",
-        "evt_95b85390f4",
-        "evt_2427eae0c6",
-        "evt_b8285bbb7a",
-        "evt_dd8357e2a0",
-        "evt_3b40f1f913",
-        "evt_4797cf604d",
-        "evt_a51e16a574",
-        "evt_8353dbb2bc"
-      ]
-    },
-    {
       "keyword": "nasa",
       "mention_count": 33,
       "event_ids": [
@@ -1297,43 +1300,6 @@
       ]
     },
     {
-      "keyword": "european union",
-      "mention_count": 31,
-      "event_ids": [
-        "evt_a66fbfe0d6",
-        "evt_df0b84b854",
-        "evt_dcc714422e",
-        "evt_c44cdc515a",
-        "evt_2f8ce0a15c",
-        "evt_b8cdcf2c7b",
-        "evt_465242c8f0",
-        "evt_2af4f84846",
-        "evt_cf86a68105",
-        "evt_c3db902399",
-        "evt_97c28a56b4",
-        "evt_c6ecbf2aeb",
-        "evt_b6cb7b49d5",
-        "evt_c04020417e",
-        "evt_95debdf1ab",
-        "evt_5f79fdd1f3",
-        "evt_9a693c234d",
-        "evt_8138ee6d61",
-        "evt_874adfd2a2",
-        "evt_68e77859ef",
-        "evt_d4d0e9e8ac",
-        "evt_87a473ada7",
-        "evt_55d405ebfe",
-        "evt_cfc0747a7a",
-        "evt_7bf0537981",
-        "evt_f2ea6e60b4",
-        "evt_3be069a377",
-        "evt_76cad0f288",
-        "evt_2ecb5a0c6a",
-        "evt_ee835b7d84",
-        "evt_7ae4ce1fd2"
-      ]
-    },
-    {
       "keyword": "ipl",
       "mention_count": 31,
       "event_ids": [
@@ -1404,6 +1370,42 @@
         "evt_ac2b572f9b",
         "evt_18d61dad84",
         "evt_6b6456d835"
+      ]
+    },
+    {
+      "keyword": "european union",
+      "mention_count": 30,
+      "event_ids": [
+        "evt_df0b84b854",
+        "evt_dcc714422e",
+        "evt_c44cdc515a",
+        "evt_2f8ce0a15c",
+        "evt_b8cdcf2c7b",
+        "evt_465242c8f0",
+        "evt_2af4f84846",
+        "evt_cf86a68105",
+        "evt_c3db902399",
+        "evt_97c28a56b4",
+        "evt_c6ecbf2aeb",
+        "evt_b6cb7b49d5",
+        "evt_c04020417e",
+        "evt_95debdf1ab",
+        "evt_5f79fdd1f3",
+        "evt_9a693c234d",
+        "evt_8138ee6d61",
+        "evt_874adfd2a2",
+        "evt_68e77859ef",
+        "evt_d4d0e9e8ac",
+        "evt_87a473ada7",
+        "evt_55d405ebfe",
+        "evt_cfc0747a7a",
+        "evt_7bf0537981",
+        "evt_f2ea6e60b4",
+        "evt_3be069a377",
+        "evt_76cad0f288",
+        "evt_2ecb5a0c6a",
+        "evt_ee835b7d84",
+        "evt_7ae4ce1fd2"
       ]
     },
     {
@@ -1543,9 +1545,10 @@
     },
     {
       "keyword": "eu",
-      "mention_count": 26,
+      "mention_count": 27,
       "event_ids": [
         "evt_bb8a294abf",
+        "evt_a66fbfe0d6",
         "evt_a92aa408c3",
         "evt_dfcb86d6a7",
         "evt_2a66281b4b",
@@ -1634,6 +1637,37 @@
         "evt_cdfadfa9bc",
         "evt_fa5cd4365e",
         "evt_8b0a61c4d6"
+      ]
+    },
+    {
+      "keyword": "bangladesh",
+      "mention_count": 25,
+      "event_ids": [
+        "evt_a515893433",
+        "evt_02b2a54c92",
+        "evt_555e8bef22",
+        "evt_32039eec8f",
+        "evt_999d07f198",
+        "evt_a1ce727ba8",
+        "evt_f2d08fad66",
+        "evt_feb6641b96",
+        "evt_5326eb9b9b",
+        "evt_9cce51fedb",
+        "evt_1a003c4467",
+        "evt_301d68263d",
+        "evt_be6a0d3fef",
+        "evt_2ac4a82e92",
+        "evt_0ef78f5755",
+        "evt_08abadc665",
+        "evt_ae2939201d",
+        "evt_4b2d0a7b8e",
+        "evt_fbb3a2f139",
+        "evt_2910ea1fa6",
+        "evt_485a71b894",
+        "evt_b111081767",
+        "evt_b9a05ea477",
+        "evt_4a4e5c7b6b",
+        "evt_cee4b05367"
       ]
     },
     {
@@ -1730,40 +1764,11 @@
       ]
     },
     {
-      "keyword": "bangladesh",
-      "mention_count": 24,
-      "event_ids": [
-        "evt_02b2a54c92",
-        "evt_555e8bef22",
-        "evt_32039eec8f",
-        "evt_999d07f198",
-        "evt_a1ce727ba8",
-        "evt_f2d08fad66",
-        "evt_feb6641b96",
-        "evt_5326eb9b9b",
-        "evt_9cce51fedb",
-        "evt_1a003c4467",
-        "evt_301d68263d",
-        "evt_be6a0d3fef",
-        "evt_2ac4a82e92",
-        "evt_0ef78f5755",
-        "evt_08abadc665",
-        "evt_ae2939201d",
-        "evt_4b2d0a7b8e",
-        "evt_fbb3a2f139",
-        "evt_2910ea1fa6",
-        "evt_485a71b894",
-        "evt_b111081767",
-        "evt_b9a05ea477",
-        "evt_4a4e5c7b6b",
-        "evt_cee4b05367"
-      ]
-    },
-    {
       "keyword": "gadi eisenkot",
-      "mention_count": 24,
+      "mention_count": 25,
       "event_ids": [
         "evt_a843213562",
+        "evt_3a6a65f645",
         "evt_727f1530d6",
         "evt_b71c16e257",
         "evt_a5f95a7bd8",
@@ -2285,6 +2290,28 @@
       ]
     },
     {
+      "keyword": "pakistan",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_41665205e2",
+        "evt_4b473e60f5",
+        "evt_f68871035c",
+        "evt_093234f5ca",
+        "evt_31e97dc57e",
+        "evt_57aac35a61",
+        "evt_6ab76d7c13",
+        "evt_8b33a784ff",
+        "evt_c44c370052",
+        "evt_ae4fa2e1f4",
+        "evt_213fb62007",
+        "evt_bce8a4cabb",
+        "evt_84a5287734",
+        "evt_d086e46f45",
+        "evt_4e85694301",
+        "evt_d70e2cc9f6"
+      ]
+    },
+    {
       "keyword": "belgium",
       "mention_count": 15,
       "event_ids": [
@@ -2306,48 +2333,6 @@
       ]
     },
     {
-      "keyword": "odi",
-      "mention_count": 15,
-      "event_ids": [
-        "evt_a89bc41e0c",
-        "evt_3d4e4e7f27",
-        "evt_da80584d4d",
-        "evt_14a013a711",
-        "evt_9837e60624",
-        "evt_2665b41b4d",
-        "evt_13e746d595",
-        "evt_9d4739da45",
-        "evt_ebe7972ebf",
-        "evt_d1e3f01ee1",
-        "evt_139c794b9a",
-        "evt_908a6c5af8",
-        "evt_c4469539e5",
-        "evt_45079f3958",
-        "evt_75daf80917"
-      ]
-    },
-    {
-      "keyword": "pakistan",
-      "mention_count": 15,
-      "event_ids": [
-        "evt_4b473e60f5",
-        "evt_f68871035c",
-        "evt_093234f5ca",
-        "evt_31e97dc57e",
-        "evt_57aac35a61",
-        "evt_6ab76d7c13",
-        "evt_8b33a784ff",
-        "evt_c44c370052",
-        "evt_ae4fa2e1f4",
-        "evt_213fb62007",
-        "evt_bce8a4cabb",
-        "evt_84a5287734",
-        "evt_d086e46f45",
-        "evt_4e85694301",
-        "evt_d70e2cc9f6"
-      ]
-    },
-    {
       "keyword": "sc",
       "mention_count": 15,
       "event_ids": [
@@ -2366,6 +2351,27 @@
         "evt_00fbc9d464",
         "evt_63a420bae3",
         "evt_7e3e8c8b53"
+      ]
+    },
+    {
+      "keyword": "syria",
+      "mention_count": 15,
+      "event_ids": [
+        "evt_b8e298cd83",
+        "evt_7e6b82e765",
+        "evt_d73c67bfaf",
+        "evt_82a66c1a59",
+        "evt_ed823ae2d2",
+        "evt_c3708cac57",
+        "evt_355be4e61d",
+        "evt_2b20d714df",
+        "evt_6217b865f5",
+        "evt_241c338a61",
+        "evt_b77e2f9193",
+        "evt_75122668a9",
+        "evt_bacfefcea5",
+        "evt_a2a8781abd",
+        "evt_c170065314"
       ]
     },
     {
@@ -2510,11 +2516,31 @@
       ]
     },
     {
+      "keyword": "odi",
+      "mention_count": 14,
+      "event_ids": [
+        "evt_3d4e4e7f27",
+        "evt_da80584d4d",
+        "evt_14a013a711",
+        "evt_9837e60624",
+        "evt_2665b41b4d",
+        "evt_13e746d595",
+        "evt_9d4739da45",
+        "evt_ebe7972ebf",
+        "evt_d1e3f01ee1",
+        "evt_139c794b9a",
+        "evt_908a6c5af8",
+        "evt_c4469539e5",
+        "evt_45079f3958",
+        "evt_75daf80917"
+      ]
+    },
+    {
       "keyword": "south africa",
       "mention_count": 14,
       "event_ids": [
-        "evt_a8783e1673",
         "evt_08e0b48858",
+        "evt_a8783e1673",
         "evt_68a116a687",
         "evt_5f2ba14ad8",
         "evt_6f14296067",
@@ -2527,26 +2553,6 @@
         "evt_08abadc665",
         "evt_4dcdb26f63",
         "evt_f171fc5c27"
-      ]
-    },
-    {
-      "keyword": "syria",
-      "mention_count": 14,
-      "event_ids": [
-        "evt_7e6b82e765",
-        "evt_d73c67bfaf",
-        "evt_82a66c1a59",
-        "evt_ed823ae2d2",
-        "evt_c3708cac57",
-        "evt_355be4e61d",
-        "evt_2b20d714df",
-        "evt_6217b865f5",
-        "evt_241c338a61",
-        "evt_b77e2f9193",
-        "evt_75122668a9",
-        "evt_bacfefcea5",
-        "evt_a2a8781abd",
-        "evt_c170065314"
       ]
     },
     {
@@ -3022,6 +3028,40 @@
       ]
     },
     {
+      "keyword": "liverpool",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_043a2d2f52",
+        "evt_1802aff4b3",
+        "evt_90e3a0b215",
+        "evt_8361cd9e3c",
+        "evt_dc1e8b3588",
+        "evt_ebafaf025a",
+        "evt_2eb47d57bc",
+        "evt_cb04e746d5",
+        "evt_c37089e75f",
+        "evt_8e30d0e3bb",
+        "evt_bd0b7e1a98"
+      ]
+    },
+    {
+      "keyword": "nepal",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_b8e298cd83",
+        "evt_7e6b82e765",
+        "evt_d73c67bfaf",
+        "evt_82a66c1a59",
+        "evt_5b6d921c1a",
+        "evt_6217b865f5",
+        "evt_09b29dfb6c",
+        "evt_b77e2f9193",
+        "evt_bacfefcea5",
+        "evt_a2a8781abd",
+        "evt_90566a2c61"
+      ]
+    },
+    {
       "keyword": "rush hour",
       "mention_count": 11,
       "event_ids": [
@@ -3036,6 +3076,23 @@
         "evt_6e8fe53bba",
         "evt_8882dbcf32",
         "evt_20905f8da2"
+      ]
+    },
+    {
+      "keyword": "united nations",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_b8e298cd83",
+        "evt_015e8ceb37",
+        "evt_a1244e57af",
+        "evt_09b29dfb6c",
+        "evt_241c338a61",
+        "evt_23ac9e0273",
+        "evt_b77e2f9193",
+        "evt_49e4c77a4d",
+        "evt_077ea94736",
+        "evt_ec31b77c6a",
+        "evt_0d58eb38a3"
       ]
     },
     {
@@ -3086,54 +3143,6 @@
         "evt_695c04385a",
         "evt_6c5be5a8a5"
       ]
-    },
-    {
-      "keyword": "chhattisgarh",
-      "mention_count": 10,
-      "event_ids": [
-        "evt_90d3012dcf",
-        "evt_ed30c877ba",
-        "evt_49a8b0f6f3",
-        "evt_48962a66ee",
-        "evt_773b4354d9",
-        "evt_38c000ab57",
-        "evt_a12968af23",
-        "evt_051ae312c1",
-        "evt_d12e32c99f",
-        "evt_8f625e4fc8"
-      ]
-    },
-    {
-      "keyword": "indian premier league",
-      "mention_count": 10,
-      "event_ids": [
-        "evt_c17b13aa01",
-        "evt_18d9b0296a",
-        "evt_c0e4c13b51",
-        "evt_35bb212bf1",
-        "evt_b9a8fb472e",
-        "evt_301d68263d",
-        "evt_d36407bf49",
-        "evt_57763824a3",
-        "evt_a91d2138b8",
-        "evt_3aeeec1750"
-      ]
-    },
-    {
-      "keyword": "nancy grace roman space telescope",
-      "mention_count": 10,
-      "event_ids": [
-        "evt_b99e25382d",
-        "evt_2a29ec674e",
-        "evt_4ba8cef0b0",
-        "evt_3ad817e9c0",
-        "evt_46f4980b9d",
-        "evt_e0096a4115",
-        "evt_c202ee84a3",
-        "evt_2ebe8175c1",
-        "evt_0b3aae4250",
-        "evt_6dedf99573"
-      ]
     }
   ],
   "archived_stories": [
@@ -3180,7 +3189,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830985Z"
+      "updated_at": "2026-12-20T00:47:33.703065Z"
     },
     {
       "event_id": "evt_d9435b160c",
@@ -3227,7 +3236,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830904Z"
+      "updated_at": "2026-12-20T00:47:33.702980Z"
     },
     {
       "event_id": "evt_8221e6c908",
@@ -3275,7 +3284,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830820Z"
+      "updated_at": "2026-12-20T00:47:33.702884Z"
     },
     {
       "event_id": "evt_92ef0a2497",
@@ -3323,7 +3332,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830738Z"
+      "updated_at": "2026-12-20T00:47:33.702757Z"
     },
     {
       "event_id": "evt_52e1dde8fb",
@@ -3370,7 +3379,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830599Z"
+      "updated_at": "2026-12-20T00:47:33.702640Z"
     },
     {
       "event_id": "evt_df8ed70f56",
@@ -3417,7 +3426,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830524Z"
+      "updated_at": "2026-12-20T00:47:33.702550Z"
     },
     {
       "event_id": "evt_ba59a07b06",
@@ -3466,7 +3475,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830465Z"
+      "updated_at": "2026-12-20T00:47:33.702486Z"
     },
     {
       "event_id": "evt_f73b20782a",
@@ -3515,7 +3524,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830403Z"
+      "updated_at": "2026-12-20T00:47:33.702422Z"
     },
     {
       "event_id": "evt_27770c4ef6",
@@ -3560,7 +3569,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830344Z"
+      "updated_at": "2026-12-20T00:47:33.702362Z"
     },
     {
       "event_id": "evt_77eb620f1a",
@@ -3608,7 +3617,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830268Z"
+      "updated_at": "2026-12-20T00:47:33.702280Z"
     },
     {
       "event_id": "evt_86d164017e",
@@ -3655,7 +3664,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830169Z"
+      "updated_at": "2026-12-20T00:47:33.702168Z"
     },
     {
       "event_id": "evt_0d83546b14",
@@ -3703,7 +3712,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.830099Z"
+      "updated_at": "2026-12-20T00:47:33.702101Z"
     },
     {
       "event_id": "evt_575c19a732",
@@ -3750,7 +3759,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.829932Z"
+      "updated_at": "2026-12-20T00:47:33.701952Z"
     },
     {
       "event_id": "evt_0c5d16367c",
@@ -3797,7 +3806,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.829640Z"
+      "updated_at": "2026-12-20T00:47:33.701611Z"
     },
     {
       "event_id": "evt_1253816052",
@@ -3844,7 +3853,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.829360Z"
+      "updated_at": "2026-12-20T00:47:33.701286Z"
     },
     {
       "event_id": "evt_fddc35b526",
@@ -3893,7 +3902,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.829072Z"
+      "updated_at": "2026-12-20T00:47:33.700963Z"
     },
     {
       "event_id": "evt_6c8a3d6f3a",
@@ -3940,7 +3949,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.828784Z"
+      "updated_at": "2026-12-20T00:47:33.700647Z"
     },
     {
       "event_id": "evt_25eb7ae0ca",
@@ -3990,7 +3999,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.828568Z"
+      "updated_at": "2026-12-20T00:47:33.700385Z"
     },
     {
       "event_id": "evt_2dac72714d",
@@ -4035,7 +4044,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.828510Z"
+      "updated_at": "2026-12-20T00:47:33.700325Z"
     },
     {
       "event_id": "evt_4e1bc634df",
@@ -4082,7 +4091,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.828448Z"
+      "updated_at": "2026-12-20T00:47:33.700255Z"
     },
     {
       "event_id": "evt_0a2ed5945f",
@@ -4132,7 +4141,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.828351Z"
+      "updated_at": "2026-12-20T00:47:33.700150Z"
     },
     {
       "event_id": "evt_6ef43f4dbc",
@@ -4182,7 +4191,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.828189Z"
+      "updated_at": "2026-12-20T00:47:33.699978Z"
     },
     {
       "event_id": "evt_48d066bab8",
@@ -4232,7 +4241,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.828127Z"
+      "updated_at": "2026-12-20T00:47:33.699919Z"
     },
     {
       "event_id": "evt_9f65bd0179",
@@ -4284,7 +4293,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.828046Z"
+      "updated_at": "2026-12-20T00:47:33.699855Z"
     },
     {
       "event_id": "evt_060af2479c",
@@ -4333,7 +4342,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.827973Z"
+      "updated_at": "2026-12-20T00:47:33.699781Z"
     },
     {
       "event_id": "evt_89d6c095e5",
@@ -4383,7 +4392,54 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.827894Z"
+      "updated_at": "2026-12-20T00:47:33.699694Z"
+    },
+    {
+      "event_id": "evt_eb5bbad798",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Preventive"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Researchers at the University of Glasgow investigated the long-term impact of taking preventive statin treatment, comparing data from both arms of the original study: those originally given statin treatment and those given a placebo for five years",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study. Researchers at the University of Glasgow investigated the long-term impact of taking preventive statin treatment, comparing d",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study",
+          "canonical_url": "https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece",
+          "published_at": "2026-12-19T16:27:21Z",
+          "focus_summary": "Researchers at the University of Glasgow investigated the long-term impact of taking preventive statin treatment, comparing data from both arms of the original study: those originally given statin treatment and those given a placebo for five years",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:33.699523Z"
     },
     {
       "event_id": "evt_dafb89ad1d",
@@ -4430,7 +4486,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.827757Z"
+      "updated_at": "2026-12-20T00:47:33.699438Z"
     },
     {
       "event_id": "evt_cf1445f4c6",
@@ -4482,56 +4538,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.827690Z"
-    },
-    {
-      "event_id": "evt_b5dbc8faf3",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "West Bengal",
-        "South",
-        "Parganas"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
-          "supporting_source_ids": [
-            "the_hindu_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors. Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
-          "canonical_url": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
-          "published_at": "2026-12-19T22:01:45Z",
-          "focus_summary": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.827620Z"
+      "updated_at": "2026-12-20T00:47:33.699365Z"
     },
     {
       "event_id": "evt_36e6f9f127",
@@ -4579,7 +4586,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.827561Z"
+      "updated_at": "2026-12-20T00:47:33.699298Z"
     },
     {
       "event_id": "evt_e9f1cb49fc",
@@ -4627,7 +4634,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.827502Z"
+      "updated_at": "2026-12-20T00:47:33.699237Z"
     },
     {
       "event_id": "evt_6a95fc8481",
@@ -4675,7 +4682,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.827439Z"
+      "updated_at": "2026-12-20T00:47:33.699165Z"
     },
     {
       "event_id": "evt_8029c8aea4",
@@ -4726,7 +4733,58 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.827370Z"
+      "updated_at": "2026-12-20T00:47:33.699104Z"
+    },
+    {
+      "event_id": "evt_043a2d2f52",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "football",
+      "headline": "Haaland fires Man City to victory over Hull, Liverpool sink Spurs",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Haaland",
+        "Man City",
+        "Hull",
+        "Liverpool",
+        "Spurs"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The prolific Norway striker has seven goals in his last six games and 19 in all competitions for City this season.",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Haaland fires Man City to victory over Hull, Liverpool sink Spurs. The prolific Norway striker has seven goals in his last six games and 19 in all competitions for City this season.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "Haaland fires Man City to victory over Hull, Liverpool sink Spurs",
+          "canonical_url": "https://www.thehindu.com/sport/football/haaland-fires-man-city-to-victory-over-hull-liverpool-sink-spurs/article71836345.ece",
+          "published_at": "2026-12-19T20:58:37Z",
+          "focus_summary": "The prolific Norway striker has seven goals in his last six games and 19 in all competitions for City this season.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:33.699042Z"
     },
     {
       "event_id": "evt_abcfbfc47b",
@@ -4775,31 +4833,32 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.827287Z"
+      "updated_at": "2026-12-20T00:47:33.698977Z"
     },
     {
-      "event_id": "evt_667c75a107",
+      "event_id": "evt_b5dbc8faf3",
       "language": "en",
-      "section": "weekly_editorial",
+      "section": "national",
       "sport_tag": null,
-      "headline": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+      "headline": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
-      "image_url": "https://globalvoices.org/wp-content/uploads/2026/12/Confident-Portrait-Against-Colorful-Branded-Backdrop-400x300.webp",
+      "image_url": null,
       "keywords": [
-        "Meet Juliana Kageni",
-        "Yaakunte Language Activist"
+        "West Bengal",
+        "South",
+        "Parganas"
       ],
       "consensus_brief": [
         {
-          "text": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Languages Digital Activ...",
+          "text": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
           "supporting_source_ids": [
-            "global_voices"
+            "the_hindu_nat"
           ],
           "quotes": [
             {
-              "source_id": "global_voices",
-              "verbatim_quote": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist. African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A pho",
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors. Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
               "verified": true
             }
           ]
@@ -4809,13 +4868,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "global_voices",
-          "source_name": "Global Voices",
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
           "language": "en",
-          "article_title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-          "canonical_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
-          "published_at": "2026-12-16T06:29:37Z",
-          "focus_summary": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Lan...",
+          "article_title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+          "canonical_url": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
+          "published_at": "2026-12-19T22:01:45Z",
+          "focus_summary": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -4823,7 +4882,54 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.827020Z"
+      "updated_at": "2026-12-20T00:47:33.698907Z"
+    },
+    {
+      "event_id": "evt_e11274c440",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Roger Cook vows to double down on housing after his 'toughest' year",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Roger Cook"
+      ],
+      "consensus_brief": [
+        {
+          "text": "WA Premier Roger Cook interview with ABC News WA State Political Reporter Courtney Withers reviewing a tough year for the WA Labor government.",
+          "supporting_source_ids": [
+            "abc_au_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "abc_au_world",
+              "verbatim_quote": "Roger Cook vows to double down on housing after his 'toughest' year. WA Premier Roger Cook interview with ABC News WA State Political Reporter Courtney Withers reviewing a tough year for the WA Labor government.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "abc_au_world",
+          "source_name": "ABC News (Australia)",
+          "language": "en",
+          "article_title": "Roger Cook vows to double down on housing after his 'toughest' year",
+          "canonical_url": "https://www.abc.net.au/news/2026-12-20/wa-premier-roger-cook-reflects-on-2026/107515530",
+          "published_at": "2026-12-20T00:15:20Z",
+          "focus_summary": "WA Premier Roger Cook interview with ABC News WA State Political Reporter Courtney Withers reviewing a tough year for the WA Labor government.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:33.698845Z"
     },
     {
       "event_id": "evt_07d3f0b974",
@@ -4872,58 +4978,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.826094Z"
-    },
-    {
-      "event_id": "evt_7e6b82e765",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Nepal",
-        "Syria",
-        "Geopolitics",
-        "UN",
-        "Israel"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syria on Wednesday. Since the fall of Bashar al-Assad in 2024, Israel has deployed troops to a UN-mon...",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers. Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli str",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
-          "canonical_url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
-          "published_at": "2026-12-19T18:57:38Z",
-          "focus_summary": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syria on Wednesday. Since the fall of Bashar al-Assad in 2024, Israel has deploye...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.825997Z"
+      "updated_at": "2026-12-20T00:47:33.698777Z"
     },
     {
       "event_id": "evt_2db14208e6",
@@ -4972,7 +5027,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.825896Z"
+      "updated_at": "2026-12-20T00:47:33.698708Z"
     },
     {
       "event_id": "evt_8d61e8ce96",
@@ -5019,7 +5074,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.825839Z"
+      "updated_at": "2026-12-20T00:47:33.698648Z"
     },
     {
       "event_id": "evt_fd8bbb9ec2",
@@ -5071,57 +5126,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.825725Z"
-    },
-    {
-      "event_id": "evt_dbbcf629ef",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "US",
-        "Nvidia",
-        "Lutnick",
-        "Commerce Secretary Lutnick"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-          "supporting_source_ids": [
-            "bbc_tech"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_tech",
-              "verbatim_quote": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal. Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reac",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_tech",
-          "source_name": "BBC Technology",
-          "language": "en",
-          "article_title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-17T02:23:09Z",
-          "focus_summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.825424Z"
+      "updated_at": "2026-12-20T00:47:33.698504Z"
     },
     {
       "event_id": "evt_7285356e35",
@@ -5173,7 +5178,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.825348Z"
+      "updated_at": "2026-12-20T00:47:33.698171Z"
     },
     {
       "event_id": "evt_73cd2a28a3",
@@ -5223,58 +5228,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.825256Z"
-    },
-    {
-      "event_id": "evt_ca622b7642",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "football",
-      "headline": "Iowa moves on in CFP after late drop dooms Tennessee",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "CFP",
-        "Iowa",
-        "Tennessee",
-        "Connelly",
-        "Saturday"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
-          "supporting_source_ids": [
-            "espn_news"
-          ],
-          "quotes": [
-            {
-              "source_id": "espn_news",
-              "verbatim_quote": "Iowa moves on in CFP after late drop dooms Tennessee. Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "espn_news",
-          "source_name": "ESPN",
-          "language": "en",
-          "article_title": "Iowa moves on in CFP after late drop dooms Tennessee",
-          "canonical_url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
-          "published_at": "2026-12-19T22:17:00Z",
-          "focus_summary": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.825178Z"
+      "updated_at": "2026-12-20T00:47:33.698074Z"
     },
     {
       "event_id": "evt_eaf25eeeef",
@@ -5323,7 +5277,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.825093Z"
+      "updated_at": "2026-12-20T00:47:33.697984Z"
     },
     {
       "event_id": "evt_cd67d38c88",
@@ -5371,7 +5325,59 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.824979Z"
+      "updated_at": "2026-12-20T00:47:33.697896Z"
+    },
+    {
+      "event_id": "evt_1802aff4b3",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "football",
+      "headline": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Gakpo",
+        "Liverpool",
+        "Spurs",
+        "Haaland",
+        "Man City",
+        "Hull"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+          "supporting_source_ids": [
+            "bbc_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_sport",
+              "verbatim_quote": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal. Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_sport",
+          "source_name": "BBC Sport",
+          "language": "en",
+          "article_title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+          "canonical_url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T20:00:18Z",
+          "focus_summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:33.697811Z"
     },
     {
       "event_id": "evt_0baa37af7c",
@@ -5443,7 +5449,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.824873Z"
+      "updated_at": "2026-12-20T00:47:33.697670Z"
     },
     {
       "event_id": "evt_940212b829",
@@ -5519,7 +5525,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.824637Z"
+      "updated_at": "2026-12-20T00:47:33.697391Z"
     },
     {
       "event_id": "evt_06b9275959",
@@ -5594,7 +5600,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.824280Z"
+      "updated_at": "2026-12-20T00:47:33.696995Z"
     },
     {
       "event_id": "evt_0a210301d6",
@@ -5671,7 +5677,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.824013Z"
+      "updated_at": "2026-12-20T00:47:33.696735Z"
     },
     {
       "event_id": "evt_0fb6bac86d",
@@ -5748,7 +5754,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.823764Z"
+      "updated_at": "2026-12-20T00:47:33.696444Z"
     },
     {
       "event_id": "evt_a843213562",
@@ -5825,7 +5831,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.823606Z"
+      "updated_at": "2026-12-20T00:47:33.696275Z"
     },
     {
       "event_id": "evt_fe35631daa",
@@ -5900,7 +5906,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.823494Z"
+      "updated_at": "2026-12-20T00:47:33.696153Z"
     },
     {
       "event_id": "evt_3e7f06afc6",
@@ -5975,7 +5981,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.823374Z"
+      "updated_at": "2026-12-20T00:47:33.696029Z"
     },
     {
       "event_id": "evt_187a44f964",
@@ -6048,7 +6054,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.823223Z"
+      "updated_at": "2026-12-20T00:47:33.695880Z"
     },
     {
       "event_id": "evt_fb8a0de9ab",
@@ -6124,7 +6130,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.822926Z"
+      "updated_at": "2026-12-20T00:47:33.695620Z"
     },
     {
       "event_id": "evt_bb8a294abf",
@@ -6196,7 +6202,170 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.822688Z"
+      "updated_at": "2026-12-20T00:47:33.695339Z"
+    },
+    {
+      "event_id": "evt_a89bc41e0c",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "India Clinches Series Against Sri Lanka as Centuries from Gill and Kohli Secure Third ODI Victory",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "Sri Lanka",
+        "Shubman Gill",
+        "Virat Kohli",
+        "ODI series"
+      ],
+      "consensus_brief": [
+        {
+          "text": "India won the third ODI against Sri Lanka and secured the series victory, driven by strong performances from Gill and Kohli.",
+          "supporting_source_ids": [
+            "the_hindu_sport",
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "India vs. Sri Lanka third ODI: Gill and Kohli deliver as Men in Blue clinch series with ease.",
+              "verified": true
+            },
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "Gill and Kohli hit tons as India sew up series.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Gill and Kohli shared an unbroken 273-run partnership during the match.",
+          "supporting_source_ids": [
+            "the_hindu_sport",
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "The two amass 273 for the unbroken second wicket to make short work of the 312-run target",
+              "verified": true
+            },
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "Gill and Kohli forged an unbroken 273-run stand in dramatically improved batting conditions in the night",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "India vs. Sri Lanka third ODI: Gill and Kohli deliver as Men in Blue clinch series with ease",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/india-sri-lanka-3rd-final-odi-match/article71834759.ece",
+          "published_at": "2026-12-19T18:58:06Z",
+          "focus_summary": "Reports on India's easy chase of the 312-run target to win the third ODI and the series.",
+          "unique_detail": "Mentions that the partnership dashed the Islanders' hopes.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "Gill and Kohli hit tons as India sew up series",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567719.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-19T17:48:43Z",
+          "focus_summary": "Highlights the centuries scored by Gill and Kohli to seal the series win.",
+          "unique_detail": "Notes that the 273-run stand occurred in dramatically improved batting conditions at night.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:32.894852Z"
+    },
+    {
+      "event_id": "evt_08e0b48858",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "Ackerman's aggressive ton leads South Africa to 160-2 after England sets up daunting target of 551",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Ackerman",
+        "South Africa",
+        "England",
+        "Root"
+      ],
+      "consensus_brief": [
+        {
+          "text": "South Africa had cut the target to 391 and reached 160-2 at stumps with captain Temba Bavuma not out on 16, but still the home team has plenty of work to do on a wicket that at times had showed variable bounce",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Ackerman's aggressive ton leads South Africa to 160-2 after England sets up daunting target of 551. South Africa had cut the target to 391 and reached 160-2 at stumps with captain Temba Bavuma not out on 16, but still th",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Hosts face world-record run chase, needing 551 in fourth innings to win at the Wanderers",
+          "supporting_source_ids": [
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "Ackerman dares to dream after Root ton sets lofty target. Hosts face world-record run chase, needing 551 in fourth innings to win at the Wanderers",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "Ackerman's aggressive ton leads South Africa to 160-2 after England sets up daunting target of 551",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/ackermans-aggressive-ton-leads-south-africa-to-160-2-after-england-sets-up-daunting-target-of-551/article71836344.ece",
+          "published_at": "2026-12-19T20:58:35Z",
+          "focus_summary": "South Africa had cut the target to 391 and reached 160-2 at stumps with captain Temba Bavuma not out on 16, but still the home team has plenty of work to do on a wicket that at times had showed variable bounce",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "Ackerman dares to dream after Root ton sets lofty target",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567664.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-19T17:34:22Z",
+          "focus_summary": "Hosts face world-record run chase, needing 551 in fourth innings to win at the Wanderers",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:31.323885Z"
     },
     {
       "event_id": "evt_82ec8e6cd0",
@@ -6215,7 +6384,7 @@
       ],
       "consensus_brief": [
         {
-          "text": "Congress leader Rahul Gandhi criticized the Goa Chief Minister over his remarks regarding sexual violence and live-in relationships, condemning the comments as a sick mentality.",
+          "text": "Congress leader Rahul Gandhi criticized the Goa Chief Minister for his remarks linking live-in relationships to rape, describing the comments as a sick mentality and asserting that rape is a male problem rather than a woman's fault.",
           "supporting_source_ids": [
             "ht_optin",
             "indiatoday_optin"
@@ -6244,8 +6413,8 @@
           "article_title": "Rape a male problem, not a woman's fault: Rahul slams Goa CM over remarks on sexual violence",
           "canonical_url": "https://www.hindustantimes.com/india-news/rape-a-male-problem-not-a-womans-fault-rahul-slams-goa-cm-over-remarks-on-sexual-violence-101797695203951.html",
           "published_at": "2026-12-19T15:50:46Z",
-          "focus_summary": "Covers Rahul Gandhi's statement asserting that rape is a male problem and not a woman's fault, while criticizing the Goa Chief Minister.",
-          "unique_detail": "Highlights the specific framing that rape is a male problem and not a woman's fault.",
+          "focus_summary": "Rahul Gandhi condemns the Goa Chief Minister's remarks on sexual violence, stating that rape is a male problem and not the fault of women.",
+          "unique_detail": "Highlights that the backlash specifically targets the Chief Minister's remarks on sexual violence.",
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -6256,15 +6425,15 @@
           "article_title": "Sick mentality: Rahul slams Goa CM days after he links live-in relationships to rape",
           "canonical_url": "https://www.indiatoday.in/elections/assembly/story/rahul-gandhi-slams-goa-cm-pramod-sawant-live-in-relationship-rape-remarks-goa-mapusa-chhatron-ki-goonj-congress-bjp-3065017-2026-12-19?utm_source=rss",
           "published_at": "2026-12-19T15:36:36Z",
-          "focus_summary": "Reports on Rahul Gandhi condemning the Goa Chief Minister's sick mentality following remarks linking live-in relationships to rape.",
-          "unique_detail": "Mentions the timeline that the remarks were made days after the CM linked live-in relationships to rape.",
+          "focus_summary": "Rahul Gandhi denounces the Goa Chief Minister's 'sick mentality' following comments connecting live-in relationships to rape.",
+          "unique_detail": "Mentions that the backlash occurred days after the Chief Minister linked live-in relationships to rape.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:06.022171Z"
+      "updated_at": "2026-12-20T00:47:30.436281Z"
     },
     {
       "event_id": "evt_4447aedcd7",
@@ -6339,26 +6508,26 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:04.595801Z"
+      "updated_at": "2026-12-20T00:47:29.054136Z"
     },
     {
       "event_id": "evt_8ca949ebfe",
       "language": "en",
       "section": "national",
       "sport_tag": null,
-      "headline": "National Child Rights Body Proposes Strict Social Media and Gaming Curbs for Minors",
+      "headline": "NCPCR Proposes Strict Social Media and Gaming Curbs for Children, Including Algorithmic Feed Bans and Parental Control",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "National Council for Protection of Child Rights",
         "social media guidelines",
-        "online gaming platforms",
-        "parental consent"
+        "child safety",
+        "online gaming"
       ],
       "consensus_brief": [
         {
-          "text": "The National Council for Protection of Child Rights has released draft guidelines proposing restrictions on social media and gaming platforms for children under 18, and is seeking public comments until January 20.",
+          "text": "The National Council for Protection of Child Rights has released draft guidelines proposing new curbs on social media and gaming platforms for children under 18, and is seeking public comments until January 20.",
           "supporting_source_ids": [
             "scroll_in",
             "the_hindu_scitech"
@@ -6375,19 +6544,6 @@
               "verified": true
             }
           ]
-        },
-        {
-          "text": "The proposed framework divides children into three age brackets and includes measures such as verifiable parental consent for users below 13, and disabling features like infinite scrolling and autoplay for minors.",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "Under the proposed framework, children have been divided into three age brackets – those below 13, those aged 13-15 and those aged 16-17.",
-              "verified": true
-            }
-          ]
         }
       ],
       "divergences": [],
@@ -6400,8 +6556,8 @@
           "article_title": "No autoplay, personalised ads among social media curbs proposed for children",
           "canonical_url": "https://scroll.in/latest/1097864/rights-body-proposes-no-autoplay-personalised-ads-among-social-media-curbs-for-children?utm_source=rss&utm_medium=public",
           "published_at": "2026-12-19T13:16:47Z",
-          "focus_summary": "Details specific proposals by the NCPCR including age brackets, parental consent requirements, and bans on algorithmic feeds, autoplay, and personalised ads.",
-          "unique_detail": "Mentions the three age brackets (below 13, 13-15, and 16-17) and specific technical curbs like disabling infinite scrolling and quiet hours notifications.",
+          "focus_summary": "Detailed breakdown of proposed child protection guidelines categorized by age groups, restriction of autoplay, algorithmic feeds, and specific features like infinite scrolling and parental controls.",
+          "unique_detail": "Divided children into three age brackets (below 13, 13-15, and 16-17) and proposed quiet hours between 10 pm and 7 am.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6412,47 +6568,54 @@
           "article_title": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
           "canonical_url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
           "published_at": "2026-12-19T07:42:22Z",
-          "focus_summary": "Reports on the release of draft guidelines by the NCPCR for social media use by children and the call for public feedback.",
-          "unique_detail": "Notes that the guidelines cover services accessed by anyone under 18, including foreign platforms serving India.",
+          "focus_summary": "Announcement of the NCPCR draft guidelines covering various online services accessed by minors, including foreign platforms operating in India.",
+          "unique_detail": "Mentioned that the guidelines cover foreign platforms serving India and apply to anyone under 18.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:03.716464Z"
+      "updated_at": "2026-12-20T00:47:28.172524Z"
     },
     {
       "event_id": "evt_a66fbfe0d6",
       "language": "en",
       "section": "national",
       "sport_tag": null,
-      "headline": "India and European Union Sign Landmark Trade Deal Amid Global Tariff Shifts",
+      "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "India",
-        "European Union",
-        "trade deal",
-        "global trade"
+        "EU",
+        "Trump",
+        "Different"
       ],
       "consensus_brief": [
         {
-          "text": "India and the European Union have signed a landmark trade agreement, opening new markets and strengthening economic ties as global trade dynamics shift under U.S. tariffs.",
+          "text": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
           "supporting_source_ids": [
-            "bbc_india",
-            "the_hindu_ed"
+            "bbc_india"
           ],
           "quotes": [
             {
               "source_id": "bbc_india",
-              "verbatim_quote": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+              "verbatim_quote": "India and EU sign 'mother of all deals' as Trump reshapes global trade. India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
               "verified": true
-            },
+            }
+          ]
+        },
+        {
+          "text": "India’s EU and U.S. trade deals highlight both difference and opportunities",
+          "supporting_source_ids": [
+            "the_hindu_ed"
+          ],
+          "quotes": [
             {
               "source_id": "the_hindu_ed",
-              "verbatim_quote": "India’s EU and U.S. trade deals highlight both difference and opportunities",
+              "verbatim_quote": "Different tracks: on India’s EU and U.S. trade deals. India’s EU and U.S. trade deals highlight both difference and opportunities",
               "verified": true
             }
           ]
@@ -6468,8 +6631,8 @@
           "article_title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-17T06:22:05Z",
-          "focus_summary": "Reports on the signing of the major trade agreement between India and the EU, characterizing it as the 'mother of all deals' responding to changing global trade under Trump.",
-          "unique_detail": "Describes the agreement specifically as the 'mother of all deals' and links it directly to Trump's global tariff wars.",
+          "focus_summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6480,56 +6643,200 @@
           "article_title": "Different tracks: on India’s EU and U.S. trade deals",
           "canonical_url": "https://www.thehindu.com/opinion/editorial/different-tracks-on-indias-eu-and-us-trade-deals/article71827310.ece",
           "published_at": "2026-12-17T17:27:12Z",
-          "focus_summary": "Analyzes the strategic implications of India pursuing parallel trade agreements with both the European Union and the United States.",
-          "unique_detail": "Highlights the distinct tracks and opportunities presented by managing trade relations with both the EU and the U.S.",
+          "focus_summary": "India’s EU and U.S. trade deals highlight both difference and opportunities",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:54:01.010994Z"
+      "updated_at": "2026-12-20T00:47:26.608821Z"
     },
     {
-      "event_id": "evt_a89bc41e0c",
+      "event_id": "evt_1395e09481",
       "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "India vs. Sri Lanka third ODI: Gill and Kohli deliver as Men in Blue clinch series with ease",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Chile Suspends Operations at Anglo American Copper Mine Following River Pollution Spill",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "India",
-        "Sri Lanka",
-        "Geopolitics",
-        "Gill",
-        "Kohli",
-        "ODI"
+        "Chile",
+        "Anglo American",
+        "Los Bronces copper mine",
+        "environmental watchdog"
       ],
       "consensus_brief": [
         {
-          "text": "The two amass 273 for the unbroken second wicket to make short work of the 312-run target and dash the Islanders’ hopes",
+          "text": "Chilean authorities have ordered Anglo American to suspend operations at its Los Bronces copper mine for 10 days following a pollution spill that affected a river near Santiago.",
           "supporting_source_ids": [
-            "the_hindu_sport"
+            "dw_en",
+            "bbc_world"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "India vs. Sri Lanka third ODI: Gill and Kohli deliver as Men in Blue clinch series with ease. The two amass 273 for the unbroken second wicket to make short work of the 312-run target and dash the Islanders’ hopes",
+              "source_id": "dw_en",
+              "verbatim_quote": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago",
+              "verified": true
+            },
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Regulatory Actions",
+          "description": "DW (Deutsche Welle) mentions that the incident has prompted regulatory charges and a criminal investigation, whereas BBC News World focuses primarily on the environmental watchdog's suspension order.",
+          "outlets_involved": [
+            "dw_en",
+            "bbc_world"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Chile suspends Anglo American copper mine after pollution spill",
+          "canonical_url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-19T21:30:00Z",
+          "focus_summary": "Reports on the 10-day suspension of the Los Bronces copper mine due to river contamination near Santiago.",
+          "unique_detail": "Notes that the incident has prompted regulatory charges and a criminal investigation.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T19:07:20Z",
+          "focus_summary": "Covers the environmental watchdog's order for the Anglo American copper mine to halt operations.",
+          "unique_detail": "Specifies that the mine is located east of the capital.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:25.724058Z"
+    },
+    {
+      "event_id": "evt_5fdc45bead",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Astronauts Celebrate Holidays Aboard International Space Station While Capturing Views of Earth",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+      "keywords": [
+        "International Space Station",
+        "NASA astronauts",
+        "Southeast Asia",
+        "Unity module"
+      ],
+      "consensus_brief": [
+        {
+          "text": "NASA astronauts and international space agency crew members gathered aboard the International Space Station's Unity module for a holiday portrait in December 2026.",
+          "supporting_source_ids": [
+            "nasa_breaking"
+          ],
+          "quotes": [
+            {
+              "source_id": "nasa_breaking",
+              "verbatim_quote": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026.",
               "verified": true
             }
           ]
         },
         {
-          "text": "Gill and Kohli forged an unbroken 273-run stand in dramatically improved batting conditions in the night",
+          "text": "Long exposure photography from the space station captured illuminated cities and fishing boats across Southeast Asia.",
           "supporting_source_ids": [
-            "espncricinfo"
+            "nasa_iotd"
+          ],
+          "quotes": [
+            {
+              "source_id": "nasa_iotd",
+              "verbatim_quote": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "nasa_iotd",
+          "source_name": "NASA Image of the Day",
+          "language": "en",
+          "article_title": "A Colorful View from the International Space Station",
+          "canonical_url": "https://www.nasa.gov/image-detail/iss075e0292191/",
+          "published_at": "2026-12-09T18:52:00Z",
+          "focus_summary": "An orbital long exposure photograph showcasing the illuminated cities and fishing boats of Southeast Asia.",
+          "unique_detail": "Features a colorful view of Southeast Asia captured during an orbit above Earth.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "nasa_breaking",
+          "source_name": "NASA",
+          "language": "en",
+          "article_title": "Space Station Festivities",
+          "canonical_url": "https://www.nasa.gov/image-article/space-station-festivities/",
+          "published_at": "2026-12-18T17:10:13Z",
+          "focus_summary": "Astronauts aboard the International Space Station pose for a holiday portrait in the Unity module.",
+          "unique_detail": "Includes NASA astronauts Jessica Watkins, Luke Delaney, and Anil Menon alongside CSA astronaut Joshua Kutryk on Dec. 14, 2026.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:23.552759Z"
+    },
+    {
+      "event_id": "evt_a8783e1673",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "Harmanpreet Kaur Leads India to Series Victory Against South Africa with Dominant Batting and Bowling Performance",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Harmanpreet Kaur",
+        "India",
+        "South Africa",
+        "Sayali Satghare",
+        "cricket series"
+      ],
+      "consensus_brief": [
+        {
+          "text": "India secured a series victory against South Africa following a dominant performance by the batters, who posted a total of 366 runs.",
+          "supporting_source_ids": [
+            "espncricinfo",
+            "the_hindu_sport"
           ],
           "quotes": [
             {
               "source_id": "espncricinfo",
-              "verbatim_quote": "Gill and Kohli hit tons as India sew up series. Gill and Kohli forged an unbroken 273-run stand in dramatically improved batting conditions in the night",
+              "verbatim_quote": "The batters led India to 366, before Sayali Satghare's four early wickets blew South Africa away",
+              "verified": true
+            },
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Harmanpreet’s purple patch continues as India crush South Africa, seal series.",
               "verified": true
             }
           ]
@@ -6542,11 +6849,11 @@
           "source_id": "the_hindu_sport",
           "source_name": "The Hindu Sport",
           "language": "en",
-          "article_title": "India vs. Sri Lanka third ODI: Gill and Kohli deliver as Men in Blue clinch series with ease",
-          "canonical_url": "https://www.thehindu.com/sport/cricket/india-sri-lanka-3rd-final-odi-match/article71834759.ece",
-          "published_at": "2026-12-19T18:58:06Z",
-          "focus_summary": "The two amass 273 for the unbroken second wicket to make short work of the 312-run target and dash the Islanders’ hopes",
-          "unique_detail": null,
+          "article_title": "Harmanpreet’s purple patch continues as India crush South Africa, seal series",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/india-south-africa-womens-one-day-cricket-match-december-19-2026/article71835166.ece",
+          "published_at": "2026-12-19T19:51:15Z",
+          "focus_summary": "Covers India sealing the three-match series against South Africa after taking an initial lead in Paarl.",
+          "unique_detail": "Mentions the previous 80-run victory in the opening game in Paarl and the overall context of the three-match series.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6554,10 +6861,1110 @@
           "source_id": "espncricinfo",
           "source_name": "ESPNcricinfo",
           "language": "en",
-          "article_title": "Gill and Kohli hit tons as India sew up series",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567719.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-19T17:48:43Z",
-          "focus_summary": "Gill and Kohli forged an unbroken 273-run stand in dramatically improved batting conditions in the night",
+          "article_title": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-19T20:09:19Z",
+          "focus_summary": "Highlights the batting contributions of Harmanpreet, Ghosh, Mandhana, and Shafali alongside Sayali Satghare's bowling figures.",
+          "unique_detail": "Details India's total of 366 runs and Sayali Satghare's four early wickets.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:21.437491Z"
+    },
+    {
+      "event_id": "evt_8400298b98",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "Delhi Court Orders FIR Against Congress Leader Sonia Gandhi Over Alleged 1980 Voter List Entry Prior to Citizenship",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Sonia Gandhi",
+        "Delhi Court",
+        "Delhi Police",
+        "Voter List",
+        "Indian Citizenship"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A Delhi court has ordered the police to register an FIR against Congress leader Sonia Gandhi regarding the alleged inclusion of her name in the 1980 voter list before she acquired Indian citizenship in 1983.",
+          "supporting_source_ids": [
+            "scroll_in",
+            "toi_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "A Delhi court on Saturday ordered the police to register a first information report against Congress leader Sonia Gandhi for allegedly getting her name included in the voter list three years before she became an Indian citizen",
+              "verified": true
+            },
+            {
+              "source_id": "toi_optin",
+              "verbatim_quote": "Police have registered an FIR against Sonia Gandhi after a court ordered an investigation into alleged electoral-roll violations.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The Congress party has strongly condemned the development, labeling the accusations and the police report as a politically motivated attempt by the government to defame Sonia Gandhi.",
+          "supporting_source_ids": [
+            "scroll_in",
+            "livemint_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "the Congress alleged that the police report was a “ brazen attempt ” by the Narendra Modi government to defame Gandhi.",
+              "verified": true
+            },
+            {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "The Congress accused the Narendra Modi government of attempting to defame Sonia Gandhi and described the development as political vendetta.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Delhi court orders FIR against Sonia Gandhi for alleged entry in voter roll before citizenship",
+          "canonical_url": "https://scroll.in/latest/1097863/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-entry-in-voter-roll-before-citizenship?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-19T11:00:36Z",
+          "focus_summary": "Details the timeline of the court hearings, police statements regarding the 1980 electoral roll and 1983 citizenship, and the Congress party's official response.",
+          "unique_detail": "Mentions specific dates of court proceedings, including judicial magistrate Vinod Joshi's directives and Jairam Ramesh's statement calling it a 'brazen attempt'.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
+          "language": "en",
+          "article_title": "Sonia Gandhi voter list case: FIR over alleged electoral registration in 1980 before acquiring Indian citizenship",
+          "canonical_url": "https://www.livemint.com/news/india/sonia-gandhi-voter-list-case-fir-over-alleged-electoral-registration-in-1980-before-acquiring-indian-citizenship-11797705238785.html",
+          "published_at": "2026-12-19T18:52:25Z",
+          "focus_summary": "Reports on the FIR over the 1980 electoral registration and highlights the Congress party's accusation of political vendetta against the Modi government.",
+          "unique_detail": "Directly characterizes the incident as 'political vendetta' by the Narendra Modi government.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "What's In FIR On Sonia Gandhi: 'Serial No. 388 On A 1980 Voter Roll', And A Forgery Charge",
+          "canonical_url": "https://www.ndtv.com/india-news/what-fir-against-sonia-gandhi-says-serial-number-388-on-a-1980-voter-roll-and-a-forgery-charge-12487921#publisher=newsstand",
+          "published_at": "2026-12-19T18:34:16Z",
+          "focus_summary": "Highlights the specific charges included in the FIR, focusing on cheating, forgery, and the serial number on the 1980 voter roll.",
+          "unique_detail": "Notes that the most serious charges of cheating and forgery carry a maximum sentence of seven years in jail.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "toi_optin",
+          "source_name": "Times of India (Opt-In)",
+          "language": "en",
+          "article_title": "FIR against Sonia Gandhi over her ‘illegal inclusion’ as voter",
+          "canonical_url": "https://timesofindia.indiatimes.com/india/fir-against-sonia-gandhi-over-her-illegal-inclusion-as-voter/articleshow/136884726.cms",
+          "published_at": "2026-12-19T19:45:32Z",
+          "focus_summary": "Covers the court-ordered investigation into electoral-roll violations and potential illegal inclusion of Gandhi as a voter.",
+          "unique_detail": "Mentions that the court directed police to examine forged documents, false declarations, and enrolment procedures following an earlier refusal to register the case.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:19.364162Z"
+    },
+    {
+      "event_id": "evt_0068074713",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "West Bengal Mine Explosion Death Toll Reaches 42 As Army Divers Join Rescue Operations",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "West Bengal mine explosion",
+        "Indian Army",
+        "Asansol",
+        "Chinakuri"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The death toll from the mine explosion in West Bengal has reached 42, with search operations continuing for missing workers.",
+          "supporting_source_ids": [
+            "the_hindu_nat",
+            "bbc_india"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "death toll remains at 42",
+              "verified": true
+            },
+            {
+              "source_id": "bbc_india",
+              "verbatim_quote": "India mine blast toll rises to 42 as search for missing workers continues.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Indian Army divers have been deployed to assist with underground search operations in the flooded mine.",
+          "supporting_source_ids": [
+            "ndtv_optin",
+            "ht_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "Army Divers Deployed",
+              "verified": true
+            },
+            {
+              "source_id": "ht_optin",
+              "verbatim_quote": "Army divers deployed as mine ‘totally flooded’",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Legal actions taken against company officials",
+          "description": "Hindustan Times reports that an initial FIR was registered against seven persons and warrants have been issued against three more, a detail not mentioned in other sources.",
+          "outlets_involved": [
+            "Hindustan Times (Opt-In)",
+            "The Hindu",
+            "BBC News India"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
+          "canonical_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
+          "published_at": "2026-12-19T20:57:25Z",
+          "focus_summary": "Chief Minister Adhikari chaired a review meeting regarding the West Bengal mine explosion as rescue teams and Indian Army divers work underground.",
+          "unique_detail": "Eight bodies are yet to be retrieved from the mine.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_india",
+          "source_name": "BBC News India",
+          "language": "en",
+          "article_title": "India mine blast toll rises to 42 as search for missing workers continues",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T06:13:25Z",
+          "focus_summary": "Reported the death toll rising to 42 and noted ongoing questions about the exact number of workers inside during the blast.",
+          "unique_detail": "Highlighted uncertainty regarding how many workers were inside the mine.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "Waterlogging Hampers Asansol Mine Rescue, Army Divers Deployed",
+          "canonical_url": "https://www.ndtv.com/india-news/waterlogging-hampers-asansol-mine-rescue-army-divers-deployed-12487914#publisher=newsstand",
+          "published_at": "2026-12-19T18:42:37Z",
+          "focus_summary": "Focused on waterlogging hampering the rescue operations in Asansol and the deployment of Army divers into the flooded section.",
+          "unique_detail": "Two divers were sent into the flooded section on Saturday evening.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "ht_optin",
+          "source_name": "Hindustan Times (Opt-In)",
+          "language": "en",
+          "article_title": "Chinakuri rescue efforts hit: Army divers deployed as mine ‘totally flooded’; DNA analysis to begin on Sunday",
+          "canonical_url": "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html",
+          "published_at": "2026-12-19T15:57:37Z",
+          "focus_summary": "Covered the challenges of the totally flooded mine and mentioned that DNA analysis will begin on Sunday along with legal warrants.",
+          "unique_detail": "Warrants have been issued against three more persons following the initial FIR.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:16.387890Z"
+    },
+    {
+      "event_id": "evt_8e83e8b3b0",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Hundreds Arrested in France as Police Fire Tear Gas During Cost-of-Living Protests",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "France",
+        "cost-of-living protests",
+        "tear gas",
+        "police deployment"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Hundreds of protesters were arrested across France as anti-government demonstrations over the high cost of living and austerity measures were met with a heavy police presence and tear gas.",
+          "supporting_source_ids": [
+            "dw_en",
+            "france24_en",
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Hundreds arrested in cost-of-living protests before Christmas.",
+              "verified": true
+            },
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "Some 70,000 police officers were deployed across France on Saturday and used tear gas to disperse small crowds of protesters, as authorities banned demonstrations in several cities.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "France: Hundreds arrested in cost-of-living protests before Christmas",
+          "canonical_url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-19T18:44:00Z",
+          "focus_summary": "Focuses on the deployment of 70,000 officers due to fears of violence and looting ahead of Christmas.",
+          "unique_detail": "Mention of fears of a repeat of the violence and looting seen during October's protests.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Small crowds in France defy bans on cost of living protests amid high police presence",
+          "canonical_url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
+          "published_at": "2026-12-19T15:17:35Z",
+          "focus_summary": "Details small crowds defying bans on protests amid high police presence on Saturday using tear gas.",
+          "unique_detail": "Notes that demonstrations build on protests by high school students from September.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Police fire tear gas as anti-government protests sweep France",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+          "published_at": "2026-12-19T21:53:46Z",
+          "focus_summary": "Reports on police firing tear gas and making hundreds of arrests as anti-government protests swept the country.",
+          "unique_detail": "Frames the demonstrations broadly as anti-government protests sweeping France.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "Hundreds arrested in French cost-of-living protests",
+          "canonical_url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
+          "published_at": "2026-12-19T18:37:00Z",
+          "focus_summary": "Brief report on hundreds being arrested during French protests regarding living costs and austerity.",
+          "unique_detail": "Explicitly mentions austerity as a driver for the demonstration.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:13.666794Z"
+    },
+    {
+      "event_id": "evt_b8e298cd83",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Nepal and Syria Demand Independent United Nations Investigation Following Israeli Strike That Killed Four Peacekeepers",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Nepal",
+        "Syria",
+        "United Nations",
+        "Israeli Strike",
+        "Peacekeepers"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Nepal and Syria have called for an independent United Nations-led investigation into an Israeli strike that resulted in the deaths of four Nepalese peacekeepers in Syria.",
+          "supporting_source_ids": [
+            "france24_en",
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syria on Wednesday.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+          "canonical_url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+          "published_at": "2026-12-19T18:57:38Z",
+          "focus_summary": "Details the joint call by Nepal and Syria for a UN probe into the Israeli strike killing four peacekeepers, and notes the context of Israeli troop deployment in the buffer zone following Bashar al-Assad's fall in 2024.",
+          "unique_detail": "Mentions that Israel has deployed troops to a UN-monitored buffer zone between Syria and the Israeli-occupied Golan Heights since the fall of Bashar al-Assad in 2024.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+          "published_at": "2026-12-20T00:00:26Z",
+          "focus_summary": "Reports on Tehran warning the US about risks if fighting resumes, intersecting with the demands from Syria and Nepal for accountability regarding the killed peacekeepers.",
+          "unique_detail": "Includes Tehran's warning to the United States regarding the 'greater' risks if fighting resumes.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:11.206049Z"
+    },
+    {
+      "event_id": "evt_ae27b65ba9",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Sydney Thunder Secures Dramatic Victory Against Sydney Sixers in Big Bash League Derby",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Sydney Thunder",
+        "Sydney Sixers",
+        "Big Bash League",
+        "Lachie Shaw",
+        "Ferguson"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Sydney Thunder defeated the Sydney Sixers in a dramatic Big Bash League derby featuring last-ball action.",
+          "supporting_source_ids": [
+            "abc_au_world",
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "abc_au_world",
+              "verbatim_quote": "Last-ball drama as Thunder upsets Sixers in BBL derby.",
+              "verified": true
+            },
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "Ferguson stars as Thunder prevail in Sydney derby.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Match Details and Incidents",
+          "description": "ABC News highlighted last-ball drama and Sydney Sixers batter Lachie Shaw questioning a call, whereas ESPNcricinfo focused on Ferguson's starring performance and the specific match target of 169.",
+          "outlets_involved": [
+            "ABC News (Australia)",
+            "ESPNcricinfo"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "abc_au_world",
+          "source_name": "ABC News (Australia)",
+          "language": "en",
+          "article_title": "Last-ball drama as Thunder upsets Sixers in BBL derby",
+          "canonical_url": "https://www.abc.net.au/news/2026-12-20/sydney-thunder-sixers-bbl-last-ball/107521018",
+          "published_at": "2026-12-19T23:28:10Z",
+          "focus_summary": "Reports on the last-ball drama of the Sydney derby in the Big Bash League where the Thunder defeated the Sixers.",
+          "unique_detail": "Sydney Sixers batter Lachie Shaw questions a call against the Thunder.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "Ferguson stars as Thunder prevail in Sydney derby",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567693.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-19T13:05:03Z",
+          "focus_summary": "Details Ferguson's starring role as the Thunder prevail in the Sydney derby.",
+          "unique_detail": "Thunder had posted 163 for 6, leaving Sixers with a revised target of 169.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:08.924232Z"
+    },
+    {
+      "event_id": "evt_a1bba1fcd7",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Nigeria Plunges Into Darkness Following Second National Grid Collapse Within 48 Hours",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Nigeria",
+        "national power grid",
+        "electricity outage"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Nigeria suffered a severe nationwide electricity outage after its national power grid collapsed for the second time in 48 hours, leaving Africa's most populous nation and largest oil producer largely without power.",
+          "supporting_source_ids": [
+            "france24_en",
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "Nigeria plunged again into darkness as a second national grid collapse in just 48 hours leaves much of the country without power.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Nigeria faces widespread electricity outage",
+          "canonical_url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+          "published_at": "2026-12-19T21:17:44Z",
+          "focus_summary": "Reports on the widespread electricity outage in Nigeria due to back-to-back grid collapses, alongside concurrent crises in Sudan and Niger.",
+          "unique_detail": "Notes that the latest incident marks the second national grid collapse in just 48 hours.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Why has Nigeria’s national power grid crashed again?",
+          "canonical_url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+          "published_at": "2026-12-19T23:48:26Z",
+          "focus_summary": "Examines the repeated crashing of Nigeria's national power grid and its impact on the country.",
+          "unique_detail": "Highlights Nigeria's status as Africa's most populous nation and largest oil producer.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:06.789210Z"
+    },
+    {
+      "event_id": "evt_a515893433",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Deadly Clashes Erupt in Bangladesh as Supporters of Ousted Prime Minister Sheikh Hasina Demand Her Return",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Sheikh Hasina",
+        "Bangladesh",
+        "Security Forces",
+        "Highway Protests"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Clashes broke out between security forces and supporters of ousted Prime Minister Sheikh Hasina in Bangladesh as protesters blocked highways demanding her return from exile.",
+          "supporting_source_ids": [
+            "dw_en",
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Casualty figures and specific details of the clashes",
+          "description": "DW reports 6 killed and more than 50 injured, while Al Jazeera reports 7 killed and more than 60 injured, noting that security forces opened fire.",
+          "outlets_involved": [
+            "dw_en",
+            "aljazeera_en"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+          "canonical_url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-19T18:57:00Z",
+          "focus_summary": "Reports on deadly clashes resulting in 6 deaths and over 50 injuries as supporters of Sheikh Hasina block highways demanding her return from India.",
+          "unique_detail": "Mentions that Sheikh Hasina is currently in exile in India.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+          "published_at": "2026-12-19T23:46:30Z",
+          "focus_summary": "Covers the violence in central Bangladesh where security forces opened fire on protesters, leaving 7 dead and over 60 injured.",
+          "unique_detail": "Specifies that security forces opened fire and that the clashes occurred in central Bangladesh.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:04.669275Z"
+    },
+    {
+      "event_id": "evt_6ec8b32bfd",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "US Soldier Convicted of Wire Fraud Over Illegal Bets on Nicolas Maduro's Ouster",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Gannon Van Dyke",
+        "wire fraud",
+        "Nicolas Maduro",
+        "prediction market platform"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A US soldier, identified as Gannon Ken Van Dyke, was found guilty of wire fraud after placing over $400,000 in bets on the removal or capture of Venezuelan leader Nicolas Maduro using confidential information.",
+          "supporting_source_ids": [
+            "bbc_world",
+            "npr_news",
+            "skynews_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal.",
+              "verified": true
+            },
+            {
+              "source_id": "npr_news",
+              "verbatim_quote": "A U.S. soldier was convicted of fraud over Maduro raid bets.",
+              "verified": true
+            },
+            {
+              "source_id": "skynews_optin",
+              "verbatim_quote": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Additional Charges and Acquittals",
+          "description": "BBC News reports that Gannon Ken Van Dyke was specifically acquitted on four other charges, including using confidential information unlawfully, while NPR focuses on his conviction on a single count of wire fraud.",
+          "outlets_involved": [
+            "bbc_world",
+            "npr_news"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T00:12:39Z",
+          "focus_summary": "Reports on the verdict where Gannon Ken Van Dyke was found guilty of wire fraud for a $400,000 bet on Maduro's removal while being acquitted on four other charges.",
+          "unique_detail": "Mentioned that he was acquitted on four other charges, including using confidential information unlawfully.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "npr_news",
+          "source_name": "NPR",
+          "language": "en",
+          "article_title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+          "canonical_url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+          "published_at": "2026-12-20T00:38:41Z",
+          "focus_summary": "Outlines the conviction of the US soldier over Maduro raid bets and notes potential sentencing.",
+          "unique_detail": "Noted that Van Dyke faces up to 20 years in federal prison for a single count of wire fraud.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+          "canonical_url": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+          "published_at": "2026-12-19T01:51:00Z",
+          "focus_summary": "Highlights the guilty verdict for wire fraud linked to bets over $400,000 on Maduro's capture.",
+          "unique_detail": "Mentioned he was one of the soldiers involved in the January raid.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:47:02.315857Z"
+    },
+    {
+      "event_id": "evt_20eeb682e7",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Melania Trump Refutes Lawmaker Allegations Regarding Jeffrey Epstein Files",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Melania Trump",
+        "Jeffrey Epstein",
+        "Donald Trump",
+        "Congress",
+        "Thomas Massie"
+      ],
+      "consensus_brief": [
+        {
+          "text": "First Lady Melania Trump has strongly refuted allegations made by a lawmaker concerning the release of files related to Jeffrey Epstein.",
+          "supporting_source_ids": [
+            "dw_en",
+            "bbc_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Melania Trump accuses lawmaker of 'lies' about Epstein files.",
+              "verified": true
+            },
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The controversy follows a congressional vote to override President Donald Trump's veto of legislation aimed at releasing additional Epstein files.",
+          "supporting_source_ids": [
+            "dw_en",
+            "guardian_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.",
+              "verified": true
+            },
+            {
+              "source_id": "guardian_culture",
+              "verbatim_quote": "Jimmy Kimmel on Congress overriding Trump’s Epstein files veto: ‘Maga fever has finally broken’.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Identification and Specifics of Lawmaker's Claims",
+          "description": "While DW mentions a lawmaker generally, BBC News specifically identifies Republican Thomas Massie as accusing Donald Trump of resisting the files due to embarrassing information about his wife.",
+          "outlets_involved": [
+            "dw_en",
+            "bbc_world"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+          "canonical_url": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-20T00:26:00Z",
+          "focus_summary": "Covers Melania Trump accusing a lawmaker of lies following the congressional override of the president's veto on Epstein-related files.",
+          "unique_detail": "Notes the timing of the rebuke as coming days after Congress voted to override the veto regarding the late sex offender.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-19T20:38:17Z",
+          "focus_summary": "Details Melania Trump's response to Republican Thomas Massie's specific allegations.",
+          "unique_detail": "Names Thomas Massie and details his accusation that Donald Trump resisted the transparency act because the files contained embarrassing information about his wife.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "guardian_culture",
+          "source_name": "The Guardian Culture",
+          "language": "en",
+          "article_title": "Jimmy Kimmel on Congress overriding Trump’s Epstein files veto: ‘Maga fever has finally broken’",
+          "canonical_url": "https://www.theguardian.com/culture/2026/dec/18/jimmy-kimmel-epstein-veto-trump",
+          "published_at": "2026-12-18T15:42:13Z",
+          "focus_summary": "Reports on late-night reactions, specifically Jimmy Kimmel's commentary on Congress overriding the veto.",
+          "unique_detail": "Highlights late-night host commentary and refers to the legislation as the second Epstein files transparency act.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:46:59.751944Z"
+    },
+    {
+      "event_id": "evt_3a6a65f645",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Former Israeli Prime Minister Benjamin Netanyahu Urges Protesters in Tel Aviv to Oppose New Government",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Benjamin Netanyahu",
+        "Tel Aviv",
+        "Gadi Eisenkot",
+        "Israeli Government",
+        "Anti-Government Protests"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Thousands of anti-government protesters gathered in Tel Aviv for a major demonstration against the new Israeli government led by Prime Minister Gadi Eisenkot.",
+          "supporting_source_ids": [
+            "france24_en",
+            "abc_au_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month",
+              "verified": true
+            },
+            {
+              "source_id": "abc_au_world",
+              "verbatim_quote": "Thousands of demonstrators have gathered in Tel Aviv to continue protesting Israel's new government.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Former prime minister Benjamin Netanyahu addressed the crowd and called for the ouster and toppling of his rival's new administration.",
+          "supporting_source_ids": [
+            "indiatoday_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "indiatoday_optin",
+              "verbatim_quote": "Netanyahu calls for Eisenkot's ouster",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Protest tactics and government warnings",
+          "description": "Some sources report on violent incidents including stones and fireworks at the rally, while France 24 specifically highlights a government warning against protest violence targeting Arab citizens.",
+          "outlets_involved": [
+            "france24_en",
+            "indiatoday_optin"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
+          "canonical_url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
+          "published_at": "2026-12-19T20:17:34Z",
+          "focus_summary": "Details the large Tel Aviv protest, Netanyahu's speech urging the crowd to fight the government, and warnings against violence targeting Arab citizens.",
+          "unique_detail": "Mentioned that the government warned against protest violence targeting Arab citizens and that Eisenkot took office earlier this month.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Anti-govt protests erupt in Israel",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+          "published_at": "2026-12-20T00:04:24Z",
+          "focus_summary": "Short report confirming anti-government protests erupted in Israel with Benjamin Netanyahu addressing thousands in Tel Aviv.",
+          "unique_detail": "Highlighted the eruption of anti-government protests broadly in Israel.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "abc_au_world",
+          "source_name": "ABC News (Australia)",
+          "language": "en",
+          "article_title": "Netanyahu urges toppling of new Israeli government amid violent protests",
+          "canonical_url": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010",
+          "published_at": "2026-12-19T23:51:49Z",
+          "focus_summary": "Covers the demonstration in Tel Aviv focused on Netanyahu urging the toppling of the new Israeli government amid violent protests.",
+          "unique_detail": "Framed the protests explicitly around the 'toppling' of the new government amid violent demonstrations.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
+          "language": "en",
+          "article_title": "Stones, fireworks at Tel Aviv rally as Netanyahu calls for Eisenkot's ouster",
+          "canonical_url": "https://www.indiatoday.in/world/story/netanyahu-rallies-supporters-against-eisenkot-as-violence-erupts-in-tel-aviv-3065121-2026-12-20?utm_source=rss",
+          "published_at": "2026-12-20T00:46:25Z",
+          "focus_summary": "Reports on stones and fireworks used at the Tel Aviv rally while Netanyahu calls for Eisenkot's ouster.",
+          "unique_detail": "Specifically noted the use of stones and fireworks during the rally.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:46:56.988406Z"
+    },
+    {
+      "event_id": "evt_41665205e2",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Border Security Force Rejects Pakistan Claim Regarding Armed Intruder Killed in Punjab",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Border Security Force",
+        "Pakistan",
+        "Ferozepur District",
+        "Punjab"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Border Security Force rejected Pakistan's claim that an unarmed civilian or farmer was killed in firing along the Punjab border, stating instead that the individual was an armed intruder.",
+          "supporting_source_ids": [
+            "the_hindu_nat",
+            "ht_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs.",
+              "verified": true
+            },
+            {
+              "source_id": "ht_optin",
+              "verbatim_quote": "‘Factually incorrect, devoid of truth’: BSF rejects Pakistan’s ‘civilian’ claim over intruder killed in Punjab.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The incident occurred in the Ferozepur district of Punjab on December 17, with the BSF stating that the intruder crossed into India, carried weapons, ammunition, and drugs, and fired first.",
+          "supporting_source_ids": [
+            "the_hindu_nat",
+            "toi_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17",
+              "verified": true
+            },
+            {
+              "source_id": "toi_optin",
+              "verbatim_quote": "The force said the man was armed and carrying ammunition and drugs when he crossed into India and fired first.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+          "canonical_url": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
+          "published_at": "2026-12-19T23:10:19Z",
+          "focus_summary": "Reports BSF's rejection of Pakistan's claim regarding the civilian killing and specifies the intruder was armed with weapons and drugs.",
+          "unique_detail": "Mentions the incident occurred in Punjab's Ferozepur district in the early hours of December 17.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "toi_optin",
+          "source_name": "Times of India (Opt-In)",
+          "language": "en",
+          "article_title": "Pakistan's claim of ‘unarmed civilian’ being shot on border false: BSF",
+          "canonical_url": "https://timesofindia.indiatimes.com/india/pakistans-claim-of-unarmed-civilian-being-shot-on-border-false-bsf/articleshow/136887314.cms",
+          "published_at": "2026-12-19T22:48:21Z",
+          "focus_summary": "Details the intensification of the dispute after BSF challenged Pakistan's account of the fatal border encounter.",
+          "unique_detail": "Notes that Pakistan Rangers declined to identify the man during two later meetings and that the BSF called Foreign Office condemnation false.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "ht_optin",
+          "source_name": "Hindustan Times (Opt-In)",
+          "language": "en",
+          "article_title": "‘Factually incorrect, devoid of truth’: BSF rejects Pakistan’s ‘civilian’ claim over intruder killed in Punjab",
+          "canonical_url": "https://www.hindustantimes.com/india-news/factually-incorrect-devoid-of-truth-bsf-rejects-pakistan-s-civilian-claim-over-intruder-killed-in-punjab-101797701619622.html",
+          "published_at": "2026-12-19T17:50:01Z",
+          "focus_summary": "Highlights BSF dismissing Pakistan's official stance as factually incorrect and devoid of truth.",
+          "unique_detail": "Notes that Pakistan condemned the killing on Saturday, claiming the person was a civilian.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
+          "language": "en",
+          "article_title": "Armed intruder fired first: BSF junks Pak's claim of killing farmer at Punjab border",
+          "canonical_url": "https://www.indiatoday.in/india/story/armed-intruder-opened-fire-first-bsf-says-paks-claims-of-firing-at-punjab-border-factually-incorrect-3065080-2026-12-19?utm_source=rss",
+          "published_at": "2026-12-19T17:25:48Z",
+          "focus_summary": "Emphasizes that the armed intruder fired first, leading the BSF to junk Pakistan's claim of killing a farmer.",
+          "unique_detail": "Characterizes the deceased specifically as a farmer in Pakistan's narrative, which was refuted by the BSF.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T00:46:53.996481Z"
+    },
+    {
+      "event_id": "evt_667c75a107",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://globalvoices.org/wp-content/uploads/2026/12/Confident-Portrait-Against-Colorful-Branded-Backdrop-400x300.webp",
+      "keywords": [
+        "Meet Juliana Kageni",
+        "Yaakunte Language Activist"
+      ],
+      "consensus_brief": [
+        {
+          "text": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Languages Digital Activ...",
+          "supporting_source_ids": [
+            "global_voices"
+          ],
+          "quotes": [
+            {
+              "source_id": "global_voices",
+              "verbatim_quote": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist. African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A pho",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "global_voices",
+          "source_name": "Global Voices",
+          "language": "en",
+          "article_title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+          "canonical_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
+          "published_at": "2026-12-16T06:29:37Z",
+          "focus_summary": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Lan...",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -6565,7 +7972,159 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:53:59.794860Z"
+      "updated_at": "2026-12-19T22:54:06.827020Z"
+    },
+    {
+      "event_id": "evt_7e6b82e765",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Nepal",
+        "Syria",
+        "Geopolitics",
+        "UN",
+        "Israel"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syria on Wednesday. Since the fall of Bashar al-Assad in 2024, Israel has deployed troops to a UN-mon...",
+          "supporting_source_ids": [
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers. Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli str",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+          "canonical_url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+          "published_at": "2026-12-19T18:57:38Z",
+          "focus_summary": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syria on Wednesday. Since the fall of Bashar al-Assad in 2024, Israel has deploye...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T22:54:06.825997Z"
+    },
+    {
+      "event_id": "evt_dbbcf629ef",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "US",
+        "Nvidia",
+        "Lutnick",
+        "Commerce Secretary Lutnick"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+          "supporting_source_ids": [
+            "bbc_tech"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_tech",
+              "verbatim_quote": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal. Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reac",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_tech",
+          "source_name": "BBC Technology",
+          "language": "en",
+          "article_title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-17T02:23:09Z",
+          "focus_summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T22:54:06.825424Z"
+    },
+    {
+      "event_id": "evt_ca622b7642",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "football",
+      "headline": "Iowa moves on in CFP after late drop dooms Tennessee",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "CFP",
+        "Iowa",
+        "Tennessee",
+        "Connelly",
+        "Saturday"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
+          "supporting_source_ids": [
+            "espn_news"
+          ],
+          "quotes": [
+            {
+              "source_id": "espn_news",
+              "verbatim_quote": "Iowa moves on in CFP after late drop dooms Tennessee. Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "espn_news",
+          "source_name": "ESPN",
+          "language": "en",
+          "article_title": "Iowa moves on in CFP after late drop dooms Tennessee",
+          "canonical_url": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
+          "published_at": "2026-12-19T22:17:00Z",
+          "focus_summary": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-19T22:54:06.825178Z"
     },
     {
       "event_id": "evt_83b669b1c4",
@@ -6711,427 +8270,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T22:53:56.313144Z"
-    },
-    {
-      "event_id": "evt_5fdc45bead",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "A Colorful View from the International Space Station",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-      "keywords": [
-        "Space Station Festivities",
-        "Colorful View",
-        "International Space Station"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
-          "supporting_source_ids": [
-            "nasa_iotd"
-          ],
-          "quotes": [
-            {
-              "source_id": "nasa_iotd",
-              "verbatim_quote": "A Colorful View from the International Space Station. The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited abov",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "NASA NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-          "supporting_source_ids": [
-            "nasa_breaking"
-          ],
-          "quotes": [
-            {
-              "source_id": "nasa_breaking",
-              "verbatim_quote": "Space Station Festivities. NASA NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the Internat",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "nasa_iotd",
-          "source_name": "NASA Image of the Day",
-          "language": "en",
-          "article_title": "A Colorful View from the International Space Station",
-          "canonical_url": "https://www.nasa.gov/image-detail/iss075e0292191/",
-          "published_at": "2026-12-09T18:52:00Z",
-          "focus_summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "nasa_breaking",
-          "source_name": "NASA",
-          "language": "en",
-          "article_title": "Space Station Festivities",
-          "canonical_url": "https://www.nasa.gov/image-article/space-station-festivities/",
-          "published_at": "2026-12-18T17:10:13Z",
-          "focus_summary": "NASA NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credi...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:53:55.014934Z"
-    },
-    {
-      "event_id": "evt_a8783e1673",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Harmanpreet Kaur Leads India to Dominant Series Victory Over South Africa",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Harmanpreet Kaur",
-        "India women cricket team",
-        "South Africa",
-        "Sayali Satghare"
-      ],
-      "consensus_brief": [
-        {
-          "text": "India secured a resounding series victory against South Africa, powered by stellar performances from their batters who posted a total of 366 runs.",
-          "supporting_source_ids": [
-            "espncricinfo",
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "The batters led India to 366",
-              "verified": true
-            },
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "Harmanpreet’s purple patch continues as India crush South Africa, seal series.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Bowler Sayali Satghare dismantled the South African batting lineup by picking up four early wickets.",
-          "supporting_source_ids": [
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "before Sayali Satghare's four early wickets blew South Africa away",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "Harmanpreet’s purple patch continues as India crush South Africa, seal series",
-          "canonical_url": "https://www.thehindu.com/sport/cricket/india-south-africa-womens-one-day-cricket-match-december-19-2026/article71835166.ece",
-          "published_at": "2026-12-19T19:51:15Z",
-          "focus_summary": "Covers India's commanding series win over South Africa, highlighting Harmanpreet's ongoing stellar form and the team's momentum after taking an early lead in Paarl.",
-          "unique_detail": "Mentions the team taking a 1-0 lead after defeating the hosts by 80 runs in the opening game in Paarl.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-19T20:09:19Z",
-          "focus_summary": "Details the comprehensive team effort, focusing on the strong batting performance that posted 366 runs and Sayali Satghare's bowling spell.",
-          "unique_detail": "Highlights specific contributions from Harmanpreet, Ghosh, Mandhana, Shafali, and Sayali Satghare's four early wickets.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:53:54.136763Z"
-    },
-    {
-      "event_id": "evt_8400298b98",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "Delhi Court Orders FIR Against Sonia Gandhi Over Alleged 1980 Voter List Entry Prior to Citizenship",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Sonia Gandhi",
-        "Delhi Court",
-        "Delhi Police",
-        "Indian citizenship",
-        "voter list"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A Delhi court directed the police to register an FIR against Congress leader Sonia Gandhi regarding the alleged inclusion of her name in the 1980 electoral roll before she obtained Indian citizenship in 1983.",
-          "supporting_source_ids": [
-            "scroll_in",
-            "toi_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "A Delhi court on Saturday ordered the police to register a first information report against Congress leader Sonia Gandhi for allegedly getting her name included in the voter list three years before she became an Indian citizen",
-              "verified": true
-            },
-            {
-              "source_id": "toi_optin",
-              "verbatim_quote": "Police have registered an FIR against Sonia Gandhi after a court ordered an investigation into alleged electoral-roll violations.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "The Congress party strongly condemned the legal action, alleging it is a politically motivated attempt by the Narendra Modi government to defame Sonia Gandhi.",
-          "supporting_source_ids": [
-            "scroll_in",
-            "livemint_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "the Congress alleged that the police report was a “ brazen attempt ” by the Narendra Modi government to defame Gandhi.",
-              "verified": true
-            },
-            {
-              "source_id": "livemint_nat",
-              "verbatim_quote": "The Congress accused the Narendra Modi government of attempting to defame Sonia Gandhi and described the development as political vendetta.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "Delhi court orders FIR against Sonia Gandhi for alleged entry in voter roll before citizenship",
-          "canonical_url": "https://scroll.in/latest/1097863/delhi-court-orders-fir-against-sonia-gandhi-for-alleged-entry-in-voter-roll-before-citizenship?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-19T11:00:36Z",
-          "focus_summary": "Details the Rouse Avenue Court's order for an FIR, the timeline of police inquiries, and the Congress party's response calling the allegations baseless.",
-          "unique_detail": "Notes that Judicial Magistrate First Class Vinod Joshi directed the police to file a compliance report by December 22 and mentions statements by Congress leader Jairam Ramesh.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "livemint_nat",
-          "source_name": "LiveMint",
-          "language": "en",
-          "article_title": "Sonia Gandhi voter list case: FIR over alleged electoral registration in 1980 before acquiring Indian citizenship",
-          "canonical_url": "https://www.livemint.com/news/india/sonia-gandhi-voter-list-case-fir-over-alleged-electoral-registration-in-1980-before-acquiring-indian-citizenship-11797705238785.html",
-          "published_at": "2026-12-19T18:52:25Z",
-          "focus_summary": "Reports on the FIR regarding the 1980 electoral registration and the Congress reaction.",
-          "unique_detail": "Describes the Congress party's official framing of the development as political vendetta.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "What's In FIR On Sonia Gandhi: 'Serial No. 388 On A 1980 Voter Roll', And A Forgery Charge",
-          "canonical_url": "https://www.ndtv.com/india-news/what-fir-against-sonia-gandhi-says-serial-number-388-on-a-1980-voter-roll-and-a-forgery-charge-12487921#publisher=newsstand",
-          "published_at": "2026-12-19T18:34:16Z",
-          "focus_summary": "Highlights the specific charges included in the FIR following the court order.",
-          "unique_detail": "Notes that the charges of cheating and forgery carry a maximum sentence of seven years in jail, citing 'Serial No. 388 On A 1980 Voter Roll'.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "toi_optin",
-          "source_name": "Times of India (Opt-In)",
-          "language": "en",
-          "article_title": "FIR against Sonia Gandhi over her ‘illegal inclusion’ as voter",
-          "canonical_url": "https://timesofindia.indiatimes.com/india/fir-against-sonia-gandhi-over-her-illegal-inclusion-as-voter/articleshow/136884726.cms",
-          "published_at": "2026-12-19T19:45:32Z",
-          "focus_summary": "Covers the court-ordered investigation into electoral-roll violations and citizenship discrepancies.",
-          "unique_detail": "Mentions that the court directed police to examine possible forged documents, false declarations, enrolment procedures, and voting eligibility.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:53:51.738285Z"
-    },
-    {
-      "event_id": "evt_08e0b48858",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "South Africa Faces Monumental Run Chase After England Sets 551-Run Target at Wanderers",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "South Africa",
-        "England",
-        "Wanderers",
-        "Temba Bavuma"
-      ],
-      "consensus_brief": [
-        {
-          "text": "England set South Africa a daunting target of 551 runs in the fourth innings to win at the Wanderers.",
-          "supporting_source_ids": [
-            "the_hindu_sport",
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "England sets up daunting target of 551",
-              "verified": true
-            },
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "needing 551 in fourth innings to win at the Wanderers",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "South Africa finished on 160-2 at stumps, with captain Temba Bavuma not out on 16, still requiring a massive effort on a variable pitch.",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "South Africa had cut the target to 391 and reached 160-2 at stumps with captain Temba Bavuma not out on 16",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "Ackerman's aggressive ton leads South Africa to 160-2 after England sets up daunting target of 551",
-          "canonical_url": "https://www.thehindu.com/sport/cricket/ackermans-aggressive-ton-leads-south-africa-to-160-2-after-england-sets-up-daunting-target-of-551/article71836344.ece",
-          "published_at": "2026-12-19T20:58:35Z",
-          "focus_summary": "Details South Africa's response of 160-2 at stumps following England's 551-run target, highlighting Ackerman's aggressive century and pitch conditions.",
-          "unique_detail": "Mentions Ackerman's aggressive ton and the variable bounce on the wicket.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "Ackerman dares to dream after Root ton sets lofty target",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567664.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-19T17:34:22Z",
-          "focus_summary": "Frames the match around Root's century and Ackerman's bold aspirations ahead of a world-record run chase at the Wanderers.",
-          "unique_detail": "Describes the target as a world-record run chase.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:53:48.956388Z"
-    },
-    {
-      "event_id": "evt_1395e09481",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Chile suspends Anglo American copper mine after pollution spill",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Chile",
-        "Anglo American"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Chile suspends Anglo American copper mine after pollution spill. Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-          "supporting_source_ids": [
-            "bbc_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Anglo American copper mine in Chile ordered to suspend operations after spill. Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Chile suspends Anglo American copper mine after pollution spill",
-          "canonical_url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-19T21:30:00Z",
-          "focus_summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
-          "language": "en",
-          "article_title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T19:07:20Z",
-          "focus_summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:53:47.674607Z"
     },
     {
       "event_id": "evt_8b3a3c267b",
@@ -7676,228 +8814,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T22:53:32.872628Z"
-    },
-    {
-      "event_id": "evt_0068074713",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "West Bengal Mine Explosion Death Toll Reaches 42 As Army Divers Join Rescue Operations",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "West Bengal mine explosion",
-        "Indian Army",
-        "Asansol Mine",
-        "Chinakuri"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The death toll in the West Bengal mine explosion has reached 42, with search and rescue operations ongoing.",
-          "supporting_source_ids": [
-            "the_hindu_nat",
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42.",
-              "verified": true
-            },
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "India mine blast toll rises to 42 as search for missing workers continues.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Indian Army divers have been deployed to assist with rescue efforts inside the flooded mine.",
-          "supporting_source_ids": [
-            "ndtv_optin",
-            "ht_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "Waterlogging Hampers Asansol Mine Rescue, Army Divers Deployed.",
-              "verified": true
-            },
-            {
-              "source_id": "ht_optin",
-              "verbatim_quote": "Chinakuri rescue efforts hit: Army divers deployed as mine ‘totally flooded’; DNA analysis to begin on Sunday.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
-          "canonical_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
-          "published_at": "2026-12-19T20:57:25Z",
-          "focus_summary": "Covers the review meeting chaired by CM Adhikari, ongoing underground search operations by rescue teams and Army divers, and remaining unretrieved bodies.",
-          "unique_detail": "Eight bodies are yet to be retrieved from the mine.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "India mine blast toll rises to 42 as search for missing workers continues",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T06:13:25Z",
-          "focus_summary": "Reports on the rising death toll and the uncertainty regarding the exact number of workers inside the mine during the blast.",
-          "unique_detail": "The disaster has raised questions about the total number of workers inside the mine during the explosion.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "Waterlogging Hampers Asansol Mine Rescue, Army Divers Deployed",
-          "canonical_url": "https://www.ndtv.com/india-news/waterlogging-hampers-asansol-mine-rescue-army-divers-deployed-12487914#publisher=newsstand",
-          "published_at": "2026-12-19T18:42:37Z",
-          "focus_summary": "Highlights the challenges of severe waterlogging hindering the rescue operations and the deployment of Army divers.",
-          "unique_detail": "Two divers were sent into the flooded section of the mine on Saturday evening.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "ht_optin",
-          "source_name": "Hindustan Times (Opt-In)",
-          "language": "en",
-          "article_title": "Chinakuri rescue efforts hit: Army divers deployed as mine ‘totally flooded’; DNA analysis to begin on Sunday",
-          "canonical_url": "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html",
-          "published_at": "2026-12-19T15:57:37Z",
-          "focus_summary": "Focuses on the totally flooded condition of the Chinakuri mine, upcoming DNA analysis, and legal actions taken.",
-          "unique_detail": "Warrants have been issued against three more persons following an initial FIR against seven individuals including company directors.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:53:30.616282Z"
-    },
-    {
-      "event_id": "evt_8e83e8b3b0",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "Hundreds Arrested and Tear Gas Fired as Cost-of-Living Protests Sweep France",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "France",
-        "cost-of-living protests",
-        "French Police",
-        "anti-government protests"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Hundreds of protesters were arrested across France as anti-government demonstrations over the high cost of living and austerity defied official bans.",
-          "supporting_source_ids": [
-            "dw_en",
-            "france24_en",
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "France: Hundreds arrested in cost-of-living protests before Christmas.",
-              "verified": true
-            },
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Small crowds in France defy bans on cost of living protests amid high police presence.",
-              "verified": true
-            },
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Police fire tear gas as anti-government protests sweep France.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Authorities deployed roughly 70,000 police officers who used tear gas to disperse crowds and enforce bans on demonstrations in several cities.",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Some 70,000 police officers were deployed across France on Saturday and used tear gas to disperse small crowds of protesters, as authorities banned demonstrations in several cities.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "France: Hundreds arrested in cost-of-living protests before Christmas",
-          "canonical_url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-19T18:44:00Z",
-          "focus_summary": "Hundreds arrested in France during cost-of-living protests with 70,000 officers deployed due to fears of repeating prior violence.",
-          "unique_detail": "Deployment of 70,000 officers was driven by fears of a repeat of violence and looting seen in October.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "Small crowds in France defy bans on cost of living protests amid high police presence",
-          "canonical_url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
-          "published_at": "2026-12-19T15:17:35Z",
-          "focus_summary": "Small crowds defied bans on cost-of-living protests in France, leading police to use tear gas amid high security.",
-          "unique_detail": "Mentioned that protests built on demonstrations by high school students starting from September.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Police fire tear gas as anti-government protests sweep France",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
-          "published_at": "2026-12-19T21:53:46Z",
-          "focus_summary": "Police fired tear gas and made numerous arrests as anti-government protests swept across France.",
-          "unique_detail": "Framed the demonstrations broadly as anti-government protests sweeping the country.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "Hundreds arrested in French cost-of-living protests",
-          "canonical_url": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
-          "published_at": "2026-12-19T18:37:00Z",
-          "focus_summary": "Hundreds arrested in French cost-of-living and austerity protests.",
-          "unique_detail": "Explicitly noted austerity as a core focus of the demonstration.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T22:53:28.071994Z"
     },
     {
       "event_id": "evt_30f11e31f5",
