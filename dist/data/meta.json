@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:49:11.733209+00:00",
+  "generated_at": "2026-12-20T17:47:34.137947+00:00",
   "default_language": "en",
   "sections": [
     {
@@ -50,6 +50,12 @@
   "in_focus": {
     "en": [
       {
+        "event_id": "evt_e18318f681",
+        "headline": "Israeli Prime Minister Gadi Eisenkot Vows No Surrender Following Violent Anti-Government Protests in Tel Aviv",
+        "section": "international",
+        "source_count": 4
+      },
+      {
         "event_id": "evt_5aa7233c71",
         "headline": "Israeli Prime Minister Gadi Eisenkot Vows No Surrender Following Violent Anti-Government Protests in Tel Aviv",
         "section": "international",
@@ -60,12 +66,6 @@
         "headline": "From global trade deals to women's quota: Key takeaways from PM Modi's speech at BJP meet",
         "section": "national",
         "source_count": 3
-      },
-      {
-        "event_id": "evt_aa68fdcea1",
-        "headline": "Deadly Clashes Erupt in Bangladesh as Supporters of Ousted Prime Minister Sheikh Hasina Protest Security Forces",
-        "section": "national",
-        "source_count": 4
       }
     ],
     "hi": [
@@ -79,12 +79,14 @@
   },
   "daily_quotes": {
     "en": {
-      "text": "In the midst of chaos, there is also opportunity.",
-      "author": "Sun Tzu"
+      "tone": "resilience",
+      "text": "In the middle of difficulty lies opportunity.",
+      "author": "Albert Einstein"
     },
     "hi": {
-      "text": "जिंदगी एक हादसों का सिलसिला है, यहाँ हर मोड़ पर कोई खबर नई होती है।",
-      "author": "निदा फाजली"
+      "tone": "caution",
+      "text": "विवेक के बिना सूचना केवल शोर है।",
+      "author": "संपादकीय सूत्र"
     }
   },
   "languages": [
@@ -94,7 +96,7 @@
       "native_name": "English",
       "direction": "ltr",
       "fallback_notice": "",
-      "story_count": 148
+      "story_count": 149
     },
     {
       "code": "hi",
@@ -102,7 +104,7 @@
       "native_name": "हिन्दी",
       "direction": "ltr",
       "fallback_notice": "अंग्रेज़ी/क्षेत्रीय स्रोतों से संकलित",
-      "story_count": 84
+      "story_count": 87
     }
   ],
   "default_source_priority": [

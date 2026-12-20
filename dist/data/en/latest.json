@@ -1,9 +1,125 @@
 {
   "language": "en",
   "direction": "ltr",
-  "generated_at": "2026-12-20T15:49:11.733209Z",
-  "story_count": 148,
+  "generated_at": "2026-12-20T17:47:34.137947Z",
+  "story_count": 149,
   "stories": [
+    {
+      "event_id": "evt_e18318f681",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Israeli Prime Minister Gadi Eisenkot Vows No Surrender Following Violent Anti-Government Protests in Tel Aviv",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Gadi Eisenkot",
+        "Benjamin Netanyahu",
+        "Tel Aviv",
+        "Israel"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Thousands of demonstrators gathered in Tel Aviv for major anti-government protests following calls from former Prime Minister Benjamin Netanyahu.",
+          "supporting_source_ids": [
+            "dw_en",
+            "npr_news"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot.",
+              "verified": true
+            },
+            {
+              "source_id": "npr_news",
+              "verbatim_quote": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Prime Minister Gadi Eisenkot responded to the unrest by declaring that his government will not surrender to violence.",
+          "supporting_source_ids": [
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "will not surrender",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Military operations in Gaza",
+          "description": "Al Jazeera reported on Israeli attacks and tank advances in Gaza, whereas the other sources focused entirely on domestic protests in Israel.",
+          "outlets_involved": [
+            "aljazeera_en",
+            "dw_en",
+            "bbc_world",
+            "npr_news"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+          "canonical_url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-20T15:15:00Z",
+          "focus_summary": "Covers the far-right protests in Tel Aviv demanding Prime Minister Eisenkot's removal and his defiant response.",
+          "unique_detail": "Notes that the protests were driven by supporters of former Prime Minister Benjamin Netanyahu.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T11:14:22Z",
+          "focus_summary": "Reports on the escalation of protests in Tel Aviv and Eisenkot's stance against the violence.",
+          "unique_detail": "Highlights that the demonstrations turned violent following calls from the former prime minister.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+          "published_at": "2026-12-20T16:17:54Z",
+          "focus_summary": "Focuses on military developments in Gaza alongside mentions of Eisenkot continuing previous policies.",
+          "unique_detail": "Reports that Israeli attacks killed four people in Gaza and tanks advanced into Deir el-Balah.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "npr_news",
+          "source_name": "NPR",
+          "language": "en",
+          "article_title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "canonical_url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+          "published_at": "2026-12-20T06:27:11Z",
+          "focus_summary": "Details the scale of the anti-government demonstrations, describing them as the biggest yet since Eisenkot took office.",
+          "unique_detail": "Notes that protesters blocked a major highway, lit bonfires, and that authorities warned against protest violence targeting Arab citizens.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:46:50.561238Z"
+    },
     {
       "event_id": "evt_5aa7233c71",
       "language": "en",
@@ -202,88 +318,6 @@
       "updated_at": "2026-12-20T15:47:12.364857Z"
     },
     {
-      "event_id": "evt_1d7e354387",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "At least 12 people killed in Ecuador after catastrophic flash flooding and heavy rains fuelled by El Niño",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Ecuador",
-        "El Niño",
-        "San Vicente",
-        "Daniel Noboa",
-        "flash flooding"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Catastrophic rains and flash flooding fuelled by El Niño have resulted in at least 12 deaths across Ecuador.",
-          "supporting_source_ids": [
-            "guardian_world",
-            "skynews_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_world",
-              "verbatim_quote": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño.",
-              "verified": true
-            },
-            {
-              "source_id": "skynews_optin",
-              "verbatim_quote": "Flash flooding fuelled by powerful El Nino kills 12 in Ecuador.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Rescue operations are underway in the hardest-hit coastal town of San Vicente following severe downpours and overflowing streams.",
-          "supporting_source_ids": [
-            "guardian_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_world",
-              "verbatim_quote": "Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "guardian_world",
-          "source_name": "The Guardian",
-          "language": "en",
-          "article_title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-          "canonical_url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-          "published_at": "2026-12-19T18:33:08Z",
-          "focus_summary": "Details the specific death toll and locations in Ecuador, reporting 9 deaths in San Vicente and 3 in Manta due to El Niño-fueled rains.",
-          "unique_detail": "Mentions Ecuador's President Daniel Noboa and the specific breakdown of casualties in San Vicente and Manta within Manabí province.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "Flash flooding fuelled by powerful El Nino kills 12 in Ecuador",
-          "canonical_url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015",
-          "published_at": "2026-12-20T10:18:00Z",
-          "focus_summary": "Provides a brief news update confirming the 12 fatalities in Ecuador caused by flash flooding linked to El Nino.",
-          "unique_detail": "Includes a photo reference from Reuters regarding rescue efforts following flooding in Manta.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:29.621901Z"
-    },
-    {
       "event_id": "evt_51cf31a817",
       "language": "en",
       "section": "national",
@@ -385,148 +419,6 @@
       "updated_at": "2026-12-20T15:47:09.393424Z"
     },
     {
-      "event_id": "evt_12d34bc8f7",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "Nine Killed in Bangladesh as Supporters of Ousted Prime Minister Sheikh Hasina Clash with Security Forces",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Bangladesh",
-        "Sheikh Hasina",
-        "Awami League",
-        "Dhaka Tribune"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Clashes between Bangladeshi security forces and supporters of former Prime Minister Sheikh Hasina have resulted in multiple deaths and dozens of injuries as protesters block highways.",
-          "supporting_source_ids": [
-            "scroll_in",
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "At least nine persons have been killed and more than 50 injured in clashes between Bangladeshi security forces and supporters of former Prime Minister Sheikh Hasina’s banned Awami League party near Dhaka since Saturday, the Dhaka Tribune reported.",
-              "verified": true
-            },
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "Nine killed in Bangladesh as Sheikh Hasina’s supporters clash with security forces",
-          "canonical_url": "https://scroll.in/latest/1097874/nine-killed-in-bangladesh-as-sheikh-hasinas-supporters-clash-with-security-forces?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-20T12:47:37Z",
-          "focus_summary": "Details the death toll of nine individuals, regional breakdowns in Gopalganj and Madaripur, and property vandalism amid Awami League blockades.",
-          "unique_detail": "Six deaths were reported in Gopalganj district and three in Madaripur district, along with vandalized homes of Bangladesh Nationalist Party leaders.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
-          "canonical_url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-19T18:57:00Z",
-          "focus_summary": "Reports on the clashes involving supporters of ousted PM Sheikh Hasina demanding her return from exile in India.",
-          "unique_detail": "Explicitly highlights that protesters blocked highways demanding her return from exile in India.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:31.949600Z"
-    },
-    {
-      "event_id": "evt_e8f865ffab",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India",
-        "Asia Cup",
-        "Mohsin Naqvi"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief, who is also Pakistan’s Interior Minister",
-          "supporting_source_ids": [
-            "the_hindu_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi. The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief,",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
-          "supporting_source_ids": [
-            "indiatoday_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "indiatoday_optin",
-              "verbatim_quote": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophy. India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
-          "canonical_url": "https://www.thehindu.com/sport/cricket/asia-cup-india-u-19-cricket-womens-team-refuses-to-receive-trophy-from-mohsin-naqvi/article71838766.ece",
-          "published_at": "2026-12-20T15:28:37Z",
-          "focus_summary": "The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief, who is also Pakistan’s Interior Minister",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "indiatoday_optin",
-          "source_name": "India Today (Opt-In)",
-          "language": "en",
-          "article_title": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophy",
-          "canonical_url": "https://www.indiatoday.in/sports/cricket/story/mohsin-naqvi-india-snub-u19-womens-asia-cup-final-bcci-3065429-2026-12-20?utm_source=rss",
-          "published_at": "2026-12-20T12:53:05Z",
-          "focus_summary": "India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:12.738425Z"
-    },
-    {
       "event_id": "evt_9f810770c8",
       "language": "en",
       "section": "international",
@@ -602,6 +494,74 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T14:12:48.172343Z"
+    },
+    {
+      "event_id": "evt_12d34bc8f7",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "Nine Killed in Bangladesh as Supporters of Ousted Prime Minister Sheikh Hasina Clash with Security Forces",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Bangladesh",
+        "Sheikh Hasina",
+        "Awami League",
+        "Dhaka Tribune"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Clashes between Bangladeshi security forces and supporters of former Prime Minister Sheikh Hasina have resulted in multiple deaths and dozens of injuries as protesters block highways.",
+          "supporting_source_ids": [
+            "scroll_in",
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "At least nine persons have been killed and more than 50 injured in clashes between Bangladeshi security forces and supporters of former Prime Minister Sheikh Hasina’s banned Awami League party near Dhaka since Saturday, the Dhaka Tribune reported.",
+              "verified": true
+            },
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Nine killed in Bangladesh as Sheikh Hasina’s supporters clash with security forces",
+          "canonical_url": "https://scroll.in/latest/1097874/nine-killed-in-bangladesh-as-sheikh-hasinas-supporters-clash-with-security-forces?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-20T12:47:37Z",
+          "focus_summary": "Details the death toll of nine individuals, regional breakdowns in Gopalganj and Madaripur, and property vandalism amid Awami League blockades.",
+          "unique_detail": "Six deaths were reported in Gopalganj district and three in Madaripur district, along with vandalized homes of Bangladesh Nationalist Party leaders.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+          "canonical_url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-19T18:57:00Z",
+          "focus_summary": "Reports on the clashes involving supporters of ousted PM Sheikh Hasina demanding her return from exile in India.",
+          "unique_detail": "Explicitly highlights that protesters blocked highways demanding her return from exile in India.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T15:47:31.949600Z"
     },
     {
       "event_id": "evt_aa68fdcea1",
@@ -843,6 +803,88 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T12:46:39.579653Z"
+    },
+    {
+      "event_id": "evt_1d7e354387",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "At least 12 people killed in Ecuador after catastrophic flash flooding and heavy rains fuelled by El Niño",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Ecuador",
+        "El Niño",
+        "San Vicente",
+        "Daniel Noboa",
+        "flash flooding"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Catastrophic rains and flash flooding fuelled by El Niño have resulted in at least 12 deaths across Ecuador.",
+          "supporting_source_ids": [
+            "guardian_world",
+            "skynews_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño.",
+              "verified": true
+            },
+            {
+              "source_id": "skynews_optin",
+              "verbatim_quote": "Flash flooding fuelled by powerful El Nino kills 12 in Ecuador.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Rescue operations are underway in the hardest-hit coastal town of San Vicente following severe downpours and overflowing streams.",
+          "supporting_source_ids": [
+            "guardian_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "guardian_world",
+          "source_name": "The Guardian",
+          "language": "en",
+          "article_title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+          "canonical_url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+          "published_at": "2026-12-19T18:33:08Z",
+          "focus_summary": "Details the specific death toll and locations in Ecuador, reporting 9 deaths in San Vicente and 3 in Manta due to El Niño-fueled rains.",
+          "unique_detail": "Mentions Ecuador's President Daniel Noboa and the specific breakdown of casualties in San Vicente and Manta within Manabí province.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "Flash flooding fuelled by powerful El Nino kills 12 in Ecuador",
+          "canonical_url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015",
+          "published_at": "2026-12-20T10:18:00Z",
+          "focus_summary": "Provides a brief news update confirming the 12 fatalities in Ecuador caused by flash flooding linked to El Nino.",
+          "unique_detail": "Includes a photo reference from Reuters regarding rescue efforts following flooding in Manta.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T15:47:29.621901Z"
     },
     {
       "event_id": "evt_e0d0d3e1da",
@@ -2750,83 +2792,6 @@
       "updated_at": "2026-12-20T00:47:06.789210Z"
     },
     {
-      "event_id": "evt_a515893433",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "Deadly Clashes Erupt in Bangladesh as Supporters of Ousted Prime Minister Sheikh Hasina Demand Her Return",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Sheikh Hasina",
-        "Bangladesh",
-        "Security Forces",
-        "Highway Protests"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Clashes broke out between security forces and supporters of ousted Prime Minister Sheikh Hasina in Bangladesh as protesters blocked highways demanding her return from exile.",
-          "supporting_source_ids": [
-            "dw_en",
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
-              "verified": true
-            },
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Casualty figures and specific details of the clashes",
-          "description": "DW reports 6 killed and more than 50 injured, while Al Jazeera reports 7 killed and more than 60 injured, noting that security forces opened fire.",
-          "outlets_involved": [
-            "dw_en",
-            "aljazeera_en"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
-          "canonical_url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-19T18:57:00Z",
-          "focus_summary": "Reports on deadly clashes resulting in 6 deaths and over 50 injuries as supporters of Sheikh Hasina block highways demanding her return from India.",
-          "unique_detail": "Mentions that Sheikh Hasina is currently in exile in India.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
-          "published_at": "2026-12-19T23:46:30Z",
-          "focus_summary": "Covers the violence in central Bangladesh where security forces opened fire on protesters, leaving 7 dead and over 60 injured.",
-          "unique_detail": "Specifies that security forces opened fire and that the clashes occurred in central Bangladesh.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T00:47:04.669275Z"
-    },
-    {
       "event_id": "evt_a92aa408c3",
       "language": "en",
       "section": "war_peace",
@@ -4068,159 +4033,6 @@
       "updated_at": "2026-12-19T03:47:42.810821Z"
     },
     {
-      "event_id": "evt_bacbb689ae",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "England in control after Baker spearheads ruthless bowling display",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "England",
-        "Baker",
-        "Superb England",
-        "Test",
-        "SA"
-      ],
-      "consensus_brief": [
-        {
-          "text": "South Africa conceded 222-run first-innings deficit after another poor showing at the Wanderers",
-          "supporting_source_ids": [
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "England in control after Baker spearheads ruthless bowling display. South Africa conceded 222-run first-innings deficit after another poor showing at the Wanderers",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-          "supporting_source_ids": [
-            "bbc_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_sport",
-              "verbatim_quote": "Superb England take charge of first Test in SA. England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "England in control after Baker spearheads ruthless bowling display",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-18T17:20:32Z",
-          "focus_summary": "South Africa conceded 222-run first-innings deficit after another poor showing at the Wanderers",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_sport",
-          "source_name": "BBC Sport",
-          "language": "en",
-          "article_title": "Superb England take charge of first Test in SA",
-          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T15:48:04Z",
-          "focus_summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T17:47:32.298329Z"
-    },
-    {
-      "event_id": "evt_ea62008e6d",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "Bilkis Bano gang rape case: SC dismisses convict’s review petition",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Judiciary",
-        "Bilkis Bano",
-        "SC",
-        "Madras High Court",
-        "Acquits Death",
-        "Row Convict In"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The Supreme Court has dismissed a review petition filed by one of the convicts in the Bilkis Bano gang rape and murder case, reported Live Law on Friday. Ramesh Rupabhai Chandana is among the 11 men who had been convicted and sentenced to life imprisonment for raping Bano and...",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "Bilkis Bano gang rape case: SC dismisses convict’s review petition. The Supreme Court has dismissed a review petition filed by one of the convicts in the Bilkis Bano gang rape and murder case, reported Live Law on Friday",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "The court's decision comes after the special court in Thoothukudi convicted Dharmamuneeswaran on May 25 and sentenced him to death on two counts.",
-          "supporting_source_ids": [
-            "ndtv_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "Madras High Court Acquits Death-Row Convict In Minor's Rape-Murder Case. The court's decision comes after the special court in Thoothukudi convicted Dharmamuneeswaran on May 25 and sentenced him to death on two counts.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "Bilkis Bano gang rape case: SC dismisses convict’s review petition",
-          "canonical_url": "https://scroll.in/latest/1097841/bilkis-bano-gang-rape-case-sc-dismisses-convicts-review-petition?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-18T10:16:55Z",
-          "focus_summary": "The Supreme Court has dismissed a review petition filed by one of the convicts in the Bilkis Bano gang rape and murder case, reported Live Law on Friday. Ramesh Rupabhai Chandana is among the 11 men who had been convicted and sentenced to life imprisonment...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "Madras High Court Acquits Death-Row Convict In Minor's Rape-Murder Case",
-          "canonical_url": "https://www.ndtv.com/india-news/madras-high-court-acquits-death-row-convict-in-minors-rape-murder-case-12484713#publisher=newsstand",
-          "published_at": "2026-12-18T16:58:30Z",
-          "focus_summary": "The court's decision comes after the special court in Thoothukudi convicted Dharmamuneeswaran on May 25 and sentenced him to death on two counts.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-18T17:47:26.950812Z"
-    },
-    {
       "event_id": "evt_c173ca53ca",
       "language": "en",
       "section": "entertainment",
@@ -4395,6 +4207,172 @@
       "updated_at": "2026-12-18T12:47:48.080987Z"
     },
     {
+      "event_id": "evt_d48c3e9f6c",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "PM Modi Hails Trade Deals and Women's Reservation at BJP National Executive Meeting",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "PM Modi",
+        "BJP National Executive Meeting",
+        "Trade Agreements",
+        "Women Reservation"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Prime Minister Narendra Modi addressed the BJP national executive meeting in Delhi, highlighting the significance of recent trade agreements and the women's reservation as a historic juncture for India.",
+          "supporting_source_ids": [
+            "ndtv_optin",
+            "ht_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "\"The trade deals that have been made, for the youth of India, farmers... fishermen, labourers, artists... countless opportunities have been created,\"",
+              "verified": true
+            },
+            {
+              "source_id": "ht_optin",
+              "verbatim_quote": "'Half of world’s economy open for India’",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
+          "canonical_url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
+          "published_at": "2026-12-20T17:38:00Z",
+          "focus_summary": "PM Modi terms the women's reservation and trade deals a historic juncture for India and urges the BJP to embrace new ideas.",
+          "unique_detail": "States that the next 25 years are crucial for the BJP.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "Citing Varanasi's Biscuits, PM Modi Hails What Trade Deals Can Do For India",
+          "canonical_url": "https://www.ndtv.com/india-news/citing-varanasis-biscuits-pm-modi-explains-what-trade-deals-can-do-for-india-12491446#publisher=newsstand",
+          "published_at": "2026-12-20T16:59:39Z",
+          "focus_summary": "PM Modi cites Varanasi's biscuits while explaining the benefits of trade deals for various sectors.",
+          "unique_detail": "Mentions opportunities created for youth, farmers, fishermen, labourers, and artists.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "toi_optin",
+          "source_name": "Times of India (Opt-In)",
+          "language": "en",
+          "article_title": "From trade deals to women's quota: Key takeaways from PM Modi's speech at BJP meet",
+          "canonical_url": "https://timesofindia.indiatimes.com/india/not-me-people-party-workers-deserve-credit-pm-modi-at-bjps-national-executive-meeting/articleshow/136898111.cms",
+          "published_at": "2026-12-20T14:36:00Z",
+          "focus_summary": "Summarizes key takeaways from the Prime Minister's speech focusing on trade deals and women's quota.",
+          "unique_detail": "Frames the address around key takeaways from the BJP meet.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "ht_optin",
+          "source_name": "Hindustan Times (Opt-In)",
+          "language": "en",
+          "article_title": "'Half of world’s economy open for India’: PM Modi hails trade deals at BJP national executive meet",
+          "canonical_url": "https://www.hindustantimes.com/india-news/pm-modi-hails-trade-deals-at-bjp-national-executive-meet-world-economy-women-quota-latest-news-101797776414118.html",
+          "published_at": "2026-12-20T14:45:34Z",
+          "focus_summary": "Reports on PM Modi stating that trade deals have opened up a major portion of the global economy for India.",
+          "unique_detail": "Specifies trade deals with Canada, the United States, and the EU.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:46:48.096148Z"
+    },
+    {
+      "event_id": "evt_e8f865ffab",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "Asia Cup",
+        "Mohsin Naqvi"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief, who is also Pakistan’s Interior Minister",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi. The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief,",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
+          "supporting_source_ids": [
+            "indiatoday_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "indiatoday_optin",
+              "verbatim_quote": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophy. India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/asia-cup-india-u-19-cricket-womens-team-refuses-to-receive-trophy-from-mohsin-naqvi/article71838766.ece",
+          "published_at": "2026-12-20T15:28:37Z",
+          "focus_summary": "The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief, who is also Pakistan’s Interior Minister",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
+          "language": "en",
+          "article_title": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophy",
+          "canonical_url": "https://www.indiatoday.in/sports/cricket/story/mohsin-naqvi-india-snub-u19-womens-asia-cup-final-bcci-3065429-2026-12-20?utm_source=rss",
+          "published_at": "2026-12-20T12:53:05Z",
+          "focus_summary": "India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.873712Z"
+    },
+    {
       "event_id": "evt_b8d87af5ee",
       "language": "en",
       "section": "sports",
@@ -4465,83 +4443,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:30.614675Z"
-    },
-    {
-      "event_id": "evt_7785000f45",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "combat",
-      "headline": "Paro outclassed by home favourite in world title bout",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Paro",
-        "Devin Haney",
-        "Liam Paro Welterweight",
-        "Unification Title Boxing",
-        "Match Live Online"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Liam Paro lost to Devin Haney in a welterweight unification bout in San Francisco.",
-          "supporting_source_ids": [
-            "abc_au_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "abc_au_world",
-              "verbatim_quote": "Paro outclassed by home favourite in world title bout. Liam Paro lost to Devin Haney in a welterweight unification bout in San Francisco.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "This weekend, promoters Top Rank Boxing travels to California for unification title bout between two prime fighters. In the welterweight championships main event, American Devin Haney takes on Australian boxer Liam Paro — with Haney’s WBO and Paro’s IBF titles on the line. The...",
-          "supporting_source_ids": [
-            "variety_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "variety_ent",
-              "verbatim_quote": "Here’s Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online. This weekend, promoters Top Rank Boxing travels to California for unification title bout between two prime fighters",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "abc_au_world",
-          "source_name": "ABC News (Australia)",
-          "language": "en",
-          "article_title": "Paro outclassed by home favourite in world title bout",
-          "canonical_url": "https://www.abc.net.au/news/2026-12-20/boxing-liam-paro-devin-haney-world-title-welterweight/107521566",
-          "published_at": "2026-12-20T06:36:37Z",
-          "focus_summary": "Liam Paro lost to Devin Haney in a welterweight unification bout in San Francisco.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "variety_ent",
-          "source_name": "Variety",
-          "language": "en",
-          "article_title": "Here’s Where to Watch Devin Haney vs. Liam Paro Welterweight Unification Title Boxing Match Live Online",
-          "canonical_url": "https://variety.com/2026/shopping/news/how-to-watch-haney-vs-paro-dazn-boxing-live-online-1236976083/",
-          "published_at": "2026-12-19T22:00:00Z",
-          "focus_summary": "This weekend, promoters Top Rank Boxing travels to California for unification title bout between two prime fighters. In the welterweight championships main event, American Devin Haney takes on Australian boxer Liam Paro — with Haney’s WBO and Paro’s IBF tit...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:30.529816Z"
+      "updated_at": "2026-12-20T17:47:22.873891Z"
     },
     {
       "event_id": "evt_7f1e62a053",
@@ -4593,7 +4495,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.844039Z"
+      "updated_at": "2026-12-20T17:47:22.875719Z"
     },
     {
       "event_id": "evt_4c197a6f1c",
@@ -4643,138 +4545,48 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.844167Z"
-    },
-    {
-      "event_id": "evt_e1441cb029",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "England Clinches Convincing 218-Run Victory Against South Africa to Claim Series Lead",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "England",
-        "South Africa",
-        "Gus Atkinson",
-        "Test cricket"
-      ],
-      "consensus_brief": [
-        {
-          "text": "England defeated South Africa by 218 runs on the fourth day of the first Test match to secure a 1-0 lead in the series.",
-          "supporting_source_ids": [
-            "aljazeera_en",
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "England beat South Africa by 218 runs in first Test to take 1-0 series lead.",
-              "verified": true
-            },
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "Tourists launch new era with 218-run victory inside four days at the Wanderers",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Gus Atkinson played a key role in bowling, taking 4-51 to help seal the statement win.",
-          "supporting_source_ids": [
-            "aljazeera_en",
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Gus Atkinson takes ⁠⁠4-51 as ⁠⁠England claim a convincing 218-run win over South Africa ⁠⁠on day four of ​the first Test.",
-              "verified": true
-            },
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "Atkinson, Robinson seal statement win for England.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-          "canonical_url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-          "published_at": "2026-12-20T15:38:12Z",
-          "focus_summary": "Reports on England's 218-run victory over South Africa on day four of the first Test, highlighting Gus Atkinson's bowling figures of 4-51.",
-          "unique_detail": "Notes the specific bowling figures of Gus Atkinson (4-51) and the exact margin of the day-four win.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "Atkinson, Robinson seal statement win for England",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567792.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-20T15:01:38Z",
-          "focus_summary": "Highlights the win as a statement victory launching a new era for the touring England team at the Wanderers.",
-          "unique_detail": "Mentions the match concluded inside four days at the Wanderers venue.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_sport",
-          "source_name": "BBC Sport",
-          "language": "en",
-          "article_title": "Has Tribe created selection decision? SA-England player ratings",
-          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T15:04:09Z",
-          "focus_summary": "Discusses team selection questions following Asa Tribe's impressive performance after entering the team on the morning of the Test.",
-          "unique_detail": "Focuses on Asa Tribe's composed knocks and potential selection decisions involving Stephen Fleming and Joe Root.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:46:58.591132Z"
+      "updated_at": "2026-12-20T17:47:22.875893Z"
     },
     {
       "event_id": "evt_9d00e3567e",
       "language": "en",
       "section": "sports",
       "sport_tag": "cricket",
-      "headline": "Bank of Maharashtra Reverses BCCI Funds After Massive Cyberattack Exploiting Online Banking System",
+      "headline": "Bank of Maharashtra reverses BCCI’s ₹3.5 crore: Weak 'maker-checker' system exploited? What police revealed",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Bank of Maharashtra",
+        "Bank",
+        "Maharashtra",
         "BCCI",
-        "Cyberattack",
-        "Online Banking"
+        "Weak",
+        "No",
+        "Saikia"
       ],
       "consensus_brief": [
         {
-          "text": "The Bank of Maharashtra successfully reversed the ₹3.92 crore that was debited from the BCCI's account following a major cyberattack.",
+          "text": "A cyberattack on Bank of Maharashtra caused losses of about ₹92.54 crore, including ₹3.92 crore taken from the BCCI, which the bank later reversed. Police say attackers manipulated online banking roles and OTPs to carry out 1,113 transactions across 57 banks. The investigation...",
           "supporting_source_ids": [
-            "livemint_nat",
-            "the_hindu_sport"
+            "livemint_nat"
           ],
           "quotes": [
             {
               "source_id": "livemint_nat",
-              "verbatim_quote": "₹3.92 crore taken from the BCCI, which the bank later reversed",
+              "verbatim_quote": "Bank of Maharashtra reverses BCCI’s ₹3.5 crore: Weak 'maker-checker' system exploited? What police revealed. A cyberattack on Bank of Maharashtra caused losses of about ₹92.54 crore, including ₹3.92 crore taken from the",
               "verified": true
-            },
+            }
+          ]
+        },
+        {
+          "text": "The bank reversed the entire ₹3.92 crore debited from the board's account during the incident, says BCCI secretary",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
             {
               "source_id": "the_hindu_sport",
-              "verbatim_quote": "The bank reversed the entire ₹3.92 crore debited from the board's account during the incident, says BCCI secretary",
+              "verbatim_quote": "No loss to BCCI after Bank of Maharashtra cyberattack: Saikia. The bank reversed the entire ₹3.92 crore debited from the board's account during the incident, says BCCI secretary",
               "verified": true
             }
           ]
@@ -4790,8 +4602,8 @@
           "article_title": "Bank of Maharashtra reverses BCCI’s ₹3.5 crore: Weak 'maker-checker' system exploited? What police revealed",
           "canonical_url": "https://www.livemint.com/news/india/bank-of-maharashtra-reverses-bcci-s-rs-3-5-crore-weak-maker-checker-system-exploited-what-police-revealed-11797762175774.html",
           "published_at": "2026-12-20T10:33:32Z",
-          "focus_summary": "Details the total cyberattack losses of ₹92.54 crore and how attackers manipulated online banking roles and OTPs across multiple banks.",
-          "unique_detail": "Attackers carried out 1,113 transactions across 57 banks by exploiting the maker-checker system.",
+          "focus_summary": "A cyberattack on Bank of Maharashtra caused losses of about ₹92.54 crore, including ₹3.92 crore taken from the BCCI, which the bank later reversed. Police say attackers manipulated online banking roles and OTPs to carry out 1,113 transactions across 57 bank...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4802,15 +4614,106 @@
           "article_title": "No loss to BCCI after Bank of Maharashtra cyberattack: Saikia",
           "canonical_url": "https://www.thehindu.com/news/national/no-loss-to-bcci-after-bank-of-maharashtra-cyberattack-saikia/article71838337.ece",
           "published_at": "2026-12-20T14:13:34Z",
-          "focus_summary": "Confirms that there was no financial loss incurred by the BCCI due to the prompt reversal by the bank.",
-          "unique_detail": "BCCI secretary Saikia explicitly stated there was no loss to the board.",
+          "focus_summary": "The bank reversed the entire ₹3.92 crore debited from the board's account during the incident, says BCCI secretary",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:14.059007Z"
+      "updated_at": "2026-12-20T17:47:22.873530Z"
+    },
+    {
+      "event_id": "evt_1f5517c78c",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "England Defeats South Africa by 218 Runs in First Test to Claim Series Lead",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "England",
+        "South Africa",
+        "Test cricket",
+        "Gus Atkinson",
+        "Joe Root"
+      ],
+      "consensus_brief": [
+        {
+          "text": "England defeated South Africa by 218 runs on the fourth day of the first Test at the Wanderers to secure a 1-0 lead in the series.",
+          "supporting_source_ids": [
+            "aljazeera_en",
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "England beat South Africa by 218 runs in first Test to take 1-0 series lead.",
+              "verified": true
+            },
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "218-run victory at the Wanderers gives tourists 1-0 series lead",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Player Selection Discussion",
+          "description": "BBC Sport highlights newcomer Asa Tribe giving selectors Stephen Fleming and Joe Root a decision to make, while other reports focus purely on the match outcome and bowling performances.",
+          "outlets_involved": [
+            "bbc_sport",
+            "aljazeera_en",
+            "espncricinfo"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
+          "canonical_url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+          "published_at": "2026-12-20T15:38:12Z",
+          "focus_summary": "Covers England's dominant 218-run victory over South Africa on day four of the first Test.",
+          "unique_detail": "Highlights Gus Atkinson taking 4-51 in the match.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "Root expects 'response' from South Africa after first-Test thumping",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567827.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-20T15:52:36Z",
+          "focus_summary": "Reports on Joe Root's reaction to the resounding victory and his call for the team to stay grounded.",
+          "unique_detail": "Mentions that Root expects a strong response from South Africa following the first-Test thumping at the Wanderers.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_sport",
+          "source_name": "BBC Sport",
+          "language": "en",
+          "article_title": "Has Tribe created selection decision? SA-England player ratings",
+          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T15:04:09Z",
+          "focus_summary": "Focuses on player ratings and squad selection dilemmas following the match.",
+          "unique_detail": "Notes that Asa Tribe entered the team on the morning of the Test and impressed with two composed knocks.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:46:52.897030Z"
     },
     {
       "event_id": "evt_3e0bfec182",
@@ -4859,33 +4762,31 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.845286Z"
+      "updated_at": "2026-12-20T17:47:22.877064Z"
     },
     {
-      "event_id": "evt_89d6c095e5",
+      "event_id": "evt_0cdc4aa32d",
       "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "section": "sports",
+      "sport_tag": "combat",
+      "headline": "Strong field for National wrestling championships",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "US",
-        "War & Peace",
-        "Trump",
-        "South Korean"
+        "Strong",
+        "National"
       ],
       "consensus_brief": [
         {
-          "text": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade d...",
+          "text": "The competition begins at the Banaras Hindu University Indoor Stadium in Varanasi on Monday",
           "supporting_source_ids": [
-            "guardian_world"
+            "the_hindu_sport"
           ],
           "quotes": [
             {
-              "source_id": "guardian_world",
-              "verbatim_quote": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced. In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘someti",
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Strong field for National wrestling championships. The competition begins at the Banaras Hindu University Indoor Stadium in Varanasi on Monday",
               "verified": true
             }
           ]
@@ -4895,13 +4796,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "guardian_world",
-          "source_name": "The Guardian",
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
           "language": "en",
-          "article_title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-          "canonical_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-          "published_at": "2026-12-19T01:17:07Z",
-          "focus_summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul re...",
+          "article_title": "Strong field for National wrestling championships",
+          "canonical_url": "https://www.thehindu.com/sport/strong-field-for-national-wrestling-championships/article71838835.ece",
+          "published_at": "2026-12-20T16:10:37Z",
+          "focus_summary": "The competition begins at the Banaras Hindu University Indoor Stadium in Varanasi on Monday",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -4909,7 +4810,55 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849542Z"
+      "updated_at": "2026-12-20T17:47:22.877128Z"
+    },
+    {
+      "event_id": "evt_e3d47ba899",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "football",
+      "headline": "AIFF has a shortfall of ₹51.8 crore, says new chief Praful",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "AIFF",
+        "Praful"
+      ],
+      "consensus_brief": [
+        {
+          "text": "He says the governing body may seek the assistance of the Asian Football Confederation, FIFA and the Indian government regarding the impending dues",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "AIFF has a shortfall of ₹51.8 crore, says new chief Praful. He says the governing body may seek the assistance of the Asian Football Confederation, FIFA and the Indian government regarding the impending dues",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "AIFF has a shortfall of ₹51.8 crore, says new chief Praful",
+          "canonical_url": "https://www.thehindu.com/sport/football/has-a-shortfall-of-518-crore-says-new-chief-praful/article71838597.ece",
+          "published_at": "2026-12-20T15:04:13Z",
+          "focus_summary": "He says the governing body may seek the assistance of the Asian Football Confederation, FIFA and the Indian government regarding the impending dues",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.877195Z"
     },
     {
       "event_id": "evt_48d066bab8",
@@ -4959,7 +4908,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849746Z"
+      "updated_at": "2026-12-20T17:47:22.878041Z"
     },
     {
       "event_id": "evt_7b58fe4596",
@@ -5009,7 +4958,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849618Z"
+      "updated_at": "2026-12-20T17:47:22.877893Z"
     },
     {
       "event_id": "evt_77f7a12646",
@@ -5060,7 +5009,125 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849688Z"
+      "updated_at": "2026-12-20T17:47:22.877975Z"
+    },
+    {
+      "event_id": "evt_20fffc259f",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Donald Trump warns South Korea over trade deficit, threatens US troop withdrawal unless financial burden is increased",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Donald Trump",
+        "South Korea",
+        "Lee Jae Myung",
+        "Kim Jong-un",
+        "US trade deficit"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Donald Trump met with South Korean president Lee Jae Myung at Mar-a-Lago, warning that US troops could be pulled from the country unless Seoul reduces the US trade deficit and takes on more financial responsibility.",
+          "supporting_source_ids": [
+            "guardian_world",
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "guardian_world",
+          "source_name": "The Guardian",
+          "language": "en",
+          "article_title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "canonical_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "published_at": "2026-12-19T01:17:07Z",
+          "focus_summary": "Details Trump's meeting with South Korean president Lee Jae Myung at Mar-a-Lago regarding trade deficits and troop deployment threats.",
+          "unique_detail": "Trump mentioned plans to meet with North Korea's Kim Jong-un 'sometime next year'.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+          "published_at": "2026-12-20T15:55:49Z",
+          "focus_summary": "Examines the broader context of tensions between the US and South Korea over trade deficits and the costs of hosting US troops.",
+          "unique_detail": "Highlights the specific cost questions surrounding US troops in South Korea.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:15.095301Z"
+    },
+    {
+      "event_id": "evt_28bf436d8f",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "War & Peace",
+        "Ebola",
+        "DRC"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC. The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+          "published_at": "2026-12-20T17:39:17Z",
+          "focus_summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.877826Z"
     },
     {
       "event_id": "evt_41d4d8d116",
@@ -5134,7 +5201,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.841937Z"
+      "updated_at": "2026-12-20T17:47:22.874670Z"
     },
     {
       "event_id": "evt_5fdc45bead",
@@ -5208,7 +5275,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:27.466741Z"
+      "updated_at": "2026-12-20T17:47:20.573134Z"
     },
     {
       "event_id": "evt_9baa89a758",
@@ -5259,107 +5326,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.844772Z"
-    },
-    {
-      "event_id": "evt_04ca490834",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Watch: Nipah outbreak, new TB vaccine candidate, children’s digital safety and more | Ep.64 | Health Wrap",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Nipah",
-        "TB",
-        "Ep",
-        "Health Wrap",
-        "Health Wrap Episode"
-      ],
-      "consensus_brief": [
-        {
-          "text": "In Episode 64 of Health Wrap by The Hindu, Ramya Kannan, Health Editor, and Zubeda Hamid, Senior Assistant Editor, discuss this week’s health developments. The episode covers the Nipah outbreak in Telangana and the public health response, plans for Phase 3 clinical trials of a...",
-          "supporting_source_ids": [
-            "the_hindu_scitech"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Watch: Nipah outbreak, new TB vaccine candidate, children’s digital safety and more | Ep.64 | Health Wrap. In Episode 64 of Health Wrap by The Hindu, Ramya Kannan, Health Editor, and Zubeda Hamid, Senior Assistant Editor",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "Watch: Nipah outbreak, new TB vaccine candidate, children’s digital safety and more | Ep.64 | Health Wrap",
-          "canonical_url": "https://www.thehindu.com/videos/shows/watch-nipah-outbreak-new-tb-vaccine-candidate-childrens-digital-safety-and-more-ep64-health-wrap/article71835259.ece",
-          "published_at": "2026-12-20T10:30:30Z",
-          "focus_summary": "In Episode 64 of Health Wrap by The Hindu, Ramya Kannan, Health Editor, and Zubeda Hamid, Senior Assistant Editor, discuss this week’s health developments. The episode covers the Nipah outbreak in Telangana and the public health response, plans for Phase 3...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.844302Z"
-    },
-    {
-      "event_id": "evt_88e9c53194",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Seventh Visakha Organic Mela 2026 from December 25",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Seventh Visakha Organic",
-        "Mela",
-        "December"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Flagging off a Beach Walk organised as a curtain-raiser to the seventh edition of Visakha Organic Mela, Mr. Bagchi urged citizens to support the mela, scheduled to be held at the Andhra University Engineering College Grounds from December 25 to 28.",
-          "supporting_source_ids": [
-            "the_hindu_scitech"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Seventh Visakha Organic Mela 2026 from December 25. Flagging off a Beach Walk organised as a curtain-raiser to the seventh edition of Visakha Organic Mela, Mr. Bagchi urged citizens to support the mela, scheduled to be h",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "Seventh Visakha Organic Mela 2026 from December 25",
-          "canonical_url": "https://www.thehindu.com/news/cities/Visakhapatnam/seventh-visakha-organic-mela-2026-from-december-25/article71838005.ece",
-          "published_at": "2026-12-20T15:04:03Z",
-          "focus_summary": "Flagging off a Beach Walk organised as a curtain-raiser to the seventh edition of Visakha Organic Mela, Mr. Bagchi urged citizens to support the mela, scheduled to be held at the Andhra University Engineering College Grounds from December 25 to 28.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.845569Z"
+      "updated_at": "2026-12-20T17:47:22.876522Z"
     },
     {
       "event_id": "evt_fb8a0de9ab",
@@ -5435,103 +5402,30 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.842878Z"
+      "updated_at": "2026-12-20T17:47:22.874919Z"
     },
     {
-      "event_id": "evt_187a44f964",
+      "event_id": "evt_5d00d789cd",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "History & Culture",
-        "Ancient"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists because of their unmist...",
-          "supporting_source_ids": [
-            "guardian_science"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_science",
-              "verbatim_quote": "What the 500m-year-old ‘penis worm’ reveals about the tree of life. Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary in...",
-          "supporting_source_ids": [
-            "sciencedaily_env"
-          ],
-          "quotes": [
-            {
-              "source_id": "sciencedaily_env",
-              "verbatim_quote": "Ancient “penis worms” hold genetic secrets from the dawn of animal life. Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 mill",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "guardian_science",
-          "source_name": "The Guardian Science",
-          "language": "en",
-          "article_title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
-          "canonical_url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
-          "published_at": "2026-12-16T19:11:48Z",
-          "focus_summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists bec...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "sciencedaily_env",
-          "source_name": "ScienceDaily Environment",
-          "language": "en",
-          "article_title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
-          "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
-          "published_at": "2026-12-17T11:43:09Z",
-          "focus_summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes d...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.843057Z"
-    },
-    {
-      "event_id": "evt_28aa326e2c",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Doctors discuss symptoms, diagnosis and management of thyroid disorders",
+      "headline": "Social status may influence immune system's response to infectious diseases: study",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Doctors"
+        "Social"
       ],
       "consensus_brief": [
         {
-          "text": "Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of timely evaluation and appropriate treatment",
+          "text": "Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said",
           "supporting_source_ids": [
             "the_hindu_scitech"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Doctors discuss symptoms, diagnosis and management of thyroid disorders. Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of ti",
+              "verbatim_quote": "Social status may influence immune system's response to infectious diseases: study. Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests th",
               "verified": true
             }
           ]
@@ -5544,10 +5438,10 @@
           "source_id": "the_hindu_scitech",
           "source_name": "The Hindu Sci-Tech",
           "language": "en",
-          "article_title": "Doctors discuss symptoms, diagnosis and management of thyroid disorders",
-          "canonical_url": "https://www.thehindu.com/news/national/tamil-nadu/doctors-discuss-symptoms-diagnosis-and-management-of-thyroid-disorders/article71837772.ece",
-          "published_at": "2026-12-20T14:07:21Z",
-          "focus_summary": "Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of timely evaluation and appropriate treatment",
+          "article_title": "Social status may influence immune system's response to infectious diseases: study",
+          "canonical_url": "https://www.thehindu.com/sci-tech/health/social-status-may-influence-immune-systems-response-to-infectious-diseases-study/article71839072.ece",
+          "published_at": "2026-12-20T17:23:58Z",
+          "focus_summary": "Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -5555,7 +5449,153 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.845620Z"
+      "updated_at": "2026-12-20T17:47:22.878112Z"
+    },
+    {
+      "event_id": "evt_4e8d600ba3",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Economic crisis, rather than social media use, influenced adolescents’ eating habits in developing countries during the pandemic",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Economic"
+      ],
+      "consensus_brief": [
+        {
+          "text": "An eating disorder involves changes in eating patterns that harm a person’s physical, mental or social health and well-being",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Economic crisis, rather than social media use, influenced adolescents’ eating habits in developing countries during the pandemic. An eating disorder involves changes in eating patterns that harm a person’s physical, ment",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Economic crisis, rather than social media use, influenced adolescents’ eating habits in developing countries during the pandemic",
+          "canonical_url": "https://www.thehindu.com/sci-tech/health/economic-crisis-rather-than-social-media-use-influenced-adolescents-eating-habits-in-developing-countries-during-the-pandemic/article71839014.ece",
+          "published_at": "2026-12-20T17:15:27Z",
+          "focus_summary": "An eating disorder involves changes in eating patterns that harm a person’s physical, mental or social health and well-being",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.878188Z"
+    },
+    {
+      "event_id": "evt_8638da52a3",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Flossie Wong-Staal: Pioneering HIV/AIDS researcher forgotten in public life",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Flossie Wong",
+        "Staal",
+        "Pioneering",
+        "HIV",
+        "AIDS"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Flossie Wong-Staal was the first scientist to molecularly clone HIV and map its genes, providing the foundational blueprint needed to prove the virus caused AIDS, develop blood tests, and design modern antiretroviral treatments",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Flossie Wong-Staal: Pioneering HIV/AIDS researcher forgotten in public life. Flossie Wong-Staal was the first scientist to molecularly clone HIV and map its genes, providing the foundational blueprint needed to prove the",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Flossie Wong-Staal: Pioneering HIV/AIDS researcher forgotten in public life",
+          "canonical_url": "https://www.thehindu.com/sci-tech/health/flossie-wong-staal-pioneering-hivaids-researcher-forgotten-in-public-life/article71837676.ece",
+          "published_at": "2026-12-20T16:44:31Z",
+          "focus_summary": "Flossie Wong-Staal was the first scientist to molecularly clone HIV and map its genes, providing the foundational blueprint needed to prove the virus caused AIDS, develop blood tests, and design modern antiretroviral treatments",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.878259Z"
+    },
+    {
+      "event_id": "evt_6821c37c8c",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Sarah Peluse presented SASTRA-Ramanujan Award",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Sarah Peluse",
+        "Ramanujan Award"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Sarah Peluse presented SASTRA-Ramanujan Award",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Sarah Peluse presented SASTRA-Ramanujan Award.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Sarah Peluse presented SASTRA-Ramanujan Award",
+          "canonical_url": "https://www.thehindu.com/news/cities/Tiruchirapalli/sarah-peluse-presented-sastra-ramanujan-award/article71837990.ece",
+          "published_at": "2026-12-20T16:18:49Z",
+          "focus_summary": "Sarah Peluse presented SASTRA-Ramanujan Award",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.878314Z"
     },
     {
       "event_id": "evt_0a210301d6",
@@ -5632,7 +5672,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.843257Z"
+      "updated_at": "2026-12-20T17:47:22.874149Z"
     },
     {
       "event_id": "evt_06b9275959",
@@ -5707,7 +5747,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.843442Z"
+      "updated_at": "2026-12-20T17:47:22.874429Z"
     },
     {
       "event_id": "evt_0a2ed5945f",
@@ -5757,111 +5797,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.845788Z"
-    },
-    {
-      "event_id": "evt_d8b3ff39c3",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "SNL",
-        "Chalamet Delivers Passionate",
-        "Anti",
-        "AI",
-        "Speech During",
-        "Goodnights"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. “Hey, I want to say one thing,” Chalamet said while surrounded by the “SNL” cast, musical guest Charli X...",
-          "supporting_source_ids": [
-            "variety_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "variety_ent",
-              "verbatim_quote": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’. Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against arti",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "variety_ent",
-          "source_name": "Variety",
-          "language": "en",
-          "article_title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
-          "canonical_url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
-          "published_at": "2026-12-20T06:07:43Z",
-          "focus_summary": "Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. “Hey, I want to say one thing,” Chalamet said while surrounded by the “SNL” cast, mu...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.844959Z"
-    },
-    {
-      "event_id": "evt_21753e7e4a",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Entertainment",
-        "Avengers",
-        "Doomsday",
-        "Spider",
-        "Man",
-        "Brand New Day"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The Marvel blockbuster has scored the biggest opening day in North American box office history, earning $180 million and surpassing the previous record held by ‘Spider-Man: Brand New Day’",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’. The Marvel blockbuster has scored the biggest opening day in North American box office history, earning",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’",
-          "canonical_url": "https://www.thehindu.com/entertainment/movies/avengers-doomsday-breaks-opening-day-box-office-record-with-180-million-dethrones-spider-man-brand-new-day/article71837678.ece",
-          "published_at": "2026-12-20T09:06:52Z",
-          "focus_summary": "The Marvel blockbuster has scored the biggest opening day in North American box office history, earning $180 million and surpassing the previous record held by ‘Spider-Man: Brand New Day’",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.845932Z"
+      "updated_at": "2026-12-20T17:47:22.877510Z"
     },
     {
       "event_id": "evt_7138ec1bb5",
@@ -5910,7 +5846,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.845982Z"
+      "updated_at": "2026-12-20T17:47:22.877691Z"
     },
     {
       "event_id": "evt_23c8fafc7c",
@@ -5957,7 +5893,135 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.845866Z"
+      "updated_at": "2026-12-20T17:47:22.877616Z"
+    },
+    {
+      "event_id": "evt_25eb7ae0ca",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Punjabi New Wave: Meet the Pindie filmmakers reshaping regional cinema",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Entertainment",
+        "Punjabi New Wave",
+        "Meet",
+        "Pindie"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A neo-realist indie wave, 15 years in the making, is reclaiming the region through a rooted, people-centred cinema",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "Punjabi New Wave: Meet the Pindie filmmakers reshaping regional cinema. A neo-realist indie wave, 15 years in the making, is reclaiming the region through a rooted, people-centred cinema",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "Punjabi New Wave: Meet the Pindie filmmakers reshaping regional cinema",
+          "canonical_url": "https://www.thehindu.com/entertainment/movies/punjabi-new-wave-pindie-filmmakers/article71820836.ece",
+          "published_at": "2026-12-20T02:34:42Z",
+          "focus_summary": "A neo-realist indie wave, 15 years in the making, is reclaiming the region through a rooted, people-centred cinema",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.877763Z"
+    },
+    {
+      "event_id": "evt_27daf5c6ed",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Avengers: Doomsday Smashes Box Office Records With Historic Opening Weekend",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Avengers: Doomsday",
+        "Marvel",
+        "box office",
+        "Spider-Man: Brand New Day",
+        "Disney"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Avengers: Doomsday has broken domestic box office records with a massive opening, surpassing the previous benchmark set by Spider-Man: Brand New Day.",
+          "supporting_source_ids": [
+            "the_hindu_ent",
+            "variety_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’.",
+              "verified": true
+            },
+            {
+              "source_id": "variety_ent",
+              "verbatim_quote": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Opening Revenue Metric",
+          "description": "The Hindu Entertainment highlights the record-breaking $180 million opening-day figures, while Variety focuses on the broader $365 million opening weekend total.",
+          "outlets_involved": [
+            "The Hindu Entertainment",
+            "Variety"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’",
+          "canonical_url": "https://www.thehindu.com/entertainment/movies/avengers-doomsday-breaks-opening-day-box-office-record-with-180-million-dethrones-spider-man-brand-new-day/article71837678.ece",
+          "published_at": "2026-12-20T09:06:52Z",
+          "focus_summary": "Reports on the opening-day box office performance of Avengers: Doomsday.",
+          "unique_detail": "Earned $180 million on its opening day in North America.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "variety_ent",
+          "source_name": "Variety",
+          "language": "en",
+          "article_title": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million",
+          "canonical_url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
+          "published_at": "2026-12-20T16:38:43Z",
+          "focus_summary": "Covers the total weekend box office earnings for Avengers: Doomsday and the launch of Dune 3.",
+          "unique_detail": "Delivered $365 million from 4,020 North American theaters over the weekend.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:46:57.253005Z"
     },
     {
       "event_id": "evt_6ef43f4dbc",
@@ -6007,7 +6071,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.845666Z"
+      "updated_at": "2026-12-20T17:47:22.877338Z"
     },
     {
       "event_id": "evt_0d83546b14",
@@ -6055,7 +6119,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.847761Z"
+      "updated_at": "2026-12-20T17:47:22.880298Z"
     },
     {
       "event_id": "evt_fd8bbb9ec2",
@@ -6107,7 +6171,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.845201Z"
+      "updated_at": "2026-12-20T17:47:22.876930Z"
     },
     {
       "event_id": "evt_86d164017e",
@@ -6154,7 +6218,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.847814Z"
+      "updated_at": "2026-12-20T17:47:22.880365Z"
     },
     {
       "event_id": "evt_77eb620f1a",
@@ -6202,7 +6266,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.847897Z"
+      "updated_at": "2026-12-20T17:47:22.880480Z"
     },
     {
       "event_id": "evt_27770c4ef6",
@@ -6247,54 +6311,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.847964Z"
-    },
-    {
-      "event_id": "evt_01ad0a2f2f",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "A beloved film festival forgets the example it set for itself and others",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "History & Culture"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Disclosure: Scroll Film Editor Nandini Ramnath was a member of one of the selection committees at the International Film Festival of Keralam. Another important film festival concluded on Friday. The similarity of the event to the International Film Festival of India recently h...",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "A beloved film festival forgets the example it set for itself and others. Disclosure: Scroll Film Editor Nandini Ramnath was a member of one of the selection committees at the International Film Festival of Keralam. Anot",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "A beloved film festival forgets the example it set for itself and others",
-          "canonical_url": "https://scroll.in/article/1097853/a-beloved-film-festival-forgets-the-example-it-set-for-itself-and-others?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-20T03:30:00Z",
-          "focus_summary": "Disclosure: Scroll Film Editor Nandini Ramnath was a member of one of the selection committees at the International Film Festival of Keralam. Another important film festival concluded on Friday. The similarity of the event to the International Film Festival...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.847673Z"
+      "updated_at": "2026-12-20T17:47:22.880557Z"
     },
     {
       "event_id": "evt_b6d80fd694",
@@ -6345,33 +6362,32 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.847436Z"
+      "updated_at": "2026-12-20T17:47:22.880182Z"
     },
     {
-      "event_id": "evt_71f5183908",
+      "event_id": "evt_f73b20782a",
       "language": "en",
       "section": "culture",
       "sport_tag": null,
-      "headline": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
+      "headline": "The Gift of Magi | A Christmas shopping edit",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "History & Culture",
-        "Rock",
-        "Golconda Fort",
-        "Hyderabad"
+        "Gift",
+        "Magi",
+        "Christmas"
       ],
       "consensus_brief": [
         {
-          "text": "Participants sensitised to the significance of 2.5-billion-year-old granite formations and their role in groundwater recharge and biodiversity conservation",
+          "text": "From a 24K gold-finished ceramic seed pod to a jade-accented tea set, discover a thoughtful selection for the season",
           "supporting_source_ids": [
-            "the_hindu_nat"
+            "the_hindu_culture"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage. Participants sensitised to the significance of 2.5-billion-year-old granite formations and their role in groundwater recharge and biodiversity conser",
+              "source_id": "the_hindu_culture",
+              "verbatim_quote": "The Gift of Magi | A Christmas shopping edit. From a 24K gold-finished ceramic seed pod to a jade-accented tea set, discover a thoughtful selection for the season",
               "verified": true
             }
           ]
@@ -6381,13 +6397,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
+          "source_id": "the_hindu_culture",
+          "source_name": "The Hindu Culture & Life",
           "language": "en",
-          "article_title": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
-          "canonical_url": "https://www.thehindu.com/news/cities/Hyderabad/rock-walk-at-golconda-fort-highlights-hyderabads-geological-heritage/article71838646.ece",
-          "published_at": "2026-12-20T15:32:19Z",
-          "focus_summary": "Participants sensitised to the significance of 2.5-billion-year-old granite formations and their role in groundwater recharge and biodiversity conservation",
+          "article_title": "The Gift of Magi | A Christmas shopping edit",
+          "canonical_url": "https://www.thehindu.com/life-and-style/homes-and-gardens/the-gift-of-magi-a-christmas-shopping-edit/article71829674.ece",
+          "published_at": "2026-12-19T06:06:44Z",
+          "focus_summary": "From a 24K gold-finished ceramic seed pod to a jade-accented tea set, discover a thoughtful selection for the season",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -6395,7 +6411,56 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.847244Z"
+      "updated_at": "2026-12-20T17:47:22.880620Z"
+    },
+    {
+      "event_id": "evt_ba59a07b06",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "Decking the Christmas tree, the Indian way",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Decking",
+        "Christmas",
+        "India"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A customer in Ernakulam, Keralam, can now decorate their Christmas tree with shola ornaments from West Bengal, zardozi-embroidered stars from Agra and lacquerware reindeer from Karnataka",
+          "supporting_source_ids": [
+            "the_hindu_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_culture",
+              "verbatim_quote": "Decking the Christmas tree, the Indian way. A customer in Ernakulam, Keralam, can now decorate their Christmas tree with shola ornaments from West Bengal, zardozi-embroidered stars from Agra and lacquerware reindeer from",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_culture",
+          "source_name": "The Hindu Culture & Life",
+          "language": "en",
+          "article_title": "Decking the Christmas tree, the Indian way",
+          "canonical_url": "https://www.thehindu.com/life-and-style/homes-and-gardens/decking-the-christmas-tree-the-indian-way/article71826378.ece",
+          "published_at": "2026-12-19T06:04:26Z",
+          "focus_summary": "A customer in Ernakulam, Keralam, can now decorate their Christmas tree with shola ornaments from West Bengal, zardozi-embroidered stars from Agra and lacquerware reindeer from Karnataka",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.880686Z"
     },
     {
       "event_id": "evt_2db14208e6",
@@ -6444,7 +6509,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.848084Z"
+      "updated_at": "2026-12-20T17:47:22.880743Z"
     },
     {
       "event_id": "evt_863d50f63e",
@@ -6494,7 +6559,203 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849271Z"
+      "updated_at": "2026-12-20T17:47:22.882256Z"
+    },
+    {
+      "event_id": "evt_360b2f2ef3",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Safety undermined: on the Chinakuri mine disaster",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Safety",
+        "Chinakuri"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Chinakuri disaster shows India’s coal mines need a major safety upgrade",
+          "supporting_source_ids": [
+            "the_hindu_ed"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ed",
+              "verbatim_quote": "Safety undermined: on the Chinakuri mine disaster. The Chinakuri disaster shows India’s coal mines need a major safety upgrade",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ed",
+          "source_name": "The Hindu Editorial",
+          "language": "en",
+          "article_title": "Safety undermined: on the Chinakuri mine disaster",
+          "canonical_url": "https://www.thehindu.com/opinion/editorial/safety-undermined-on-the-chinakuri-mine-disaster/article71831576.ece",
+          "published_at": "2026-12-19T06:12:20Z",
+          "focus_summary": "The Chinakuri disaster shows India’s coal mines need a major safety upgrade",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.882320Z"
+    },
+    {
+      "event_id": "evt_cd4735b935",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Chile suspends Anglo American copper mine after pollution spill",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Chile",
+        "Anglo American"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
+          "supporting_source_ids": [
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Chile suspends Anglo American copper mine after pollution spill. Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Chile suspends Anglo American copper mine after pollution spill",
+          "canonical_url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-19T21:30:00Z",
+          "focus_summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.880820Z"
+    },
+    {
+      "event_id": "evt_f1e22db722",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Israel",
+        "Gaza",
+        "Geopolitics",
+        "Palestine",
+        "Hamas",
+        "Reuters"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals. Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+          "published_at": "2026-12-20T15:57:23Z",
+          "focus_summary": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.880887Z"
+    },
+    {
+      "event_id": "evt_667c75a107",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://globalvoices.org/wp-content/uploads/2026/12/Confident-Portrait-Against-Colorful-Branded-Backdrop-400x300.webp",
+      "keywords": [
+        "Meet Juliana Kageni",
+        "Yaakunte Language Activist"
+      ],
+      "consensus_brief": [
+        {
+          "text": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Languages Digital Activ...",
+          "supporting_source_ids": [
+            "global_voices"
+          ],
+          "quotes": [
+            {
+              "source_id": "global_voices",
+              "verbatim_quote": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist. African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A pho",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "global_voices",
+          "source_name": "Global Voices",
+          "language": "en",
+          "article_title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+          "canonical_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
+          "published_at": "2026-12-16T06:29:37Z",
+          "focus_summary": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Lan...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T17:47:22.881953Z"
     },
     {
       "event_id": "evt_45736028e9",
@@ -6543,202 +6804,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849369Z"
-    },
-    {
-      "event_id": "evt_360b2f2ef3",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Safety undermined: on the Chinakuri mine disaster",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Safety",
-        "Chinakuri"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The Chinakuri disaster shows India’s coal mines need a major safety upgrade",
-          "supporting_source_ids": [
-            "the_hindu_ed"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ed",
-              "verbatim_quote": "Safety undermined: on the Chinakuri mine disaster. The Chinakuri disaster shows India’s coal mines need a major safety upgrade",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ed",
-          "source_name": "The Hindu Editorial",
-          "language": "en",
-          "article_title": "Safety undermined: on the Chinakuri mine disaster",
-          "canonical_url": "https://www.thehindu.com/opinion/editorial/safety-undermined-on-the-chinakuri-mine-disaster/article71831576.ece",
-          "published_at": "2026-12-19T06:12:20Z",
-          "focus_summary": "The Chinakuri disaster shows India’s coal mines need a major safety upgrade",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849320Z"
-    },
-    {
-      "event_id": "evt_82d24d240f",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Karnataka: Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Environment & Climate",
-        "Karnataka",
-        "Mekedatu",
-        "Hassan",
-        "Sanjay Gubbi"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes at its present locat...",
-          "supporting_source_ids": [
-            "the_hindu_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Karnataka: Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi. Following the National Board for Wildlife granting approval for survey and investigation",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "Karnataka: Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
-          "canonical_url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
-          "published_at": "2026-12-20T15:36:55Z",
-          "focus_summary": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.848030Z"
-    },
-    {
-      "event_id": "evt_cd4735b935",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Chile suspends Anglo American copper mine after pollution spill",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Chile",
-        "Anglo American"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Chile suspends Anglo American copper mine after pollution spill. Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Chile suspends Anglo American copper mine after pollution spill",
-          "canonical_url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-19T21:30:00Z",
-          "focus_summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.848144Z"
-    },
-    {
-      "event_id": "evt_667c75a107",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://globalvoices.org/wp-content/uploads/2026/12/Confident-Portrait-Against-Colorful-Branded-Backdrop-400x300.webp",
-      "keywords": [
-        "Meet Juliana Kageni",
-        "Yaakunte Language Activist"
-      ],
-      "consensus_brief": [
-        {
-          "text": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Languages Digital Activ...",
-          "supporting_source_ids": [
-            "global_voices"
-          ],
-          "quotes": [
-            {
-              "source_id": "global_voices",
-              "verbatim_quote": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist. African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A pho",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "global_voices",
-          "source_name": "Global Voices",
-          "language": "en",
-          "article_title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-          "canonical_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
-          "published_at": "2026-12-16T06:29:37Z",
-          "focus_summary": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Lan...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849055Z"
+      "updated_at": "2026-12-20T17:47:22.882376Z"
     },
     {
       "event_id": "evt_90d3012dcf",
@@ -6787,7 +6853,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849420Z"
+      "updated_at": "2026-12-20T17:47:22.882429Z"
     },
     {
       "event_id": "evt_1253816052",
@@ -6834,7 +6900,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.846637Z"
+      "updated_at": "2026-12-20T17:47:22.879195Z"
     },
     {
       "event_id": "evt_940212b829",
@@ -6910,7 +6976,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.843746Z"
+      "updated_at": "2026-12-20T17:47:22.875321Z"
     },
     {
       "event_id": "evt_fddc35b526",
@@ -6959,7 +7025,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.846370Z"
+      "updated_at": "2026-12-20T17:47:22.878876Z"
     },
     {
       "event_id": "evt_6c8a3d6f3a",
@@ -7006,7 +7072,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.846153Z"
+      "updated_at": "2026-12-20T17:47:22.878561Z"
     },
     {
       "event_id": "evt_0c5d16367c",
@@ -7053,7 +7119,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.846869Z"
+      "updated_at": "2026-12-20T17:47:22.879522Z"
     },
     {
       "event_id": "evt_575c19a732",
@@ -7100,7 +7166,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.847121Z"
+      "updated_at": "2026-12-20T17:47:22.879855Z"
     },
     {
       "event_id": "evt_0baa37af7c",
@@ -7172,7 +7238,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.843944Z"
+      "updated_at": "2026-12-20T17:47:22.875590Z"
     },
     {
       "event_id": "evt_cd67d38c88",
@@ -7220,7 +7286,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.844102Z"
+      "updated_at": "2026-12-20T17:47:22.875818Z"
     },
     {
       "event_id": "evt_92ef0a2497",
@@ -7268,7 +7334,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849908Z"
+      "updated_at": "2026-12-20T17:47:22.882622Z"
     },
     {
       "event_id": "evt_52e1dde8fb",
@@ -7315,7 +7381,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849815Z"
+      "updated_at": "2026-12-20T17:47:22.882510Z"
     },
     {
       "event_id": "evt_8221e6c908",
@@ -7363,7 +7429,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.849982Z"
+      "updated_at": "2026-12-20T17:47:22.882704Z"
     },
     {
       "event_id": "evt_d9435b160c",
@@ -7410,7 +7476,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.850052Z"
+      "updated_at": "2026-12-20T17:47:22.882851Z"
     },
     {
       "event_id": "evt_4ab7311402",
@@ -7455,7 +7521,204 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.850120Z"
+      "updated_at": "2026-12-20T17:47:22.882947Z"
+    },
+    {
+      "event_id": "evt_82d24d240f",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Karnataka: Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Environment & Climate",
+        "Karnataka",
+        "Mekedatu",
+        "Hassan",
+        "Sanjay Gubbi"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes at its present locat...",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Karnataka: Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi. Following the National Board for Wildlife granting approval for survey and investigation",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Karnataka: Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
+          "canonical_url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
+          "published_at": "2026-12-20T15:36:55Z",
+          "focus_summary": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T15:47:32.848030Z"
+    },
+    {
+      "event_id": "evt_71f5183908",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "History & Culture",
+        "Rock",
+        "Golconda Fort",
+        "Hyderabad"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Participants sensitised to the significance of 2.5-billion-year-old granite formations and their role in groundwater recharge and biodiversity conservation",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage. Participants sensitised to the significance of 2.5-billion-year-old granite formations and their role in groundwater recharge and biodiversity conser",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Rock walk at Golconda Fort highlights Hyderabad’s geological heritage",
+          "canonical_url": "https://www.thehindu.com/news/cities/Hyderabad/rock-walk-at-golconda-fort-highlights-hyderabads-geological-heritage/article71838646.ece",
+          "published_at": "2026-12-20T15:32:19Z",
+          "focus_summary": "Participants sensitised to the significance of 2.5-billion-year-old granite formations and their role in groundwater recharge and biodiversity conservation",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T15:47:32.847244Z"
+    },
+    {
+      "event_id": "evt_88e9c53194",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Seventh Visakha Organic Mela 2026 from December 25",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Seventh Visakha Organic",
+        "Mela",
+        "December"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Flagging off a Beach Walk organised as a curtain-raiser to the seventh edition of Visakha Organic Mela, Mr. Bagchi urged citizens to support the mela, scheduled to be held at the Andhra University Engineering College Grounds from December 25 to 28.",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Seventh Visakha Organic Mela 2026 from December 25. Flagging off a Beach Walk organised as a curtain-raiser to the seventh edition of Visakha Organic Mela, Mr. Bagchi urged citizens to support the mela, scheduled to be h",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Seventh Visakha Organic Mela 2026 from December 25",
+          "canonical_url": "https://www.thehindu.com/news/cities/Visakhapatnam/seventh-visakha-organic-mela-2026-from-december-25/article71838005.ece",
+          "published_at": "2026-12-20T15:04:03Z",
+          "focus_summary": "Flagging off a Beach Walk organised as a curtain-raiser to the seventh edition of Visakha Organic Mela, Mr. Bagchi urged citizens to support the mela, scheduled to be held at the Andhra University Engineering College Grounds from December 25 to 28.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T15:47:32.845569Z"
+    },
+    {
+      "event_id": "evt_28aa326e2c",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Doctors discuss symptoms, diagnosis and management of thyroid disorders",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Doctors"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of timely evaluation and appropriate treatment",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Doctors discuss symptoms, diagnosis and management of thyroid disorders. Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of ti",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Doctors discuss symptoms, diagnosis and management of thyroid disorders",
+          "canonical_url": "https://www.thehindu.com/news/national/tamil-nadu/doctors-discuss-symptoms-diagnosis-and-management-of-thyroid-disorders/article71837772.ece",
+          "published_at": "2026-12-20T14:07:21Z",
+          "focus_summary": "Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of timely evaluation and appropriate treatment",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T15:47:32.845620Z"
     },
     {
       "event_id": "evt_176334225e",
@@ -7641,6 +7904,57 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T14:13:10.538771Z"
+    },
+    {
+      "event_id": "evt_04ca490834",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Watch: Nipah outbreak, new TB vaccine candidate, children’s digital safety and more | Ep.64 | Health Wrap",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Nipah",
+        "TB",
+        "Ep",
+        "Health Wrap",
+        "Health Wrap Episode"
+      ],
+      "consensus_brief": [
+        {
+          "text": "In Episode 64 of Health Wrap by The Hindu, Ramya Kannan, Health Editor, and Zubeda Hamid, Senior Assistant Editor, discuss this week’s health developments. The episode covers the Nipah outbreak in Telangana and the public health response, plans for Phase 3 clinical trials of a...",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Watch: Nipah outbreak, new TB vaccine candidate, children’s digital safety and more | Ep.64 | Health Wrap. In Episode 64 of Health Wrap by The Hindu, Ramya Kannan, Health Editor, and Zubeda Hamid, Senior Assistant Editor",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Watch: Nipah outbreak, new TB vaccine candidate, children’s digital safety and more | Ep.64 | Health Wrap",
+          "canonical_url": "https://www.thehindu.com/videos/shows/watch-nipah-outbreak-new-tb-vaccine-candidate-childrens-digital-safety-and-more-ep64-health-wrap/article71835259.ece",
+          "published_at": "2026-12-20T10:30:30Z",
+          "focus_summary": "In Episode 64 of Health Wrap by The Hindu, Ramya Kannan, Health Editor, and Zubeda Hamid, Senior Assistant Editor, discuss this week’s health developments. The episode covers the Nipah outbreak in Telangana and the public health response, plans for Phase 3...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T15:47:32.844302Z"
     },
     {
       "event_id": "evt_15ee484447",
@@ -7853,6 +8167,58 @@
       "updated_at": "2026-12-20T09:47:17.935863Z"
     },
     {
+      "event_id": "evt_21753e7e4a",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Entertainment",
+        "Avengers",
+        "Doomsday",
+        "Spider",
+        "Man",
+        "Brand New Day"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Marvel blockbuster has scored the biggest opening day in North American box office history, earning $180 million and surpassing the previous record held by ‘Spider-Man: Brand New Day’",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’. The Marvel blockbuster has scored the biggest opening day in North American box office history, earning",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’",
+          "canonical_url": "https://www.thehindu.com/entertainment/movies/avengers-doomsday-breaks-opening-day-box-office-record-with-180-million-dethrones-spider-man-brand-new-day/article71837678.ece",
+          "published_at": "2026-12-20T09:06:52Z",
+          "focus_summary": "The Marvel blockbuster has scored the biggest opening day in North American box office history, earning $180 million and surpassing the previous record held by ‘Spider-Man: Brand New Day’",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T15:47:32.845932Z"
+    },
+    {
       "event_id": "evt_33a918287b",
       "language": "en",
       "section": "sci_tech",
@@ -8001,6 +8367,58 @@
       "updated_at": "2026-12-20T06:47:44.846249Z"
     },
     {
+      "event_id": "evt_d8b3ff39c3",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "SNL",
+        "Chalamet Delivers Passionate",
+        "Anti",
+        "AI",
+        "Speech During",
+        "Goodnights"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. “Hey, I want to say one thing,” Chalamet said while surrounded by the “SNL” cast, musical guest Charli X...",
+          "supporting_source_ids": [
+            "variety_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "variety_ent",
+              "verbatim_quote": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’. Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against arti",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "variety_ent",
+          "source_name": "Variety",
+          "language": "en",
+          "article_title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+          "canonical_url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/",
+          "published_at": "2026-12-20T06:07:43Z",
+          "focus_summary": "Timothée Chalamet closed out his latest “Saturday Night Live” hosting gig with a surprise rally against artificial intelligence and demand for guardrails on the technology. “Hey, I want to say one thing,” Chalamet said while surrounded by the “SNL” cast, mu...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T15:47:32.844959Z"
+    },
+    {
       "event_id": "evt_e912a08074",
       "language": "en",
       "section": "environment_climate",
@@ -8141,30 +8559,27 @@
       "updated_at": "2026-12-20T06:47:44.843247Z"
     },
     {
-      "event_id": "evt_25eb7ae0ca",
+      "event_id": "evt_01ad0a2f2f",
       "language": "en",
-      "section": "entertainment",
+      "section": "culture",
       "sport_tag": null,
-      "headline": "Punjabi New Wave: Meet the Pindie filmmakers reshaping regional cinema",
+      "headline": "A beloved film festival forgets the example it set for itself and others",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Entertainment",
-        "Punjabi New Wave",
-        "Meet",
-        "Pindie"
+        "History & Culture"
       ],
       "consensus_brief": [
         {
-          "text": "A neo-realist indie wave, 15 years in the making, is reclaiming the region through a rooted, people-centred cinema",
+          "text": "Disclosure: Scroll Film Editor Nandini Ramnath was a member of one of the selection committees at the International Film Festival of Keralam. Another important film festival concluded on Friday. The similarity of the event to the International Film Festival of India recently h...",
           "supporting_source_ids": [
-            "the_hindu_ent"
+            "scroll_in"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "Punjabi New Wave: Meet the Pindie filmmakers reshaping regional cinema. A neo-realist indie wave, 15 years in the making, is reclaiming the region through a rooted, people-centred cinema",
+              "source_id": "scroll_in",
+              "verbatim_quote": "A beloved film festival forgets the example it set for itself and others. Disclosure: Scroll Film Editor Nandini Ramnath was a member of one of the selection committees at the International Film Festival of Keralam. Anot",
               "verified": true
             }
           ]
@@ -8174,13 +8589,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
           "language": "en",
-          "article_title": "Punjabi New Wave: Meet the Pindie filmmakers reshaping regional cinema",
-          "canonical_url": "https://www.thehindu.com/entertainment/movies/punjabi-new-wave-pindie-filmmakers/article71820836.ece",
-          "published_at": "2026-12-20T02:34:42Z",
-          "focus_summary": "A neo-realist indie wave, 15 years in the making, is reclaiming the region through a rooted, people-centred cinema",
+          "article_title": "A beloved film festival forgets the example it set for itself and others",
+          "canonical_url": "https://scroll.in/article/1097853/a-beloved-film-festival-forgets-the-example-it-set-for-itself-and-others?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-20T03:30:00Z",
+          "focus_summary": "Disclosure: Scroll Film Editor Nandini Ramnath was a member of one of the selection committees at the International Film Festival of Keralam. Another important film festival concluded on Friday. The similarity of the event to the International Film Festival...",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -8188,7 +8603,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T09:48:14.743854Z"
+      "updated_at": "2026-12-20T15:47:32.847673Z"
     },
     {
       "event_id": "evt_dca654e6f9",
@@ -8634,109 +9049,6 @@
       "updated_at": "2026-12-20T00:47:33.698648Z"
     },
     {
-      "event_id": "evt_f4d88b38e6",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Army Divers Deployed as Flooding Hampers Chinakuri Mine Rescue Following Blast That Killed 42",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Chinakuri Mine",
-        "Army Divers",
-        "Asansol Mine Rescue"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The death toll in the Chinakuri mine disaster has reached 42, with search and rescue operations severely hampered by waterlogging and flooded underground passages.",
-          "supporting_source_ids": [
-            "the_hindu_nat",
-            "bbc_india",
-            "ndtv_optin",
-            "ht_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Army divers join Chinakuri search operation; toll remains at 42.",
-              "verified": true
-            },
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "India mine blast toll rises to 42 as search for missing workers continues.",
-              "verified": true
-            },
-            {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "Waterlogging Hampers Asansol Mine Rescue, Army Divers Deployed.",
-              "verified": true
-            },
-            {
-              "source_id": "ht_optin",
-              "verbatim_quote": "Chinakuri rescue efforts hit: Army divers deployed as mine ‘totally flooded’; DNA analysis to begin on Sunday.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "Army divers join Chinakuri search operation; toll remains at 42",
-          "canonical_url": "https://www.thehindu.com/news/national/west-bengal/army-divers-to-join-chinakuri-search-operation-toll-remains-at-42/article71835834.ece",
-          "published_at": "2026-12-19T19:01:30Z",
-          "focus_summary": "Details the handover of bodies, recovery status, and the surrender of three individuals including the director of the mine operator before a court.",
-          "unique_detail": "34 bodies handed over for post-mortem, eight bodies located, and three individuals surrendered before the court.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "India mine blast toll rises to 42 as search for missing workers continues",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T06:13:25Z",
-          "focus_summary": "Reports on the rising death toll and the ongoing questions regarding the exact number of workers inside the mine during the blast.",
-          "unique_detail": "Highlights questions regarding how many workers were inside the mine when the explosion occurred.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "Waterlogging Hampers Asansol Mine Rescue, Army Divers Deployed",
-          "canonical_url": "https://www.ndtv.com/india-news/waterlogging-hampers-asansol-mine-rescue-army-divers-deployed-12487914#publisher=newsstand",
-          "published_at": "2026-12-19T18:42:37Z",
-          "focus_summary": "Focuses on the challenges of waterlogging and the deployment of army divers into the flooded section of the mine.",
-          "unique_detail": "Two divers were sent into the flooded section of the mine on Saturday evening.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "ht_optin",
-          "source_name": "Hindustan Times (Opt-In)",
-          "language": "en",
-          "article_title": "Chinakuri rescue efforts hit: Army divers deployed as mine ‘totally flooded’; DNA analysis to begin on Sunday",
-          "canonical_url": "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html",
-          "published_at": "2026-12-19T15:57:37Z",
-          "focus_summary": "Highlights the total flooding of the mine, upcoming DNA analysis, and legal actions including warrants issued against additional persons.",
-          "unique_detail": "DNA analysis to begin on Sunday and warrants issued against three more persons following the initial FIR.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T19:38:48.555481Z"
-    },
-    {
       "event_id": "evt_0fb6bac86d",
       "language": "en",
       "section": "entertainment",
@@ -8959,74 +9271,6 @@
       "updated_at": "2026-12-20T00:47:33.699855Z"
     },
     {
-      "event_id": "evt_e775c2b249",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Five Arrested in Leh for Poaching Protected Himalayan Ibex Following Police Raids",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Ladakh Police",
-        "Himalayan ibex",
-        "Nerak village",
-        "Leh"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Police in Ladakh arrested five individuals following the alleged poaching of a protected Himalayan ibex, recovering meat, a rifle, and animal parts during the investigation.",
-          "supporting_source_ids": [
-            "the_hindu_scitech",
-            "toi_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Police in Ladakh arrest five over poaching Himalayan ibex; rifle, meat seized.",
-              "verified": true
-            },
-            {
-              "source_id": "toi_optin",
-              "verbatim_quote": "5 held in Leh for Himalayan ibex poaching.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "Police in Ladakh arrest five over poaching Himalayan ibex; rifle, meat seized",
-          "canonical_url": "https://www.thehindu.com/news/national/ladakh/police-in-ladakh-arrest-five-over-poaching-himalayan-ibex-rifle-meatseized/article71835637.ece",
-          "published_at": "2026-12-19T16:07:20Z",
-          "focus_summary": "Reports on the arrest of five people in Ladakh for poaching a Himalayan ibex and the ongoing investigation into ballistic details and individual roles.",
-          "unique_detail": "Investigation is specifically probing the ballistic specifications of the seized rifle and the alleged involvement of a hotel associate.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "toi_optin",
-          "source_name": "Times of India (Opt-In)",
-          "language": "en",
-          "article_title": "5 held in Leh for Himalayan ibex poaching",
-          "canonical_url": "https://timesofindia.indiatimes.com/india/5-held-in-leh-for-himalayan-ibex-poaching/articleshow/136883515.cms",
-          "published_at": "2026-12-19T18:22:57Z",
-          "focus_summary": "Details the sequence of the operation in Leh, starting from a vehicle interception carrying meat to a raid at a Yulchung house.",
-          "unique_detail": "Officers stopped a vehicle early Friday based on a tip, leading them to a Yulchung house where the ibex's head and limbs were discovered.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T19:39:17.633249Z"
-    },
-    {
       "event_id": "evt_4e1bc634df",
       "language": "en",
       "section": "entertainment",
@@ -9072,83 +9316,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T06:47:44.846021Z"
-    },
-    {
-      "event_id": "evt_21e1c84e23",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Rampaging Tusker That Killed Four Workers in Kodagu Captured After 21-Hour Operation",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Karnataka",
-        "Kodagu",
-        "Dubare elephant camp",
-        "Forest Department"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A tusker responsible for the deaths of four individuals in Kodagu has been successfully captured and transferred to the Dubare elephant camp.",
-          "supporting_source_ids": [
-            "the_hindu_scitech",
-            "toi_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Karnataka: Tusker that killed four persons in Kodagu captured, moved to Dubare elephant camp.",
-              "verified": true
-            },
-            {
-              "source_id": "toi_optin",
-              "verbatim_quote": "Forest teams captured the elephant Saturday after a 21-hour search using drones, veterinary specialists and kumki elephants.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Investigation into the incident",
-          "description": "The Hindu mentions that Ramalinga Reddy ordered a detailed investigation due to questions surrounding the circumstances, whereas Times of India details specific operational factors like musth and missed warnings.",
-          "outlets_involved": [
-            "The Hindu Sci-Tech",
-            "Times of India (Opt-In)"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "Karnataka: Tusker that killed four persons in Kodagu captured, moved to Dubare elephant camp",
-          "canonical_url": "https://www.thehindu.com/news/national/karnataka/tusker-that-killed-four-persons-in-kodagu-in-karnataka-captured-moved-to-dubare-elephant-camp/article71834192.ece",
-          "published_at": "2026-12-19T15:50:48Z",
-          "focus_summary": "Reports the capture and relocation of the tusker to Dubare elephant camp and notes an official investigation has been ordered.",
-          "unique_detail": "Ramalinga Reddy directed Forest Department officials and the police to conduct a detailed investigation into the circumstances.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "toi_optin",
-          "source_name": "Times of India (Opt-In)",
-          "language": "en",
-          "article_title": "Karnataka tusker that killed 4 workers captured after 21-hour operation; what next?",
-          "canonical_url": "https://timesofindia.indiatimes.com/city/bengaluru/drones-kumki-elephants-and-vets-tracked-a-rogue-tusker-through-the-night-in-karnataka-after-21-hours-the-elephant-that-killed-four-workers-in-kodagu-was-tranquilised-and-secured-the-harder-question-is-how-to-protect-workers-now/articleshow/136882272.cms",
-          "published_at": "2026-12-19T17:50:48Z",
-          "focus_summary": "Provides details on the 21-hour operation, the casualties during the coffee harvest, and potential factors like musth.",
-          "unique_detail": "The elephant travelled more than 10 kilometres, injured two additional people, and workers missed warnings while traveling from distant areas.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T19:39:20.276416Z"
     },
     {
       "event_id": "evt_4b473e60f5",
@@ -9357,54 +9524,6 @@
       "updated_at": "2026-12-20T06:47:44.838150Z"
     },
     {
-      "event_id": "evt_de97b13349",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Draft",
-        "NCPCR"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
-          "supporting_source_ids": [
-            "the_hindu_scitech"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR. The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by any",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
-          "canonical_url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
-          "published_at": "2026-12-19T17:16:38Z",
-          "focus_summary": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T06:47:44.842800Z"
-    },
-    {
       "event_id": "evt_fe367f0fb5",
       "language": "en",
       "section": "war_peace",
@@ -9579,56 +9698,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T04:27:02.346911Z"
-    },
-    {
-      "event_id": "evt_f13f967782",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Israel",
-        "Gaza",
-        "Geopolitics",
-        "Eisenkot"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there for \"a very long time\".",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'. A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces woul",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-          "canonical_url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
-          "published_at": "2026-12-19T14:15:42Z",
-          "focus_summary": "A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there for \"a very long time\".",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T03:47:49.105662Z"
     },
     {
       "event_id": "evt_32f7bc32ec",
@@ -9826,104 +9895,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T09:47:39.266894Z"
-    },
-    {
-      "event_id": "evt_f73b20782a",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "The Gift of Magi | A Christmas shopping edit",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Gift",
-        "Magi",
-        "Christmas"
-      ],
-      "consensus_brief": [
-        {
-          "text": "From a 24K gold-finished ceramic seed pod to a jade-accented tea set, discover a thoughtful selection for the season",
-          "supporting_source_ids": [
-            "the_hindu_culture"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_culture",
-              "verbatim_quote": "The Gift of Magi | A Christmas shopping edit. From a 24K gold-finished ceramic seed pod to a jade-accented tea set, discover a thoughtful selection for the season",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_culture",
-          "source_name": "The Hindu Culture & Life",
-          "language": "en",
-          "article_title": "The Gift of Magi | A Christmas shopping edit",
-          "canonical_url": "https://www.thehindu.com/life-and-style/homes-and-gardens/the-gift-of-magi-a-christmas-shopping-edit/article71829674.ece",
-          "published_at": "2026-12-19T06:06:44Z",
-          "focus_summary": "From a 24K gold-finished ceramic seed pod to a jade-accented tea set, discover a thoughtful selection for the season",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T14:13:10.546398Z"
-    },
-    {
-      "event_id": "evt_ba59a07b06",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "Decking the Christmas tree, the Indian way",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Decking",
-        "Christmas",
-        "India"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A customer in Ernakulam, Keralam, can now decorate their Christmas tree with shola ornaments from West Bengal, zardozi-embroidered stars from Agra and lacquerware reindeer from Karnataka",
-          "supporting_source_ids": [
-            "the_hindu_culture"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_culture",
-              "verbatim_quote": "Decking the Christmas tree, the Indian way. A customer in Ernakulam, Keralam, can now decorate their Christmas tree with shola ornaments from West Bengal, zardozi-embroidered stars from Agra and lacquerware reindeer from",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_culture",
-          "source_name": "The Hindu Culture & Life",
-          "language": "en",
-          "article_title": "Decking the Christmas tree, the Indian way",
-          "canonical_url": "https://www.thehindu.com/life-and-style/homes-and-gardens/decking-the-christmas-tree-the-indian-way/article71826378.ece",
-          "published_at": "2026-12-19T06:04:26Z",
-          "focus_summary": "A customer in Ernakulam, Keralam, can now decorate their Christmas tree with shola ornaments from West Bengal, zardozi-embroidered stars from Agra and lacquerware reindeer from Karnataka",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T00:47:33.702486Z"
     },
     {
       "event_id": "evt_df8ed70f56",
