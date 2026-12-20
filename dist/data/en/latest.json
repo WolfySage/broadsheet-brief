@@ -1,53 +1,71 @@
 {
   "language": "en",
   "direction": "ltr",
-  "generated_at": "2026-12-20T19:55:03.667442Z",
+  "generated_at": "2026-12-20T23:16:47.577725Z",
   "story_count": 149,
   "stories": [
     {
-      "event_id": "evt_1d7e354387",
+      "event_id": "evt_e0572a1217",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "At least 12 dead in Ecuador after catastrophic flash flooding and heavy rains driven by El Niño",
+      "headline": "One Dead and Several Injured After Gunfire Erupts Following Mass Hezbollah Protest in Beirut",
       "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Ecuador",
-        "El Niño",
-        "San Vicente",
-        "Daniel Noboa"
+        "Hezbollah",
+        "Beirut",
+        "Lebanon",
+        "anti-government protest"
       ],
       "consensus_brief": [
         {
-          "text": "Catastrophic rains and flash flooding fueled by El Niño have resulted in at least 12 deaths across Ecuador, particularly affecting coastal regions such as San Vicente and Manta.",
+          "text": "Tens of thousands of Hezbollah supporters staged a massive anti-government protest in central Beirut, leading to gunfire that left at least one person dead and multiple others injured.",
           "supporting_source_ids": [
-            "guardian_world",
-            "skynews_optin"
+            "dw_en",
+            "france24_en",
+            "aljazeera_en"
           ],
           "quotes": [
             {
-              "source_id": "guardian_world",
-              "verbatim_quote": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño.",
+              "source_id": "dw_en",
+              "verbatim_quote": "One person was reportedly killed and several were injured after gunfire at the end of the rally.",
               "verified": true
             },
             {
-              "source_id": "skynews_optin",
-              "verbatim_quote": "Flash flooding fuelled by powerful El Nino kills 12 in Ecuador.",
+              "source_id": "france24_en",
+              "verbatim_quote": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
               "verified": true
             }
           ]
         },
         {
-          "text": "Rescue operations are underway in the severely impacted coastal town of San Vicente in the western province of Manabí following continuous downpours and destroyed communities.",
+          "text": "The major demonstration highlights escalating tensions and a severe power struggle as the Iran-backed militant group resists government moves to disarm it.",
           "supporting_source_ids": [
-            "guardian_world"
+            "dw_en",
+            "bbc_world",
+            "npr_news"
           ],
           "quotes": [
             {
-              "source_id": "guardian_world",
-              "verbatim_quote": "Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said.",
+              "source_id": "dw_en",
+              "verbatim_quote": "The Iran-backed group is resisting government moves to disarm it.",
+              "verified": true
+            },
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+              "verified": true
+            },
+            {
+              "source_id": "npr_news",
+              "verbatim_quote": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
               "verified": true
             }
           ]
@@ -57,14 +75,62 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "guardian_world",
-          "source_name": "The Guardian",
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
           "language": "en",
-          "article_title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-          "canonical_url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-          "published_at": "2026-12-19T18:33:08Z",
-          "focus_summary": "Details the casualties and destruction in Ecuador, noting 9 deaths in San Vicente and 3 in Manta due to El Niño-fueled rains.",
-          "unique_detail": "Mentions statements from Ecuador's president, Daniel Noboa, and specifics on overflowing streams and homes swept away in Manabí province.",
+          "article_title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+          "canonical_url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-20T15:40:00Z",
+          "focus_summary": "Reports on the anti-government protest in Beirut and the subsequent gunfire that left one dead and several injured, noting Hezbollah's resistance to government disarmament efforts.",
+          "unique_detail": "Explicitly mentions that the group is resisting government moves to disarm it.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+          "canonical_url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+          "published_at": "2026-12-20T15:37:00Z",
+          "focus_summary": "Covers the shooting targeting Hezbollah supporters returning from the mass protest against authorities in Beirut on Sunday.",
+          "unique_detail": "Specifies that the shots were fired at supporters returning from the mass protest.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T17:57:08Z",
+          "focus_summary": "Highlights the scale of the demonstration in central Beirut amid heightened tensions with the state.",
+          "unique_detail": "Notes that the protest comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Beirut shooting leaves one person dead after Hezbollah rally",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+          "published_at": "2026-12-20T19:32:57Z",
+          "focus_summary": "Reports on the fatal shooting in Beirut following the mass rally organized by Hezbollah supporters.",
+          "unique_detail": "States that gunfire erupted after the mass rally leaving many others wounded alongside the fatality.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "npr_news",
+          "source_name": "NPR",
+          "language": "en",
+          "article_title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "canonical_url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+          "published_at": "2026-12-20T13:41:34Z",
+          "focus_summary": "Details the large-scale demonstrations in Beirut amid an intensifying power struggle between Hezbollah and the Lebanese government.",
+          "unique_detail": "Mentions that these are the group's largest anti-government demonstrations in weeks.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -72,18 +138,117 @@
           "source_id": "skynews_optin",
           "source_name": "Sky News World (Opt-In)",
           "language": "en",
-          "article_title": "Flash flooding fuelled by powerful El Nino kills 12 in Ecuador",
-          "canonical_url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015",
-          "published_at": "2026-12-20T10:18:00Z",
-          "focus_summary": "Reports briefly on the flash flooding and death toll in Ecuador caused by a powerful El Nino.",
-          "unique_detail": "Includes a photo reference highlighting rescue efforts following flooding in Manta.",
+          "article_title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
+          "canonical_url": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
+          "published_at": "2026-12-20T17:57:00Z",
+          "focus_summary": "Reports on the casualties resulting from gunfire after the pro-Hezbollah rally in Lebanon.",
+          "unique_detail": "Notes the demonstrators rallied under the specific slogan 'In Defence of Existence'.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:53:52.092470Z"
+      "updated_at": "2026-12-20T23:14:25.181810Z"
+    },
+    {
+      "event_id": "evt_90161dff88",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "India mine blast toll rises to 42 as search for missing workers continues",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "Bengal",
+        "CCTV"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
+          "supporting_source_ids": [
+            "bbc_india"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_india",
+              "verbatim_quote": "India mine blast toll rises to 42 as search for missing workers continues. The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The West Bengal Police has arrested two persons for allegedly destroying evidence after a blast at an underground coal mine in Paschim Bardhaman district on December 13 killed 42 workers, reported PTI. The explosion had occurred at the Chinakuri No 3 colliery in the Sodepur ar...",
+          "supporting_source_ids": [
+            "scroll_in"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "Bengal mine blast: Two arrested for allegedly destroying CCTV cameras, hiding documents. The West Bengal Police has arrested two persons for allegedly destroying evidence after a blast at an underground coal mine in Pasc",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Indian mine blast death toll rises to 50 as rescue enters final phase. Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_india",
+          "source_name": "BBC News India",
+          "language": "en",
+          "article_title": "India mine blast toll rises to 42 as search for missing workers continues",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T06:13:25Z",
+          "focus_summary": "The disaster has also raised questions about how many workers were inside the mine when the explosion occurred.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Bengal mine blast: Two arrested for allegedly destroying CCTV cameras, hiding documents",
+          "canonical_url": "https://scroll.in/latest/1097871/bengal-mine-blast-two-arrested-for-allegedly-destroying-cctv-cameras-hiding-documents?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-20T10:38:35Z",
+          "focus_summary": "The West Bengal Police has arrested two persons for allegedly destroying evidence after a blast at an underground coal mine in Paschim Bardhaman district on December 13 killed 42 workers, reported PTI. The explosion had occurred at the Chinakuri No 3 collie...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+          "published_at": "2026-12-20T22:28:58Z",
+          "focus_summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:14:00.758723Z"
     },
     {
       "event_id": "evt_fb137130e9",
@@ -211,122 +376,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T19:53:15.542257Z"
-    },
-    {
-      "event_id": "evt_42f9e9d230",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "Israeli Prime Minister Gadi Eisenkot Vows No Surrender Amid Violent Protests Led by Benjamin Netanyahu Supporters",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Gadi Eisenkot",
-        "Benjamin Netanyahu",
-        "Tel Aviv",
-        "Israel Protests"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Thousands of demonstrators gathered in Tel Aviv for major anti-government protests organized by supporters of former Prime Minister Benjamin Netanyahu against current Prime Minister Gadi Eisenkot.",
-          "supporting_source_ids": [
-            "dw_en",
-            "npr_news"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot.",
-              "verified": true
-            },
-            {
-              "source_id": "npr_news",
-              "verbatim_quote": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Prime Minister Gadi Eisenkot responded to the escalating unrest by stating that his government will not surrender to violence.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "will not surrender",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Authorities' warnings regarding protest safety",
-          "description": "NPR specifically reported that authorities stepped up warnings against protest violence targeting Arab citizens, while other outlets focused purely on the political opposition and highway blockades.",
-          "outlets_involved": [
-            "npr_news",
-            "dw_en",
-            "bbc_world",
-            "aljazeera_en"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
-          "canonical_url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-20T15:15:00Z",
-          "focus_summary": "Covers Netanyahu supporters demanding Eisenkot's removal and the PM's refusal to surrender to violence.",
-          "unique_detail": "Explicitly quotes Prime Minister Gadi Eisenkot stating he 'will not surrender' to violence.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
-          "language": "en",
-          "article_title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T11:14:22Z",
-          "focus_summary": "Reports on the violent turns in Israeli protests following calls from former Prime Minister Benjamin Netanyahu.",
-          "unique_detail": "Highlights that the protests turned violent following calls from Benjamin Netanyahu.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-          "published_at": "2026-12-20T18:25:29Z",
-          "focus_summary": "Details the intensification of protests with over 7,000 demonstrators blocking Tel Aviv's Ayalon highway.",
-          "unique_detail": "Provides the specific estimate that over 7,000 protestors blocked Tel Aviv's Ayalon highway.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "npr_news",
-          "source_name": "NPR",
-          "language": "en",
-          "article_title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "canonical_url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-          "published_at": "2026-12-20T06:27:11Z",
-          "focus_summary": "Describes the largest anti-government rally yet since Eisenkot took office, featuring highway blockades and bonfires.",
-          "unique_detail": "Mentions that authorities stepped up warnings against protest violence targeting Arab citizens.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:53:19.182176Z"
     },
     {
       "event_id": "evt_e18318f681",
@@ -1127,6 +1176,87 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T12:46:39.579653Z"
+    },
+    {
+      "event_id": "evt_1d7e354387",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "At least 12 dead in Ecuador after catastrophic flash flooding and heavy rains driven by El Niño",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Ecuador",
+        "El Niño",
+        "San Vicente",
+        "Daniel Noboa"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Catastrophic rains and flash flooding fueled by El Niño have resulted in at least 12 deaths across Ecuador, particularly affecting coastal regions such as San Vicente and Manta.",
+          "supporting_source_ids": [
+            "guardian_world",
+            "skynews_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño.",
+              "verified": true
+            },
+            {
+              "source_id": "skynews_optin",
+              "verbatim_quote": "Flash flooding fuelled by powerful El Nino kills 12 in Ecuador.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Rescue operations are underway in the severely impacted coastal town of San Vicente in the western province of Manabí following continuous downpours and destroyed communities.",
+          "supporting_source_ids": [
+            "guardian_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "guardian_world",
+          "source_name": "The Guardian",
+          "language": "en",
+          "article_title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+          "canonical_url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+          "published_at": "2026-12-19T18:33:08Z",
+          "focus_summary": "Details the casualties and destruction in Ecuador, noting 9 deaths in San Vicente and 3 in Manta due to El Niño-fueled rains.",
+          "unique_detail": "Mentions statements from Ecuador's president, Daniel Noboa, and specifics on overflowing streams and homes swept away in Manabí province.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "Flash flooding fuelled by powerful El Nino kills 12 in Ecuador",
+          "canonical_url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015",
+          "published_at": "2026-12-20T10:18:00Z",
+          "focus_summary": "Reports briefly on the flash flooding and death toll in Ecuador caused by a powerful El Nino.",
+          "unique_detail": "Includes a photo reference highlighting rescue efforts following flooding in Manta.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T19:53:52.092470Z"
     },
     {
       "event_id": "evt_e0d0d3e1da",
@@ -4286,120 +4416,42 @@
       "updated_at": "2026-12-18T12:47:48.080987Z"
     },
     {
-      "event_id": "evt_bcba88c54a",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "Yung DSA Wins Bigg Boss 20 Amid Fan Backlash and Controversy",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Yung DSA",
-        "Bigg Boss 20",
-        "Qazi Touqeer",
-        "Reality TV"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Yung DSA has won the reality show Bigg Boss 20, defeating runner-up Qazi Touqeer and claiming the Rs 50 lakh prize money.",
-          "supporting_source_ids": [
-            "toi_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "toi_optin",
-              "verbatim_quote": "Yung DSA won Bigg Boss 20, defeating Qazi Touqeer and taking home Rs 50 lakh.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "The victory sparked immediate outrage among fans of Qazi Touqeer, who criticized the result.",
-          "supporting_source_ids": [
-            "indiatoday_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "indiatoday_optin",
-              "verbatim_quote": "Biggest robbery in Bigg Boss history Qazi Touqeers fans slam Yung DSAs win",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Fan Reaction to the Winner",
-          "description": "While Times of India focuses on Yung DSA's journey and prize, India Today highlights the intense fan backlash calling the result a robbery.",
-          "outlets_involved": [
-            "Times of India (Opt-In)",
-            "India Today (Opt-In)"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "toi_optin",
-          "source_name": "Times of India (Opt-In)",
-          "language": "en",
-          "article_title": "'Bigg Boss 20' winner: Yung DSA lifts the trophy; takes home Rs 50 lakh prize money",
-          "canonical_url": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-winner-yung-dsa-lifts-the-trophy-takes-home-rs-50-lakh-prize-money/articleshow/136903538.cms",
-          "published_at": "2026-12-20T18:47:33Z",
-          "focus_summary": "Details Yung DSA's victory in Bigg Boss 20, the Rs 50 lakh prize, and in-house dynamics involving friendships and rule-breaking.",
-          "unique_detail": "Mention of Yung DSA's friendship shifts, money troubles, and rule-breaking admission regarding Samiksha.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "indiatoday_optin",
-          "source_name": "India Today (Opt-In)",
-          "language": "en",
-          "article_title": "'Biggest robbery in Bigg Boss history': Qazi Touqeer's fans slam Yung DSA's win",
-          "canonical_url": "https://www.indiatoday.in/entertainment/television/story/biggest-robbery-in-bigg-boss-history-qazi-touqeers-fans-slam-yung-dsas-bigg-boss-20-win-3065570-2026-12-21?utm_source=rss",
-          "published_at": "2026-12-20T19:28:53Z",
-          "focus_summary": "Reports on the immediate fan reaction and controversy surrounding the grand finale outcome.",
-          "unique_detail": "Quotes fans labeling the outcome as the 'biggest robbery in Bigg Boss history'.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:53:27.321890Z"
-    },
-    {
       "event_id": "evt_e8f865ffab",
       "language": "en",
       "section": "sports",
       "sport_tag": "cricket",
-      "headline": "India Under-19 Women's Cricket Team Refuses Trophy From ACC Chief Mohsin Naqvi After Asia Cup Win",
+      "headline": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "India Under-19 Women",
+        "India",
         "Asia Cup",
-        "Mohsin Naqvi",
-        "BCCI"
+        "Mohsin Naqvi"
       ],
       "consensus_brief": [
         {
-          "text": "The India Under-19 women's cricket team refused to receive the trophy from ACC chief Mohsin Naqvi following their Asia Cup victory, adhering to BCCI protocol regarding the Pakistan Interior Minister.",
+          "text": "The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief, who is also Pakistan’s Interior Minister",
           "supporting_source_ids": [
-            "the_hindu_sport",
-            "indiatoday_optin"
+            "the_hindu_sport"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_sport",
-              "verbatim_quote": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi.",
+              "verbatim_quote": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi. The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief,",
               "verified": true
-            },
+            }
+          ]
+        },
+        {
+          "text": "India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
+          "supporting_source_ids": [
+            "indiatoday_optin"
+          ],
+          "quotes": [
             {
               "source_id": "indiatoday_optin",
-              "verbatim_quote": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophy.",
+              "verbatim_quote": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophy. India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
               "verified": true
             }
           ]
@@ -4415,8 +4467,8 @@
           "article_title": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
           "canonical_url": "https://www.thehindu.com/sport/cricket/asia-cup-india-u-19-cricket-womens-team-refuses-to-receive-trophy-from-mohsin-naqvi/article71838766.ece",
           "published_at": "2026-12-20T15:28:37Z",
-          "focus_summary": "Reported that the Bhavika Ahire-led team followed BCCI's unwritten rule of not accepting awards or shaking hands with the ACC chief, who also serves as Pakistan's Interior Minister.",
-          "unique_detail": "Mentioned team captain Bhavika Ahire and the specific unwritten rule of the BCCI.",
+          "focus_summary": "The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief, who is also Pakistan’s Interior Minister",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4427,146 +4479,15 @@
           "article_title": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophy",
           "canonical_url": "https://www.indiatoday.in/sports/cricket/story/mohsin-naqvi-india-snub-u19-womens-asia-cup-final-bcci-3065429-2026-12-20?utm_source=rss",
           "published_at": "2026-12-20T12:53:05Z",
-          "focus_summary": "Highlighted that the India women's team snubbed Mohsin Naqvi and celebrated their U19 Asia Cup win without the trophy.",
-          "unique_detail": "Focused on the celebration occurring without the physical trophy.",
+          "focus_summary": "India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:01.740409Z"
-    },
-    {
-      "event_id": "evt_4c197a6f1c",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India",
-        "Gill",
-        "Kohli",
-        "Didn"
-      ],
-      "consensus_brief": [
-        {
-          "text": "India's captain has indicated that the players in the squad for the Test series against Australia are unlikely to play the ODIs against Zimbabwe",
-          "supporting_source_ids": [
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli. India's captain has indicated that the players in the squad for the Test series against Australia are unlikely to play the ODIs against",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-20T05:30:15Z",
-          "focus_summary": "India's captain has indicated that the players in the squad for the Test series against Australia are unlikely to play the ODIs against Zimbabwe",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.897784Z"
-    },
-    {
-      "event_id": "evt_9d00e3567e",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Bank of Maharashtra Reverses BCCI Funds Following Major Cyberattack Involving 1113 Transactions",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Bank of Maharashtra",
-        "BCCI",
-        "Cyberattack",
-        "Online Banking"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A cyberattack on the Bank of Maharashtra resulted in unauthorized debits totaling ₹3.92 crore from the BCCI's account, which the bank successfully reversed.",
-          "supporting_source_ids": [
-            "livemint_nat",
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "livemint_nat",
-              "verbatim_quote": "A cyberattack on Bank of Maharashtra caused losses of about ₹92.54 crore, including ₹3.92 crore taken from the BCCI, which the bank later reversed.",
-              "verified": true
-            },
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "The bank reversed the entire ₹3.92 crore debited from the board's account during the incident, says BCCI secretary",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Police investigations revealed that attackers exploited online banking roles and OTPs to execute numerous transactions across dozens of banks.",
-          "supporting_source_ids": [
-            "livemint_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "livemint_nat",
-              "verbatim_quote": "Police say attackers manipulated online banking roles and OTPs to carry out 1,113 transactions across 57 banks.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "livemint_nat",
-          "source_name": "LiveMint",
-          "language": "en",
-          "article_title": "Bank of Maharashtra reverses BCCI’s ₹3.5 crore: Weak 'maker-checker' system exploited? What police revealed",
-          "canonical_url": "https://www.livemint.com/news/india/bank-of-maharashtra-reverses-bcci-s-rs-3-5-crore-weak-maker-checker-system-exploited-what-police-revealed-11797762175774.html",
-          "published_at": "2026-12-20T10:33:32Z",
-          "focus_summary": "Details the overall ₹92.54 crore cyberattack on Bank of Maharashtra, the ₹3.92 crore impact on the BCCI, and the police findings regarding manipulated online banking roles and OTPs.",
-          "unique_detail": "Attackers carried out 1,113 transactions across 57 banks by exploiting the maker-checker system.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "No loss to BCCI after Bank of Maharashtra cyberattack: Saikia",
-          "canonical_url": "https://www.thehindu.com/news/national/no-loss-to-bcci-after-bank-of-maharashtra-cyberattack-saikia/article71838337.ece",
-          "published_at": "2026-12-20T14:13:34Z",
-          "focus_summary": "Reports on the statement from the BCCI secretary confirming that the board suffered no financial loss from the incident.",
-          "unique_detail": "Explicitly confirmed by BCCI secretary Saikia that the entire debited amount was reversed.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:53:59.016879Z"
+      "updated_at": "2026-12-20T23:14:54.970153Z"
     },
     {
       "event_id": "evt_0cdc4aa32d",
@@ -4614,31 +4535,33 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.899123Z"
+      "updated_at": "2026-12-20T23:14:54.973324Z"
     },
     {
-      "event_id": "evt_e3d47ba899",
+      "event_id": "evt_17382a3177",
       "language": "en",
       "section": "sports",
-      "sport_tag": "football",
-      "headline": "AIFF has a shortfall of ₹51.8 crore, says new chief Praful",
+      "sport_tag": "cricket",
+      "headline": "Gill Hints Test-Bound Players May Miss Zimbabwe ODIs for Australia Preparatory Camp",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "AIFF",
-        "Praful"
+        "Shubman Gill",
+        "Virat Kohli",
+        "Australia Test Series",
+        "Zimbabwe ODIs"
       ],
       "consensus_brief": [
         {
-          "text": "He says the governing body may seek the assistance of the Asian Football Confederation, FIFA and the Indian government regarding the impending dues",
+          "text": "India's captain Shubman Gill indicated that players selected for the Test series against Australia are unlikely to participate in the upcoming ODI series against Zimbabwe, as they prepare for a preparatory camp in January.",
           "supporting_source_ids": [
-            "the_hindu_sport"
+            "espncricinfo"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "AIFF has a shortfall of ₹51.8 crore, says new chief Praful. He says the governing body may seek the assistance of the Asian Football Confederation, FIFA and the Indian government regarding the impending dues",
+              "source_id": "espncricinfo",
+              "verbatim_quote": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli.",
               "verified": true
             }
           ]
@@ -4651,25 +4574,37 @@
           "source_id": "the_hindu_sport",
           "source_name": "The Hindu Sport",
           "language": "en",
-          "article_title": "AIFF has a shortfall of ₹51.8 crore, says new chief Praful",
-          "canonical_url": "https://www.thehindu.com/sport/football/has-a-shortfall-of-518-crore-says-new-chief-praful/article71838597.ece",
-          "published_at": "2026-12-20T15:04:13Z",
-          "focus_summary": "He says the governing body may seek the assistance of the Asian Football Confederation, FIFA and the Indian government regarding the impending dues",
-          "unique_detail": null,
+          "article_title": "Gill hints at Test-bound players missing Zimbabwe ODIs for Australia preparatory camp in January",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/gill-hints-at-test-bound-players-missing-zimbabwe-odis-for-australia-preparatory-camp-in-january/article71839197.ece",
+          "published_at": "2026-12-20T21:55:43Z",
+          "focus_summary": "Gill hints at Test-bound players skipping Zimbabwe ODIs and praises Virat Kohli's adaptability and century.",
+          "unique_detail": "Mentioned Virat Kohli's unbeaten 107 in the third ODI and his ability to control the chase.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-20T05:30:15Z",
+          "focus_summary": "Report on Gill's remarks regarding the partnership with Kohli and the likelihood of Test squad members missing the Zimbabwe ODIs.",
+          "unique_detail": "Quoted Gill expressing his intent not to give the opposition a sniff at winning during the partnership.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.899191Z"
+      "updated_at": "2026-12-20T23:14:04.026052Z"
     },
     {
-      "event_id": "evt_5296c1da95",
+      "event_id": "evt_223221458d",
       "language": "en",
       "section": "sports",
       "sport_tag": "football",
-      "headline": "Manchester United Bottom of Premier League Table After Arsenal Defeat as Manchester City Closes Gap",
+      "headline": "Manchester United Bottom of Premier League Table After Arsenal Defeat",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
@@ -4677,31 +4612,11 @@
         "Manchester United",
         "Arsenal",
         "Premier League",
-        "Manchester City",
-        "Erling Haaland"
+        "Mauricio Pochettino"
       ],
       "consensus_brief": [
         {
-          "text": "Manchester United has fallen to the bottom of the Premier League table following a defeat against Arsenal.",
-          "supporting_source_ids": [
-            "aljazeera_en",
-            "abc_au_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Manchester United go bottom of Premier League table after defeat to Arsenal.",
-              "verified": true
-            },
-            {
-              "source_id": "abc_au_world",
-              "verbatim_quote": "Manchester United are bottom of the EPL after a loss to Arsenal.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Arsenal defeated Manchester United 3-2 to secure a six-point lead at the top of the league standings.",
+          "text": "Arsenal defeated Manchester United 3-2, extending their lead at the top of the Premier League table to six points.",
           "supporting_source_ids": [
             "aljazeera_en"
           ],
@@ -4712,19 +4627,22 @@
               "verified": true
             }
           ]
-        }
-      ],
-      "divergences": [
+        },
         {
-          "topic": "Manchester City's performance and standings",
-          "description": "BBC Sport highlights Manchester City's 2-1 victory over Hull City with two goals from Erling Haaland to move within three points of Arsenal, while Al Jazeera and ABC focus primarily on Manchester United's position at the bottom.",
-          "outlets_involved": [
-            "bbc_sport",
-            "aljazeera_en",
-            "abc_au_world"
+          "text": "The defeat leaves Manchester United at the bottom of the Premier League table, spending Christmas Day at the bottom of the top flight for the first time since 1936.",
+          "supporting_source_ids": [
+            "bbc_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_sport",
+              "verbatim_quote": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary.",
+              "verified": true
+            }
           ]
         }
       ],
+      "divergences": [],
       "timeline_updates": [],
       "sources": [
         {
@@ -4734,20 +4652,20 @@
           "article_title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
           "canonical_url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
           "published_at": "2026-12-20T18:33:17Z",
-          "focus_summary": "Reports on Arsenal's 3-2 victory over Manchester United, pushing United to the bottom of the Premier League and giving Arsenal a six-point lead.",
-          "unique_detail": "Mentions the exact 3-2 scoreline and Arsenal's six-point lead at the top.",
+          "focus_summary": "Covers Manchester United dropping to the bottom of the table following a 3-2 defeat against Arsenal.",
+          "unique_detail": "Mentions that the loss gives Arsenal a six-point lead at the top of the league.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
         {
-          "source_id": "abc_au_world",
-          "source_name": "ABC News (Australia)",
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
           "language": "en",
-          "article_title": "Man United to spend Christmas at the bottom of the Premier League",
-          "canonical_url": "https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522",
-          "published_at": "2026-12-20T19:30:27Z",
-          "focus_summary": "Covers Manchester United's relegation to the bottom of the Premier League ahead of Christmas following their loss to Arsenal.",
-          "unique_detail": "Notes that Manchester United will spend Christmas at the bottom of the league.",
+          "article_title": "Manchester United hit rock bottom as Arsenal maintain lead",
+          "canonical_url": "https://www.thehindu.com/sport/football/manchester-united-hit-rock-bottom-as-arsenal-maintain-lead/article71839194.ece",
+          "published_at": "2026-12-20T21:05:41Z",
+          "focus_summary": "Reports on Manchester United hitting rock bottom while Arsenal maintains their lead.",
+          "unique_detail": "Lists goalscorers Christos Tzolis, Piero Hincapie, and Kai Havertz, and notes the lead is over Manchester City.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4755,167 +4673,57 @@
           "source_id": "bbc_sport",
           "source_name": "BBC Sport",
           "language": "en",
-          "article_title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-          "canonical_url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T20:00:18Z",
-          "focus_summary": "Details Manchester City's 2-1 win over Hull City driven by Erling Haaland's two goals, closing the gap to leaders Arsenal.",
-          "unique_detail": "Highlights Erling Haaland scoring either side of half-time and City's second win in two months.",
+          "article_title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+          "canonical_url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T21:04:39Z",
+          "focus_summary": "Focuses on manager Mauricio Pochettino's reaction to the defeat and relegation fears.",
+          "unique_detail": "Highlights that Manchester United will spend Christmas Day at the bottom of the top flight for the first time since 1936.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:53:24.617965Z"
+      "updated_at": "2026-12-20T23:14:36.684789Z"
     },
     {
-      "event_id": "evt_5908332673",
+      "event_id": "evt_3ced0e42a5",
       "language": "en",
       "section": "sports",
       "sport_tag": "general_sport",
-      "headline": "Root expects 'response' from South Africa after first-Test thumping",
+      "headline": "England Crush South Africa by 218 Runs in First Test to Take Series Lead",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Root",
-        "South Africa",
-        "Test",
         "England",
-        "SA"
+        "South Africa",
+        "Joe Root",
+        "Test Cricket",
+        "Wanderers Stadium"
       ],
       "consensus_brief": [
         {
-          "text": "England skipper vows to keep his team grounded after 218-run victory at the Wanderers gives tourists 1-0 series lead",
+          "text": "England defeated South Africa by 218 runs in the first Test match, securing a 1-0 lead in the series.",
           "supporting_source_ids": [
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "Root expects 'response' from South Africa after first-Test thumping. England skipper vows to keep his team grounded after 218-run victory at the Wanderers gives tourists 1-0 series lead",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
-          "supporting_source_ids": [
+            "the_hindu_sport",
+            "espncricinfo",
             "bbc_sport"
           ],
           "quotes": [
             {
-              "source_id": "bbc_sport",
-              "verbatim_quote": "England still 'miles off' despite SA win - Root. England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "Root expects 'response' from South Africa after first-Test thumping",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567827.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-20T15:52:36Z",
-          "focus_summary": "England skipper vows to keep his team grounded after 218-run victory at the Wanderers gives tourists 1-0 series lead",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_sport",
-          "source_name": "BBC Sport",
-          "language": "en",
-          "article_title": "England still 'miles off' despite SA win - Root",
-          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T17:47:56Z",
-          "focus_summary": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.618691Z"
-    },
-    {
-      "event_id": "evt_3e0bfec182",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Baker becomes IPL's most expensive England player",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Baker",
-        "IPL",
-        "England"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-          "supporting_source_ids": [
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "Baker becomes IPL's most expensive England player. Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "Baker becomes IPL's most expensive England player",
-          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T09:14:47Z",
-          "focus_summary": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.898994Z"
-    },
-    {
-      "event_id": "evt_44b1129d9c",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "Middle-order issues and fielding lapses real concern for India",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India",
-        "Middle"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The top three of Rohit, Gill and Kohli were on song in the three-match series against the Islanders",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
               "source_id": "the_hindu_sport",
-              "verbatim_quote": "Middle-order issues and fielding lapses real concern for India. The top three of Rohit, Gill and Kohli were on song in the three-match series against the Islanders",
+              "verbatim_quote": "Patient England crush South Africa by 218 runs in first Test.",
+              "verified": true
+            },
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "England skipper vows to keep his team grounded after 218-run victory at the Wanderers gives tourists 1-0 series lead",
+              "verified": true
+            },
+            {
+              "source_id": "bbc_sport",
+              "verbatim_quote": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
               "verified": true
             }
           ]
@@ -4928,10 +4736,109 @@
           "source_id": "the_hindu_sport",
           "source_name": "The Hindu Sport",
           "language": "en",
-          "article_title": "Middle-order issues and fielding lapses real concern for India",
-          "canonical_url": "https://www.thehindu.com/sport/cricket/middle-order-issues-and-fielding-lapses-real-concern-for-india/article71838312.ece",
-          "published_at": "2026-12-20T16:51:03Z",
-          "focus_summary": "The top three of Rohit, Gill and Kohli were on song in the three-match series against the Islanders",
+          "article_title": "Patient England crush South Africa by 218 runs in first Test",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/patient-england-crush-south-africa-by-218-runs-in-first-test/article71839195.ece",
+          "published_at": "2026-12-20T21:05:39Z",
+          "focus_summary": "Covers the match outcome, noting England's 218-run victory and the collapse of South Africa's last five wickets for 30 runs after Temba Bavuma's dismissal.",
+          "unique_detail": "Mentions that South African captain Temba Bavuma was dismissed for 81 one ball before the tea break.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "Root expects 'response' from South Africa after first-Test thumping",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567827.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-20T15:52:36Z",
+          "focus_summary": "Focuses on Joe Root's reaction to the massive victory and his expectation of a strong response from South Africa.",
+          "unique_detail": "Highlights that the win at the Wanderers gives the touring team a 1-0 series lead.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_sport",
+          "source_name": "BBC Sport",
+          "language": "en",
+          "article_title": "England still 'miles off' despite SA win - Root",
+          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T17:47:56Z",
+          "focus_summary": "Reports on Joe Root's cautious assessment of the team's performance despite the win in Johannesburg.",
+          "unique_detail": "Quotes Root stating that England are still 'miles off' despite the impressive victory.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:14:40.367621Z"
+    },
+    {
+      "event_id": "evt_0a93b8a9fc",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Bank",
+        "Maharashtra",
+        "BCCI",
+        "Weak"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The police are examining the technical aspects of the cyber intrusion, including its source, with the assistance of ethical hackers and technical experts.",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts. The police are examining the technical aspects of the cyber intrusion, including its source, with the assistance of ethical",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "A cyberattack on Bank of Maharashtra caused losses of about ₹92.54 crore, including ₹3.92 crore taken from the BCCI, which the bank later reversed. Police say attackers manipulated online banking roles and OTPs to carry out 1,113 transactions across 57 banks. The investigation...",
+          "supporting_source_ids": [
+            "livemint_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "Bank of Maharashtra reverses BCCI’s ₹3.5 crore: Weak 'maker-checker' system exploited? What police revealed. A cyberattack on Bank of Maharashtra caused losses of about ₹92.54 crore, including ₹3.92 crore taken from the",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts",
+          "canonical_url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
+          "published_at": "2026-12-20T18:46:46Z",
+          "focus_summary": "The police are examining the technical aspects of the cyber intrusion, including its source, with the assistance of ethical hackers and technical experts.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
+          "language": "en",
+          "article_title": "Bank of Maharashtra reverses BCCI’s ₹3.5 crore: Weak 'maker-checker' system exploited? What police revealed",
+          "canonical_url": "https://www.livemint.com/news/india/bank-of-maharashtra-reverses-bcci-s-rs-3-5-crore-weak-maker-checker-system-exploited-what-police-revealed-11797762175774.html",
+          "published_at": "2026-12-20T10:33:32Z",
+          "focus_summary": "A cyberattack on Bank of Maharashtra caused losses of about ₹92.54 crore, including ₹3.92 crore taken from the BCCI, which the bank later reversed. Police say attackers manipulated online banking roles and OTPs to carry out 1,113 transactions across 57 bank...",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -4939,7 +4846,153 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.899062Z"
+      "updated_at": "2026-12-20T23:14:54.969994Z"
+    },
+    {
+      "event_id": "evt_5713a6fd14",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "football",
+      "headline": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Ipswich",
+        "Neil",
+        "Brighton"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth game without a win ends Gary O'Neil's time in charge at Ipswich Town.",
+          "supporting_source_ids": [
+            "bbc_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_sport",
+              "verbatim_quote": "Brighton dismantle Ipswich to bring O'Neil's reign to an end. A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth ga",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_sport",
+          "source_name": "BBC Sport",
+          "language": "en",
+          "article_title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+          "canonical_url": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T20:02:26Z",
+          "focus_summary": "A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth game without a win ends Gary O'Neil's time in charge at Ipswich Town.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:14:54.972324Z"
+    },
+    {
+      "event_id": "evt_3192606932",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "India backed in-form spinners after finding Newlands pitch dry: Shafali",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "Newlands",
+        "Shafali"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Powered by a commanding batting display on Saturday, India piled up a mammoth 366 for five",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "India backed in-form spinners after finding Newlands pitch dry: Shafali. Powered by a commanding batting display on Saturday, India piled up a mammoth 366 for five",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "India backed in-form spinners after finding Newlands pitch dry: Shafali",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/india-backed-in-form-spinners-after-finding-newlands-pitch-dry-shafali/article71839196.ece",
+          "published_at": "2026-12-20T21:35:41Z",
+          "focus_summary": "Powered by a commanding batting display on Saturday, India piled up a mammoth 366 for five",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:14:54.973116Z"
+    },
+    {
+      "event_id": "evt_45dfeaf03d",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "athletics",
+      "headline": "Nikhat edges Preeti in gold medal bout",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Nikhat",
+        "Preeti"
+      ],
+      "consensus_brief": [
+        {
+          "text": "In the 51 kg final, reigning 48 kg World champion Minakshi Hooda managed to beat Commonwealth Games gold medallist Sakshi Chaudhary 3-2 in an even tighter affair",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Nikhat edges Preeti in gold medal bout. In the 51 kg final, reigning 48 kg World champion Minakshi Hooda managed to beat Commonwealth Games gold medallist Sakshi Chaudhary 3-2 in an even tighter affair",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "Nikhat edges Preeti in gold medal bout",
+          "canonical_url": "https://www.thehindu.com/sport/nikhat-edges-preeti-in-gold-medal-bout/article71838081.ece",
+          "published_at": "2026-12-20T20:55:39Z",
+          "focus_summary": "In the 51 kg final, reigning 48 kg World champion Minakshi Hooda managed to beat Commonwealth Games gold medallist Sakshi Chaudhary 3-2 in an even tighter affair",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:14:54.973181Z"
     },
     {
       "event_id": "evt_48d066bab8",
@@ -4989,7 +5042,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.904680Z"
+      "updated_at": "2026-12-20T23:14:54.978416Z"
     },
     {
       "event_id": "evt_77f7a12646",
@@ -5040,56 +5093,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.904607Z"
-    },
-    {
-      "event_id": "evt_28bf436d8f",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "War & Peace",
-        "Ebola",
-        "DRC"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
-          "supporting_source_ids": [
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC. The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-          "published_at": "2026-12-20T17:39:17Z",
-          "focus_summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.904526Z"
+      "updated_at": "2026-12-20T23:14:54.978319Z"
     },
     {
       "event_id": "evt_89d6c095e5",
@@ -5139,120 +5143,45 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.904438Z"
-    },
-    {
-      "event_id": "evt_41d4d8d116",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "SpaceX aims again for double catch on Starship rocket launch",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Starship",
-        "Here",
-        "Florida's Space Coast"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
-          "supporting_source_ids": [
-            "the_hindu_scitech"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "SpaceX aims again for double catch on Starship rocket launch. Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a laun",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend. SpaceX rolled Starship's stai...",
-          "supporting_source_ids": [
-            "ars_technica"
-          ],
-          "quotes": [
-            {
-              "source_id": "ars_technica",
-              "verbatim_quote": "Here's the roadmap for Starship's first flight from Florida's Space Coast. A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rock",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "SpaceX aims again for double catch on Starship rocket launch",
-          "canonical_url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
-          "published_at": "2026-12-20T12:07:13Z",
-          "focus_summary": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "language": "en",
-          "article_title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-          "canonical_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-          "published_at": "2026-12-18T21:06:44Z",
-          "focus_summary": "A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend. SpaceX ro...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.896416Z"
+      "updated_at": "2026-12-20T23:14:54.978214Z"
     },
     {
       "event_id": "evt_5fdc45bead",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "Astronauts Celebrate Holidays Aboard International Space Station While Orbiting Earth",
+      "headline": "A Colorful View from the International Space Station",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
       "keywords": [
-        "International Space Station",
-        "NASA",
-        "Jessica Watkins",
-        "Southeast Asia"
+        "Space Station Festivities",
+        "Colorful View",
+        "International Space Station"
       ],
       "consensus_brief": [
         {
-          "text": "Astronauts aboard the International Space Station recently posed for a festive holiday portrait.",
-          "supporting_source_ids": [
-            "nasa_breaking"
-          ],
-          "quotes": [
-            {
-              "source_id": "nasa_breaking",
-              "verbatim_quote": "Space Station Festivities. NASA NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Photographs captured from the space station also highlight the illuminated view of cities and fishing boats across Southeast Asia.",
+          "text": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
           "supporting_source_ids": [
             "nasa_iotd"
           ],
           "quotes": [
             {
               "source_id": "nasa_iotd",
-              "verbatim_quote": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
+              "verbatim_quote": "A Colorful View from the International Space Station. The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited abov",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "NASA NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+          "supporting_source_ids": [
+            "nasa_breaking"
+          ],
+          "quotes": [
+            {
+              "source_id": "nasa_breaking",
+              "verbatim_quote": "Space Station Festivities. NASA NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the Internat",
               "verified": true
             }
           ]
@@ -5268,8 +5197,8 @@
           "article_title": "A Colorful View from the International Space Station",
           "canonical_url": "https://www.nasa.gov/image-detail/iss075e0292191/",
           "published_at": "2026-12-09T18:52:00Z",
-          "focus_summary": "A long-exposure photograph from the International Space Station capturing the lights of fishing boats and cities in Southeast Asia.",
-          "unique_detail": "Features a long exposure image showcasing the glowing cities and fishing boats of Southeast Asia from orbit.",
+          "focus_summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5280,15 +5209,15 @@
           "article_title": "Space Station Festivities",
           "canonical_url": "https://www.nasa.gov/image-article/space-station-festivities/",
           "published_at": "2026-12-18T17:10:13Z",
-          "focus_summary": "NASA and international astronauts gathered in the Unity module for a holiday portrait in December 2026.",
-          "unique_detail": "Names specific crew members including Jessica Watkins, Luke Delaney, Joshua Kutryk, and Anil Menon.",
+          "focus_summary": "NASA NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credi...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:53:49.855197Z"
+      "updated_at": "2026-12-20T23:14:51.427276Z"
     },
     {
       "event_id": "evt_9baa89a758",
@@ -5339,7 +5268,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.898454Z"
+      "updated_at": "2026-12-20T23:14:54.972081Z"
     },
     {
       "event_id": "evt_5d00d789cd",
@@ -5386,7 +5315,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.901728Z"
+      "updated_at": "2026-12-20T23:14:54.972908Z"
     },
     {
       "event_id": "evt_4e8d600ba3",
@@ -5433,7 +5362,144 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.901809Z"
+      "updated_at": "2026-12-20T23:14:54.972989Z"
+    },
+    {
+      "event_id": "evt_b4248203e7",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Measure the brain, don’t judge the mind",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Measure"
+      ],
+      "consensus_brief": [
+        {
+          "text": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Measure the brain, don’t judge the mind. While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Measure the brain, don’t judge the mind",
+          "canonical_url": "https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece",
+          "published_at": "2026-12-20T19:08:40Z",
+          "focus_summary": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:14:54.972824Z"
+    },
+    {
+      "event_id": "evt_7098ad5f1c",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "SpaceX Prepares New Starship Launch and Propellant Tests While Managing Previous Mission Updates",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "SpaceX",
+        "Starship rocket",
+        "Super Heavy booster",
+        "Elon Musk",
+        "Kennedy Space Center"
+      ],
+      "consensus_brief": [
+        {
+          "text": "SpaceX is conducting preparations and testing for its Starship rocket across multiple locations, including Texas and Florida.",
+          "supporting_source_ids": [
+            "the_hindu_scitech",
+            "ars_technica"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "SpaceX aims again for double catch on Starship rocket launch.",
+              "verified": true
+            },
+            {
+              "source_id": "ars_technica",
+              "verbatim_quote": "A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Launch Status and Operations",
+          "description": "While Ars Technica reports on propellant-loading tests and pad activations in Florida, India Today reports that a Starship Super Heavy launch was aborted minutes before liftoff.",
+          "outlets_involved": [
+            "ars_technica",
+            "indiatoday_optin"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "SpaceX aims again for double catch on Starship rocket launch",
+          "canonical_url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+          "published_at": "2026-12-20T12:07:13Z",
+          "focus_summary": "Focuses on SpaceX's ongoing attempts at rocket catches and previous upper stage milestones in south Texas.",
+          "unique_detail": "Highlights the first-ever catch of a rocket upper stage by mechanical arms above a launch tower.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "language": "en",
+          "article_title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "canonical_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "published_at": "2026-12-18T21:06:44Z",
+          "focus_summary": "Covers the roadmap and testing for Starship's upcoming operations from Florida's Space Coast and Launch Complex 39A.",
+          "unique_detail": "Details the installation of the 23-story-tall Super Heavy booster and cryogenic propellant testing involving 8 million pounds of methane and liquid oxygen.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
+          "language": "en",
+          "article_title": "Elon Musk's SpaceX aborts Starship Super Heavy launch minutes before liftoff",
+          "canonical_url": "https://www.indiatoday.in/science/story/spacex-starship-flight-16-live-stream-elon-musks-double-catch-bid-24-starlink-v3-satellite-deployment-3065551-2026-12-21?utm_source=rss",
+          "published_at": "2026-12-20T20:00:23Z",
+          "focus_summary": "Reports on the sudden abort of a Starship Super Heavy launch shortly before liftoff.",
+          "unique_detail": "Notes that the launch was aborted minutes before liftoff.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:13:57.935227Z"
     },
     {
       "event_id": "evt_fb8a0de9ab",
@@ -5509,44 +5575,33 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.896650Z"
+      "updated_at": "2026-12-20T23:14:51.608296Z"
     },
     {
       "event_id": "evt_187a44f964",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
+      "headline": "Ancient Penis Worm Genomes Reveal Remarkable Evolutionary Continuity Spanning 500 Million Years",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "History & Culture",
-        "Ancient"
+        "Priapulus caudatus",
+        "Cambrian explosion",
+        "Carl Linnaeus",
+        "animal evolution"
       ],
       "consensus_brief": [
         {
-          "text": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists because of their unmist...",
+          "text": "Researchers have conducted the first complete chromosome-level genome sequencing of priapulid species, known colloquially as penis worms, providing new insights into 500 million years of evolution.",
           "supporting_source_ids": [
             "guardian_science"
           ],
           "quotes": [
             {
               "source_id": "guardian_science",
-              "verbatim_quote": "What the 500m-year-old ‘penis worm’ reveals about the tree of life. Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes drive evolutionary in...",
-          "supporting_source_ids": [
-            "sciencedaily_env"
-          ],
-          "quotes": [
-            {
-              "source_id": "sciencedaily_env",
-              "verbatim_quote": "Ancient “penis worms” hold genetic secrets from the dawn of animal life. Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 mill",
+              "verbatim_quote": "The first complete chromosome-level sequencing of genomes of two priapulid species – originally named by the Swedish biologist Carl Linnaeus after the Greek god of fertility – has revealed remarkable continuity in the worms’ evolution.",
               "verified": true
             }
           ]
@@ -5562,8 +5617,8 @@
           "article_title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
           "canonical_url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
           "published_at": "2026-12-16T19:11:48Z",
-          "focus_summary": "Research brings fresh insights into Priapulus caudatus, which have kept their ancestral blueprint since the Cambrian explosion Lurking in the mud at the bottom of the sea, a handful of species of marine worm were named “penis worms” by early taxonomists bec...",
-          "unique_detail": null,
+          "focus_summary": "Details the first complete chromosome-level genome sequencing of two priapulid species and their connection to the tree of life.",
+          "unique_detail": "Mentions that the species were originally named by Swedish biologist Carl Linnaeus after the Greek god of fertility.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5574,139 +5629,15 @@
           "article_title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
           "canonical_url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
           "published_at": "2026-12-17T11:43:09Z",
-          "focus_summary": "Ancient marine worms with remarkably well-preserved genomes are helping scientists uncover the secrets of animal evolution stretching back 540 million years. A surprising discovery hidden in their DNA challenges long-held beliefs about how genetic changes d...",
-          "unique_detail": null,
+          "focus_summary": "Explores how ancient marine worms with well-preserved genomes help scientists uncover animal evolution secrets dating back 540 million years.",
+          "unique_detail": "Notes that a surprising DNA discovery challenges long-held beliefs about how genetic changes drive evolutionary innovation.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.896886Z"
-    },
-    {
-      "event_id": "evt_b4248203e7",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Measure the brain, don’t judge the mind",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Measure"
-      ],
-      "consensus_brief": [
-        {
-          "text": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision",
-          "supporting_source_ids": [
-            "the_hindu_scitech"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Measure the brain, don’t judge the mind. While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "Measure the brain, don’t judge the mind",
-          "canonical_url": "https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece",
-          "published_at": "2026-12-20T19:08:40Z",
-          "focus_summary": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.901643Z"
-    },
-    {
-      "event_id": "evt_0a210301d6",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "US",
-        "Dunesday",
-        "Fans",
-        "Avengers",
-        "Dune",
-        "Letterboxd"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-          "supporting_source_ids": [
-            "bbc_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_ent",
-              "verbatim_quote": "US fans enjoy 'Dunesday' as blockbuster films released on same day. The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune: Part Three, two blockbusters-to-be sharing a prime release date Some weekends at the AMC Empire in Times Square, one of the highest-grossing movie theaters in the US, th...",
-          "supporting_source_ids": [
-            "guardian_culture"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_culture",
-              "verbatim_quote": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’. On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_ent",
-          "source_name": "BBC Entertainment & Arts",
-          "language": "en",
-          "article_title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T14:21:37Z",
-          "focus_summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "guardian_culture",
-          "source_name": "The Guardian Culture",
-          "language": "en",
-          "article_title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
-          "canonical_url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
-          "published_at": "2026-12-18T13:36:46Z",
-          "focus_summary": "On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune: Part Three, two blockbusters-to-be sharing a prime release date Some weekends at the AMC Empire in Times Square, one of the highest-grossing movie th...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.895872Z"
+      "updated_at": "2026-12-20T23:14:54.168424Z"
     },
     {
       "event_id": "evt_06b9275959",
@@ -5781,7 +5712,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.896152Z"
+      "updated_at": "2026-12-20T23:14:54.970618Z"
     },
     {
       "event_id": "evt_0a2ed5945f",
@@ -5831,7 +5762,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.901313Z"
+      "updated_at": "2026-12-20T23:14:54.975303Z"
     },
     {
       "event_id": "evt_7138ec1bb5",
@@ -5880,7 +5811,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.901497Z"
+      "updated_at": "2026-12-20T23:14:54.975496Z"
     },
     {
       "event_id": "evt_23c8fafc7c",
@@ -5927,7 +5858,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.901424Z"
+      "updated_at": "2026-12-20T23:14:54.975419Z"
     },
     {
       "event_id": "evt_25eb7ae0ca",
@@ -5977,39 +5908,125 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.901563Z"
+      "updated_at": "2026-12-20T23:14:54.975565Z"
     },
     {
-      "event_id": "evt_27daf5c6ed",
+      "event_id": "evt_de536de312",
       "language": "en",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "Avengers: Doomsday Smashes Box Office Records With Historic $365 Million Opening Weekend",
+      "headline": "'Dunesday' helps smash US box office record with $465m weekend",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Avengers: Doomsday",
-        "Marvel Studios",
-        "box office record",
-        "Spider-Man: Brand New Day"
+        "US",
+        "Entertainment",
+        "Dunesday",
+        "Fans",
+        "Avengers",
+        "Dune"
       ],
       "consensus_brief": [
         {
-          "text": "Avengers: Doomsday achieved the biggest opening day and opening weekend in North American box office history, surpassing the previous record held by Spider-Man: Brand New Day.",
+          "text": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
           "supporting_source_ids": [
-            "the_hindu_ent",
-            "variety_ent"
+            "bbc_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_ent",
+              "verbatim_quote": "'Dunesday' helps smash US box office record with $465m weekend. Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor re",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune: Part Three, two blockbusters-to-be sharing a prime release date Some weekends at the AMC Empire in Times Square, one of the highest-grossing movie theaters in the US, th...",
+          "supporting_source_ids": [
+            "guardian_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_culture",
+              "verbatim_quote": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’. On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_ent",
+          "source_name": "BBC Entertainment & Arts",
+          "language": "en",
+          "article_title": "'Dunesday' helps smash US box office record with $465m weekend",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T20:05:13Z",
+          "focus_summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "guardian_culture",
+          "source_name": "The Guardian Culture",
+          "language": "en",
+          "article_title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
+          "canonical_url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+          "published_at": "2026-12-18T13:36:46Z",
+          "focus_summary": "On one night, almost all screens at the theater were playing one of two movies: Avengers: Doomsday or Dune: Part Three, two blockbusters-to-be sharing a prime release date Some weekends at the AMC Empire in Times Square, one of the highest-grossing movie th...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:14:51.525211Z"
+    },
+    {
+      "event_id": "evt_d93d17a1e4",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Entertainment",
+        "Avengers",
+        "Doomsday",
+        "Spider",
+        "Man",
+        "Brand New Day"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Marvel blockbuster has scored the biggest opening day in North American box office history, earning $180 million and surpassing the previous record held by ‘Spider-Man: Brand New Day’",
+          "supporting_source_ids": [
+            "the_hindu_ent"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_ent",
-              "verbatim_quote": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’.",
+              "verbatim_quote": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’. The Marvel blockbuster has scored the biggest opening day in North American box office history, earning",
               "verified": true
-            },
+            }
+          ]
+        },
+        {
+          "text": "Marvel is once again flexing its box office dominance. “Avengers: Doomsday” has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those are truly dizzying ticket sales. Demand for “Avengers: Doo...",
+          "supporting_source_ids": [
+            "variety_ent"
+          ],
+          "quotes": [
             {
               "source_id": "variety_ent",
-              "verbatim_quote": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million.",
+              "verbatim_quote": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend. Marvel is once again flexing its box office dominance. “Avengers: Doomsday” has climbed to $975 million globally over opening weekend, includin",
               "verified": true
             }
           ]
@@ -6025,8 +6042,8 @@
           "article_title": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’",
           "canonical_url": "https://www.thehindu.com/entertainment/movies/avengers-doomsday-breaks-opening-day-box-office-record-with-180-million-dethrones-spider-man-brand-new-day/article71837678.ece",
           "published_at": "2026-12-20T09:06:52Z",
-          "focus_summary": "Focuses on the record-breaking opening day earnings of Avengers: Doomsday.",
-          "unique_detail": "Earned $180 million on its opening day in North America.",
+          "focus_summary": "The Marvel blockbuster has scored the biggest opening day in North American box office history, earning $180 million and surpassing the previous record held by ‘Spider-Man: Brand New Day’",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6034,18 +6051,18 @@
           "source_id": "variety_ent",
           "source_name": "Variety",
           "language": "en",
-          "article_title": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million",
-          "canonical_url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
-          "published_at": "2026-12-20T16:38:43Z",
-          "focus_summary": "Covers the total opening weekend box office performance of Avengers: Doomsday alongside Dune 3.",
-          "unique_detail": "Delivered a staggering $365 million from 4,020 North American theaters, beating Spider-Man: Brand New Day's $360 million record.",
+          "article_title": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
+          "canonical_url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
+          "published_at": "2026-12-20T20:22:12Z",
+          "focus_summary": "Marvel is once again flexing its box office dominance. “Avengers: Doomsday” has climbed to $975 million globally over opening weekend, including a historic $365 million in North America and $610 million overseas. Those are truly dizzying ticket sales. Deman...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:53:47.477502Z"
+      "updated_at": "2026-12-20T23:14:54.970353Z"
     },
     {
       "event_id": "evt_6ef43f4dbc",
@@ -6095,7 +6112,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.901118Z"
+      "updated_at": "2026-12-20T23:14:54.975118Z"
     },
     {
       "event_id": "evt_0d83546b14",
@@ -6143,7 +6160,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.903852Z"
+      "updated_at": "2026-12-20T23:14:54.977639Z"
     },
     {
       "event_id": "evt_fd8bbb9ec2",
@@ -6195,7 +6212,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.898869Z"
+      "updated_at": "2026-12-20T23:14:54.972673Z"
     },
     {
       "event_id": "evt_86d164017e",
@@ -6242,7 +6259,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.903926Z"
+      "updated_at": "2026-12-20T23:14:54.977721Z"
     },
     {
       "event_id": "evt_77eb620f1a",
@@ -6290,7 +6307,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.904043Z"
+      "updated_at": "2026-12-20T23:14:54.977840Z"
     },
     {
       "event_id": "evt_27770c4ef6",
@@ -6335,7 +6352,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.904127Z"
+      "updated_at": "2026-12-20T23:14:54.977922Z"
     },
     {
       "event_id": "evt_b6d80fd694",
@@ -6386,7 +6403,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.903742Z"
+      "updated_at": "2026-12-20T23:14:54.977531Z"
     },
     {
       "event_id": "evt_f73b20782a",
@@ -6435,7 +6452,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.904192Z"
+      "updated_at": "2026-12-20T23:14:54.977986Z"
     },
     {
       "event_id": "evt_ba59a07b06",
@@ -6484,7 +6501,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.904261Z"
+      "updated_at": "2026-12-20T23:14:54.978053Z"
     },
     {
       "event_id": "evt_2db14208e6",
@@ -6533,7 +6550,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.899512Z"
+      "updated_at": "2026-12-20T23:14:54.973471Z"
     },
     {
       "event_id": "evt_863d50f63e",
@@ -6583,7 +6600,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.900932Z"
+      "updated_at": "2026-12-20T23:14:54.974938Z"
     },
     {
       "event_id": "evt_82d24d240f",
@@ -6633,123 +6650,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.899446Z"
-    },
-    {
-      "event_id": "evt_7906a7a69e",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Chile Suspends Operations at Anglo American's Los Bronces Copper Mine Following Toxic Pollution Spill",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Chile",
-        "Anglo American",
-        "Los Bronces copper mine",
-        "Mapocho river"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Chile has ordered the suspension of operations at Anglo American's Los Bronces copper mine following a pollution spill that contaminated a local river near Santiago.",
-          "supporting_source_ids": [
-            "dw_en",
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
-              "verified": true
-            },
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Chile suspends Anglo American copper mine after pollution spill",
-          "canonical_url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-19T21:30:00Z",
-          "focus_summary": "Reports on the 10-day suspension of the Los Bronces copper mine due to a river pollution spill near Santiago.",
-          "unique_detail": "Mentions that the incident has prompted regulatory charges and a criminal investigation.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Chile suspends Anglo American copper mine after toxic river spill",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-          "published_at": "2026-12-20T18:09:55Z",
-          "focus_summary": "Reports on the Chilean government ordering the suspension of Anglo American's mine operations.",
-          "unique_detail": "Specifically identifies the polluted waterway as the Mapocho river.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:53:32.642952Z"
-    },
-    {
-      "event_id": "evt_667c75a107",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://globalvoices.org/wp-content/uploads/2026/12/Confident-Portrait-Against-Colorful-Branded-Backdrop-400x300.webp",
-      "keywords": [
-        "Meet Juliana Kageni",
-        "Yaakunte Language Activist"
-      ],
-      "consensus_brief": [
-        {
-          "text": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Languages Digital Activ...",
-          "supporting_source_ids": [
-            "global_voices"
-          ],
-          "quotes": [
-            {
-              "source_id": "global_voices",
-              "verbatim_quote": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist. African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A pho",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "global_voices",
-          "source_name": "Global Voices",
-          "language": "en",
-          "article_title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-          "canonical_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
-          "published_at": "2026-12-16T06:29:37Z",
-          "focus_summary": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Lan...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.900599Z"
+      "updated_at": "2026-12-20T23:14:54.973402Z"
     },
     {
       "event_id": "evt_d31bd253a4",
@@ -6797,7 +6698,132 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.900866Z"
+      "updated_at": "2026-12-20T23:14:54.974876Z"
+    },
+    {
+      "event_id": "evt_b1baf8baf5",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Serbia to Seek International Investigation Into Deadly Explosives Factory Blast",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Serbia",
+        "explosives factory",
+        "Russian sabotage",
+        "National Security Council"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Serbia is seeking international assistance to investigate a deadly explosion at an explosives factory that resulted in 16 deaths.",
+          "supporting_source_ids": [
+            "dw_en",
+            "bbc_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory",
+              "verified": true
+            },
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "Serbia seeks international help to investigate factory explosion. Serbia says it is not ruling out any cause for the explosion that killed 16 people",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Intelligence suspicions regarding the explosion",
+          "description": "DW (Deutsche Welle) reports specifically that US intelligence suspects Russian sabotage, whereas BBC News World states more broadly that it is alleged US officials blame Russian spies.",
+          "outlets_involved": [
+            "dw_en",
+            "bbc_world"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Serbia to seek international help over arms factory blast",
+          "canonical_url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-20T21:28:00Z",
+          "focus_summary": "Serbia's national security council is internationalizing the investigation into the factory explosion.",
+          "unique_detail": "Mentions that US intelligence specifically suspects Russian sabotage.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Serbia seeks international help to investigate factory explosion",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T02:00:53Z",
+          "focus_summary": "Serbia is not ruling out any causes for the blast that claimed 16 lives.",
+          "unique_detail": "Notes the specific death toll of 16 people and alleges US officials blame Russian spies.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:14:11.291805Z"
+    },
+    {
+      "event_id": "evt_667c75a107",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://globalvoices.org/wp-content/uploads/2026/12/Confident-Portrait-Against-Colorful-Branded-Backdrop-400x300.webp",
+      "keywords": [
+        "Meet Juliana Kageni",
+        "Yaakunte Language Activist"
+      ],
+      "consensus_brief": [
+        {
+          "text": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Languages Digital Activ...",
+          "supporting_source_ids": [
+            "global_voices"
+          ],
+          "quotes": [
+            {
+              "source_id": "global_voices",
+              "verbatim_quote": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist. African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A pho",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "global_voices",
+          "source_name": "Global Voices",
+          "language": "en",
+          "article_title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+          "canonical_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
+          "published_at": "2026-12-16T06:29:37Z",
+          "focus_summary": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Lan...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:14:54.974585Z"
     },
     {
       "event_id": "evt_45736028e9",
@@ -6846,7 +6872,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.900994Z"
+      "updated_at": "2026-12-20T23:14:54.974995Z"
     },
     {
       "event_id": "evt_90d3012dcf",
@@ -6895,7 +6921,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.901053Z"
+      "updated_at": "2026-12-20T23:14:54.975052Z"
     },
     {
       "event_id": "evt_1253816052",
@@ -6942,7 +6968,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.902732Z"
+      "updated_at": "2026-12-20T23:14:54.976496Z"
     },
     {
       "event_id": "evt_940212b829",
@@ -7018,7 +7044,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.897287Z"
+      "updated_at": "2026-12-20T23:14:54.971043Z"
     },
     {
       "event_id": "evt_fddc35b526",
@@ -7067,7 +7093,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.902401Z"
+      "updated_at": "2026-12-20T23:14:54.976158Z"
     },
     {
       "event_id": "evt_6c8a3d6f3a",
@@ -7114,7 +7140,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.902065Z"
+      "updated_at": "2026-12-20T23:14:54.975833Z"
     },
     {
       "event_id": "evt_0c5d16367c",
@@ -7161,7 +7187,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.903054Z"
+      "updated_at": "2026-12-20T23:14:54.976842Z"
     },
     {
       "event_id": "evt_575c19a732",
@@ -7208,7 +7234,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.903403Z"
+      "updated_at": "2026-12-20T23:14:54.977189Z"
     },
     {
       "event_id": "evt_0baa37af7c",
@@ -7280,7 +7306,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.897582Z"
+      "updated_at": "2026-12-20T23:14:54.971314Z"
     },
     {
       "event_id": "evt_cd67d38c88",
@@ -7328,7 +7354,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.897701Z"
+      "updated_at": "2026-12-20T23:14:54.971429Z"
     },
     {
       "event_id": "evt_92ef0a2497",
@@ -7376,7 +7402,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.904877Z"
+      "updated_at": "2026-12-20T23:14:54.978614Z"
     },
     {
       "event_id": "evt_52e1dde8fb",
@@ -7423,7 +7449,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.904762Z"
+      "updated_at": "2026-12-20T23:14:54.978496Z"
     },
     {
       "event_id": "evt_8221e6c908",
@@ -7471,7 +7497,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.905024Z"
+      "updated_at": "2026-12-20T23:14:54.978702Z"
     },
     {
       "event_id": "evt_d9435b160c",
@@ -7518,7 +7544,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.905119Z"
+      "updated_at": "2026-12-20T23:14:54.978807Z"
     },
     {
       "event_id": "evt_4ab7311402",
@@ -7563,7 +7589,124 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.905206Z"
+      "updated_at": "2026-12-20T23:14:54.978933Z"
+    },
+    {
+      "event_id": "evt_7906a7a69e",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Chile Suspends Operations at Anglo American's Los Bronces Copper Mine Following Toxic Pollution Spill",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Chile",
+        "Anglo American",
+        "Los Bronces copper mine",
+        "Mapocho river"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Chile has ordered the suspension of operations at Anglo American's Los Bronces copper mine following a pollution spill that contaminated a local river near Santiago.",
+          "supporting_source_ids": [
+            "dw_en",
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Chile suspends Anglo American copper mine after pollution spill",
+          "canonical_url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-19T21:30:00Z",
+          "focus_summary": "Reports on the 10-day suspension of the Los Bronces copper mine due to a river pollution spill near Santiago.",
+          "unique_detail": "Mentions that the incident has prompted regulatory charges and a criminal investigation.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Chile suspends Anglo American copper mine after toxic river spill",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+          "published_at": "2026-12-20T18:09:55Z",
+          "focus_summary": "Reports on the Chilean government ordering the suspension of Anglo American's mine operations.",
+          "unique_detail": "Specifically identifies the polluted waterway as the Mapocho river.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T19:53:32.642952Z"
+    },
+    {
+      "event_id": "evt_28bf436d8f",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "War & Peace",
+        "Ebola",
+        "DRC"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC. The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+          "published_at": "2026-12-20T17:39:17Z",
+          "focus_summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T19:54:02.904526Z"
     },
     {
       "event_id": "evt_8638da52a3",
@@ -7615,6 +7758,74 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T17:47:22.878259Z"
+    },
+    {
+      "event_id": "evt_27daf5c6ed",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Avengers: Doomsday Smashes Box Office Records With Historic $365 Million Opening Weekend",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Avengers: Doomsday",
+        "Marvel Studios",
+        "box office record",
+        "Spider-Man: Brand New Day"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Avengers: Doomsday achieved the biggest opening day and opening weekend in North American box office history, surpassing the previous record held by Spider-Man: Brand New Day.",
+          "supporting_source_ids": [
+            "the_hindu_ent",
+            "variety_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’.",
+              "verified": true
+            },
+            {
+              "source_id": "variety_ent",
+              "verbatim_quote": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "‘Avengers: Doomsday’ breaks opening-day box office record with $180 million, dethrones ‘Spider-Man: Brand New Day’",
+          "canonical_url": "https://www.thehindu.com/entertainment/movies/avengers-doomsday-breaks-opening-day-box-office-record-with-180-million-dethrones-spider-man-brand-new-day/article71837678.ece",
+          "published_at": "2026-12-20T09:06:52Z",
+          "focus_summary": "Focuses on the record-breaking opening day earnings of Avengers: Doomsday.",
+          "unique_detail": "Earned $180 million on its opening day in North America.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "variety_ent",
+          "source_name": "Variety",
+          "language": "en",
+          "article_title": "Box Office: ‘Avengers: Doomsday’ Shatters Opening Weekend Records With $365 Million, ‘Dune 3’ Launches to $78 Million",
+          "canonical_url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/",
+          "published_at": "2026-12-20T16:38:43Z",
+          "focus_summary": "Covers the total opening weekend box office performance of Avengers: Doomsday alongside Dune 3.",
+          "unique_detail": "Delivered a staggering $365 million from 4,020 North American theaters, beating Spider-Man: Brand New Day's $360 million record.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T19:53:47.477502Z"
     },
     {
       "event_id": "evt_6821c37c8c",
@@ -8120,6 +8331,80 @@
       "updated_at": "2026-12-20T12:46:50.822816Z"
     },
     {
+      "event_id": "evt_41d4d8d116",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "SpaceX aims again for double catch on Starship rocket launch",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Starship",
+        "Here",
+        "Florida's Space Coast"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "SpaceX aims again for double catch on Starship rocket launch. Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a laun",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend. SpaceX rolled Starship's stai...",
+          "supporting_source_ids": [
+            "ars_technica"
+          ],
+          "quotes": [
+            {
+              "source_id": "ars_technica",
+              "verbatim_quote": "Here's the roadmap for Starship's first flight from Florida's Space Coast. A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rock",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "SpaceX aims again for double catch on Starship rocket launch",
+          "canonical_url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+          "published_at": "2026-12-20T12:07:13Z",
+          "focus_summary": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "language": "en",
+          "article_title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "canonical_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "published_at": "2026-12-18T21:06:44Z",
+          "focus_summary": "A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend. SpaceX ro...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T19:54:02.896416Z"
+    },
+    {
       "event_id": "evt_f7fe179dc2",
       "language": "en",
       "section": "sci_tech",
@@ -8216,54 +8501,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T15:47:32.844302Z"
-    },
-    {
-      "event_id": "evt_15ee484447",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Nvidia board consulted U.S. national security officials before Jensen Huang's return",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Nvidia",
-        "Jensen Huang"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Lawmakers and industry watchers are still trying to understand ‌the details behind the board’s about-face following Mr. Huang’s November 12 exit",
-          "supporting_source_ids": [
-            "the_hindu_scitech"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Nvidia board consulted U.S. national security officials before Jensen Huang's return. Lawmakers and industry watchers are still trying to understand ‌the details behind the board’s about-face following Mr. Huang’s Novemb",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "Nvidia board consulted U.S. national security officials before Jensen Huang's return",
-          "canonical_url": "https://www.thehindu.com/sci-tech/technology/nvidia-board-consulted-us-national-security-officials-before-jensen-huangs-return/article71833963.ece",
-          "published_at": "2026-12-20T10:19:46Z",
-          "focus_summary": "Lawmakers and industry watchers are still trying to understand ‌the details behind the board’s about-face following Mr. Huang’s November 12 exit",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T14:13:10.538892Z"
     },
     {
       "event_id": "evt_ca7e09db61",
@@ -9096,127 +9333,6 @@
       "updated_at": "2026-12-20T14:13:10.446304Z"
     },
     {
-      "event_id": "evt_0068074713",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "West Bengal Mine Explosion Death Toll Reaches 42 As Army Divers Join Rescue Operations",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "West Bengal mine explosion",
-        "Indian Army",
-        "Asansol",
-        "Chinakuri"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The death toll from the mine explosion in West Bengal has reached 42, with search operations continuing for missing workers.",
-          "supporting_source_ids": [
-            "the_hindu_nat",
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "death toll remains at 42",
-              "verified": true
-            },
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "India mine blast toll rises to 42 as search for missing workers continues.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Indian Army divers have been deployed to assist with underground search operations in the flooded mine.",
-          "supporting_source_ids": [
-            "ndtv_optin",
-            "ht_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "Army Divers Deployed",
-              "verified": true
-            },
-            {
-              "source_id": "ht_optin",
-              "verbatim_quote": "Army divers deployed as mine ‘totally flooded’",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Legal actions taken against company officials",
-          "description": "Hindustan Times reports that an initial FIR was registered against seven persons and warrants have been issued against three more, a detail not mentioned in other sources.",
-          "outlets_involved": [
-            "Hindustan Times (Opt-In)",
-            "The Hindu",
-            "BBC News India"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
-          "canonical_url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
-          "published_at": "2026-12-19T20:57:25Z",
-          "focus_summary": "Chief Minister Adhikari chaired a review meeting regarding the West Bengal mine explosion as rescue teams and Indian Army divers work underground.",
-          "unique_detail": "Eight bodies are yet to be retrieved from the mine.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "India mine blast toll rises to 42 as search for missing workers continues",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T06:13:25Z",
-          "focus_summary": "Reported the death toll rising to 42 and noted ongoing questions about the exact number of workers inside during the blast.",
-          "unique_detail": "Highlighted uncertainty regarding how many workers were inside the mine.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "Waterlogging Hampers Asansol Mine Rescue, Army Divers Deployed",
-          "canonical_url": "https://www.ndtv.com/india-news/waterlogging-hampers-asansol-mine-rescue-army-divers-deployed-12487914#publisher=newsstand",
-          "published_at": "2026-12-19T18:42:37Z",
-          "focus_summary": "Focused on waterlogging hampering the rescue operations in Asansol and the deployment of Army divers into the flooded section.",
-          "unique_detail": "Two divers were sent into the flooded section on Saturday evening.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "ht_optin",
-          "source_name": "Hindustan Times (Opt-In)",
-          "language": "en",
-          "article_title": "Chinakuri rescue efforts hit: Army divers deployed as mine ‘totally flooded’; DNA analysis to begin on Sunday",
-          "canonical_url": "https://www.hindustantimes.com/india-news/chinakuri-mine-totally-flooded-army-divers-deployed-six-arrested-dna-analysis-to-start-tomorrow-101797695506919.html",
-          "published_at": "2026-12-19T15:57:37Z",
-          "focus_summary": "Covered the challenges of the totally flooded mine and mentioned that DNA analysis will begin on Sunday along with legal warrants.",
-          "unique_detail": "Warrants have been issued against three more persons following the initial FIR.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T00:47:16.387890Z"
-    },
-    {
       "event_id": "evt_0fb6bac86d",
       "language": "en",
       "section": "entertainment",
@@ -9789,58 +9905,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T15:47:31.416609Z"
-    },
-    {
-      "event_id": "evt_32f7bc32ec",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "‘Percy Jackson and the Olympians’ Season 3 review: Demigods take on the Weight of the Sky",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Percy Jackson",
-        "Olympians",
-        "Season",
-        "Demigods",
-        "Weight",
-        "Sky"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Nail-biting action sequences on practical sets, modern retellings of ancient myths, heartbreaking moments and humour come together in a glorious package as Percy Jackson takes on The Titan’s Curse",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "‘Percy Jackson and the Olympians’ Season 3 review: Demigods take on the Weight of the Sky. Nail-biting action sequences on practical sets, modern retellings of ancient myths, heartbreaking moments and humour come togethe",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "‘Percy Jackson and the Olympians’ Season 3 review: Demigods take on the Weight of the Sky",
-          "canonical_url": "https://www.thehindu.com/entertainment/movies/percy-jackson-and-the-olympians-season-3-review-jiohotstar-rick-riordan/article71834775.ece",
-          "published_at": "2026-12-19T11:18:09Z",
-          "focus_summary": "Nail-biting action sequences on practical sets, modern retellings of ancient myths, heartbreaking moments and humour come together in a glorious package as Percy Jackson takes on The Titan’s Curse",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T17:47:27.395592Z"
     },
     {
       "event_id": "evt_e11cb45a76",

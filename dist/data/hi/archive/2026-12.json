@@ -1,14 +1,13 @@
 {
   "month": "2026-12",
   "language": "hi",
-  "generated_at": "2026-12-20T19:55:04.028184Z",
+  "generated_at": "2026-12-20T23:16:49.323019Z",
   "top_keywords": [
     {
       "keyword": "भारत",
-      "mention_count": 137,
+      "mention_count": 136,
       "event_ids": [
         "evt_214e7fea89",
-        "evt_da586aace5",
         "evt_0c973bb6d4",
         "evt_cf909accc4",
         "evt_4b8f3f3171",
@@ -148,8 +147,9 @@
     },
     {
       "keyword": "अमेरिका",
-      "mention_count": 69,
+      "mention_count": 70,
       "event_ids": [
+        "evt_3d911a78d7",
         "evt_0c973bb6d4",
         "evt_5238d0727f",
         "evt_b1666e4b8d",
@@ -223,10 +223,9 @@
     },
     {
       "keyword": "भू-राजनीति",
-      "mention_count": 55,
+      "mention_count": 54,
       "event_ids": [
         "evt_a6d00b1122",
-        "evt_da586aace5",
         "evt_0c973bb6d4",
         "evt_cf909accc4",
         "evt_d32033e4c8",
@@ -456,6 +455,36 @@
       ]
     },
     {
+      "keyword": "रूस",
+      "mention_count": 24,
+      "event_ids": [
+        "evt_bcc52d69e0",
+        "evt_a6d00b1122",
+        "evt_d32033e4c8",
+        "evt_362fc19f6d",
+        "evt_d485d98cce",
+        "evt_e39956181b",
+        "evt_3818d0328a",
+        "evt_0da1fb6f68",
+        "evt_599d66a59c",
+        "evt_961748c121",
+        "evt_bd0e6e85d5",
+        "evt_250bf78bb8",
+        "evt_c9e7e98ae9",
+        "evt_69536ba1c3",
+        "evt_93fca84a3f",
+        "evt_c3e68a8d94",
+        "evt_351e5bd480",
+        "evt_7a0525e8d5",
+        "evt_3a32f4bcee",
+        "evt_184015336a",
+        "evt_c67de10ccb",
+        "evt_a322ff2e3d",
+        "evt_8da57a8375",
+        "evt_91a74b1760"
+      ]
+    },
+    {
       "keyword": "कनाडा",
       "mention_count": 23,
       "event_ids": [
@@ -514,35 +543,6 @@
       ]
     },
     {
-      "keyword": "रूस",
-      "mention_count": 23,
-      "event_ids": [
-        "evt_a6d00b1122",
-        "evt_d32033e4c8",
-        "evt_362fc19f6d",
-        "evt_d485d98cce",
-        "evt_e39956181b",
-        "evt_3818d0328a",
-        "evt_0da1fb6f68",
-        "evt_599d66a59c",
-        "evt_961748c121",
-        "evt_bd0e6e85d5",
-        "evt_250bf78bb8",
-        "evt_c9e7e98ae9",
-        "evt_69536ba1c3",
-        "evt_93fca84a3f",
-        "evt_c3e68a8d94",
-        "evt_351e5bd480",
-        "evt_7a0525e8d5",
-        "evt_3a32f4bcee",
-        "evt_184015336a",
-        "evt_c67de10ccb",
-        "evt_a322ff2e3d",
-        "evt_8da57a8375",
-        "evt_91a74b1760"
-      ]
-    },
-    {
       "keyword": "फिल्म",
       "mention_count": 22,
       "event_ids": [
@@ -597,36 +597,10 @@
       ]
     },
     {
-      "keyword": "पाकिस्तान",
-      "mention_count": 20,
-      "event_ids": [
-        "evt_214e7fea89",
-        "evt_da586aace5",
-        "evt_4055046c68",
-        "evt_cf909accc4",
-        "evt_083320a97d",
-        "evt_84a2b843f4",
-        "evt_7118634763",
-        "evt_0d139b4def",
-        "evt_658d5d1315",
-        "evt_46ee06976d",
-        "evt_45564660bc",
-        "evt_2c06d78bb3",
-        "evt_e9caf275af",
-        "evt_b80b434afe",
-        "evt_05319643f3",
-        "evt_0d45b0a79e",
-        "evt_3077824715",
-        "evt_e321c5f5f3",
-        "evt_88cb8d9e55",
-        "evt_7c4ecaadd2"
-      ]
-    },
-    {
       "keyword": "ईरान",
       "mention_count": 19,
       "event_ids": [
-        "evt_d63196c82f",
+        "evt_3d911a78d7",
         "evt_68a726fbb5",
         "evt_6b229f7531",
         "evt_a90a883384",
@@ -645,6 +619,31 @@
         "evt_a55f880264",
         "evt_0aff8cbf4a",
         "evt_4a7e301d61"
+      ]
+    },
+    {
+      "keyword": "पाकिस्तान",
+      "mention_count": 19,
+      "event_ids": [
+        "evt_da586aace5",
+        "evt_214e7fea89",
+        "evt_cf909accc4",
+        "evt_083320a97d",
+        "evt_84a2b843f4",
+        "evt_7118634763",
+        "evt_0d139b4def",
+        "evt_658d5d1315",
+        "evt_46ee06976d",
+        "evt_45564660bc",
+        "evt_2c06d78bb3",
+        "evt_e9caf275af",
+        "evt_b80b434afe",
+        "evt_05319643f3",
+        "evt_0d45b0a79e",
+        "evt_3077824715",
+        "evt_e321c5f5f3",
+        "evt_88cb8d9e55",
+        "evt_7c4ecaadd2"
       ]
     },
     {
@@ -697,30 +696,6 @@
       ]
     },
     {
-      "keyword": "बिग",
-      "mention_count": 18,
-      "event_ids": [
-        "evt_ff56b765c6",
-        "evt_d326b42302",
-        "evt_63214cda8a",
-        "evt_92382bef7e",
-        "evt_95e781bd95",
-        "evt_76476395ec",
-        "evt_e9d69452d6",
-        "evt_2b9ffe943a",
-        "evt_cb9fec102b",
-        "evt_e02c0a21a4",
-        "evt_a8a67514ed",
-        "evt_cc3a4c1e3d",
-        "evt_b22400edb4",
-        "evt_1c3baa1667",
-        "evt_bbe6dca186",
-        "evt_8f0d92db22",
-        "evt_77a8c0d09e",
-        "evt_7f8df29bf8"
-      ]
-    },
-    {
       "keyword": "बॉक्स",
       "mention_count": 18,
       "event_ids": [
@@ -769,11 +744,11 @@
       ]
     },
     {
-      "keyword": "बॉस",
+      "keyword": "बिग",
       "mention_count": 17,
       "event_ids": [
-        "evt_ff56b765c6",
         "evt_d326b42302",
+        "evt_63214cda8a",
         "evt_92382bef7e",
         "evt_95e781bd95",
         "evt_76476395ec",
@@ -859,25 +834,25 @@
       ]
     },
     {
-      "keyword": "बीच",
+      "keyword": "बॉस",
       "mention_count": 16,
       "event_ids": [
-        "evt_6ca9636992",
-        "evt_814c6615c1",
-        "evt_890cc9a905",
-        "evt_d77457d2f5",
-        "evt_26f0ce8bbc",
-        "evt_8a256f5a49",
-        "evt_45730be5a9",
-        "evt_ab708e3512",
-        "evt_08b48065bc",
-        "evt_6fa7ce0a1c",
-        "evt_72013345f1",
-        "evt_a5da733378",
-        "evt_b80b434afe",
-        "evt_981a3d3a80",
-        "evt_7357302af3",
-        "evt_de24762284"
+        "evt_d326b42302",
+        "evt_92382bef7e",
+        "evt_95e781bd95",
+        "evt_76476395ec",
+        "evt_e9d69452d6",
+        "evt_2b9ffe943a",
+        "evt_cb9fec102b",
+        "evt_e02c0a21a4",
+        "evt_a8a67514ed",
+        "evt_cc3a4c1e3d",
+        "evt_b22400edb4",
+        "evt_1c3baa1667",
+        "evt_bbe6dca186",
+        "evt_8f0d92db22",
+        "evt_77a8c0d09e",
+        "evt_7f8df29bf8"
       ]
     },
     {
@@ -903,6 +878,48 @@
       ]
     },
     {
+      "keyword": "अमर उजाला",
+      "mention_count": 15,
+      "event_ids": [
+        "evt_c2c1403280",
+        "evt_ff56b765c6",
+        "evt_35728251e7",
+        "evt_86a688eb02",
+        "evt_862dbada93",
+        "evt_c1e22e28be",
+        "evt_cd418bf182",
+        "evt_a524c41c4d",
+        "evt_134baf5e06",
+        "evt_7c33496bf6",
+        "evt_0bd492c989",
+        "evt_9398300358",
+        "evt_fc38e29822",
+        "evt_630d574842",
+        "evt_5543f03dee"
+      ]
+    },
+    {
+      "keyword": "इस्राइल",
+      "mention_count": 15,
+      "event_ids": [
+        "evt_9e610eaf56",
+        "evt_b391b689f5",
+        "evt_6f8c2e26cc",
+        "evt_e3f527c9ef",
+        "evt_ad8e763e00",
+        "evt_ac636916f4",
+        "evt_6607d09f59",
+        "evt_031cf6172a",
+        "evt_1e996c10ec",
+        "evt_81c85565c6",
+        "evt_d6fa5fe13c",
+        "evt_de25052f97",
+        "evt_83842374dc",
+        "evt_0971324229",
+        "evt_405092c91e"
+      ]
+    },
+    {
       "keyword": "न्यायपालिका",
       "mention_count": 15,
       "event_ids": [
@@ -924,64 +941,24 @@
       ]
     },
     {
-      "keyword": "हुई",
+      "keyword": "बीच",
       "mention_count": 15,
       "event_ids": [
-        "evt_2a8b22f811",
-        "evt_67402f61f2",
-        "evt_4c938eff2e",
-        "evt_3cec8ed733",
-        "evt_031cf6172a",
-        "evt_e3ec2d25af",
-        "evt_7ee0be23f6",
-        "evt_e8e1823b6d",
-        "evt_02e5f32aba",
-        "evt_dc1ecca077",
-        "evt_e93aa96af1",
-        "evt_56bba4a761",
+        "evt_814c6615c1",
+        "evt_890cc9a905",
+        "evt_d77457d2f5",
+        "evt_26f0ce8bbc",
+        "evt_8a256f5a49",
+        "evt_45730be5a9",
+        "evt_ab708e3512",
+        "evt_08b48065bc",
+        "evt_6fa7ce0a1c",
+        "evt_72013345f1",
+        "evt_a5da733378",
+        "evt_b80b434afe",
         "evt_981a3d3a80",
-        "evt_d192aef55e",
-        "evt_77a8c0d09e"
-      ]
-    },
-    {
-      "keyword": "अमर उजाला",
-      "mention_count": 14,
-      "event_ids": [
-        "evt_c2c1403280",
-        "evt_35728251e7",
-        "evt_86a688eb02",
-        "evt_862dbada93",
-        "evt_c1e22e28be",
-        "evt_cd418bf182",
-        "evt_a524c41c4d",
-        "evt_134baf5e06",
-        "evt_7c33496bf6",
-        "evt_0bd492c989",
-        "evt_9398300358",
-        "evt_fc38e29822",
-        "evt_630d574842",
-        "evt_5543f03dee"
-      ]
-    },
-    {
-      "keyword": "इस्राइल",
-      "mention_count": 14,
-      "event_ids": [
-        "evt_b391b689f5",
-        "evt_6f8c2e26cc",
-        "evt_e3f527c9ef",
-        "evt_ad8e763e00",
-        "evt_ac636916f4",
-        "evt_6607d09f59",
-        "evt_031cf6172a",
-        "evt_1e996c10ec",
-        "evt_81c85565c6",
-        "evt_d6fa5fe13c",
-        "evt_de25052f97",
-        "evt_83842374dc",
-        "evt_0971324229",
-        "evt_405092c91e"
+        "evt_7357302af3",
+        "evt_de24762284"
       ]
     },
     {
@@ -1002,6 +979,26 @@
         "evt_e12af63c95",
         "evt_917bea5571",
         "evt_4782381d98"
+      ]
+    },
+    {
+      "keyword": "हुई",
+      "mention_count": 14,
+      "event_ids": [
+        "evt_67402f61f2",
+        "evt_4c938eff2e",
+        "evt_3cec8ed733",
+        "evt_031cf6172a",
+        "evt_e3ec2d25af",
+        "evt_7ee0be23f6",
+        "evt_e8e1823b6d",
+        "evt_02e5f32aba",
+        "evt_dc1ecca077",
+        "evt_e93aa96af1",
+        "evt_56bba4a761",
+        "evt_981a3d3a80",
+        "evt_d192aef55e",
+        "evt_77a8c0d09e"
       ]
     },
     {
@@ -1191,6 +1188,23 @@
       ]
     },
     {
+      "keyword": "ईठा",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_d43f2e7506",
+        "evt_fd75d04fd3",
+        "evt_a615ef0b89",
+        "evt_13fa1784f2",
+        "evt_58ebd0162c",
+        "evt_c48197b749",
+        "evt_1efd761fb4",
+        "evt_f6e459d5b7",
+        "evt_ffcba71062",
+        "evt_e2601723a1",
+        "evt_0a371d7254"
+      ]
+    },
+    {
       "keyword": "ट्रेड",
       "mention_count": 11,
       "event_ids": [
@@ -1239,6 +1253,23 @@
         "evt_e2601723a1",
         "evt_e48717567d",
         "evt_1324c5fc1b"
+      ]
+    },
+    {
+      "keyword": "बिना",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_bc815b08b5",
+        "evt_933b43187f",
+        "evt_bf458b19ad",
+        "evt_938770905d",
+        "evt_28480c7520",
+        "evt_92e479a307",
+        "evt_0b2197c52f",
+        "evt_c4e24b23b0",
+        "evt_60761d0332",
+        "evt_59c3c4bf95",
+        "evt_6d3cd7ff96"
       ]
     },
     {
@@ -1326,38 +1357,6 @@
       ]
     },
     {
-      "keyword": "ईठा",
-      "mention_count": 10,
-      "event_ids": [
-        "evt_fd75d04fd3",
-        "evt_a615ef0b89",
-        "evt_13fa1784f2",
-        "evt_58ebd0162c",
-        "evt_c48197b749",
-        "evt_1efd761fb4",
-        "evt_f6e459d5b7",
-        "evt_ffcba71062",
-        "evt_e2601723a1",
-        "evt_0a371d7254"
-      ]
-    },
-    {
-      "keyword": "कपूर",
-      "mention_count": 10,
-      "event_ids": [
-        "evt_d43f2e7506",
-        "evt_e6a46ca949",
-        "evt_c78b79b732",
-        "evt_9ca44e066e",
-        "evt_e13dc54afc",
-        "evt_caa912510f",
-        "evt_3d96473408",
-        "evt_8615c08a03",
-        "evt_a322ff2e3d",
-        "evt_e2601723a1"
-      ]
-    },
-    {
       "keyword": "किंग",
       "mention_count": 10,
       "event_ids": [
@@ -1422,22 +1421,6 @@
       ]
     },
     {
-      "keyword": "बिना",
-      "mention_count": 10,
-      "event_ids": [
-        "evt_933b43187f",
-        "evt_bf458b19ad",
-        "evt_938770905d",
-        "evt_28480c7520",
-        "evt_92e479a307",
-        "evt_0b2197c52f",
-        "evt_c4e24b23b0",
-        "evt_60761d0332",
-        "evt_59c3c4bf95",
-        "evt_6d3cd7ff96"
-      ]
-    },
-    {
       "keyword": "माइक्रोसॉफ्ट",
       "mention_count": 10,
       "event_ids": [
@@ -1470,19 +1453,19 @@
       ]
     },
     {
-      "keyword": "विवाद",
+      "keyword": "राहुल गांधी",
       "mention_count": 10,
       "event_ids": [
         "evt_1ee12ac231",
-        "evt_329ec9362e",
-        "evt_b1e877ddc3",
-        "evt_ee596e0d89",
-        "evt_7d22881380",
-        "evt_170b7dc331",
-        "evt_404e0287db",
-        "evt_986c636226",
-        "evt_b3142d9e15",
-        "evt_1ac83c9a2c"
+        "evt_49c93707f1",
+        "evt_868c2d9832",
+        "evt_f43003aade",
+        "evt_edf667508b",
+        "evt_44db7e3c52",
+        "evt_1d44798992",
+        "evt_691246a427",
+        "evt_e1b6c6e4b4",
+        "evt_dd52dc3c1f"
       ]
     },
     {
@@ -1593,6 +1576,21 @@
       ]
     },
     {
+      "keyword": "कपूर",
+      "mention_count": 9,
+      "event_ids": [
+        "evt_e6a46ca949",
+        "evt_c78b79b732",
+        "evt_9ca44e066e",
+        "evt_e13dc54afc",
+        "evt_caa912510f",
+        "evt_3d96473408",
+        "evt_8615c08a03",
+        "evt_a322ff2e3d",
+        "evt_e2601723a1"
+      ]
+    },
+    {
       "keyword": "कृत्रिम बुद्धिमत्ता",
       "mention_count": 9,
       "event_ids": [
@@ -1698,21 +1696,6 @@
       ]
     },
     {
-      "keyword": "राहुल गांधी",
-      "mention_count": 9,
-      "event_ids": [
-        "evt_49c93707f1",
-        "evt_868c2d9832",
-        "evt_f43003aade",
-        "evt_edf667508b",
-        "evt_44db7e3c52",
-        "evt_1d44798992",
-        "evt_691246a427",
-        "evt_e1b6c6e4b4",
-        "evt_dd52dc3c1f"
-      ]
-    },
-    {
       "keyword": "लॉन्च",
       "mention_count": 9,
       "event_ids": [
@@ -1725,6 +1708,21 @@
         "evt_665696dbf0",
         "evt_018d5e2a11",
         "evt_4ea558ac6a"
+      ]
+    },
+    {
+      "keyword": "विवाद",
+      "mention_count": 9,
+      "event_ids": [
+        "evt_329ec9362e",
+        "evt_b1e877ddc3",
+        "evt_ee596e0d89",
+        "evt_7d22881380",
+        "evt_170b7dc331",
+        "evt_404e0287db",
+        "evt_986c636226",
+        "evt_b3142d9e15",
+        "evt_1ac83c9a2c"
       ]
     },
     {
@@ -1770,6 +1768,20 @@
         "evt_59406d9524",
         "evt_7c33496bf6",
         "evt_34aa20c62d"
+      ]
+    },
+    {
+      "keyword": "आईफोन",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_3179709869",
+        "evt_47595615df",
+        "evt_ff3349a412",
+        "evt_a91e3c8d75",
+        "evt_6d1e68c0e7",
+        "evt_dea5b97df1",
+        "evt_6d3cd7ff96",
+        "evt_840c093e7c"
       ]
     },
     {
@@ -1857,20 +1869,6 @@
       ]
     },
     {
-      "keyword": "कौन",
-      "mention_count": 8,
-      "event_ids": [
-        "evt_ff56b765c6",
-        "evt_f83ca7ced9",
-        "evt_caf1b00f98",
-        "evt_9bd7f90f6a",
-        "evt_c4b0559f59",
-        "evt_685f02975c",
-        "evt_34aa20c62d",
-        "evt_36e873898d"
-      ]
-    },
-    {
       "keyword": "खदान",
       "mention_count": 8,
       "event_ids": [
@@ -1899,6 +1897,34 @@
       ]
     },
     {
+      "keyword": "नेतन्याहू",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_9e610eaf56",
+        "evt_b391b689f5",
+        "evt_98e1214b93",
+        "evt_8857a1b818",
+        "evt_933b43187f",
+        "evt_1f35d61fad",
+        "evt_c45a42dcb0",
+        "evt_e427e2b36c"
+      ]
+    },
+    {
+      "keyword": "फंसे",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_3482427b64",
+        "evt_3139bb6e55",
+        "evt_e6820c9ba5",
+        "evt_3be460a6dc",
+        "evt_8cad831cd3",
+        "evt_570e5f66af",
+        "evt_3edbd3ddef",
+        "evt_2e3bbe6a38"
+      ]
+    },
+    {
       "keyword": "फोगाट",
       "mention_count": 8,
       "event_ids": [
@@ -1910,6 +1936,20 @@
         "evt_d31056a49a",
         "evt_16bbe0f6ce",
         "evt_0ce18632e2"
+      ]
+    },
+    {
+      "keyword": "बड़ा",
+      "mention_count": 8,
+      "event_ids": [
+        "evt_bc815b08b5",
+        "evt_6165254dc4",
+        "evt_e3c0646688",
+        "evt_08b48065bc",
+        "evt_b38bf315cc",
+        "evt_4fb94eb47e",
+        "evt_69db1334b3",
+        "evt_1458d0aab2"
       ]
     },
     {
@@ -1938,20 +1978,6 @@
         "evt_2cca404d90",
         "evt_8197bf4f6d",
         "evt_8da57a8375"
-      ]
-    },
-    {
-      "keyword": "राहुल",
-      "mention_count": 8,
-      "event_ids": [
-        "evt_1ee12ac231",
-        "evt_71fc4fa660",
-        "evt_d143258ff4",
-        "evt_831bda48a1",
-        "evt_5dc8898235",
-        "evt_913c8d061d",
-        "evt_5f3454e4e7",
-        "evt_35c3f0f25d"
       ]
     },
     {
@@ -2011,20 +2037,6 @@
       ]
     },
     {
-      "keyword": "हमला",
-      "mention_count": 8,
-      "event_ids": [
-        "evt_28d4783b8d",
-        "evt_1fffd79b2e",
-        "evt_51b9f7f2f2",
-        "evt_e16ac42b01",
-        "evt_167da7c057",
-        "evt_3077824715",
-        "evt_adc68925a2",
-        "evt_f9aa15a896"
-      ]
-    },
-    {
       "keyword": "हुए",
       "mention_count": 8,
       "event_ids": [
@@ -2052,19 +2064,6 @@
       ]
     },
     {
-      "keyword": "आईफोन",
-      "mention_count": 7,
-      "event_ids": [
-        "evt_47595615df",
-        "evt_ff3349a412",
-        "evt_a91e3c8d75",
-        "evt_6d1e68c0e7",
-        "evt_dea5b97df1",
-        "evt_6d3cd7ff96",
-        "evt_840c093e7c"
-      ]
-    },
-    {
       "keyword": "उजाला",
       "mention_count": 7,
       "event_ids": [
@@ -2079,6 +2078,58 @@
     }
   ],
   "archived_stories": [
+    {
+      "event_id": "evt_3482427b64",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "माइक्रोसॉफ्ट के 11 डेवलपर्स की तारीफ कर फंसे नडेला: AI प्रोडक्ट के पीछे किसकी तकनीक? छिड़ी बहस, जानें मामला",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "माइक्रोसॉफ्ट",
+        "डेवलपर्स",
+        "तारीफ",
+        "फंसे",
+        "नडेला",
+        "प्रोडक्ट"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नडेला ने की 11 सदस्यीय टीम तारीफ की। काेपायलट कोवर्क के निर्माण पर बहस। पूर्व एग्जीक्यूटिव ने योगदान पर सवाल उठाए। एंथ्रोपिक के क्लॉड मॉडल का इस्तेमाल।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "माइक्रोसॉफ्ट के 11 डेवलपर्स की तारीफ कर फंसे नडेला: AI प्रोडक्ट के पीछे किसकी तकनीक? छिड़ी बहस, जानें मामला. नडेला ने की 11 सदस्यीय टीम तारीफ की। काेपायलट कोवर्क के निर्माण पर बहस। पूर्व एग्जीक्यूटिव ने योगदान पर सवाल उठ",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "माइक्रोसॉफ्ट के 11 डेवलपर्स की तारीफ कर फंसे नडेला: AI प्रोडक्ट के पीछे किसकी तकनीक? छिड़ी बहस, जानें मामला",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/microsoft-s-11-member-copilot-cowork-team-faces-questions-over-credit-ai-development-2026-12-20",
+          "published_at": "2026-12-20T03:18:47Z",
+          "focus_summary": "नडेला ने की 11 सदस्यीय टीम तारीफ की। काेपायलट कोवर्क के निर्माण पर बहस। पूर्व एग्जीक्यूटिव ने योगदान पर सवाल उठाए। एंथ्रोपिक के क्लॉड मॉडल का इस्तेमाल।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:47.370393Z"
+    },
     {
       "event_id": "evt_b283385e1f",
       "language": "hi",
@@ -2129,35 +2180,32 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:55:03.428024Z"
+      "updated_at": "2026-12-20T23:16:47.300225Z"
     },
     {
       "event_id": "evt_3179709869",
       "language": "hi",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "आईओएस 27 का खास फीचर: आपका नाम पुकारते ही आईफोन देगा अलर्ट, जानें सेटअप करने का आसान तरीका",
+      "headline": "आईओएस का नया फीचर आपका नाम पुकारते ही आईफोन को देगा अलर्ट, जानिए सेटअप करने का आसान तरीका",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "आईओएस",
-        "खास",
-        "फीचर",
-        "आपका",
-        "नाम",
-        "पुकारते"
+        "आईफोन",
+        "नाम पहचान फीचर"
       ],
       "consensus_brief": [
         {
-          "text": "iPhone Name Recognition Feature iOS 26 How to Enable Multiple Names Setup",
+          "text": "आईओएस में एक खास फीचर दिया गया है जिसके जरिए आपका नाम पुकारते ही आईफोन अलर्ट दे देगा और इसका सेटअप करना बेहद आसान है।",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "आईओएस 27 का खास फीचर: आपका नाम पुकारते ही आईफोन देगा अलर्ट, जानें सेटअप करने का आसान तरीका. iPhone Name Recognition Feature iOS 26 How to Enable Multiple Names Setup",
+              "verbatim_quote": "आईओएस 27 का खास फीचर: आपका नाम पुकारते ही आईफोन देगा अलर्ट, जानें सेटअप करने का आसान तरीका.",
               "verified": true
             }
           ]
@@ -2173,41 +2221,43 @@
           "article_title": "आईओएस 27 का खास फीचर: आपका नाम पुकारते ही आईफोन देगा अलर्ट, जानें सेटअप करने का आसान तरीका",
           "canonical_url": "https://www.amarujala.com/photo-gallery/technology/tip-of-the-day/iphone-name-recognition-feature-ios-26-how-to-enable-multiple-names-setup-2026-12-20",
           "published_at": "2026-12-20T06:27:34Z",
-          "focus_summary": "iPhone Name Recognition Feature iOS 26 How to Enable Multiple Names Setup",
-          "unique_detail": null,
+          "focus_summary": "आईओएस के नए फीचर के बारे में जानकारी दी गई है जो नाम पुकारने पर आईफोन पर अलर्ट देता है।",
+          "unique_detail": "नाम पुकारते ही आईफोन द्वारा अलर्ट देने की सुविधा।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:55:03.338616Z"
+      "updated_at": "2026-12-20T23:16:46.413836Z"
     },
     {
       "event_id": "evt_57ac8b41f0",
       "language": "hi",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "रेडमी नोट 18 सीरीज के नए स्मार्टफोन 10,080mAh बैटरी और 120Hz ओएलईडी डिस्प्ले के साथ होंगे लॉन्च",
+      "headline": "रेडमी नोट 18 सीरीज: 10,080mAh बैटरी, 67 वॉट चार्जिंग और 120Hz ओएलईडी डिस्प्ले से लैस होंगे नए फोन, देखें डिटेल",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "रेडमी नोट",
-        "ओएलईडी डिस्प्ले",
+        "रेडमी",
+        "नोट",
+        "सीरीज",
         "बैटरी",
+        "वॉट",
         "चार्जिंग"
       ],
       "consensus_brief": [
         {
-          "text": "रेडमी नोट 18 सीरीज के नए फोन 10,080mAh बैटरी, 67 वॉट चार्जिंग और 120Hz ओएलईडी डिस्प्ले से लैस होंगे।",
+          "text": "Redmi Note 18 Pro Max Redmi Note 18 Pro 10080mAh Battery 67W Charging Launch Features",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "रेडमी नोट 18 सीरीज: 10,080mAh बैटरी, 67 वॉट चार्जिंग और 120Hz ओएलईडी डिस्प्ले से लैस होंगे नए फोन, देखें डिटेल.",
+              "verbatim_quote": "रेडमी नोट 18 सीरीज: 10,080mAh बैटरी, 67 वॉट चार्जिंग और 120Hz ओएलईडी डिस्प्ले से लैस होंगे नए फोन, देखें डिटेल. Redmi Note 18 Pro Max Redmi Note 18 Pro 10080mAh Battery 67W Charging Launch Features",
               "verified": true
             }
           ]
@@ -2223,15 +2273,15 @@
           "article_title": "रेडमी नोट 18 सीरीज: 10,080mAh बैटरी, 67 वॉट चार्जिंग और 120Hz ओएलईडी डिस्प्ले से लैस होंगे नए फोन, देखें डिटेल",
           "canonical_url": "https://www.amarujala.com/technology/tech-diary/redmi-note-18-pro-max-redmi-note-18-pro-10080mah-battery-67w-charging-launch-features-2026-12-20",
           "published_at": "2026-12-19T20:20:07Z",
-          "focus_summary": "रेडमी नोट 18 सीरीज के आगामी स्मार्टफोन के स्पेसिफिकेशंस की जानकारी दी गई है।",
-          "unique_detail": "फोन में 10,080mAh की बड़ी बैटरी और 67 वॉट चार्जिंग मिलने की बात कही गई है।",
+          "focus_summary": "Redmi Note 18 Pro Max Redmi Note 18 Pro 10080mAh Battery 67W Charging Launch Features",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:55:02.463552Z"
+      "updated_at": "2026-12-20T23:16:44.195781Z"
     },
     {
       "event_id": "evt_717f6c0193",
@@ -2283,7 +2333,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:59.743600Z"
+      "updated_at": "2026-12-20T23:16:44.119294Z"
     },
     {
       "event_id": "evt_1d88fa2f5d",
@@ -2302,7 +2352,7 @@
       ],
       "consensus_brief": [
         {
-          "text": "ऑस्ट्रेलिया के गृह मंत्रालय पर एक साइबर हमला हुआ है, जिसके कारण कई सरकारी पोर्टल बंद हो गए हैं।",
+          "text": "ऑस्ट्रेलिया के गृह मंत्रालय पर साइबर हमला हुआ है, जिसके कारण कई सरकारी पोर्टल बंद हो गए हैं।",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
@@ -2325,15 +2375,15 @@
           "article_title": "ऑस्ट्रेलिया के गृह मंत्रालय पर साइबर अटैक: कई सरकारी पोर्टल बंद, पहले भी निशाने पर आए थे बैंक और रिटेलर्स",
           "canonical_url": "https://www.amarujala.com/technology/tech-diary/australia-home-affairs-cyber-attack-government-portals-cyber-security-ai-cyber-threats-2026-12-20",
           "published_at": "2026-12-19T21:47:42Z",
-          "focus_summary": "ऑस्ट्रेलिया के गृह मंत्रालय पर साइबर हमला होने से कई सरकारी पोर्टल बंद हो गए हैं।",
-          "unique_detail": "इससे पहले भी बैंक और रिटेलर्स इस तरह के हमलों के निशाने पर आ चुके हैं।",
+          "focus_summary": "ऑस्ट्रेलिया के गृह मंत्रालय पर साइबर हमले के कारण सरकारी पोर्टलों के बंद होने की खबर दी गई है।",
+          "unique_detail": "रिपोर्ट में यह भी उल्लेख किया गया है कि पहले भी बैंक और रिटेलर्स इस तरह के हमलों के निशाने पर आ चुके हैं।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:58.874561Z"
+      "updated_at": "2026-12-20T23:16:43.233314Z"
     },
     {
       "event_id": "evt_9b72c6869f",
@@ -2385,32 +2435,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:57.201138Z"
+      "updated_at": "2026-12-20T23:16:41.261403Z"
     },
     {
       "event_id": "evt_bc815b08b5",
       "language": "hi",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "गूगल सर्च में बड़ा बदलाव, बिना लॉगिन किए नहीं देख पाएंगे तीस से ज्यादा परिणाम",
-      "status_flag": "CONFIRMED",
+      "headline": "गूगल सर्च में बड़ा बदलाव: बिना लॉगिन नहीं देख पाएंगे 30 से ज्यादा रिजल्ट, इनकॉग्निटो सर्च पर भी नियम लागू",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "गूगल सर्च",
-        "इनकॉग्निटो सर्च",
-        "गूगल"
+        "सर्च",
+        "गूगल",
+        "बड़ा",
+        "बदलाव",
+        "बिना",
+        "लॉगिन"
       ],
       "consensus_brief": [
         {
-          "text": "गूगल सर्च में एक बड़ा बदलाव किया गया है जिसके तहत बिना लॉगिन किए उपयोगकर्ता तीस से ज्यादा सर्च परिणाम नहीं देख पाएंगे और यह नियम इनकॉग्निटो सर्च पर भी लागू होगा।",
+          "text": "google search sign out users three pages limit web scrapers seo tools",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "गूगल सर्च में बड़ा बदलाव: बिना लॉगिन नहीं देख पाएंगे 30 से ज्यादा रिजल्ट, इनकॉग्निटो सर्च पर भी नियम लागू.",
+              "verbatim_quote": "गूगल सर्च में बड़ा बदलाव: बिना लॉगिन नहीं देख पाएंगे 30 से ज्यादा रिजल्ट, इनकॉग्निटो सर्च पर भी नियम लागू. google search sign out users three pages limit web scrapers seo tools",
               "verified": true
             }
           ]
@@ -2426,15 +2479,1444 @@
           "article_title": "गूगल सर्च में बड़ा बदलाव: बिना लॉगिन नहीं देख पाएंगे 30 से ज्यादा रिजल्ट, इनकॉग्निटो सर्च पर भी नियम लागू",
           "canonical_url": "https://www.amarujala.com/technology/tech-diary/google-search-sign-out-users-three-pages-limit-web-scrapers-seo-tools-2026-12-20",
           "published_at": "2026-12-19T23:22:52Z",
-          "focus_summary": "गूगल सर्च में बिना लॉगिन किए तीस से अधिक परिणाम देखने की सीमा तय कर दी गई है।",
-          "unique_detail": "यह नया नियम इनकॉग्निटो सर्च पर भी लागू किया गया है।",
+          "focus_summary": "google search sign out users three pages limit web scrapers seo tools",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:56.338861Z"
+      "updated_at": "2026-12-20T23:16:41.176033Z"
+    },
+    {
+      "event_id": "evt_d43f2e7506",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "श्रद्धा कपूर को पिता शक्ति कपूर से मिली डांट, अभिनेत्री ने खुद बताई मजेदार वजह",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "श्रद्धा कपूर",
+        "शक्ति कपूर",
+        "ईठा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अभिनेत्री श्रद्धा कपूर ने सोशल मीडिया पर पोस्ट करके बताया कि उन्हें उनके पिता और अभिनेता शक्ति कपूर से डांट पड़ी है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "अब अभिनेत्री ने एक पोस्ट कर बताया कि उन्हें उनके पिता से डांट पड़ी।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "श्रद्धा कपूर हाल ही में फिल्म 'ईठा' में नजर आई थीं, जिसने भारत में 115 करोड़ रुपये से अधिक का कारोबार किया है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "श्रद्धा कपूर हाल ही में फिल्म 'ईठा' में दिखाई दीं। उनकी इस फिल्म ने भारत में 115 करोड़ से ज्यादा का बिजनेस कर लिया है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "श्रद्धा कपूर: 'बापू को चुगली करना बंद कर दो', क्यों अभिनेत्री को पड़ी पिता शक्ति कपूर से डांट? खुद बताई वजह",
+          "canonical_url": "https://www.amarujala.com/entertainment/shraddha-kapoor-reveals-father-shakti-kapoor-scolded-her-for-being-unreachable-professionally-2026-12-20",
+          "published_at": "2026-12-19T22:53:35Z",
+          "focus_summary": "श्रद्धा कपूर ने खुलासा किया कि उन्हें पिता शक्ति कपूर से डांट पड़ी है।",
+          "unique_detail": "उनकी हालिया फिल्म 'ईठा' ने भारत में 115 करोड़ रुपये से ज्यादा का बिजनेस किया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:40.303323Z"
+    },
+    {
+      "event_id": "evt_77f9f9a260",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "अनन्या पांडे ने अपने एक्स बॉयफ्रेंड और रिश्तों पर की खुलकर बात, वेब सीरीज को लेकर भी साझा किए अनुभव",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अनन्या पांडे",
+        "कॉल मी बे 2",
+        "वेब सीरीज"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अभिनेत्री अनन्या पांडे की वेब सीरीज 'कॉल मी बे 2' 17 दिसंबर को रिलीज हुई, जिसके बाद उन्होंने हाल ही में दिए एक इंटरव्यू में अपने पुराने रिश्तों और एक्स को लेकर खुलकर बात की।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "अनन्या पांडे की वेब सीरीज 'कॉल मी बे 2' 17 दिसंबर को रिलीज हुई। अब हाल ही में अभिनेत्री ने एक इंटरव्यू में अपने एक्स को लेकर बात की।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "अनन्या पांडे का मानना है कि जब कोई रिश्ता समाप्त हो जाता है, तो उसे दोबारा दूसरा मौका देना उन्हें पसंद नहीं है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "अनन्या ने कहा कि जब कोई रिश्ता खत्म हो जाता है, तो वह खत्म हो जाता है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "अनन्या पांडे: क्या पुराने रिश्ते को दूसरा मौका देना पसंद नहीं करतीं अभिनेत्री? एक्स को लेकर कही ये बात",
+          "canonical_url": "https://www.amarujala.com/entertainment/ananya-panday-opens-up-about-her-views-on-past-relationships-and-second-chances-2026-12-20",
+          "published_at": "2026-12-19T23:36:53Z",
+          "focus_summary": "अनन्या पांडे ने अपनी हालिया रिलीज वेब सीरीज और अपने पुराने रिश्तों पर विचारों को साझा किया है।",
+          "unique_detail": "उन्होंने स्पष्ट किया कि समाप्त हो चुके रिश्तों को वह दूसरा मौका देना पसंद नहीं करतीं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:38.212987Z"
+    },
+    {
+      "event_id": "evt_c2c1403280",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "बेटी के लिए मोहित रैना ने छोड़ा काम, शुरुआती वक्त बिताना चाहते थे साथ",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मोहित रैना",
+        "अमर उजाला",
+        "बेटी का जन्म"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मोहित रैना ने अपनी बेटी के जन्म के बाद काम से डेढ़ साल का ब्रेक लिया ताकि वे उसके साथ शुरुआती समय बिता सकें।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "बेटी के जन्म के बाद मोहित रैना ने अपने काम से डेढ़ साल का ब्रेक लिया।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "इंटरव्यू: बेटी के लिए मोहित रैना ने छोड़ा काम, बोले- उसके साथ बिताया वक्त मेरी जिंदगी की पूंजी है",
+          "canonical_url": "https://www.amarujala.com/entertainment/celebs-interviews/mohit-raina-shared-why-he-took-break-from-work-after-welcoming-daughter-in-recent-interview-2026-12-20",
+          "published_at": "2026-12-20T00:21:49Z",
+          "focus_summary": "मोहित रैना ने बेटी के जन्म के बाद उसके साथ समय बिताने के लिए डेढ़ साल का ब्रेक लिया।",
+          "unique_detail": "बेटी के साथ बिताए गए उस समय को वह अपनी जिंदगी की पूंजी मानते हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:35.361397Z"
+    },
+    {
+      "event_id": "evt_5af905ba84",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "बिग बॉस 20 के विजेता काजी तौकीर को लेकर भाई काजी तौसीफ का वीडियो सामने आया",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "काजी तौकीर",
+        "काजी तौसीफ",
+        "बिग बॉस"
+      ],
+      "consensus_brief": [
+        {
+          "text": "काजी तौसीफ ने एक वीडियो पोस्ट कर फैंस को हैरान कर दिया है और कहा है कि जो खबरें मिल रही हैं उससे शायद फैंस खुश न हों।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "उन्होंने कहा कि उन्हें जो खबरें मिल रही हैं उससे शायद फैंस खुश न हों।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "काजी तौसीफ: क्या बिग बॉस फिनाले हार गए काजी तौकीर? भाई ने वीडियो पोस्ट कर फैंस को किया हैरान, जानें क्या बोले",
+          "canonical_url": "https://www.amarujala.com/entertainment/qazi-touqeer-brother-hints-upsetting-news-ahead-of-grand-finale-of-biggboss20-2026-12-20",
+          "published_at": "2026-12-20T04:16:31Z",
+          "focus_summary": "बिग बॉस 20 के प्रतियोगी काजी तौकीर के भाई काजी तौसीफ ने एक वीडियो जारी कर फैंस को चौंका दिया है।",
+          "unique_detail": "भाई काजी तौसीफ ने वीडियो में संकेत दिया है कि मिलने वाली खबरें फैंस को खुश करने वाली नहीं हो सकती हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:25.543234Z"
+    },
+    {
+      "event_id": "evt_391025f19b",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "बिग बॉस के ग्रैंड फिनाले में गेमर स्काउट ओपी और उनकी मां के बीच वायरल वीडियो को लेकर हुई तीखी बहस",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "स्काउट ओपी",
+        "लव गिल",
+        "सस्मिता सिंह",
+        "बिग बॉस"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बिग बॉस के ग्रैंड फिनाले के दौरान गेमर स्काउट ओपी और उनकी मां सस्मिता सिंह के बीच लव गिल के प्रोफेशनल वीडियो को स्ट्रीम न करने को लेकर तीखी बहस हुई।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "स्काउट की मां सस्मिता सिंह ने गेमर और लव के प्रोफेशनल वीडियो को स्ट्रीम न करने की अपील की थी।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "स्काउट ओपी का वायरल वीडियो: लव गिल के लिए नेशनल टेलीविजन पर मां से उलझे गेमर? बोले- मुंह तक नहीं लगाता",
+          "canonical_url": "https://www.amarujala.com/entertainment/scout-op-viral-video-insulting-mother-sashmita-on-national-television-in-grand-finale-biggboss-20-2026-12-20",
+          "published_at": "2026-12-20T06:03:15Z",
+          "focus_summary": "बिग बॉस के ग्रैंड फिनाले में स्काउट ओपी और उनकी मां के बीच हुई बहस का विवरण।",
+          "unique_detail": "स्काउट ओपी ने मां से उलझते हुए कहा कि वह मुंह तक नहीं लगाते।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:22.918308Z"
+    },
+    {
+      "event_id": "evt_666d0e5fe7",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "लद्दाख की पृष्ठभूमि पर बनी भारतीय लघु फिल्म 'द ड्रैगन लेटर' 2027 के ऑस्कर के लिए शॉर्टलिस्ट",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "द ड्रैगन लेटर",
+        "ऑस्कर पुरस्कार",
+        "भारतीय फिल्म",
+        "लद्दाख"
+      ],
+      "consensus_brief": [
+        {
+          "text": "लद्दाख के दूर-दराज़ हिमालयी गांव पर आधारित 14 मिनट की लघु फिल्म 'द ड्रैगन लेटर' को 2027 के ऑस्कर के लिए 'लाइव एक्शन शॉर्ट फिल्म' श्रेणी में शॉर्टलिस्ट किया गया है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "लद्दाख के एक दूर-दराज़ हिमालयी गांव की पृष्ठभूमि में आधारित 14 मिनट की फ़िल्म 'द ड्रैगन लेटर', 2027 के ऑस्कर के लिए 'लाइव एक्शन शॉर्ट फ़िल्म' कैटेगरी में शॉर्टलिस्ट की गई 15 फ़िल्मों में से एक है.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "एक छोटे बच्चे के थैंक्यू लेटर ने इस भारतीय फ़िल्म को ऑस्कर तक कैसे पहुंचाया?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c6wy4yy8xn1vo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T09:36:16Z",
+          "focus_summary": "लद्दाख की पृष्ठभूमि पर आधारित भारतीय लघु फिल्म 'द ड्रैगन लेटर' के 2027 ऑस्कर के लिए शॉर्टलिस्ट होने की खबर।",
+          "unique_detail": "फिल्म की अवधि 14 मिनट है और यह एक छोटे बच्चे के थैंक्यू लेटर पर आधारित है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:19.637948Z"
+    },
+    {
+      "event_id": "evt_bcc52d69e0",
+      "language": "hi",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "रूस की सीमा पर नाटो ने बढ़ाई सुरक्षा, 2027 तक नई चुनौतियों के सामने आने की आशंका",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "रूस",
+        "नाटो",
+        "सुरक्षा",
+        "सीमा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नाटो द्वारा रूस की सीमा पर सुरक्षा बढ़ाई जा रही है और 2027 तक नई सामरिक चुनौतियां सामने आ सकती हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "रूस की सीमा पर सुरक्षा बढ़ा रहा नाटो, 2027 में सामने आ सकती हैं नई चुनौतियां",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "न युद्ध, न शांति: रूस की सीमा पर सुरक्षा बढ़ा रहा नाटो, 2027 में सामने आ सकती हैं नई चुनौतियां",
+          "canonical_url": "https://www.amarujala.com/world/neither-at-war-nor-at-peace-nato-weighs-security-needs-on-its-eastern-flank-as-new-challenges-loom-2026-12-21",
+          "published_at": "2026-12-20T21:33:28Z",
+          "focus_summary": "रूस की सीमा पर नाटो की बढ़ती सुरक्षा और 2027 की संभावित चुनौतियों पर प्रकाश डाला गया है।",
+          "unique_detail": "वर्ष 2027 को नई चुनौतियों के सामने आने के समय के रूप में चिन्हित किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:17.109494Z"
+    },
+    {
+      "event_id": "evt_f300c7d5cd",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "tennis",
+      "headline": "टेनिस स्टार महेश भूपति ने लारा दत्ता के साथ अपनी प्रेम कहानी और पहली पत्नी से तलाक पर किया खुलासा",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "महेश भूपति",
+        "लारा दत्ता",
+        "टेनिस स्टार",
+        "प्रेम कहानी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "टेनिस स्टार महेश भूपति ने लारा दत्ता के साथ अपनी प्रेम कहानी के शुरू होने और अपनी पहली पत्नी से तलाक के बारे में खुलकर बात की है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/mahesh-bhupathi-reveals-how-romance-with-lara-dutta-began-during-first-divorce-2026-12-18",
+          "published_at": "2026-12-17T22:26:46Z",
+          "focus_summary": "महेश भूपति ने लारा दत्ता के साथ अपनी प्रेम कहानी और पहली पत्नी से तलाक को लेकर खुलासे किए हैं।",
+          "unique_detail": "टेनिस स्टार ने खुद इस बात का खुलासा किया है कि उनकी लव स्टोरी कैसे शुरू हुई थी।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:11.085806Z"
+    },
+    {
+      "event_id": "evt_6ca9636992",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "आठ टीमों के बीच आज से शुरू होगा क्रिकेट का रोमांच",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "क्रिकेट",
+        "आठ टीमें"
+      ],
+      "consensus_brief": [
+        {
+          "text": "आज से आठ टीमों के बीच क्रिकेट का रोमांचक मुकाबला शुरू होने जा रहा है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
+          "canonical_url": "https://www.amarujala.com/video/sports/video-the-excitement-of-cricket-begins-today-among-eight-teams-2026-12-18",
+          "published_at": "2026-12-18T02:50:02Z",
+          "focus_summary": "आठ टीमों के बीच क्रिकेट प्रतियोगिता की शुरुआत की जानकारी दी गई है।",
+          "unique_detail": "आज से आठ टीमों के बीच क्रिकेट का रोमांच शुरू होने वाला है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:08.493472Z"
+    },
+    {
+      "event_id": "evt_a74ad693d1",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "भारतीय फुटबॉल महासंघ पर 51.8 करोड़ रुपये की देनदारी, नए अध्यक्ष प्रफुल्ल पटेल ने किया बड़ा खुलासा",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारतीय फुटबॉल महासंघ",
+        "प्रफुल्ल पटेल",
+        "फुटबॉल महासंघ"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारतीय फुटबॉल महासंघ पर 51.8 करोड़ रुपये की देनदारी है, जिसका खुलासा नए अध्यक्ष प्रफुल्ल पटेल ने किया है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "भारतीय फुटबॉल महासंघ पर 51.8 करोड़ की देनदारी: नए अध्यक्ष प्रफुल्ल पटेल ने किया खुलासा, जानिए क्या-क्या कहा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "भारतीय फुटबॉल महासंघ पर 51.8 करोड़ की देनदारी: नए अध्यक्ष प्रफुल्ल पटेल ने किया खुलासा, जानिए क्या-क्या कहा",
+          "canonical_url": "https://www.amarujala.com/sports/praful-patel-reveals-rs-51-8-crore-liability-facing-indian-football-federation-2026-12-20",
+          "published_at": "2026-12-20T00:58:11Z",
+          "focus_summary": "भारतीय फुटबॉल महासंघ की वित्तीय स्थिति और देनदारी के बारे में नए अध्यक्ष प्रफुल्ल पटेल द्वारा खुलासा।",
+          "unique_detail": "महासंघ पर कुल 51.8 करोड़ रुपये की देनदारी है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:04.896643Z"
+    },
+    {
+      "event_id": "evt_5e56ab24bf",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "नेशनल शूटिंग चैंपियनशिप में हरियाणा के निशानेबाजों का शानदार प्रदर्शन, तीनों गोल्ड मेडल जीते",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नेशनल शूटिंग चैंपियनशिप",
+        "हरियाणा",
+        "गोल्ड मेडल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हरियाणा के निशानेबाजों ने 69वीं नेशनल शूटिंग चैंपियनशिप की पुरुषों की 10 मीटर एयर पिस्टल स्पर्धा के सीनियर, जूनियर और यूथ तीनों वर्गों में गोल्ड मेडल हासिल किए हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "नेशनल शूटिंग चैंपियनशिप: हरियाणा के निशानेबाजों का जलवा, 10 मीटर एयर पिस्टल में तीनों गोल्ड मेडल जीते.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "नेशनल शूटिंग चैंपियनशिप: हरियाणा के निशानेबाजों का जलवा, 10 मीटर एयर पिस्टल में तीनों गोल्ड मेडल जीते",
+          "canonical_url": "https://www.amarujala.com/sports/national-shooting-c-ship-sarabjot-narwal-mann-sweep-10m-air-pistol-gold-for-haryana-news-in-hindi-2026-12-20",
+          "published_at": "2026-12-20T04:21:47Z",
+          "focus_summary": "69वीं नेशनल शूटिंग चैंपियनशिप में हरियाणा के निशानेबाजों द्वारा 10 मीटर एयर पिस्टल स्पर्धा के तीनों वर्गों में स्वर्ण पदक जीतना।",
+          "unique_detail": "सीनियर, जूनियर और यूथ तीनों वर्गों में हरियाणा के निशानेबाजों ने गोल्ड मेडल जीते।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:16:02.256800Z"
+    },
+    {
+      "event_id": "evt_040a78f4d2",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "यमन में 146 हवाई हमले होने का हूती प्रवक्ता ने किया दावा, सऊदी ठिकानों पर जवाबी कार्रवाई",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "हूती प्रवक्ता",
+        "यमन",
+        "सऊदी ठिकाने",
+        "हवाई हमले"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हूती प्रवक्ता ने दावा किया है कि यमन में 146 हवाई हमले हुए हैं और सऊदी ठिकानों पर भी जवाबी कार्रवाई की गई है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "हूती प्रवक्ता का दावा: यमन में हुए 146 हवाई हमले, सऊदी ठिकानों पर भी जवाबी कार्रवाई",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "हूती प्रवक्ता का दावा: यमन में हुए 146 हवाई हमले, सऊदी ठिकानों पर भी जवाबी कार्रवाई; क्या बढ़ेगा तनाव?",
+          "canonical_url": "https://www.amarujala.com/world/houthi-military-spokesperson-claims-saudi-coalition-conducted-146-airstrikes-across-yemen-in-24-hours-2026-12-21",
+          "published_at": "2026-12-20T21:23:29Z",
+          "focus_summary": "हूती प्रवक्ता के हवाले से यमन पर हुए हवाई हमलों और सऊदी ठिकानों पर जवाबी कार्रवाई की जानकारी दी गई है।",
+          "unique_detail": "यमन में कुल 146 हवाई हमले होने का दावा किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:59.918439Z"
+    },
+    {
+      "event_id": "evt_3d911a78d7",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका-ईरान तनाव के बीच इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स का बड़ा दावा, पश्चिम एशिया के बाहर भी अमेरिकी ठिकानों को बना सकते हैं निशाना",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "ईरान",
+        "इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स",
+        "पश्चिम एशिया"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका और ईरान के बीच बढ़ते तनाव के बीच इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स (आईआरजीसी) ने दावा किया है कि वे पश्चिम एशिया के बाहर भी अमेरिकी ठिकानों को निशाना बनाने में सक्षम हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "आईआरजीसी का दावा- पश्चिम एशिया के बाहर भी अमेरिकी ठिकानों को निशाना बनाने में सक्षम",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "अमेरिका-ईरान तनाव: आईआरजीसी का दावा- पश्चिम एशिया के बाहर भी अमेरिकी ठिकानों को निशाना बनाने में सक्षम, पढ़ें",
+          "canonical_url": "https://www.amarujala.com/world/us-iran-tensions-irgc-claims-it-is-capable-of-targeting-us-bases-even-outside-west-asia-ai-tech-2026-12-21",
+          "published_at": "2026-12-20T22:45:57Z",
+          "focus_summary": "अमेरिका और ईरान के बीच तनाव और आईआरजीसी के पश्चिम एशिया से बाहर भी अमेरिकी ठिकानों को निशाना बनाने की क्षमता के दावे पर आधारित रिपोर्ट।",
+          "unique_detail": "आईआरजीसी का यह विशेष दावा कि अमेरिकी ठिकाने पश्चिम एशिया के बाहर भी उनकी पहुँच में हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:57.825904Z"
+    },
+    {
+      "event_id": "evt_f5ccb98c2b",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "इक्वाडोर में अल नीनो बारिश से तबाही, तटीय शहर में मृतकों की संख्या बढ़कर 19 हुई और भूस्खलन से सैकड़ों परिवार बेघर",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "इक्वाडोर",
+        "अल नीनो",
+        "तटीय शहर",
+        "भूस्खलन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "इक्वाडोर में अल नीनो की बारिश के कारण भारी तबाही मची है, जिससे एक तटीय शहर में मृतकों की संख्या बढ़कर 19 हो गई है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "इक्वाडोर में अल नीनो की बारिश से तबाही: तटीय शहर में मृतकों की संख्या 19 हुई, भूस्खलन से 250 परिवार हुए बेघर.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "भारी बारिश के कारण हुए भूस्खलन की वजह से 250 परिवार बेघर हो गए हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "भूस्खलन से 250 परिवार हुए बेघर.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "इक्वाडोर में अल नीनो की बारिश से तबाही: तटीय शहर में मृतकों की संख्या 19 हुई, भूस्खलन से 250 परिवार हुए बेघर",
+          "canonical_url": "https://www.amarujala.com/world/death-toll-in-a-coastal-town-in-ecuador-battered-by-el-ni-o-rains-rises-news-in-hindi-2026-12-21",
+          "published_at": "2026-12-20T22:55:03Z",
+          "focus_summary": "इक्वाडोर में अल नीनो बारिश के कारण हुई तबाही और 19 लोगों की मौत की खबर।",
+          "unique_detail": "भूस्खलन की वजह से 250 परिवारों के बेघर होने की पुष्टि की गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:52.349936Z"
+    },
+    {
+      "event_id": "evt_0c025e5e23",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "वेस्ट बैंक में इस्राइली सेना की कार्रवाई: 63 फलस्तीनी हिरासत में, फ्रांस ने जताया विरोध",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "वेस्ट बैंक",
+        "इस्राइली सेना",
+        "फलस्तीनी",
+        "फ्रांस"
+      ],
+      "consensus_brief": [
+        {
+          "text": "वेस्ट बैंक में इस्राइली सेना की कार्रवाई के दौरान 63 फलस्तीनियों को हिरासत में लिया गया है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "वेस्ट बैंक में इस्राइली सेना की कार्रवाई: 63 फलस्तीनी हिरासत में",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "बस्तियों के विस्तार को लेकर फ्रांस ने विरोध जताया है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "बस्तियों के विस्तार पर फ्रांस ने विरोध जताया",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "वेस्ट बैंक में इस्राइली सेना की कार्रवाई: 63 फलस्तीनी हिरासत में, बस्तियों के विस्तार पर फ्रांस ने विरोध जताया",
+          "canonical_url": "https://www.amarujala.com/world/over-60-palestinians-detained-in-west-bank-operations-france-criticises-israeli-settlement-expansion-2026-12-21",
+          "published_at": "2026-12-20T23:05:04Z",
+          "focus_summary": "वेस्ट बैंक में इस्राइल की सैन्य कार्रवाई और फलस्तीनियों की गिरफ्तारी",
+          "unique_detail": "इस्राइली कार्रवाई में 63 फलस्तीनियों को हिरासत में लिया गया और बस्तियों के विस्तार पर फ्रांस ने आपत्ति दर्ज की।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:46.932286Z"
+    },
+    {
+      "event_id": "evt_4055046c68",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "भारत की सीमा सुरक्षा मजबूत करने के लिए चतुष्कोणीय सुरक्षा ग्रिड योजना शुरू, ओडिशा से हटेंगे बीएसएफ के तीन हजार जवान",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सीमा सुरक्षा बल",
+        "अमित शाह",
+        "नक्सल विरोधी अभियान",
+        "पाकिस्तान सीमा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "केंद्र सरकार ने भारत की सीमा सुरक्षा को मजबूत करने के लिए 'चतुष्कोणीय सुरक्षा ग्रिड' योजना का पहला चरण शुरू कर दिया है, जिसके तहत ओडिशा से बीएसएफ की तीन बटालियन हटाकर जम्मू में पाकिस्तान सीमा पर तैनात की जाएंगी।",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "केंद्र ने भारत की सीमा सुरक्षा मजबूत करने के लिए नई ‘चतुष्कोणीय सुरक्षा ग्रिड’ योजना का पहला चरण शुरू किया है। इसके तहत बीएसएफ की तीन बटालियन ओडिशा से हटाकर जम्मू में पाकिस्तान सीमा पर तैनात की जाएंगी।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "गृह मंत्री अमित शाह द्वारा घोषित इस योजना का मुख्य उद्देश्य देश की सीमा सुरक्षा को पुख्ता करना है, क्योंकि जम्मू क्षेत्र में पाकिस्तान से सुरंगों और आतंकवादियों की घुसपैठ का खतरा बना हुआ है।",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "गृह मंत्री अमित शाह ने मई 2026 में इस योजना की घोषणा की थी। इसका मकसद भारत की 15 हजार किलोमीटर से ज्यादा लंबी सीमा की सुरक्षा मजबूत करना है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "नक्सल ऑपरेशन से हटेंगे BSF के 3 हजार जवान:पाकिस्तान बॉर्डर पर किए जाएंगे तैनात, ‘चतुर्भुज सुरक्षा योजना’ पर काम शुरू",
+          "canonical_url": "https://www.bhaskar.com/g/national/news/bsf-battalions-deployment-jammu-pakistan-border-naxal-operation-140044820.html",
+          "published_at": "2026-12-20T10:15:08Z",
+          "focus_summary": "नक्सल ऑपरेशन से बीएसएफ के 3 हजार जवानों को हटाकर पाकिस्तान बॉर्डर पर तैनात किए जाने और चतुर्भुज सुरक्षा योजना की शुरुआत से जुड़ी जानकारी।",
+          "unique_detail": "ओडिशा से तीन बटालियन हटाने के साथ ही पूर्वी कमान से दो और बटालियन पंजाब और जम्मू सीमा पर भेजने की योजना है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:43.866766Z"
+    },
+    {
+      "event_id": "evt_28d4783b8d",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "जम्मू-कश्मीर के सोनमर्ग में बस फिसलने से पंद्रह लोग घायल, भारत ने पाकिस्तानी राजनयिक को किया तलब",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सोनमर्ग बस हादसा",
+        "पाकिस्तानी राजनयिक",
+        "सीमा पार घुसपैठ",
+        "अंधेरी हत्या मामला",
+        "मुंबई सीरियल ब्लास्ट"
+      ],
+      "consensus_brief": [
+        {
+          "text": "जम्मू-कश्मीर के गांदरबल जिले में सोनमर्ग के पास एक बस के सड़क से फिसल जाने के कारण 15 लोग घायल हो गए, जिनके बचाव के लिए पुलिस और सुरक्षा बल मौके पर पहुंचे।",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "जम्मू-कश्मीर के गांदरबल जिले में रविवार को सोनमर्ग के शुटकड़ी बाईपास के पास एक बस सड़क से फिसल गई। 15 लोग घायल हो गए।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "पंजाब के फिरोजपुर में बीएसएफ द्वारा एक हथियारबंद पाकिस्तानी घुसपैठिए को मार गिराए जाने के बाद भारत ने दिल्ली में पाकिस्तानी राजनयिक को तलब कर कड़ा विरोध दर्ज कराया।",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "इस घटना के विरोध में भारत ने रविवार को पाकिस्तानी राजनयिक को तलब कर कड़ा विरोध दर्ज कराया।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "भास्कर अपडेट्स:जम्मू-कश्मीर के सोनमर्ग में सड़क से फिसली बस, 15 घायल",
+          "canonical_url": "https://www.bhaskar.com/g/national/news/breaking-news-live-updates-headlines-20-december-mp-rajasthan-cg-delhi-uttar-pradesh-maharashtra-mumbai-140021146-140031245-140041352.html",
+          "published_at": "2026-12-19T22:54:27Z",
+          "focus_summary": "दैनिक भास्कर की अपडेट्स में सोनमर्ग बस दुर्घटना, पाकिस्तानी घुसपैठिए पर कार्रवाई के बाद राजनयिक को तलब किए जाने, मुंबई में युवक की हत्या और सुप्रीम कोर्ट द्वारा मुंबई धमाके के दोषी की जमानत खारिज किए जाने की खबरें शामिल हैं।",
+          "unique_detail": "मुंबई के अंधेरी इलाके में मध्य प्रदेश के रहने वाले 23 वर्षीय युवक पुनीत कुमार बलराम शर्मा की हत्या के आरोप में उसके ही गांव के एक अन्य युवक शिवम संतोष कुमार शर्मा को गिरफ्तार किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:40.989341Z"
+    },
+    {
+      "event_id": "evt_da586aace5",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क पाकिस्तान के गाने",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारतीय युवा",
+        "पाकिस्तान",
+        "पाकिस्तानी गाने",
+        "संगीत"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत के युवा पाकिस्तान के गाने सुन रहे हैं, जिससे दोनों देशों की साझा संगीत विरासत पर चर्चा शुरू हो गई है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क पाकिस्तान के गाने.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक,भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क पाकिस्तान के गाने",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c9zr5rkrrzevo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T13:57:42Z",
+          "focus_summary": "भारत में युवाओं के बीच पाकिस्तानी गानों की लोकप्रियता और दोनों देशों की साझा संगीत विरासत की पड़ताल।",
+          "unique_detail": "रेशमा की 'लंबी जुदाई' से लेकर 'छल्लड़े-छल्लड़े वाल' तक के गानों का उल्लेख किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:38.483955Z"
+    },
+    {
+      "event_id": "evt_d63196c82f",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "एमनेस्टी इंटरनेशनल का दावा, ईरानी हमलों से बचने के लिए खाड़ी देशों के होटलों में छिपे थे अमेरिकी सैनिक",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "एमनेस्टी इंटरनेशनल",
+        "अमेरिकी सेना",
+        "ईरानी हमला",
+        "खाड़ी देश"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एमनेस्टी इंटरनेशनल के अनुसार, ईरान के साथ जंग के दौरान अमेरिकी सेना ने अपने सैनिकों को हमलों से बचाने के लिए खाड़ी देशों के होटलों और घनी आबादी वाले शहरी इलाकों में तैनात किया था, जिससे नागरिकों की जान खतरे में पड़ी।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "एमनेस्टी इंटरनेशनल का कहना है कि ईरान जंग के दौरान अमेरिकी सेना ने अपने सैनिकों को हमलों से बचाने के लिए खाड़ी देशों के होटलों और घनी आबादी वाले शहरी इलाक़ों में भेजा था.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "ईरानी हमलों से बचने के लिए खाड़ी देशों के होटलों में अमेरिकी सैनिकों को छिपाने की क्या थी योजना?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cwj3355ep844o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T07:14:41Z",
+          "focus_summary": "ईरानी हमलों से अमेरिकी सैनिकों को बचाने के लिए खाड़ी देशों के होटलों और घनी आबादी वाले इलाकों के इस्तेमाल का खुलासा।",
+          "unique_detail": "एमनेस्टी इंटरनेशनल की रिपोर्ट में बताया गया है कि इस रणनीति के कारण आम नागरिकों की जिंदगी खतरे में पड़ गई थी।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:33.725024Z"
+    },
+    {
+      "event_id": "evt_3e1de27ca5",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "असम में बेदखली अभियान को लेकर धार्मिक पहचान के आधार पर निशाना बनाए जाने के लगे गंभीर आरोप",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "असम",
+        "बेदखली अभियान",
+        "जिला प्रशासन",
+        "भारतीय जनता पार्टी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "असम में चलाए जा रहे बेदखली अभियान से प्रभावित परिवारों ने आरोप लगाया है कि उन्हें उनकी धार्मिक पहचान के कारण निशाना बनाया जा रहा है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "असम में 'बेदख़ली अभियान' से प्रभावित परिवार क्यों कह रहे हैं कि उन्हें उनकी धार्मिक पहचान की वजह से निशाना बनाया गया?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "असम में 'बेदख़ली अभियान' : क्या निशाने पर सिर्फ़ 'मियां मुसलमान' हैं - ग्राउंड रिपोर्ट",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cq5y1ydgle7mo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T11:05:54Z",
+          "focus_summary": "असम में चल रहे बेदखली अभियान और प्रभावित लोगों द्वारा लगाए गए धार्मिक भेदभाव के आरोपों की ग्राउंड रिपोर्ट।",
+          "unique_detail": "प्रभावित परिवारों का दावा है कि उन्हें विशेष रूप से उनकी धार्मिक पहचान के कारण निशाना बनाया जा रहा है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:23.769037Z"
+    },
+    {
+      "event_id": "evt_2a8b22f811",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "उत्तर प्रदेश के बिजनौर में आठ साल के बच्चे की नाक से दो सेंटीमीटर लंबी बैटरी बरामद",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "उत्तर प्रदेश",
+        "बिजनौर",
+        "बैटरी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "उत्तर प्रदेश के बिजनौर में एक आठ साल के बच्चे की नाक से करीब दो साल बाद दो सेंटीमीटर लंबी बैटरी निकाली गई है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "बिजनौर: आठ साल के बच्चे की नाक से आ रही थी बदबू, जांच हुई तो अंदर मिली दो सेंटीमीटर लंबी बैटरी.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "बिजनौर: आठ साल के बच्चे की नाक से आ रही थी बदबू, जांच हुई तो अंदर मिली दो सेंटीमीटर लंबी बैटरी",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmd77350ynx8o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T14:39:14Z",
+          "focus_summary": "उत्तर प्रदेश के बिजनौर में एक बच्चे की नाक में दो साल तक बैटरी फंसी रहने और जांच के बाद उसे बाहर निकाले जाने की घटना।",
+          "unique_detail": "बच्चे की नाक में फंसी बैटरी की लंबाई दो सेंटीमीटर थी और यह घटना दो साल बाद सामने आई।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:21.458252Z"
+    },
+    {
+      "event_id": "evt_7e5b90478a",
+      "language": "hi",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "तमिलनाडु के तेनकासी जिले में पुरातत्व विभाग की खुदाई के दौरान मिले तीन हजार साल पुराने दो मानव कंकाल",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "तमिलनाडु",
+        "तेनकासी जिला",
+        "मानव कंकाल",
+        "पुरातत्व विभाग"
+      ],
+      "consensus_brief": [
+        {
+          "text": "तमिलनाडु के तेनकासी जिले में करिवलमवंतनल्लूर के पास मलयाडिपट्टी गांव में पुरातत्व विभाग की खुदाई के दौरान लगभग तीन हजार साल पुराने दो मानव कंकाल मिले हैं।",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "तमिलनाडु के तेनकासी जिले में पुरातत्व विभाग की खुदाई के दौरान करीब 3 हजार साल पुराने दो मानव कंकाल मिले हैं।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "ये कंकाल जमीन से करीब 170 सेंटीमीटर नीचे मिले हैं और शुरुआती अनुमान के अनुसार इनकी लंबाई 6 फीट से अधिक रही होगी।",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "दोनों कंकाल जमीन से करीब 170 सेंटीमीटर नीचे एक-दूसरे के पास मिले।",
+              "verified": true
+            },
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "6 फीट से ज्यादा लंबाई होने का अनुमान पुरातत्व अधिकारियों के शुरुआती आकलन के मुताबिक, हड्डियों की लंबाई और शरीर की संरचना को देखते हुए दोनों व्यक्तियों की लंबाई 6 फीट से अधिक रही होगी।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "तमिलनाडु में 3000 साल पुराने 2 मानव कंकाल मिले:6 फीट से ज्यादा लंबाई, 170 सेंटीमीटर गहराई में अवशेष सुरक्षित थे",
+          "canonical_url": "https://www.bhaskar.com/g/national/news/tamilnadu-tenkasi-archaeology-excavation-iron-age-skeletons-found-140045569.html",
+          "published_at": "2026-12-20T11:29:50Z",
+          "focus_summary": "तमिलनाडु के तेनकासी जिले में मलयाडिपट्टी गांव स्थित वैप्पार नदी के किनारे पुरातत्व विभाग की खुदाई में तीन हजार साल पुराने दो सुरक्षित मानव कंकाल मिले हैं।",
+          "unique_detail": "कंकालों के घुटने मुड़े हुए थे जो उस समय की अंतिम संस्कार या शव दफनाने की किसी अलग परंपरा का संकेत हो सकते हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:11.201875Z"
+    },
+    {
+      "event_id": "evt_2dce19f431",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "विश्व शतरंज चैंपियनशिप के बाद डी गुकेश की इंस्टाग्राम पोस्ट और कॉराचोन्यी कॉतॉ के साथ वायरल तस्वीरों ने सोशल मीडिया पर बढ़ाई हलचल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "डी गुकेश",
+        "कॉराचोन्यी कॉतॉ",
+        "विश्व शतरंज चैंपियनशिप",
+        "इंस्टाग्राम पोस्ट"
+      ],
+      "consensus_brief": [
+        {
+          "text": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारतीय ग्रैंडमास्टर डी गुकेश की सोशल मीडिया पर वायरल हो रही तस्वीरें चर्चा का विषय बन गई हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/who-is-kata-karacsonyi-hungarian-chess-star-seen-with-d-gukesh-in-viral-instagram-post-dating-rumors-2026-12-18",
+          "published_at": "2026-12-18T03:41:29Z",
+          "focus_summary": "डी गुकेश और कॉराचोन्यी कॉतॉ की तस्वीरों के वायरल होने और डेटिंग की चर्चाओं पर केंद्रित है।",
+          "unique_detail": "इंटरनेट पर तस्वीरें सामने आने के बाद सोशल मीडिया पर डेटिंग की चर्चाएं छिड़ गई हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:07.781087Z"
+    },
+    {
+      "event_id": "evt_9e610eaf56",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "इस्राइल में सरकार विरोधी प्रदर्शन हिंसक होने के बाद 68 लोग घायल और 45 गिरफ्तार हुए",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "इस्राइल",
+        "आइजेनकोट",
+        "नेतन्याहू",
+        "सरकार विरोधी प्रदर्शन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "इस्राइल में सरकार विरोधी प्रदर्शन हिंसक हो गया, जिसमें 68 लोग घायल हो गए और 45 लोगों को गिरफ्तार किया गया।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "इस्राइल में सरकार विरोधी प्रदर्शन हुआ हिंसक: आइजेनकोट ने की निंदा, नेतन्याहू पर लगा आरोप; 68 घायल, 45 गिरफ्तार.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "इस्राइल में सरकार विरोधी प्रदर्शन हुआ हिंसक: आइजेनकोट ने की निंदा, नेतन्याहू पर लगा आरोप; 68 घायल, 45 गिरफ्तार",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/world/israel-s-prime-minister-gadi-eisenkot-condemns-anti-government-protest-that-turned-violent-2026-12-21",
+          "published_at": "2026-12-20T20:41:39Z",
+          "focus_summary": "इस्राइल में हिंसक हुए सरकार विरोधी प्रदर्शन और उसके बाद हुई कार्रवाई का विवरण।",
+          "unique_detail": "आइजेनकोट द्वारा निंदा और नेतन्याहू पर आरोप के साथ 68 घायल और 45 गिरफ्तारियों की पुष्टि।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:05.094503Z"
+    },
+    {
+      "event_id": "evt_1ee12ac231",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "मथुरा रैली में मोहम्मद अली जिन्ना के जिक्र पर राजेंद्र पाल गौतम विवादों में घिरे",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "राजेंद्र पाल गौतम",
+        "प्रकाश आंबेडकर",
+        "राहुल गांधी",
+        "मोहम्मद अली जिन्ना",
+        "कांग्रेस पार्टी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मथुरा में आयोजित कांग्रेस नेता राहुल गांधी की रैली के दौरान राजेंद्र पाल गौतम द्वारा मोहम्मद अली जिन्ना का नाम लिए जाने पर राजनीतिक विवाद खड़ा हो गया है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "इस बयान के बाद नेता प्रकाश आंबेडकर ने सवाल उठाया है कि यह बयान राजेंद्र पाल गौतम की मर्जी से दिया गया था या किसी के कहने पर बुलवाया गया था।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmy0x7ylpdelo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T06:54:04Z",
+          "focus_summary": "मथुरा की रैली में राजेंद्र पाल गौतम के जिन्ना से जुड़े बयान पर मचे राजनीतिक घमासान और प्रकाश आंबेडकर की प्रतिक्रिया का विवरण।",
+          "unique_detail": "प्रकाश आंबेडकर ने सीधे तौर पर सवाल उठाया है कि क्या यह बयान स्वेच्छा से दिया गया था या बुलवाया गया था।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:15:01.321220Z"
+    },
+    {
+      "event_id": "evt_ff56b765c6",
+      "language": "hi",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "बिग बॉस 20 के ग्रैंड फिनाले में यंग डीएसए ने रचा इतिहास, शो के सबसे युवा विजेता बनकर ट्रॉफी अपने नाम की",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बिग बॉस 20",
+        "यंग डीएसए",
+        "काजी तौकीर",
+        "अमर उजाला"
+      ],
+      "consensus_brief": [
+        {
+          "text": "यंग डीएसए ने बिग बॉस 20 का खिताब जीतकर इतिहास रच दिया है और वह शो के सबसे कम उम्र के विजेता बने हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_hi",
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "‘बिग बॉस 20’ के विनर की घोषणा के साथ ही आज यंग डीएसए की जीत से एक नया इतिहास बना।",
+              "verified": true
+            },
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "बिग बॉस 20: शो के सबसे युवा विजेता बने यंग डीएसए, काजी रहे रनरअप",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "रनरअप और अन्य फाइनलिस्ट की स्थिति",
+          "description": "अमर उजाला के मनोरंजन संस्करण में काजी के रनरअप रहने और स्काउट ओपी व गुल्लू के फाइनलिस्ट होने का जिक्र है, जबकि मुख्य संस्करण में यंग डीएसए की संघर्ष यात्रा और जीत पर अधिक ध्यान दिया गया है।",
+          "outlets_involved": [
+            "amar_ujala_hi",
+            "amar_ujala_ent_hi"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "कौन हैं यंग डीएसए?: कभी घर आते थे कर्जदार, फिर तय किया अर्श से फर्श तक का सफर; पढ़ें बिग बॉस 20 विनर की कहानी",
+          "canonical_url": "https://www.amarujala.com/entertainment/who-is-yungdsa-bigg-boss-20-youngest-winner-and-rapper-beating-qazi-touqeer-and-scout-op-2026-12-21",
+          "published_at": "2026-12-21T07:18:26Z",
+          "focus_summary": "यंग डीएसए के संघर्ष और बिग बॉस 20 के सबसे कम उम्र के विजेता बनने की कहानी पर प्रकाश डाला गया है।",
+          "unique_detail": "यंग डीएसए के घर कर्जदारों के आने और उनके फर्श से अर्श तक के सफर का विशेष उल्लेख किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "बिग बॉस 20: शो के सबसे युवा विजेता बने यंग डीएसए, काजी रहे रनरअप; किस बात पर मां से भिड़े स्काउट?",
+          "canonical_url": "https://www.amarujala.com/live/entertainment/bigg-boss-20-grand-finale-live-updates-winner-runner-up-finalists-photos-video-news-in-hindi-2026-12-20",
+          "published_at": "2026-12-21T06:48:09Z",
+          "focus_summary": "बिग बॉस 20 के ग्रैंड फिनाले और विजेताओं की दौड़ में शामिल प्रतिभागियों की पल-पल की अपडेट दी गई है।",
+          "unique_detail": "काजी तौकीर के रनरअप रहने और स्काउट ओपी व गुल्लू के साथ ट्रॉफी की होड़ में होने की जानकारी दी गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-20T23:14:57.921988Z"
     },
     {
       "event_id": "evt_02e139758a",
@@ -2486,75 +3968,6 @@
       "updated_at": "2026-12-20T19:54:53.489771Z"
     },
     {
-      "event_id": "evt_7e5b90478a",
-      "language": "hi",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "तमिलनाडु के तेनकासी जिले में पुरातत्व विभाग की खुदाई के दौरान तीन हजार साल पुराने दो मानव कंकाल मिले",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "तमिलनाडु",
-        "तेनकासी जिला",
-        "मानव कंकाल",
-        "पुरातत्व विभाग",
-        "मलयाडिपट्टी गांव"
-      ],
-      "consensus_brief": [
-        {
-          "text": "तमिलनाडु के तेनकासी जिले में मलयाडिपट्टी गांव के पास पुरातत्व विभाग की खुदाई में तीन हजार साल पुराने दो मानव कंकाल मिले हैं।",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "तमिलनाडु के तेनकासी जिले में पुरातत्व विभाग की खुदाई के दौरान करीब 3 हजार साल पुराने दो मानव कंकाल मिले हैं।",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "ये कंकाल जमीन से लगभग 170 सेंटीमीटर नीचे मिले हैं और इनकी लंबाई 6 फीट से अधिक होने का अनुमान है।",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "दोनों कंकाल जमीन से करीब 170 सेंटीमीटर नीचे एक-दूसरे के पास मिले।",
-              "verified": true
-            },
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "6 फीट से ज्यादा लंबाई होने का अनुमान पुरातत्व अधिकारियों के शुरुआती आकलन के मुताबिक, हड्डियों की लंबाई और शरीर की संरचना को देखते हुए दोनों व्यक्तियों की लंबाई 6 फीट से अधिक रही होगी।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "तमिलनाडु में 3000 साल पुराने 2 मानव कंकाल मिले:6 फीट से ज्यादा लंबाई, 170 सेंटीमीटर गहराई में अवशेष सुरक्षित थे",
-          "canonical_url": "https://www.bhaskar.com/g/national/news/tamilnadu-tenkasi-archaeology-excavation-iron-age-skeletons-found-140045569.html",
-          "published_at": "2026-12-20T11:29:50Z",
-          "focus_summary": "तमिलनाडु के तेनकासी जिले में वैप्पार नदी के किनारे मलयाडिपट्टी गांव में पुरातत्व विभाग की खुदाई के दौरान 3000 साल पुराने दो सुरक्षित मानव कंकाल मिले हैं।",
-          "unique_detail": "कंकालों के घुटने मुड़े हुए थे जो किसी विशेष अंतिम संस्कार या शव दफनाने की परंपरा का संकेत हो सकते हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:51.352536Z"
-    },
-    {
       "event_id": "evt_765abe58a3",
       "language": "hi",
       "section": "war_peace",
@@ -2602,109 +4015,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T19:54:48.168473Z"
-    },
-    {
-      "event_id": "evt_77f9f9a260",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "अनन्या पांडे ने पुराने रिश्तों और एक्स ब्वॉयफ्रेंड को लेकर दिया बड़ा बयान",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अनन्या पांडे",
-        "कॉल मी बे 2",
-        "वेब सीरीज"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अभिनेत्री अनन्या पांडे ने हाल ही में एक इंटरव्यू के दौरान अपने एक्स ब्वॉयफ्रेंड और पुराने रिश्तों को लेकर खुलकर बात की है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "अनन्या ने कहा कि जब कोई रिश्ता खत्म हो जाता है, तो वह खत्म हो जाता है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "अनन्या पांडे: क्या पुराने रिश्ते को दूसरा मौका देना पसंद नहीं करतीं अभिनेत्री? एक्स को लेकर कही ये बात",
-          "canonical_url": "https://www.amarujala.com/entertainment/ananya-panday-opens-up-about-her-views-on-past-relationships-and-second-chances-2026-12-20",
-          "published_at": "2026-12-19T23:36:53Z",
-          "focus_summary": "अनन्या पांडे की वेब सीरीज 'कॉल मी बे 2' 17 दिसंबर को रिलीज हुई। अब हाल ही में अभिनेत्री ने एक इंटरव्यू में अपने एक्स को लेकर बात की। अनन्या ने कहा कि जब कोई रिश्ता खत्म हो जाता है, तो वह खत्म हो जाता है।",
-          "unique_detail": "अनन्या पांडे की वेब सीरीज 'कॉल मी बे 2' 17 दिसंबर को रिलीज हुई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:45.672229Z"
-    },
-    {
-      "event_id": "evt_c2c1403280",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "मोहित रैना ने बेटी के लिए लिया डेढ़ साल का ब्रेक, कहा- साथ बिताया वक्त जिंदगी की पूंजी",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "मोहित रैना",
-        "अमर उजाला",
-        "बेटी का जन्म"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अभिनेता मोहित रैना ने अपनी बेटी के जन्म के बाद काम से डेढ़ साल का ब्रेक लिया, ताकि वे उसके साथ शुरुआती समय बिता सकें।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "बेटी के जन्म के बाद मोहित रैना ने अपने काम से डेढ़ साल का ब्रेक लिया।",
-              "verified": true
-            },
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "बेटी के साथ बिताए उस समय को वह अपनी जिंदगी की पूंजी मानते हैं।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "इंटरव्यू: बेटी के लिए मोहित रैना ने छोड़ा काम, बोले- उसके साथ बिताया वक्त मेरी जिंदगी की पूंजी है",
-          "canonical_url": "https://www.amarujala.com/entertainment/celebs-interviews/mohit-raina-shared-why-he-took-break-from-work-after-welcoming-daughter-in-recent-interview-2026-12-20",
-          "published_at": "2026-12-20T00:21:49Z",
-          "focus_summary": "मोहित रैना ने इंटरव्यू में बताया कि उन्होंने अपनी बेटी के शुरुआती वर्षों में उसके साथ रहने के लिए डेढ़ साल का ब्रेक लिया था।",
-          "unique_detail": "उन्होंने बेटी के साथ बिताए गए समय को अपनी जिंदगी की सबसे बड़ी पूंजी बताया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:43.177524Z"
     },
     {
       "event_id": "evt_0d5fe6454e",
@@ -2755,353 +4065,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T19:54:35.474732Z"
-    },
-    {
-      "event_id": "evt_5af905ba84",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "बिग बॉस 20 के फिनाले से पहले काजी तौकीर के भाई काजी तौसीफ का वीडियो सामने आया",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "काजी तौकीर",
-        "काजी तौसीफ",
-        "बिग बॉस"
-      ],
-      "consensus_brief": [
-        {
-          "text": "काजी तौसीफ ने एक वीडियो पोस्ट कर प्रशंसकों को हैरान कर दिया है और बताया है कि उन्हें मिलने वाली खबरों से शायद फैंस खुश न हों।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "उन्होंने कहा कि उन्हें जो खबरें मिल रही हैं उससे शायद फैंस खुश न हों।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "काजी तौसीफ: क्या बिग बॉस फिनाले हार गए काजी तौकीर? भाई ने वीडियो पोस्ट कर फैंस को किया हैरान, जानें क्या बोले",
-          "canonical_url": "https://www.amarujala.com/entertainment/qazi-touqeer-brother-hints-upsetting-news-ahead-of-grand-finale-of-biggboss20-2026-12-20",
-          "published_at": "2026-12-20T04:16:31Z",
-          "focus_summary": "काजी तौकीर के भाई काजी तौसीफ ने बिग बॉस 20 के संबंध में एक वीडियो जारी किया है।",
-          "unique_detail": "भाई ने वीडियो में कहा कि सामने आ रही खबरों से प्रशंसक शायद खुश नहीं होंगे।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:33.241199Z"
-    },
-    {
-      "event_id": "evt_391025f19b",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "बिग बॉस 20 के ग्रैंड फिनाले में गेमर स्काउट ओपी और उनकी मां के बीच हुआ विवाद",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "स्काउट ओपी",
-        "लव गिल",
-        "बिग बॉस"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बिग बॉस 20 के ग्रैंड फिनाले के दौरान गेमर स्काउट ओपी और उनकी मां सस्मिता सिंह के बीच तीखी बहस देखने को मिली।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "स्काउट की मां सस्मिता सिंह ने गेमर और लव के प्रोफेशनल वीडियो को स्ट्रीम न करने की अपील की थी।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "स्काउट ओपी का वायरल वीडियो: लव गिल के लिए नेशनल टेलीविजन पर मां से उलझे गेमर? बोले- मुंह तक नहीं लगाता",
-          "canonical_url": "https://www.amarujala.com/entertainment/scout-op-viral-video-insulting-mother-sashmita-on-national-television-in-grand-finale-biggboss-20-2026-12-20",
-          "published_at": "2026-12-20T06:03:15Z",
-          "focus_summary": "बिग बॉस 20 के फिनाले के दौरान स्काउट ओपी और उनकी मां सस्मिता सिंह के बीच वीडियो स्ट्रीम करने को लेकर हुई बहस।",
-          "unique_detail": "स्काउट की मां ने लव गिल और गेमर के प्रोफेशनल वीडियो को स्ट्रीम न करने की अपील की थी।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:30.573868Z"
-    },
-    {
-      "event_id": "evt_666d0e5fe7",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "लद्दाख की पृष्ठभूमि पर बनी भारतीय लघु फिल्म 'द ड्रैगन लेटर' 2027 के ऑस्कर के लिए शॉर्टलिस्ट",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "द ड्रैगन लेटर",
-        "ऑस्कर",
-        "लद्दाख"
-      ],
-      "consensus_brief": [
-        {
-          "text": "लद्दाख के एक दूर-दराज़ हिमालयी गांव की पृष्ठभूमि पर आधारित 14 मिनट की लघु फिल्म 'द ड्रैगन लेटर' को 2027 के ऑस्कर के लिए 'लाइव एक्शन शॉर्ट फ़िल्म' श्रेणी में शॉर्टलिस्ट किया गया है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "लद्दाख के एक दूर-दराज़ हिमालयी गांव की पृष्ठभूमि में आधारित 14 मिनट की फ़िल्म 'द ड्रैगन लेटर', 2027 के ऑस्कर के लिए 'लाइव एक्शन शॉर्ट फ़िल्म' कैटेगरी में शॉर्टलिस्ट की गई 15 फ़िल्मों में से एक है.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "एक छोटे बच्चे के थैंक्यू लेटर ने इस भारतीय फ़िल्म को ऑस्कर तक कैसे पहुंचाया?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/c6wy4yy8xn1vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T09:36:16Z",
-          "focus_summary": "लद्दाख की पृष्ठभूमि पर बनी भारतीय फिल्म 'द ड्रैगन लेटर' का 2027 के ऑस्कर के लिए शॉर्टलिस्ट होना।",
-          "unique_detail": "यह फिल्म 14 मिनट लंबी है और इसे 'लाइव एक्शन शॉर्ट फ़िल्म' कैटेगरी में शॉर्टलिस्ट किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:27.804775Z"
-    },
-    {
-      "event_id": "evt_f300c7d5cd",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "tennis",
-      "headline": "टेनिस स्टार महेश भूपति ने लारा दत्ता के साथ अपनी प्रेम कहानी और पहली पत्नी से तलाक पर किया बड़ा खुलासा",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "महेश भूपति",
-        "लारा दत्ता",
-        "टेनिस स्टार",
-        "प्रेम कहानी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "टेनिस स्टार महेश भूपति ने लारा दत्ता के साथ अपनी प्रेम कहानी के शुरू होने और अपनी पहली पत्नी से तलाक के बारे में खुलकर बात की है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
-          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/mahesh-bhupathi-reveals-how-romance-with-lara-dutta-began-during-first-divorce-2026-12-18",
-          "published_at": "2026-12-17T22:26:46Z",
-          "focus_summary": "महेश भूपति ने लारा दत्ता के साथ अपनी प्रेम कहानी और पहली पत्नी से तलाक पर चर्चा की है।",
-          "unique_detail": "टेनिस स्टार द्वारा इस रिश्ते और तलाक के बारे में सार्वजनिक रूप से खुलासा किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:22.363567Z"
-    },
-    {
-      "event_id": "evt_6ca9636992",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "टीमों",
-        "बीच",
-        "सजेगा",
-        "क्रिकेट",
-        "रोमांच"
-      ],
-      "consensus_brief": [
-        {
-          "text": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच. आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
-          "canonical_url": "https://www.amarujala.com/video/sports/video-the-excitement-of-cricket-begins-today-among-eight-teams-2026-12-18",
-          "published_at": "2026-12-18T02:50:02Z",
-          "focus_summary": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:20.383268Z"
-    },
-    {
-      "event_id": "evt_a74ad693d1",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "भारतीय फुटबॉल महासंघ पर 51.8 करोड़ रुपये की देनदारी, नए अध्यक्ष प्रफुल्ल पटेल ने किया बड़ा खुलासा",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारतीय फुटबॉल महासंघ",
-        "प्रफुल्ल पटेल",
-        "फुटबॉल महासंघ देनदारी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारतीय फुटबॉल महासंघ पर 51.8 करोड़ रुपये की देनदारी है, जिसका खुलासा नए अध्यक्ष प्रफुल्ल पटेल ने किया है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "भारतीय फुटबॉल महासंघ पर 51.8 करोड़ की देनदारी: नए अध्यक्ष प्रफुल्ल पटेल ने किया खुलासा, जानिए क्या-क्या कहा",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "भारतीय फुटबॉल महासंघ पर 51.8 करोड़ की देनदारी: नए अध्यक्ष प्रफुल्ल पटेल ने किया खुलासा, जानिए क्या-क्या कहा",
-          "canonical_url": "https://www.amarujala.com/sports/praful-patel-reveals-rs-51-8-crore-liability-facing-indian-football-federation-2026-12-20",
-          "published_at": "2026-12-20T00:58:11Z",
-          "focus_summary": "भारतीय फुटबॉल महासंघ की वित्तीय स्थिति और देनदारी पर नए अध्यक्ष प्रफुल्ल पटेल का बयान।",
-          "unique_detail": "महासंघ पर कुल 51.8 करोड़ रुपये की देनदारी होने का खुलासा किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:19.319871Z"
-    },
-    {
-      "event_id": "evt_5e56ab24bf",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "नेशनल शूटिंग चैंपियनशिप में हरियाणा के निशानेबाजों का शानदार प्रदर्शन, 10 मीटर एयर पिस्टल स्पर्धा में जीते तीनों गोल्ड मेडल",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "नेशनल शूटिंग चैंपियनशिप",
-        "हरियाणा",
-        "एयर पिस्टल स्पर्धा",
-        "गोल्ड मेडल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "हरियाणा के निशानेबाजों ने 69वीं नेशनल शूटिंग चैंपियनशिप की पुरुषों की 10 मीटर एयर पिस्टल स्पर्धा के सीनियर, जूनियर और यूथ तीनों वर्गों में गोल्ड मेडल हासिल किए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "हरियाणा के निशानेबाजों ने 69वीं नेशनल शूटिंग चैंपियनशिप में पुरुषों की 10 मीटर एयर पिस्टल स्पर्धा के सीनियर, जूनियर और यूथ तीनों वर्गों में गोल्ड मेडल जीतकर शानदार प्रदर्शन किया।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "नेशनल शूटिंग चैंपियनशिप: हरियाणा के निशानेबाजों का जलवा, 10 मीटर एयर पिस्टल में तीनों गोल्ड मेडल जीते",
-          "canonical_url": "https://www.amarujala.com/sports/national-shooting-c-ship-sarabjot-narwal-mann-sweep-10m-air-pistol-gold-for-haryana-news-in-hindi-2026-12-20",
-          "published_at": "2026-12-20T04:21:47Z",
-          "focus_summary": "69वीं नेशनल शूटिंग चैंपियनशिप के 10 मीटर एयर पिस्टल स्पर्धा में हरियाणा के निशानेबाजों द्वारा तीनों वर्गों में स्वर्ण पदक जीतना।",
-          "unique_detail": "सीनियर, जूनियर और यूथ तीनों वर्गों में हरियाणा के निशानेबाजों का दबदबा रहा।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:16.647111Z"
     },
     {
       "event_id": "evt_814c6615c1",
@@ -3414,58 +4377,6 @@
       "updated_at": "2026-12-20T19:54:10.493629Z"
     },
     {
-      "event_id": "evt_da586aace5",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक,भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क पाकिस्तान के गाने",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "पाकिस्तान",
-        "भू-राजनीति",
-        "छल्लड़े",
-        "रेशमा",
-        "लंबी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क के गाने? क्या युवाओं ने संगीत के जरिए सरहद की दूरियों को मिटा दिया है? इस रिपोर्ट में दोनों देशों के संगीत की साझा विरासत की पड़ताल की गई है",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक,भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क पाकिस्तान के गाने. भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क के गाने? क्या युवाओं ने संगीत के जरिए सरहद की दूरियों को मिटा द",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "रेशमा की 'लंबी जुदाई' से 'छल्लड़े-छल्लड़े वाल' तक,भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क पाकिस्तान के गाने",
-          "canonical_url": "https://www.bbc.com/hindi/articles/c9zr5rkrrzevo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T13:57:42Z",
-          "focus_summary": "भारत के युवा क्यों सुन रहे हैं पड़ोसी मुल्क के गाने? क्या युवाओं ने संगीत के जरिए सरहद की दूरियों को मिटा दिया है? इस रिपोर्ट में दोनों देशों के संगीत की साझा विरासत की पड़ताल की गई है",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:10.425851Z"
-    },
-    {
       "event_id": "evt_a3a4c069c4",
       "language": "hi",
       "section": "national",
@@ -3516,160 +4427,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T19:54:10.333316Z"
-    },
-    {
-      "event_id": "evt_d63196c82f",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "ईरानी हमलों से बचने के लिए खाड़ी देशों के होटलों में अमेरिकी सैनिकों को छिपाने की क्या थी योजना?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ईरान",
-        "ईरानी",
-        "हमलों",
-        "बचने",
-        "खाड़ी",
-        "देशों"
-      ],
-      "consensus_brief": [
-        {
-          "text": "एमनेस्टी इंटरनेशनल का कहना है कि ईरान जंग के दौरान अमेरिकी सेना ने अपने सैनिकों को हमलों से बचाने के लिए खाड़ी देशों के होटलों और घनी आबादी वाले शहरी इलाक़ों में भेजा था. इससे आम नागरिकों की ज़िंदगी ख़तरे में पड़ गई.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "ईरानी हमलों से बचने के लिए खाड़ी देशों के होटलों में अमेरिकी सैनिकों को छिपाने की क्या थी योजना?. एमनेस्टी इंटरनेशनल का कहना है कि ईरान जंग के दौरान अमेरिकी सेना ने अपने सैनिकों को हमलों से बचाने के लिए खाड़ी देशों के हो",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "ईरानी हमलों से बचने के लिए खाड़ी देशों के होटलों में अमेरिकी सैनिकों को छिपाने की क्या थी योजना?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cwj3355ep844o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T07:14:41Z",
-          "focus_summary": "एमनेस्टी इंटरनेशनल का कहना है कि ईरान जंग के दौरान अमेरिकी सेना ने अपने सैनिकों को हमलों से बचाने के लिए खाड़ी देशों के होटलों और घनी आबादी वाले शहरी इलाक़ों में भेजा था. इससे आम नागरिकों की ज़िंदगी ख़तरे में पड़ गई.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:10.243204Z"
-    },
-    {
-      "event_id": "evt_3e1de27ca5",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "असम में बेदखली अभियान को लेकर धार्मिक पहचान से निशाना बनाए जाने के लगे गंभीर आरोप",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "असम",
-        "बेदखली अभियान",
-        "जिला प्रशासन",
-        "भारतीय जनता पार्टी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "असम में चलाए जा रहे बेदखली अभियान से प्रभावित परिवारों ने आरोप लगाया है कि उन्हें उनकी धार्मिक पहचान के कारण निशाना बनाया जा रहा है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "असम में 'बेदख़ली अभियान' से प्रभावित परिवार क्यों कह रहे हैं कि उन्हें उनकी धार्मिक पहचान की वजह से निशाना बनाया गया?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "असम में 'बेदख़ली अभियान' : क्या निशाने पर सिर्फ़ 'मियां मुसलमान' हैं - ग्राउंड रिपोर्ट",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cq5y1ydgle7mo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T11:05:54Z",
-          "focus_summary": "असम में बेदखली अभियान और उससे प्रभावित परिवारों के आरोपों की ग्राउंड रिपोर्ट।",
-          "unique_detail": "प्रभावित परिवारों द्वारा धार्मिक पहचान के आधार पर निशाना बनाए जाने का दावा और इस पर जिला प्रशासन तथा भाजपा का पक्ष।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:04.913132Z"
-    },
-    {
-      "event_id": "evt_2a8b22f811",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "बिजनौर: आठ साल के बच्चे की नाक से आ रही थी बदबू, जांच हुई तो अंदर मिली दो सेंटीमीटर लंबी बैटरी",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बिजनौर",
-        "बच्चे",
-        "नाक",
-        "बदबू",
-        "जांच",
-        "हुई"
-      ],
-      "consensus_brief": [
-        {
-          "text": "खेल-खेल में कई बारे बच्चे अपनी नाक या गले में कुछ फंसा लेते हैं. ऐसा ही एक मामला उत्तर प्रदेश के बिजनौर से सामने आया है, जहां दो साल बाद पता चला कि बच्चे की नाक में छोटी बैटरी फंसी हुई है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "बिजनौर: आठ साल के बच्चे की नाक से आ रही थी बदबू, जांच हुई तो अंदर मिली दो सेंटीमीटर लंबी बैटरी. खेल-खेल में कई बारे बच्चे अपनी नाक या गले में कुछ फंसा लेते हैं. ऐसा ही एक मामला उत्तर प्रदेश के बिजनौर से सामने आया है, जहा",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "बिजनौर: आठ साल के बच्चे की नाक से आ रही थी बदबू, जांच हुई तो अंदर मिली दो सेंटीमीटर लंबी बैटरी",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmd77350ynx8o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T14:39:14Z",
-          "focus_summary": "खेल-खेल में कई बारे बच्चे अपनी नाक या गले में कुछ फंसा लेते हैं. ऐसा ही एक मामला उत्तर प्रदेश के बिजनौर से सामने आया है, जहां दो साल बाद पता चला कि बच्चे की नाक में छोटी बैटरी फंसी हुई है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:03.425492Z"
     },
     {
       "event_id": "evt_98e1214b93",
@@ -3776,110 +4533,6 @@
       "updated_at": "2026-12-20T19:54:03.268153Z"
     },
     {
-      "event_id": "evt_ff56b765c6",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "कौन हैं यंग डीएसए?: कभी घर आते थे कर्जदार, फिर तय किया अर्श से फर्श तक का सफर; पढ़ें बिग बॉस 20 विनर की कहानी",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "यंग",
-        "डीएसए",
-        "बिग",
-        "बॉस",
-        "कौन",
-        "कभी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "‘बिग बॉस 20’ के विनर की घोषणा के साथ ही आज यंग डीएसए की जीत से एक नया इतिहास बना। वह बिग बॉस की ट्रॉफी जीतने वाले सबसे कम उम्र के प्रतिभागी बने। पढ़िए जबरदस्त फैन फॉलोइंग और मां के लिए खास जगह रखने वाले यंग डीएसए के बारे में सबकुछ",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "कौन हैं यंग डीएसए?: कभी घर आते थे कर्जदार, फिर तय किया अर्श से फर्श तक का सफर; पढ़ें बिग बॉस 20 विनर की कहानी. ‘बिग बॉस 20’ के विनर की घोषणा के साथ ही आज यंग डीएसए की जीत से एक नया इतिहास बना। वह बिग बॉस की ट्रॉफी जीतने",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "कौन हैं यंग डीएसए?: कभी घर आते थे कर्जदार, फिर तय किया अर्श से फर्श तक का सफर; पढ़ें बिग बॉस 20 विनर की कहानी",
-          "canonical_url": "https://www.amarujala.com/entertainment/who-is-yungdsa-bigg-boss-20-youngest-winner-and-rapper-beating-qazi-touqeer-and-scout-op-2026-12-21",
-          "published_at": "2026-12-21T07:18:26Z",
-          "focus_summary": "‘बिग बॉस 20’ के विनर की घोषणा के साथ ही आज यंग डीएसए की जीत से एक नया इतिहास बना। वह बिग बॉस की ट्रॉफी जीतने वाले सबसे कम उम्र के प्रतिभागी बने। पढ़िए जबरदस्त फैन फॉलोइंग और मां के लिए खास जगह रखने वाले यंग डीएसए के बारे में सबकुछ",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:03.198331Z"
-    },
-    {
-      "event_id": "evt_2dce19f431",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "गुकेश",
-        "कॉराचोन्यी",
-        "कॉतॉ",
-        "रिलेशनशिप",
-        "दोनों",
-        "रिश्ते"
-      ],
-      "consensus_brief": [
-        {
-          "text": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा. विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट क",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा",
-          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/who-is-kata-karacsonyi-hungarian-chess-star-seen-with-d-gukesh-in-viral-instagram-post-dating-rumors-2026-12-18",
-          "published_at": "2026-12-18T03:41:29Z",
-          "focus_summary": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:03.126205Z"
-    },
-    {
       "event_id": "evt_2bcc77f0a4",
       "language": "hi",
       "section": "international",
@@ -3930,58 +4583,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T19:54:03.052916Z"
-    },
-    {
-      "event_id": "evt_1ee12ac231",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "जिन्ना",
-        "विवाद",
-        "राहुल",
-        "गांधी",
-        "बीजेपी",
-        "पलटवार"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?. मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmy0x7ylpdelo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-12T06:54:04Z",
-          "focus_summary": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.975547Z"
     },
     {
       "event_id": "evt_a587fa0365",
@@ -4036,58 +4637,6 @@
       "updated_at": "2026-12-20T17:47:33.223105Z"
     },
     {
-      "event_id": "evt_d43f2e7506",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "श्रद्धा कपूर: 'बापू को चुगली करना बंद कर दो', क्यों अभिनेत्री को पड़ी पिता शक्ति कपूर से डांट? खुद बताई वजह",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कपूर",
-        "श्रद्धा",
-        "बापू",
-        "चुगली",
-        "बंद",
-        "अभिनेत्री"
-      ],
-      "consensus_brief": [
-        {
-          "text": "श्रद्धा कपूर हाल ही में फिल्म 'ईठा' में दिखाई दीं। उनकी इस फिल्म ने भारत में 115 करोड़ से ज्यादा का बिजनेस कर लिया है। अब अभिनेत्री ने एक पोस्ट कर बताया कि उन्हें उनके पिता से डांट पड़ी।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "श्रद्धा कपूर: 'बापू को चुगली करना बंद कर दो', क्यों अभिनेत्री को पड़ी पिता शक्ति कपूर से डांट? खुद बताई वजह. श्रद्धा कपूर हाल ही में फिल्म 'ईठा' में दिखाई दीं। उनकी इस फिल्म ने भारत में 115 करोड़ से ज्यादा का बिजनेस कर लिय",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "श्रद्धा कपूर: 'बापू को चुगली करना बंद कर दो', क्यों अभिनेत्री को पड़ी पिता शक्ति कपूर से डांट? खुद बताई वजह",
-          "canonical_url": "https://www.amarujala.com/entertainment/shraddha-kapoor-reveals-father-shakti-kapoor-scolded-her-for-being-unreachable-professionally-2026-12-20",
-          "published_at": "2026-12-19T22:53:35Z",
-          "focus_summary": "श्रद्धा कपूर हाल ही में फिल्म 'ईठा' में दिखाई दीं। उनकी इस फिल्म ने भारत में 115 करोड़ से ज्यादा का बिजनेस कर लिया है। अब अभिनेत्री ने एक पोस्ट कर बताया कि उन्हें उनके पिता से डांट पड़ी।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T17:47:33.132674Z"
-    },
-    {
       "event_id": "evt_eb68d109b1",
       "language": "hi",
       "section": "entertainment",
@@ -4138,58 +4687,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T17:47:31.282940Z"
-    },
-    {
-      "event_id": "evt_4055046c68",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "नक्सल ऑपरेशन से हटेंगे BSF के 3 हजार जवान:पाकिस्तान बॉर्डर पर किए जाएंगे तैनात, ‘चतुर्भुज सुरक्षा योजना’ पर काम शुरू",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "पाकिस्तान",
-        "नक्सल",
-        "ऑपरेशन",
-        "हटेंगे",
-        "हजार",
-        "जवान"
-      ],
-      "consensus_brief": [
-        {
-          "text": "केंद्र ने भारत की सीमा सुरक्षा मजबूत करने के लिए नई ‘चतुष्कोणीय सुरक्षा ग्रिड’ योजना का पहला चरण शुरू किया है। इसके तहत बीएसएफ की तीन बटालियन ओडिशा से हटाकर जम्मू में पाकिस्तान सीमा पर तैनात की जाएंगी। बीएसएफ की हर बटालियन में 1,000 से ज्यादा जवान होते हैं। ये अब तक ओडिशा में...",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "नक्सल ऑपरेशन से हटेंगे BSF के 3 हजार जवान:पाकिस्तान बॉर्डर पर किए जाएंगे तैनात, ‘चतुर्भुज सुरक्षा योजना’ पर काम शुरू. केंद्र ने भारत की सीमा सुरक्षा मजबूत करने के लिए नई ‘चतुष्कोणीय सुरक्षा ग्रिड’ योजना का पहला चरण शुरू",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "नक्सल ऑपरेशन से हटेंगे BSF के 3 हजार जवान:पाकिस्तान बॉर्डर पर किए जाएंगे तैनात, ‘चतुर्भुज सुरक्षा योजना’ पर काम शुरू",
-          "canonical_url": "https://www.bhaskar.com/g/national/news/bsf-battalions-deployment-jammu-pakistan-border-naxal-operation-140044820.html",
-          "published_at": "2026-12-20T10:15:08Z",
-          "focus_summary": "केंद्र ने भारत की सीमा सुरक्षा मजबूत करने के लिए नई ‘चतुष्कोणीय सुरक्षा ग्रिड’ योजना का पहला चरण शुरू किया है। इसके तहत बीएसएफ की तीन बटालियन ओडिशा से हटाकर जम्मू में पाकिस्तान सीमा पर तैनात की जाएंगी। बीएसएफ की हर बटालियन में 1,000 से ज्यादा जवान होते हैं।...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T17:47:27.159880Z"
     },
     {
       "event_id": "evt_321aa8252d",
@@ -4294,56 +4791,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T17:47:23.209344Z"
-    },
-    {
-      "event_id": "evt_3482427b64",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "माइक्रोसॉफ्ट के सीईओ सत्य नडेला द्वारा एआई टीम की तारीफ के बाद तकनीक और कॉपीराइट को लेकर छिड़ी बड़ी बहस",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "माइक्रोसॉफ्ट",
-        "सत्य नडेला",
-        "एंथ्रोपिक",
-        "कोपायलट कोवर्क"
-      ],
-      "consensus_brief": [
-        {
-          "text": "कोपायलट कोवर्क के निर्माण को लेकर एक पूर्व एग्जीक्यूटिव ने इसके योगदान पर सवाल उठाए हैं और एंथ्रोपिक के क्लॉड मॉडल के इस्तेमाल का मामला सामने आया है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "पूर्व एग्जीक्यूटिव ने योगदान पर सवाल उठाए। एंथ्रोपिक के क्लॉड मॉडल का इस्तेमाल।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "माइक्रोसॉफ्ट के 11 डेवलपर्स की तारीफ कर फंसे नडेला: AI प्रोडक्ट के पीछे किसकी तकनीक? छिड़ी बहस, जानें मामला",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/microsoft-s-11-member-copilot-cowork-team-faces-questions-over-credit-ai-development-2026-12-20",
-          "published_at": "2026-12-20T03:18:47Z",
-          "focus_summary": "माइक्रोसॉफ्ट के 11 डेवलपर्स की सराहना के बाद एआई उत्पादों की तकनीक और एंथ्रोपिक के क्लॉड मॉडल के इस्तेमाल पर शुरू हुई बहस की खबर।",
-          "unique_detail": "पूर्व एग्जीक्यूटिव द्वारा योगदान पर सवाल उठाना और एंथ्रोपिक के क्लॉड मॉडल का इस्तेमाल किया जाना।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:49:10.732096Z"
     },
     {
       "event_id": "evt_02b5e83af0",
@@ -5410,58 +5857,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T09:50:35.181941Z"
-    },
-    {
-      "event_id": "evt_28d4783b8d",
-      "language": "hi",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "भास्कर अपडेट्स:मुंबई में चाकू से हमला कर मध्य प्रदेश के युवक की हत्या, सड़क किनारे मिला शव, आरोपी गिरफ्तार",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भास्कर",
-        "अपडेट्स",
-        "मुंबई",
-        "चाकू",
-        "हमला",
-        "मध्य"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मुंबई के अंधेरी इलाके में 23 साल के युवक का शव सड़क किनारे मिला। मृतक की पहचान मध्य प्रदेश निवासी पुनीत कुमार बलराम शर्मा के रूप में हुई है। उसके शरीर पर चाकू के कई घाव थे। अंबोली पुलिस के मुताबिक, कहासुनी के बाद धारदार हथियार से उस पर हमला किया गया था। पुलिस ने हत्या का मामला...",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "भास्कर अपडेट्स:मुंबई में चाकू से हमला कर मध्य प्रदेश के युवक की हत्या, सड़क किनारे मिला शव, आरोपी गिरफ्तार. मुंबई के अंधेरी इलाके में 23 साल के युवक का शव सड़क किनारे मिला। मृतक की पहचान मध्य प्रदेश निवासी पुनीत कुमार बल",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "भास्कर अपडेट्स:मुंबई में चाकू से हमला कर मध्य प्रदेश के युवक की हत्या, सड़क किनारे मिला शव, आरोपी गिरफ्तार",
-          "canonical_url": "https://www.bhaskar.com/g/national/news/breaking-news-live-updates-headlines-20-december-mp-rajasthan-cg-delhi-uttar-pradesh-maharashtra-mumbai-140021146-140031245-140041352.html",
-          "published_at": "2026-12-19T22:54:27Z",
-          "focus_summary": "मुंबई के अंधेरी इलाके में 23 साल के युवक का शव सड़क किनारे मिला। मृतक की पहचान मध्य प्रदेश निवासी पुनीत कुमार बलराम शर्मा के रूप में हुई है। उसके शरीर पर चाकू के कई घाव थे। अंबोली पुलिस के मुताबिक, कहासुनी के बाद धारदार हथियार से उस पर हमला किया गया था। पुल...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T09:50:09.904780Z"
     },
     {
       "event_id": "evt_e3f527c9ef",
