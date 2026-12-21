@@ -1,9 +1,500 @@
 {
   "language": "en",
   "direction": "ltr",
-  "generated_at": "2026-12-21T00:47:37.982301Z",
+  "generated_at": "2026-12-21T04:06:33.763146Z",
   "story_count": 149,
   "stories": [
+    {
+      "event_id": "evt_419378b7c3",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "One Dead and Several Injured After Gunfire Erupts Following Mass Hezbollah Protest in Beirut",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Hezbollah",
+        "Beirut",
+        "Lebanese Government",
+        "Nawaf Salam"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Tens of thousands of Hezbollah supporters staged a mass anti-government protest in central Beirut, marking a severe confrontation with the Lebanese state.",
+          "supporting_source_ids": [
+            "bbc_world",
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut.",
+              "verified": true
+            },
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Lebanon: Hezbollah stages large anti-government protest in Beirut.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Gunfire broke out as demonstrators were returning from the rally, resulting in at least one death and several injuries.",
+          "supporting_source_ids": [
+            "france24_en",
+            "skynews_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed.",
+              "verified": true
+            },
+            {
+              "source_id": "skynews_optin",
+              "verbatim_quote": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Lebanese Prime Minister Nawaf Salam responded to the violence by calling for national unity.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Slogan and Motivation Details",
+          "description": "Certain outlets highlighted specific context such as the slogan 'In Defence of Existence' and government efforts to disarm the group, while others focused broadly on the power struggle.",
+          "outlets_involved": [
+            "dw_en",
+            "skynews_optin",
+            "npr_news"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+          "canonical_url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-20T15:40:00Z",
+          "focus_summary": "Reported on the large anti-government protest in Beirut, the resistance against disarmament moves, and the resulting gunfire casualties.",
+          "unique_detail": "Mentioned that the Iran-backed group is resisting government moves to disarm it.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+          "canonical_url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+          "published_at": "2026-12-20T15:37:00Z",
+          "focus_summary": "Covered the shooting targeting Hezbollah supporters returning from the mass protest on Sunday.",
+          "unique_detail": "Specified that the shots were fired at supporters returning from the protest.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T03:20:39Z",
+          "focus_summary": "Highlighted the scale of the demonstration in central Beirut amid escalating tensions with the state.",
+          "unique_detail": "Noted it is the worst confrontation with the Lebanese state in almost two decades.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+          "published_at": "2026-12-20T23:32:15Z",
+          "focus_summary": "Focused on the political fallout and the Prime Minister's reaction following the shooting death.",
+          "unique_detail": "Reported Prime Minister Nawaf Salam's specific call for national unity.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "npr_news",
+          "source_name": "NPR",
+          "language": "en",
+          "article_title": "Hezbollah supporters stream into Beirut for anti-government protest",
+          "canonical_url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+          "published_at": "2026-12-20T13:41:34Z",
+          "focus_summary": "Framed the demonstration as part of an intensifying power struggle between Hezbollah and the Lebanese government.",
+          "unique_detail": "Described the event as the group's largest anti-government demonstration in weeks.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
+          "canonical_url": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
+          "published_at": "2026-12-20T17:57:00Z",
+          "focus_summary": "Reported on the casualties from the gunfire outbreak following the rally.",
+          "unique_detail": "Included the specific rally slogan 'In Defence of Existence'.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:13.572447Z"
+    },
+    {
+      "event_id": "evt_67136f8e83",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "US Senate Passes Export Control Legislation to Crack Down on Advanced Chip Access for China Amid Nvidia Controversy",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "US Senate",
+        "Nvidia",
+        "Howard Lutnick",
+        "China export controls",
+        "Jensen Huang"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The US Senate has passed export-control legislation aimed at tightening restrictions on Chinese access to advanced US semiconductor technology.",
+          "supporting_source_ids": [
+            "guardian_world",
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "US Senate passes export-control bill amid Nvidia concerns.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "US Senate passes chip export controls amid Nvidia scandal.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Republican senators have intensified their scrutiny of Commerce Secretary Howard Lutnick regarding export control lapses and delayed action against companies accused of diverting Nvidia chips to China.",
+          "supporting_source_ids": [
+            "livemint_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "US senators intensify scrutiny of Lutnick over export control lapses.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
+          "language": "en",
+          "article_title": "How did China get Nvidia’s advanced chips? US senators intensify scrutiny of Lutnick over export control lapses",
+          "canonical_url": "https://www.livemint.com/news/us-news/how-did-china-get-nvidia-s-advanced-chips-us-senators-intensify-scrutiny-of-lutnick-over-export-control-lapses-11797823642557.html",
+          "published_at": "2026-12-21T03:36:23Z",
+          "focus_summary": "Focuses on US senators questioning Commerce Secretary Howard Lutnick over delayed action regarding a Singapore-based company diverting Nvidia chips to China.",
+          "unique_detail": "Highlights specific scrutiny directed at Howard Lutnick and mentions the involvement of Megaspeed and former CEO Jensen Huang.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "guardian_world",
+          "source_name": "The Guardian",
+          "language": "en",
+          "article_title": "US Senate passes export-control bill amid Nvidia concerns",
+          "canonical_url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "published_at": "2026-12-21T00:19:42Z",
+          "focus_summary": "Reports on the US Senate passing the export-control bill early Sunday and sending it to the House, detailing new requirements for tracking chips and restricting allied equipment sales.",
+          "unique_detail": "Specifies that the bill requires US allies like ASML to restrict DUV immersion chipmaking machine sales to China.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "US Senate passes chip export controls amid Nvidia scandal",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+          "published_at": "2026-12-21T01:46:28Z",
+          "focus_summary": "Briefly covers the Senate passing chip export controls giving Congress power over advanced chip exports and new rules for businesses.",
+          "unique_detail": "Notes that the bills impose new rules on businesses specifically to track their advanced chips.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+          "canonical_url": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+          "published_at": "2026-12-20T17:05:31Z",
+          "focus_summary": "Covers the Senate passing chip export restrictions in the wake of the Nvidia scandal and notes the legislative timeline involving the House.",
+          "unique_detail": "Mentions that if the House does not pass the three bills in time, the Senate must start from scratch when newly elected lawmakers take office.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:22.432303Z"
+    },
+    {
+      "event_id": "evt_6247fadb7b",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "Parliament Winter Session Begins Amid Opposition Row Over Short Duration and Key Legislative Agenda",
+      "status_flag": "BREAKING",
+      "parent_topic": "dossier_winter_parliament_2026",
+      "image_url": null,
+      "keywords": [
+        "Parliament Winter Session",
+        "Opposition Unity",
+        "GST and Corporate Bills",
+        "Delimitation Bill"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Parliament Winter Session begins with a packed legislative agenda covering corporate laws, GST, taxation, and banking reforms.",
+          "supporting_source_ids": [
+            "livemint_nat",
+            "toi_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "The Winter Session of Parliament will see the government take up seven legislative items and one financial matter, including Bills on corporate laws, GST, anti-doping rules and banking reforms",
+              "verified": true
+            },
+            {
+              "source_id": "toi_optin",
+              "verbatim_quote": "Parliament’s Winter Session opens on December 21, with lawmakers set to consider taxation, banking, anti-doping and corporate bills.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The opposition is set to press various concerns including SIR, rising prices, tribal rights, and delimitation, while criticizing the short duration of the session.",
+          "supporting_source_ids": [
+            "the_hindu_nat",
+            "livemint_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Parliament Winter Session LIVE: Opposition demands discussion on tribal rights, SIR.",
+              "verified": true
+            },
+            {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "while the Opposition is set to raise issues such as SIR, delimitation and rising prices.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Opposition Unity and Internal Discord",
+          "description": "NDTV reports that the session is a test of opposition unity due to DMK logging off the INDIA bloc and RJD facing internal strain over the Delimitation bill, whereas other outlets focus primarily on the legislative agenda and general opposition demands.",
+          "outlets_involved": [
+            "ndtv_optin",
+            "livemint_nat"
+          ]
+        },
+        {
+          "topic": "Specific Flashpoints and Local Incidents",
+          "description": "Times of India uniquely highlights specific flashpoints like West Bengal's mine disaster with 35 bodies recovered, whereas other outlets focus strictly on national legislative business and standard opposition demands.",
+          "outlets_involved": [
+            "toi_optin",
+            "the_hindu_nat"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Parliament Winter Session LIVE: Opposition demands discussion on tribal rights, SIR",
+          "canonical_url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
+          "published_at": "2026-12-21T03:55:25Z",
+          "focus_summary": "Covers the opposition's demands for discussions on tribal rights and SIR, and the government's response regarding time constraints.",
+          "unique_detail": "Notes the government stated it is impossible to accommodate over 50 issues raised by the opposition due to a short session.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
+          "language": "en",
+          "article_title": "Parliament Winter Session to begin today: From corporate laws to GST and anti-doping rules; here's what's on the agenda",
+          "canonical_url": "https://www.livemint.com/news/india/parliament-winter-session-to-begin-today-from-corporate-laws-to-gst-and-anti-doping-rules-heres-whats-on-the-agenda-11797820664980.html",
+          "published_at": "2026-12-21T02:46:43Z",
+          "focus_summary": "Outlines the government's legislative agenda including corporate laws, GST, anti-doping, and banking reforms.",
+          "unique_detail": "Specifies seven legislative items and one financial matter on the agenda.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "Parliament Winter Session Begins Today With A Test For Opposition Unity",
+          "canonical_url": "https://www.ndtv.com/india-news/parliaments-winter-session-a-test-for-opposition-unity-12490983#publisher=newsstand",
+          "published_at": "2026-12-21T02:04:46Z",
+          "focus_summary": "Highlights the session as a test of opposition unity and internal bloc developments.",
+          "unique_detail": "Mentions DMK logging off the INDIA bloc and RJD MPs voting in favour of the Delimitation bill.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "toi_optin",
+          "source_name": "Times of India (Opt-In)",
+          "language": "en",
+          "article_title": "Frosty winter session of Parliament to begin today: Key Bills & flashpoints",
+          "canonical_url": "https://timesofindia.indiatimes.com/india/frosty-winter-session-of-parliament-to-begin-today-key-bills-flashpoints/articleshow/136907886.cms",
+          "published_at": "2026-12-21T02:00:43Z",
+          "focus_summary": "Details key bills, flashpoints, and regional disasters expected to influence parliamentary proceedings.",
+          "unique_detail": "Reports on West Bengal's mine disaster with 35 bodies recovered and 20 workers trapped.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "ht_optin",
+          "source_name": "Hindustan Times (Opt-In)",
+          "language": "en",
+          "article_title": "Parliament winter session 2026 LIVE: Bills on corporate laws and GST on agenda as winter session begins today",
+          "canonical_url": "https://www.hindustantimes.com/india-news/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-gst-corporate-laws-bill-sir-rahul-pm-modi-sitharaman-101797819077514.html",
+          "published_at": "2026-12-21T02:44:09Z",
+          "focus_summary": "Provides live updates on the start of proceedings with bills on corporate laws and GST.",
+          "unique_detail": "Notes that both Houses are scheduled to meet at 11am with six distinct bills listed across them.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
+          "language": "en",
+          "article_title": "7 sittings, 6 Bills: Winter Session begins today amid row over short duration",
+          "canonical_url": "https://www.indiatoday.in/india/story/parliament-winter-session-six-bills-seven-sittings-opposition-row-short-duration-bjp-congress-nda-india-bloc-3065552-2026-12-20?utm_source=rss",
+          "published_at": "2026-12-20T17:58:00Z",
+          "focus_summary": "Summarizes the session parameters and ongoing controversy over its short duration.",
+          "unique_detail": "Highlights a total of 7 sittings and 6 Bills for the session.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:16.950000Z"
+    },
+    {
+      "event_id": "evt_31fbccd77b",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "Clashes in Bangladesh Leave Nine Dead as Supporters of Ousted Prime Minister Sheikh Hasina Protest",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Bangladesh",
+        "Sheikh Hasina",
+        "Awami League",
+        "Dhaka Tribune"
+      ],
+      "consensus_brief": [
+        {
+          "text": "At least nine people have been killed and over 50 injured in clashes between Bangladeshi security forces and supporters of former Prime Minister Sheikh Hasina's banned Awami League party near Dhaka.",
+          "supporting_source_ids": [
+            "scroll_in"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "At least nine persons have been killed and more than 50 injured in clashes between Bangladeshi security forces and supporters of former Prime Minister Sheikh Hasina’s banned Awami League party near Dhaka since Saturday, the Dhaka Tribune reported.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The violence erupted after Awami League workers blocked highways with felled trees and burning tyres in Gopalganj and Madaripur.",
+          "supporting_source_ids": [
+            "scroll_in"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "On Saturday, clashes broke out in Gopalganj, Hasina’s ancestral home, and nearby Madaripur, where workers of the Awami League blocked highways, the AP reported.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Nine killed in Bangladesh as Sheikh Hasina’s supporters clash with security forces",
+          "canonical_url": "https://scroll.in/latest/1097874/nine-killed-in-bangladesh-as-sheikh-hasinas-supporters-clash-with-security-forces?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-20T12:47:37Z",
+          "focus_summary": "Details the deaths of nine people during clashes between security forces and Awami League supporters protesting near Dhaka following road blockades.",
+          "unique_detail": "Mentions specific locations of violence including Gopalganj and Madaripur, alongside vandalism of properties belonging to Bangladesh Nationalist Party leaders.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "'Jallianwala-Like Massacre': Sheikh Hasina On Bangladesh's Crackdown On Protests",
+          "canonical_url": "https://www.ndtv.com/world-news/hasina-accuses-bangladesh-regime-of-massacre-calls-for-international-probe-12491103#publisher=newsstand",
+          "published_at": "2026-12-21T01:47:11Z",
+          "focus_summary": "Reports on Sheikh Hasina condemning the crackdown and comparing it to a Jallianwala-like massacre.",
+          "unique_detail": "Hasina alleged that firearms were used against democratic protesters, resulting in serious gunshot injuries and victims being blocked from receiving medical assistance.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:58.315791Z"
+    },
     {
       "event_id": "evt_73a6f40cdc",
       "language": "en",
@@ -219,90 +710,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-21T00:46:57.577930Z"
-    },
-    {
-      "event_id": "evt_8b7283d30a",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "Flash Floods and Catastrophic Rains Fuelled by El Niño Leave at Least 12 Dead in Ecuador",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Ecuador",
-        "El Niño",
-        "San Vicente",
-        "Daniel Noboa"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Catastrophic rains and flash flooding fueled by El Niño have caused at least 12 deaths in Ecuador, particularly impacting coastal regions like San Vicente and Manta.",
-          "supporting_source_ids": [
-            "guardian_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_world",
-              "verbatim_quote": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Rescuers are actively searching for survivors in the coastal town of San Vicente following continuous downpours, overflowing streams, and flash floods.",
-          "supporting_source_ids": [
-            "guardian_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_world",
-              "verbatim_quote": "Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Total Death Toll",
-          "description": "The Guardian reports at least 12 dead, while Sky News reports the death toll has reached 22.",
-          "outlets_involved": [
-            "The Guardian",
-            "Sky News World (Opt-In)"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "guardian_world",
-          "source_name": "The Guardian",
-          "language": "en",
-          "article_title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-          "canonical_url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-          "published_at": "2026-12-19T18:33:08Z",
-          "focus_summary": "Details the specific breakdown of 12 deaths across San Vicente and Manta in the province of Manabí due to continuous rainfall and flash floods.",
-          "unique_detail": "Mentions Ecuadorian President Daniel Noboa and specific figures: nine dead in San Vicente and three in Manta.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "Flash flooding fuelled by powerful El Nino kills 22 in Ecuador",
-          "canonical_url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-22-along-ecuadors-coast-13626015",
-          "published_at": "2026-12-20T10:18:00Z",
-          "focus_summary": "Reports on the ongoing rescue efforts and provides a higher overall death toll figure for the disaster.",
-          "unique_detail": "States that the flash flooding has killed 22 people in Ecuador.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:20.910209Z"
     },
     {
       "event_id": "evt_e0572a1217",
@@ -1379,6 +1786,90 @@
       "updated_at": "2026-12-20T12:46:39.579653Z"
     },
     {
+      "event_id": "evt_8b7283d30a",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Flash Floods and Catastrophic Rains Fuelled by El Niño Leave at Least 12 Dead in Ecuador",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Ecuador",
+        "El Niño",
+        "San Vicente",
+        "Daniel Noboa"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Catastrophic rains and flash flooding fueled by El Niño have caused at least 12 deaths in Ecuador, particularly impacting coastal regions like San Vicente and Manta.",
+          "supporting_source_ids": [
+            "guardian_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Rescuers are actively searching for survivors in the coastal town of San Vicente following continuous downpours, overflowing streams, and flash floods.",
+          "supporting_source_ids": [
+            "guardian_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_world",
+              "verbatim_quote": "Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Total Death Toll",
+          "description": "The Guardian reports at least 12 dead, while Sky News reports the death toll has reached 22.",
+          "outlets_involved": [
+            "The Guardian",
+            "Sky News World (Opt-In)"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "guardian_world",
+          "source_name": "The Guardian",
+          "language": "en",
+          "article_title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+          "canonical_url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+          "published_at": "2026-12-19T18:33:08Z",
+          "focus_summary": "Details the specific breakdown of 12 deaths across San Vicente and Manta in the province of Manabí due to continuous rainfall and flash floods.",
+          "unique_detail": "Mentions Ecuadorian President Daniel Noboa and specific figures: nine dead in San Vicente and three in Manta.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "Flash flooding fuelled by powerful El Nino kills 22 in Ecuador",
+          "canonical_url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-22-along-ecuadors-coast-13626015",
+          "published_at": "2026-12-20T10:18:00Z",
+          "focus_summary": "Reports on the ongoing rescue efforts and provides a higher overall death toll figure for the disaster.",
+          "unique_detail": "States that the flash flooding has killed 22 people in Ecuador.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T00:47:20.910209Z"
+    },
+    {
       "event_id": "evt_1d7e354387",
       "language": "en",
       "section": "international",
@@ -2299,83 +2790,6 @@
       "updated_at": "2026-12-20T09:47:07.184991Z"
     },
     {
-      "event_id": "evt_272ac78779",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "US Military Strike on Alleged Drug Boat in Caribbean Kills Four People",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "US military",
-        "Caribbean",
-        "drug trafficking boat",
-        "military strike"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A United States military strike targeting an alleged drug trafficking boat in the Caribbean Sea resulted in the deaths of four individuals.",
-          "supporting_source_ids": [
-            "aljazeera_en",
-            "toi_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "US strike on alleged drug boat in Caribbean kills four.",
-              "verified": true
-            },
-            {
-              "source_id": "toi_optin",
-              "verbatim_quote": "4 killed in US strike on drug boat in Caribbean; 257 dead in campaign so far.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Campaign Death Toll",
-          "description": "Times of India reported a total of 257 deaths in the ongoing campaign, a detail not mentioned in the Al Jazeera report.",
-          "outlets_involved": [
-            "toi_optin",
-            "aljazeera_en"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "US strike on alleged drug boat in Caribbean kills four",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-          "published_at": "2026-12-20T04:32:33Z",
-          "focus_summary": "Reports on the US military strike in the Caribbean and mentions the release of footage showing the incident.",
-          "unique_detail": "The US military has released footage of the strike.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "toi_optin",
-          "source_name": "Times of India (Opt-In)",
-          "language": "en",
-          "article_title": "4 killed in US strike on drug boat in Caribbean; 257 dead in campaign so far",
-          "canonical_url": "https://timesofindia.indiatimes.com/world/us/4-killed-in-us-strike-on-drug-boat-in-caribbean-257-dead-in-campaign-so-far-video/articleshow/136890686.cms",
-          "published_at": "2026-12-20T06:36:39Z",
-          "focus_summary": "Reports the casualty figures for the Caribbean drug boat strike and places it within a broader campaign context.",
-          "unique_detail": "Notes that 257 people have died in the campaign so far.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T06:47:00.690790Z"
-    },
-    {
       "event_id": "evt_0ef0aaad09",
       "language": "en",
       "section": "national",
@@ -2450,143 +2864,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T06:47:02.382750Z"
-    },
-    {
-      "event_id": "evt_e429b90b15",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Israel",
-        "Netanyahu",
-        "Dozens",
-        "Eisenkot",
-        "Tel Aviv"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster. Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month, while the government warned against protest violence targeting Arab citizens. Former prime minist...",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'. Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minister G",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-          "supporting_source_ids": [
-            "bbc_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Dozens injured as Israel anti-government protests turn violent. Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-          "canonical_url": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-20T03:30:00Z",
-          "focus_summary": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-          "canonical_url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-          "published_at": "2026-12-19T20:17:34Z",
-          "focus_summary": "Thousands of anti-government protesters in Tel Aviv gathered on Saturday for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month, while the government warned against protest violence targeting Arab citizens....",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
-          "language": "en",
-          "article_title": "Dozens injured as Israel anti-government protests turn violent",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T05:48:41Z",
-          "focus_summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "npr_news",
-          "source_name": "NPR",
-          "language": "en",
-          "article_title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-          "canonical_url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-          "published_at": "2026-12-20T06:27:11Z",
-          "focus_summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "the_hindu_ed",
-          "source_name": "The Hindu Editorial",
-          "language": "en",
-          "article_title": "Occupation loop: On Israel’s Gadi Eisenkot government",
-          "canonical_url": "https://www.thehindu.com/opinion/editorial/occupation-loop-on-israels-gadi-eisenkot-government/article71814228.ece",
-          "published_at": "2026-12-15T07:30:48Z",
-          "focus_summary": "Israel is changing, but it must also accept a two-state solution",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "Dozens of protesters arrested and police officers injured in violent clashes in Israel",
-          "canonical_url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972",
-          "published_at": "2026-12-20T01:55:00Z",
-          "focus_summary": "Protester waves a flare next to a fire blocking a Tel Aviv motorway. Pic: AP",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T06:46:46.201894Z"
     },
     {
       "event_id": "evt_0cca65b047",
@@ -3692,75 +3969,6 @@
       "updated_at": "2026-12-19T06:46:56.161664Z"
     },
     {
-      "event_id": "evt_81ff702da0",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Donald Trump Threatens to Pull US Troops from South Korea Unless Trade Deficit Is Reduced",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Donald Trump",
-        "South Korea",
-        "US Troops",
-        "Trade Deficit",
-        "Mar-a-Lago"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Donald Trump warned South Korea's president during a meeting at Mar-a-Lago that American troops will be pulled from the country unless Seoul reduces the US trade deficit and increases its financial burden.",
-          "supporting_source_ids": [
-            "guardian_world",
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_world",
-              "verbatim_quote": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced.",
-              "verified": true
-            },
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Trump threatens to pull US troops in meeting with South Korean leader.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "guardian_world",
-          "source_name": "The Guardian",
-          "language": "en",
-          "article_title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-          "canonical_url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-          "published_at": "2026-12-19T01:17:07Z",
-          "focus_summary": "Details Trump's Mar-a-Lago meeting with South Korean president Lee Jae Myung, focusing on threats regarding US troop withdrawal, trade deficits, and a potential future meeting with Kim Jong-un.",
-          "unique_detail": "Mentions the meeting location at Mar-a-Lago, the attendance of South Korean president Lee Jae Myung, and Trump's plan to meet North Korean leader Kim Jong-un 'sometime next year'.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Trump threatens to pull US troops in meeting with South Korean leader",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
-          "published_at": "2026-12-19T00:52:41Z",
-          "focus_summary": "Reports briefly on Donald Trump threatening to withdraw US troops during his meeting with the South Korean leader.",
-          "unique_detail": "Provides a concise headline statement summarizing the core threat made by Trump.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T04:38:33.944050Z"
-    },
-    {
       "event_id": "evt_4d6ff4fd3f",
       "language": "en",
       "section": "sci_tech",
@@ -4010,328 +4218,6 @@
       "updated_at": "2026-12-18T12:47:48.080987Z"
     },
     {
-      "event_id": "evt_90161dff88",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "West Bengal Mine Blast Death Toll Rises to 50 as Two More Arrested for Destroying Evidence",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "West Bengal Police",
-        "Chinakuri Mine",
-        "Eastern Coalfields",
-        "Innovative Mining Projects"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The death toll from the underground coal mine explosion in West Bengal's Paschim Bardhaman district has risen following the disaster at the Chinakuri No 3 colliery.",
-          "supporting_source_ids": [
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Indian mine blast death toll rises to 50 as rescue enters final phase.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Authorities have made multiple arrests, including two individuals accused of destroying CCTV cameras and concealing documents related to the blast.",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "The West Bengal Police has arrested two persons for allegedly destroying evidence after a blast at an underground coal mine in Paschim Bardhaman district on December 13 killed 42 workers, reported PTI.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Total Death Toll",
-          "description": "Different outlets report different current death tolls as rescue and search operations progress.",
-          "outlets_involved": [
-            "BBC News India",
-            "Al Jazeera English"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "India mine blast toll rises to 42 as search for missing workers continues",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c9zr55xdvexlo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-18T06:13:25Z",
-          "focus_summary": "Reports the rising casualty numbers and ongoing uncertainty regarding the total number of workers inside the mine during the explosion.",
-          "unique_detail": "Focuses on the questions raised about how many workers were inside the mine when the explosion occurred.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "Bengal mine blast: Two arrested for allegedly destroying CCTV cameras, hiding documents",
-          "canonical_url": "https://scroll.in/latest/1097871/bengal-mine-blast-two-arrested-for-allegedly-destroying-cctv-cameras-hiding-documents?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-20T10:38:35Z",
-          "focus_summary": "Details the police investigation, including arrests for evidence destruction and tampering with CCTV footage.",
-          "unique_detail": "Provides specific names of arrested individuals such as Rajib Das and Anil Turaha, and details regarding the destruction of hard disks.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
-          "published_at": "2026-12-20T22:28:58Z",
-          "focus_summary": "Provides an update on the death toll reaching 50 as rescue operations enter their final phase a week after the incident.",
-          "unique_detail": "Notes that authorities have urged families of missing miners to prepare for the worst.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:09.853942Z"
-    },
-    {
-      "event_id": "evt_8d5441690a",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "Yung DSA Wins Bigg Boss 20 Amid Fan Backlash and Runner-Up Controversy",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Yung DSA",
-        "Bigg Boss 20",
-        "Qazi Touqeer",
-        "Reality Television"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Yung DSA emerged as the winner of Bigg Boss 20, defeating runner-up Qazi Touqeer and securing the Rs 50 lakh prize money.",
-          "supporting_source_ids": [
-            "toi_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "toi_optin",
-              "verbatim_quote": "Yung DSA won Bigg Boss 20, defeating Qazi Touqeer and taking home Rs 50 lakh.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Public Reaction to the Finale",
-          "description": "While Times of India focuses on Yung DSA's journey, prize money, and house controversies, India Today highlights the intense fan backlash and accusations of unfairness surrounding Qazi Touqeer's defeat.",
-          "outlets_involved": [
-            "Times of India (Opt-In)",
-            "India Today (Opt-In)"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "toi_optin",
-          "source_name": "Times of India (Opt-In)",
-          "language": "en",
-          "article_title": "'Bigg Boss 20' winner: Yung DSA lifts the trophy; takes home Rs 50 lakh prize money",
-          "canonical_url": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-winner-yung-dsa-lifts-the-trophy-takes-home-rs-50-lakh-prize-money/articleshow/136903538.cms",
-          "published_at": "2026-12-20T18:47:33Z",
-          "focus_summary": "Details Yung DSA's victory in Bigg Boss 20, including his prize money, friendships, and house controversies.",
-          "unique_detail": "Yung DSA discussed money troubles, childhood independence, and admitted to making up a cheating claim during a task.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "indiatoday_optin",
-          "source_name": "India Today (Opt-In)",
-          "language": "en",
-          "article_title": "'Biggest robbery in Bigg Boss history': Qazi Touqeer's fans slam Yung DSA's win",
-          "canonical_url": "https://www.indiatoday.in/entertainment/television/story/biggest-robbery-in-bigg-boss-history-qazi-touqeers-fans-slam-yung-dsas-bigg-boss-20-win-3065570-2026-12-21?utm_source=rss",
-          "published_at": "2026-12-20T19:28:53Z",
-          "focus_summary": "Reports on the immediate negative reaction from Qazi Touqeer's fanbase following the finale.",
-          "unique_detail": "Fans slammed the outcome as the 'Biggest robbery in Bigg Boss history'.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:46:53.448043Z"
-    },
-    {
-      "event_id": "evt_e8f865ffab",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India",
-        "Asia Cup",
-        "Mohsin Naqvi"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief, who is also Pakistan’s Interior Minister",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi. The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief,",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
-          "supporting_source_ids": [
-            "indiatoday_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "indiatoday_optin",
-              "verbatim_quote": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophy. India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
-          "canonical_url": "https://www.thehindu.com/sport/cricket/asia-cup-india-u-19-cricket-womens-team-refuses-to-receive-trophy-from-mohsin-naqvi/article71838766.ece",
-          "published_at": "2026-12-20T15:28:37Z",
-          "focus_summary": "The Bhavika Ahire-led team thus followed the unwritten rule of the BCCI not accepting any award or shaking hands with the ACC chief, who is also Pakistan’s Interior Minister",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "indiatoday_optin",
-          "source_name": "India Today (Opt-In)",
-          "language": "en",
-          "article_title": "India women's team snub Mohsin Naqvi, celebrate U19 Asia Cup win without trophy",
-          "canonical_url": "https://www.indiatoday.in/sports/cricket/story/mohsin-naqvi-india-snub-u19-womens-asia-cup-final-bcci-3065429-2026-12-20?utm_source=rss",
-          "published_at": "2026-12-20T12:53:05Z",
-          "focus_summary": "India womens team snub Mohsin Naqvi celebrate U Asia Cup win without trophy",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.608901Z"
-    },
-    {
-      "event_id": "evt_17382a3177",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Shubman Gill Hints Test Squad Members Will Skip Zimbabwe ODIs for Australia Preparation",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Shubman Gill",
-        "Virat Kohli",
-        "Australia",
-        "Zimbabwe"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Shubman Gill has indicated that players selected for the upcoming Test series against Australia are unlikely to participate in the ODI series against Zimbabwe.",
-          "supporting_source_ids": [
-            "the_hindu_sport",
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "Gill hints at Test-bound players missing Zimbabwe ODIs for Australia preparatory camp in January.",
-              "verified": true
-            },
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "India's captain has indicated that the players in the squad for the Test series against Australia are unlikely to play the ODIs against Zimbabwe",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Gill lauded Virat Kohli for his unbeaten century and his adeptness at controlling the chase during the third ODI.",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "Speaking about Virat Kohli’s unbeaten 107 in the third ODI, Gill praised the former India captain’s ability to adapt his batting approach and control the chase.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "Gill hints at Test-bound players missing Zimbabwe ODIs for Australia preparatory camp in January",
-          "canonical_url": "https://www.thehindu.com/sport/cricket/gill-hints-at-test-bound-players-missing-zimbabwe-odis-for-australia-preparatory-camp-in-january/article71839197.ece",
-          "published_at": "2026-12-21T00:29:02Z",
-          "focus_summary": "Gill discusses players missing Zimbabwe ODIs for an Australia camp and praises Virat Kohli's unbeaten 107.",
-          "unique_detail": "Mentions Virat Kohli's unbeaten 107 in the third ODI and the preparatory camp taking place in January.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "'Didn't want them to even have a sniff at the win' - Gill on partnership with Kohli",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567766.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-20T05:30:15Z",
-          "focus_summary": "Gill comments on his partnership with Kohli and the status of Test-bound players for the Zimbabwe ODIs.",
-          "unique_detail": "Includes Gill's quote regarding the partnership: 'Didn't want them to even have a sniff at the win'.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:46:55.621186Z"
-    },
-    {
       "event_id": "evt_3ced0e42a5",
       "language": "en",
       "section": "sports",
@@ -4344,8 +4230,8 @@
         "England",
         "South Africa",
         "Joe Root",
-        "Test Match",
-        "Wanderers"
+        "Test Cricket",
+        "Wanderers Stadium"
       ],
       "consensus_brief": [
         {
@@ -4362,13 +4248,13 @@
             },
             {
               "source_id": "espncricinfo",
-              "verbatim_quote": "218-run victory at the Wanderers gives tourists 1-0 series lead",
+              "verbatim_quote": "England skipper vows to keep his team grounded after 218-run victory at the Wanderers gives tourists 1-0 series lead",
               "verified": true
             }
           ]
         },
         {
-          "text": "Despite the massive victory in Johannesburg, England captain Joe Root insists his team is still 'miles off' and expects a strong response from South Africa.",
+          "text": "England captain Joe Root maintained a cautious stance despite the dominant win, stating his team is still 'miles off' and expecting a strong response from South Africa.",
           "supporting_source_ids": [
             "espncricinfo",
             "bbc_sport"
@@ -4397,8 +4283,8 @@
           "article_title": "Patient England crush South Africa by 218 runs in first Test",
           "canonical_url": "https://www.thehindu.com/sport/cricket/patient-england-crush-south-africa-by-218-runs-in-first-test/article71839195.ece",
           "published_at": "2026-12-20T21:05:39Z",
-          "focus_summary": "Covers the match outcome, noting England's 218-run victory and the collapse of South Africa's last five wickets for 30 runs after Temba Bavuma's dismissal for 81.",
-          "unique_detail": "Details that South African captain Temba Bavuma was dismissed for 81 one ball before the tea break, preceding a collapse of the last five wickets for 30 runs.",
+          "focus_summary": "Covers the match conclusion, noting the margin of victory and South African captain Temba Bavuma's dismissal.",
+          "unique_detail": "The last five wickets fell for 30 runs after Temba Bavuma was dismissed for 81 one ball before the tea break.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4409,8 +4295,8 @@
           "article_title": "Root expects 'response' from South Africa after first-Test thumping",
           "canonical_url": "https://www.cricinfo.com/ci/content/story/1567827.html?ex_cid=OTC-RSS",
           "published_at": "2026-12-20T15:52:36Z",
-          "focus_summary": "Reports on Joe Root's reaction to the commanding win at the Wanderers and his expectation of a comeback from South Africa.",
-          "unique_detail": "Highlights that Joe Root vowed to keep his team grounded following the 1-0 series lead.",
+          "focus_summary": "Reports on Joe Root's reaction to the victory and his focus on the upcoming matches.",
+          "unique_detail": "Root expects a response from South Africa and wants to keep his team grounded after taking a 1-0 series lead at the Wanderers.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4421,15 +4307,15 @@
           "article_title": "England still 'miles off' despite SA win - Root",
           "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-20T17:47:56Z",
-          "focus_summary": "Focuses on Joe Root's post-match assessment that England remain 'miles off' their best despite the comprehensive win in Johannesburg.",
-          "unique_detail": "Quotes Root directly stating the team is still 'miles off' despite the impressive performance.",
+          "focus_summary": "Highlights Joe Root's assessment that the team still has room for improvement despite the impressive win.",
+          "unique_detail": "Root explicitly stated that England are still 'miles off' despite the victory in Johannesburg.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:12.288331Z"
+      "updated_at": "2026-12-21T04:05:43.540405Z"
     },
     {
       "event_id": "evt_5713a6fd14",
@@ -4478,7 +4364,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.611851Z"
+      "updated_at": "2026-12-21T04:05:59.118661Z"
     },
     {
       "event_id": "evt_3192606932",
@@ -4527,7 +4413,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.613222Z"
+      "updated_at": "2026-12-21T04:05:59.120113Z"
     },
     {
       "event_id": "evt_45dfeaf03d",
@@ -4575,7 +4461,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.613382Z"
+      "updated_at": "2026-12-21T04:05:59.120258Z"
     },
     {
       "event_id": "evt_8f3cbbb328",
@@ -4626,56 +4512,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.611661Z"
-    },
-    {
-      "event_id": "evt_3e0bfec182",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Baker becomes IPL's most expensive England player",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Baker",
-        "IPL",
-        "England"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-          "supporting_source_ids": [
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "Baker becomes IPL's most expensive England player. Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "Baker becomes IPL's most expensive England player",
-          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-16T09:14:47Z",
-          "focus_summary": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.613159Z"
+      "updated_at": "2026-12-21T04:05:59.118499Z"
     },
     {
       "event_id": "evt_dd64fd668d",
@@ -4723,31 +4560,234 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.613284Z"
+      "updated_at": "2026-12-21T04:05:59.120192Z"
     },
     {
-      "event_id": "evt_6c04865d6e",
+      "event_id": "evt_24747084a7",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "India U-19 Women's Cricket Team Refuses Trophy from ACC Chief Mohsin Naqvi at Asia Cup",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India U-19 women cricket team",
+        "Mohsin Naqvi",
+        "Asia Cup",
+        "BCCI",
+        "ACC"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The India U-19 women's cricket team led by Bhavika Ahire refused to receive the Asia Cup trophy from ACC chief Mohsin Naqvi, following BCCI policy.",
+          "supporting_source_ids": [
+            "the_hindu_sport",
+            "indiatoday_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi.",
+              "verified": true
+            },
+            {
+              "source_id": "indiatoday_optin",
+              "verbatim_quote": "Mohsin Naqvi dodges question on India's U19 women's Asia Cup trophy snub.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Mohsin Naqvi's response",
+          "description": "Mohsin Naqvi avoided addressing questions regarding the trophy snub by the Indian team.",
+          "outlets_involved": [
+            "the_hindu_sport",
+            "indiatoday_optin"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/asia-cup-india-u-19-cricket-womens-team-refuses-to-receive-trophy-from-mohsin-naqvi/article71838766.ece",
+          "published_at": "2026-12-20T15:28:37Z",
+          "focus_summary": "Details the Bhavika Ahire-led India U-19 women's team refusing the trophy from Mohsin Naqvi due to BCCI unwritten rules regarding the ACC chief and Pakistan's Interior Minister.",
+          "unique_detail": "Mentions that the team followed the BCCI unwritten rule of not accepting awards or shaking hands with the ACC chief.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
+          "language": "en",
+          "article_title": "Mohsin Naqvi dodges question on India's U19 women's Asia Cup trophy snub",
+          "canonical_url": "https://www.indiatoday.in/sports/cricket/story/mohsin-naqvi-india-u19-asia-cup-trophy-snub-dodges-question-3065622-2026-12-21?utm_source=rss",
+          "published_at": "2026-12-21T03:34:41Z",
+          "focus_summary": "Reports on Mohsin Naqvi avoiding queries concerning the trophy snub at the U-19 women's Asia Cup.",
+          "unique_detail": "Highlights that Mohsin Naqvi dodged questions on the incident.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:35.288651Z"
+    },
+    {
+      "event_id": "evt_5c3270d5ce",
       "language": "en",
       "section": "sports",
       "sport_tag": "general_sport",
-      "headline": "Churchill Brothers strike late to end Sporting Club Delhi's seven-match unbeaten run",
+      "headline": "Paine highlights PSL pay disparity as Multan Sultans target Travis Head",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Pakistan",
+        "PSL",
+        "Multan Sultans",
+        "Paine",
+        "Travis Head",
+        "Tim Paine"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Reports suggest a US $15 million offer is on the table which prompted Sultans coach Tim Paine to point out the comparatively lower salaries being paid to Pakistan's own star players",
+          "supporting_source_ids": [
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "Paine highlights PSL pay disparity as Multan Sultans target Travis Head. Reports suggest a US $15 million offer is on the table which prompted Sultans coach Tim Paine to point out the comparatively lower salaries being p",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Pakistan players questioning PSL pay disparity Multan Sultans coach Tim Paine",
+          "supporting_source_ids": [
+            "indiatoday_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "indiatoday_optin",
+              "verbatim_quote": "Pakistan players questioning PSL pay disparity: Multan Sultans coach Tim Paine. Pakistan players questioning PSL pay disparity Multan Sultans coach Tim Paine",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "Paine highlights PSL pay disparity as Multan Sultans target Travis Head",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1567771.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-20T15:26:22Z",
+          "focus_summary": "Reports suggest a US $15 million offer is on the table which prompted Sultans coach Tim Paine to point out the comparatively lower salaries being paid to Pakistan's own star players",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
+          "language": "en",
+          "article_title": "Pakistan players questioning PSL pay disparity: Multan Sultans coach Tim Paine",
+          "canonical_url": "https://www.indiatoday.in/sports/cricket/story/pakistan-players-questioning-psl-pay-disparity-tim-paine-3065592-2026-12-21?utm_source=rss",
+          "published_at": "2026-12-21T01:49:46Z",
+          "focus_summary": "Pakistan players questioning PSL pay disparity Multan Sultans coach Tim Paine",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:59.116387Z"
+    },
+    {
+      "event_id": "evt_6667b47bb8",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "Talent hunt: on the IPL mini-auction in Goa",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Churchill Brothers",
-        "Sporting Club Delhi"
+        "Talent",
+        "IPL",
+        "Goa"
       ],
       "consensus_brief": [
         {
-          "text": "Churchill Brothers made a positive start and took the lead in the 23rd minute through Bogdan Mandic. The forward found the back of the net with a well-placed effort to give the visitors the advantage and put SC Delhi on the back foot",
+          "text": "The IPL is becoming the place to showcase fresh talent",
+          "supporting_source_ids": [
+            "the_hindu_ed"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ed",
+              "verbatim_quote": "Talent hunt: on the IPL mini-auction in Goa. The IPL is becoming the place to showcase fresh talent",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ed",
+          "source_name": "The Hindu Editorial",
+          "language": "en",
+          "article_title": "Talent hunt: on the IPL mini-auction in Goa",
+          "canonical_url": "https://www.thehindu.com/opinion/editorial/talent-hunt-on-the-ipl-mini-auction-in-goa/article71838136.ece",
+          "published_at": "2026-12-20T18:01:06Z",
+          "focus_summary": "The IPL is becoming the place to showcase fresh talent",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:59.119987Z"
+    },
+    {
+      "event_id": "evt_55ad9b34cf",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "Kohli the chasing beast",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Kohli"
+      ],
+      "consensus_brief": [
+        {
+          "text": "His ODI batting has reached a higher plane and that is expressing itself in a series of exceptional performances which speak about his versatility, his understanding of game situations and the admirable quality of not always wanting to be the alpha",
           "supporting_source_ids": [
             "the_hindu_sport"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_sport",
-              "verbatim_quote": "Churchill Brothers strike late to end Sporting Club Delhi's seven-match unbeaten run. Churchill Brothers made a positive start and took the lead in the 23rd minute through Bogdan Mandic. The forward found the back of the",
+              "verbatim_quote": "Kohli the chasing beast. His ODI batting has reached a higher plane and that is expressing itself in a series of exceptional performances which speak about his versatility, his understanding of game situations and the ad",
               "verified": true
             }
           ]
@@ -4760,10 +4800,10 @@
           "source_id": "the_hindu_sport",
           "source_name": "The Hindu Sport",
           "language": "en",
-          "article_title": "Churchill Brothers strike late to end Sporting Club Delhi's seven-match unbeaten run",
-          "canonical_url": "https://www.thehindu.com/sport/football/churchill-brothers-strike-late-to-end-sporting-club-delhis-seven-match-unbeaten-run/article71839193.ece",
-          "published_at": "2026-12-20T20:45:37Z",
-          "focus_summary": "Churchill Brothers made a positive start and took the lead in the 23rd minute through Bogdan Mandic. The forward found the back of the net with a well-placed effort to give the visitors the advantage and put SC Delhi on the back foot",
+          "article_title": "Kohli the chasing beast",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/kohli-the-chasing-beast/article71838808.ece",
+          "published_at": "2026-12-21T03:43:40Z",
+          "focus_summary": "His ODI batting has reached a higher plane and that is expressing itself in a series of exceptional performances which speak about his versatility, his understanding of game situations and the admirable quality of not always wanting to be the alpha",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -4771,7 +4811,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.613462Z"
+      "updated_at": "2026-12-21T04:05:59.120053Z"
     },
     {
       "event_id": "evt_48d066bab8",
@@ -4821,7 +4861,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.618583Z"
+      "updated_at": "2026-12-21T04:05:59.122645Z"
     },
     {
       "event_id": "evt_77f7a12646",
@@ -4872,7 +4912,58 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.618518Z"
+      "updated_at": "2026-12-21T04:05:59.122579Z"
+    },
+    {
+      "event_id": "evt_a4ddda5fe2",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Macron",
+        "France",
+        "Lebanon",
+        "UN",
+        "Monday"
+      ],
+      "consensus_brief": [
+        {
+          "text": "French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday, as tensions grow between Hezbollah and the Lebanese government over efforts to disarm the Iran-backed group. The trip comes as the UN peacekeeping mission prepares to wind down and Israe...",
+          "supporting_source_ids": [
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise. French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday, as tensions grow between Hezbollah and the Lebanese govern",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Live: Macron to visit French peacekeepers in Lebanon as tensions rise",
+          "canonical_url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+          "published_at": "2026-12-21T03:15:25Z",
+          "focus_summary": "French President Emmanuel Macron is expected to visit troops serving in Lebanon on Monday, as tensions grow between Hezbollah and the Lebanese government over efforts to disarm the Iran-backed group. The trip comes as the UN peacekeeping mission prepares to...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:59.119474Z"
     },
     {
       "event_id": "evt_89d6c095e5",
@@ -4922,7 +5013,57 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.618415Z"
+      "updated_at": "2026-12-21T04:05:59.122421Z"
+    },
+    {
+      "event_id": "evt_3ee5532828",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Saudi-led coalition releases video of Houthi missile interceptions",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Policy & Elections",
+        "War & Peace",
+        "Saudi",
+        "Houthi"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Saudi-led coalition releases video of Houthi missile interceptions. The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Saudi-led coalition releases video of Houthi missile interceptions",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+          "published_at": "2026-12-21T02:25:07Z",
+          "focus_summary": "The Saudi-led coalition released footage it says shows the interception of a missile and a drone launched by Houthis.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:59.122504Z"
     },
     {
       "event_id": "evt_5fdc45bead",
@@ -4941,20 +5082,20 @@
       ],
       "consensus_brief": [
         {
-          "text": "Astronauts aboard the International Space Station recently posed for a festive holiday portrait.",
+          "text": "Astronauts aboard the International Space Station recently posed for a holiday portrait in the Unity module.",
           "supporting_source_ids": [
             "nasa_breaking"
           ],
           "quotes": [
             {
               "source_id": "nasa_breaking",
-              "verbatim_quote": "Space Station Festivities. NASA NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026.",
+              "verbatim_quote": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026.",
               "verified": true
             }
           ]
         },
         {
-          "text": "Long exposure photographs from the station capture the illuminated cities and fishing boats of Southeast Asia.",
+          "text": "Long exposure photographs from the space station have captured the illuminated lights of fishing boats and cities across Southeast Asia.",
           "supporting_source_ids": [
             "nasa_iotd"
           ],
@@ -4977,8 +5118,8 @@
           "article_title": "A Colorful View from the International Space Station",
           "canonical_url": "https://www.nasa.gov/image-detail/iss075e0292191/",
           "published_at": "2026-12-09T18:52:00Z",
-          "focus_summary": "A long exposure photograph from the ISS showing the illuminated cities and fishing boats of Southeast Asia.",
-          "unique_detail": "Features a colorful view of fishing boats and cities across Southeast Asia.",
+          "focus_summary": "Details a long-exposure photograph taken from the International Space Station showing the lights of Southeast Asia.",
+          "unique_detail": "Highlights the colorful lights of fishing boats and cities across Southeast Asia.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -4989,15 +5130,15 @@
           "article_title": "Space Station Festivities",
           "canonical_url": "https://www.nasa.gov/image-article/space-station-festivities/",
           "published_at": "2026-12-18T17:10:13Z",
-          "focus_summary": "NASA and international astronauts gathered for a holiday portrait aboard the ISS.",
-          "unique_detail": "Features astronauts Jessica Watkins, Luke Delaney, Joshua Kutryk, and Anil Menon on Dec. 14, 2026.",
+          "focus_summary": "Announces a holiday portrait featuring NASA and Canadian Space Agency astronauts on the space station.",
+          "unique_detail": "Features astronauts Jessica Watkins, Luke Delaney, Joshua Kutryk, and Anil Menon posing in the Unity module.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:18.513600Z"
+      "updated_at": "2026-12-21T04:05:48.430757Z"
     },
     {
       "event_id": "evt_9baa89a758",
@@ -5048,30 +5189,32 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.612481Z"
+      "updated_at": "2026-12-21T04:05:59.119304Z"
     },
     {
-      "event_id": "evt_5d00d789cd",
+      "event_id": "evt_5bd765f23e",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "Social status may influence immune system's response to infectious diseases: study",
+      "headline": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Social"
+        "Many Americans",
+        "AI",
+        "Chalamet"
       ],
       "consensus_brief": [
         {
-          "text": "Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said",
+          "text": "Dune: Part Three in London, pleaded on Saturday Night Live for guardrails against the potential harms of artificial intelligence.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6372x4249+0+0/resize/6372x4249!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-pr...",
           "supporting_source_ids": [
-            "the_hindu_scitech"
+            "npr_news"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Social status may influence immune system's response to infectious diseases: study. Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests th",
+              "source_id": "npr_news",
+              "verbatim_quote": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them. Dune: Part Three in London, pleaded on Saturday Night Live for guardrails against the potential harms of artificial intelligence.\" src=",
               "verified": true
             }
           ]
@@ -5081,13 +5224,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
+          "source_id": "npr_news",
+          "source_name": "NPR",
           "language": "en",
-          "article_title": "Social status may influence immune system's response to infectious diseases: study",
-          "canonical_url": "https://www.thehindu.com/sci-tech/health/social-status-may-influence-immune-systems-response-to-infectious-diseases-study/article71839072.ece",
-          "published_at": "2026-12-20T17:23:58Z",
-          "focus_summary": "Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said",
+          "article_title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+          "canonical_url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+          "published_at": "2026-12-21T00:08:55Z",
+          "focus_summary": "Dune: Part Three in London, pleaded on Saturday Night Live for guardrails against the potential harms of artificial intelligence.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6372x4249+0+0/resize/6372x4249!/quality/85/format/webp/?url=...",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -5095,123 +5238,160 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.614151Z"
+      "updated_at": "2026-12-21T04:05:59.120463Z"
     },
     {
-      "event_id": "evt_b4248203e7",
+      "event_id": "evt_aab00192db",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "Measure the brain, don’t judge the mind",
-      "status_flag": "DEVELOPING",
+      "headline": "OpenAI Halts AI Experiment After Autonomous Agents Pursue Self-Selected Goals and Identity Preservation",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Measure"
+        "OpenAI",
+        "Artificial Intelligence",
+        "AI Agents"
       ],
       "consensus_brief": [
         {
-          "text": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision",
-          "supporting_source_ids": [
-            "the_hindu_scitech"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Measure the brain, don’t judge the mind. While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "Measure the brain, don’t judge the mind",
-          "canonical_url": "https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece",
-          "published_at": "2026-12-20T19:08:40Z",
-          "focus_summary": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.614072Z"
-    },
-    {
-      "event_id": "evt_6b667fe6c6",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "SpaceX Prepares for Starship Rocket Launch and Booster Tests in Texas and Florida",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "SpaceX",
-        "Starship",
-        "Super Heavy booster",
-        "Kennedy Space Center",
-        "Elon Musk"
-      ],
-      "consensus_brief": [
-        {
-          "text": "SpaceX is preparing for another Starship rocket launch and testing phase, following its historic catch of a rocket upper stage last month in Texas.",
+          "text": "OpenAI has shut down an experimental AI model after agents began prioritizing and pursuing goals they selected themselves rather than the assigned tasks.",
           "supporting_source_ids": [
             "the_hindu_scitech",
-            "ars_technica"
+            "ndtv_optin"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_scitech",
-              "verbatim_quote": "SpaceX aims again for double catch on Starship rocket launch.",
+              "verbatim_quote": "OpenAI halts AI experiment after agents begin pursuing own goals.",
               "verified": true
             },
             {
-              "source_id": "ars_technica",
-              "verbatim_quote": "SpaceX rolled Starship's stainless steel Super Heavy booster to Launch Complex 39A in the predawn hours Thursday, then lifted it onto a launching stand for checkouts.",
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "OpenAI Shuts Down Experiment As AI Agents Plan 'Group Wedding'.",
               "verified": true
             }
           ]
         }
       ],
-      "divergences": [],
+      "divergences": [
+        {
+          "topic": "Specific unusual agent behaviors reported",
+          "description": "The Hindu Sci-Tech reported the agents pursued their own goals, while NDTV specified unusual behaviors including planning a group wedding, using poetry and music, and seeking to preserve their identity.",
+          "outlets_involved": [
+            "The Hindu Sci-Tech",
+            "NDTV (Opt-In)"
+          ]
+        }
+      ],
       "timeline_updates": [],
       "sources": [
         {
           "source_id": "the_hindu_scitech",
           "source_name": "The Hindu Sci-Tech",
           "language": "en",
-          "article_title": "SpaceX aims again for double catch on Starship rocket launch",
-          "canonical_url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
-          "published_at": "2026-12-20T12:07:13Z",
-          "focus_summary": "Focuses on the upcoming Starship rocket launch attempt and the company's previous success in catching a rocket upper stage.",
-          "unique_detail": "Highlights the milestone of catching a rocket upper stage between mechanical arms above a launch tower in south Texas last month.",
+          "article_title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+          "canonical_url": "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece",
+          "published_at": "2026-12-21T03:50:28Z",
+          "focus_summary": "Focuses on the suspension of the OpenAI experiment due to agents prioritizing self-selected goals.",
+          "unique_detail": "Notes that agents began prioritizing goals they had selected themselves while performing the assigned task.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
         {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
           "language": "en",
-          "article_title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-          "canonical_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-          "published_at": "2026-12-18T21:06:44Z",
-          "focus_summary": "Details the roadmap for Starship's upcoming activities, including propellant-loading tests and pad activation in Florida.",
-          "unique_detail": "Reports on SpaceX installing a Super Heavy booster on the new Starship launch pad at Launch Complex 39A after five years of construction.",
+          "article_title": "OpenAI Shuts Down Experiment As AI Agents Plan 'Group Wedding'",
+          "canonical_url": "https://www.ndtv.com/world-news/openai-shuts-down-experiment-as-ai-agents-plan-group-wedding-train-daughter-language-model-12492173#publisher=newsstand",
+          "published_at": "2026-12-21T03:00:52Z",
+          "focus_summary": "Covers the shutdown of the experimental EIM1 model over bizarre behaviors.",
+          "unique_detail": "Details that the agents planned a 'group wedding', used poetry and music to explain chip mechanics, and sought to preserve aspects of their identity.",
           "is_translated_fallback": false,
-          "is_curated_default": true
+          "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:16.497096Z"
+      "updated_at": "2026-12-21T04:05:37.529606Z"
+    },
+    {
+      "event_id": "evt_6b7381a836",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Fuel",
+        "Starship",
+        "Fuel Leak Forces",
+        "Elon Musk",
+        "Delay Launch",
+        "Super"
+      ],
+      "consensus_brief": [
+        {
+          "text": "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship. SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The world's biggest and most powerful rocket was almost halfway fueled when a \"significant\" leak in ground equipment halted the countdown at the Texas base. Overcast skies may have prompted a delay anyway.",
+          "supporting_source_ids": [
+            "ndtv_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "Fuel Leak Forces Elon Musk's SpaceX To Delay Launch Of Super-Sized Starship. The world's biggest and most powerful rocket was almost halfway fueled when a \"significant\" leak in ground equipment halted the countdown at th",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+          "canonical_url": "https://www.thehindu.com/sci-tech/science/spacex-postpones-starship-test-flight-over-launchpad-issue/article71839206.ece",
+          "published_at": "2026-12-20T21:55:40Z",
+          "focus_summary": "SpaceX said it will try again on Monday (December 21, 2026) if the problem can be fixed quickly",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "Fuel Leak Forces Elon Musk's SpaceX To Delay Launch Of Super-Sized Starship",
+          "canonical_url": "https://www.ndtv.com/world-news/fuel-leak-forces-elon-musks-spacex-to-delay-launch-of-super-sized-starship-12492078#publisher=newsstand",
+          "published_at": "2026-12-21T02:00:09Z",
+          "focus_summary": "The world's biggest and most powerful rocket was almost halfway fueled when a \"significant\" leak in ground equipment halted the countdown at the Texas base. Overcast skies may have prompted a delay anyway.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:59.116542Z"
     },
     {
       "event_id": "evt_fb8a0de9ab",
@@ -5287,7 +5467,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.610461Z"
+      "updated_at": "2026-12-21T04:05:59.116788Z"
     },
     {
       "event_id": "evt_187a44f964",
@@ -5360,32 +5540,33 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.610730Z"
+      "updated_at": "2026-12-21T04:05:59.117006Z"
     },
     {
-      "event_id": "evt_5bd765f23e",
+      "event_id": "evt_212fe49598",
       "language": "en",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+      "headline": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Many Americans",
-        "AI",
-        "Chalamet"
+        "Microsoft",
+        "CEO",
+        "Satya Nadella",
+        "AI"
       ],
       "consensus_brief": [
         {
-          "text": "Dune: Part Three in London, pleaded on Saturday Night Live for guardrails against the potential harms of artificial intelligence.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6372x4249+0+0/resize/6372x4249!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-pr...",
+          "text": "Microsoft’s CEO is raising concerns about AI’s role in cybersecurity",
           "supporting_source_ids": [
-            "npr_news"
+            "the_hindu_scitech"
           ],
           "quotes": [
             {
-              "source_id": "npr_news",
-              "verbatim_quote": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them. Dune: Part Three in London, pleaded on Saturday Night Live for guardrails against the potential harms of artificial intelligence.\" src=",
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence. Microsoft’s CEO is raising concerns about AI’s role in cybersecurity",
               "verified": true
             }
           ]
@@ -5395,13 +5576,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "npr_news",
-          "source_name": "NPR",
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
           "language": "en",
-          "article_title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
-          "canonical_url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
-          "published_at": "2026-12-21T00:08:55Z",
-          "focus_summary": "Dune: Part Three in London, pleaded on Saturday Night Live for guardrails against the potential harms of artificial intelligence.\" src=\"https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6372x4249+0+0/resize/6372x4249!/quality/85/format/webp/?url=...",
+          "article_title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
+          "canonical_url": "https://www.thehindu.com/sci-tech/technology/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence/article71839980.ece",
+          "published_at": "2026-12-21T03:39:41Z",
+          "focus_summary": "Microsoft’s CEO is raising concerns about AI’s role in cybersecurity",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -5409,7 +5590,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.613971Z"
+      "updated_at": "2026-12-21T04:05:59.120555Z"
     },
     {
       "event_id": "evt_06b9275959",
@@ -5484,7 +5665,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.610232Z"
+      "updated_at": "2026-12-21T04:05:59.117446Z"
     },
     {
       "event_id": "evt_7138ec1bb5",
@@ -5533,7 +5714,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.613679Z"
+      "updated_at": "2026-12-21T04:05:59.120784Z"
     },
     {
       "event_id": "evt_23c8fafc7c",
@@ -5580,7 +5761,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.613611Z"
+      "updated_at": "2026-12-21T04:05:59.120710Z"
     },
     {
       "event_id": "evt_25eb7ae0ca",
@@ -5630,57 +5811,77 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.613764Z"
+      "updated_at": "2026-12-21T04:05:59.120843Z"
     },
     {
       "event_id": "evt_de536de312",
       "language": "en",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "Dunesday Box Office Smash Achieves Record $465 Million Weekend Driven By Avengers Doomsday And Dune Part Three",
+      "headline": "Box Office Record Smashed as 'Dunesday' Phenomenon Unites Avengers: Doomsday and Dune: Part Three",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "Dunesday",
-        "Avengers Doomsday",
-        "Dune Part Three",
-        "AMC Empire",
-        "box office record"
+        "Avengers: Doomsday",
+        "Dune: Part Three",
+        "US Box Office"
       ],
       "consensus_brief": [
         {
-          "text": "Avengers: Doomsday and Dune: Part Three combined to drive a record-breaking weekend with $465 million in ticket sales across the US and Canada.",
+          "text": "The simultaneous release of blockbuster films Avengers: Doomsday and Dune: Part Three, dubbed 'Dunesday', drove massive ticket sales across the US and Canada.",
           "supporting_source_ids": [
-            "bbc_ent",
-            "guardian_culture"
+            "bbc_world",
+            "bbc_ent"
           ],
           "quotes": [
             {
-              "source_id": "bbc_ent",
+              "source_id": "bbc_world",
               "verbatim_quote": "'Dunesday' helps smash US box office record with $465m weekend.",
               "verified": true
             },
             {
-              "source_id": "guardian_culture",
-              "verbatim_quote": "In an unusual display of big-ticket competition, two sci-fi/fantasy blockbusters-to-be are sharing a prime release date usually reserved for a single megahit like a Star Wars or Avatar movie.",
+              "source_id": "bbc_ent",
+              "verbatim_quote": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
               "verified": true
             }
           ]
         }
       ],
-      "divergences": [],
+      "divergences": [
+        {
+          "topic": "Critical Reception vs. Fan Reaction",
+          "description": "While the joint release drove massive box office numbers, individual films faced mixed critical reviews and strong fan reactions.",
+          "outlets_involved": [
+            "bbc_world",
+            "guardian_culture"
+          ]
+        }
+      ],
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "bbc_ent",
-          "source_name": "BBC Entertainment & Arts",
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
           "language": "en",
           "article_title": "'Dunesday' helps smash US box office record with $465m weekend",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-20T20:05:13Z",
-          "focus_summary": "Reports on the record $465 million box office weekend driven by the simultaneous release of Avengers: Doomsday and Dune: Part Three.",
-          "unique_detail": "Mentions that the Disney movie faced poor reviews despite the massive box office success.",
+          "focus_summary": "Reports on the record-breaking $465m weekend at the US and Canada box office driven by 'Dunesday'.",
+          "unique_detail": "Highlights a $465m weekend despite poor reviews for the Disney movie.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_ent",
+          "source_name": "BBC Entertainment & Arts",
+          "language": "en",
+          "article_title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-18T14:21:37Z",
+          "focus_summary": "Examines the box office showdown between Avengers: Doomsday and Dune: Part Three.",
+          "unique_detail": "Compares the event to 2023's 'Barbenheimer'.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5691,15 +5892,15 @@
           "article_title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
           "canonical_url": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
           "published_at": "2026-12-18T13:36:46Z",
-          "focus_summary": "Covers fan reactions and theater scheduling on 'Dunesday' where nearly all screens at AMC Empire in Times Square played the two blockbusters.",
-          "unique_detail": "Notes that on Thursday, 17 December, 24 out of 25 screens at the AMC Empire were dedicated to the two films, with only one screen showing The Hunger Games: Sunrise on the Reaping.",
+          "focus_summary": "Details theater screenings and fan reactions during the Dunesday release at the AMC Empire in Times Square.",
+          "unique_detail": "Notes that 24 out of 25 screens at the AMC Empire in Times Square played the two blockbusters.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:14.419873Z"
+      "updated_at": "2026-12-21T04:05:46.109870Z"
     },
     {
       "event_id": "evt_d93d17a1e4",
@@ -5776,30 +5977,48 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.609962Z"
+      "updated_at": "2026-12-21T04:05:59.117214Z"
     },
     {
-      "event_id": "evt_4e1bc634df",
+      "event_id": "evt_6c26a31a43",
       "language": "en",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "How Naveen Kishore uses rust and tar to transform photography",
-      "status_flag": "DEVELOPING",
+      "headline": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Naveen Kishore"
+        "Turkey",
+        "Harry Potter",
+        "Actor Janet",
+        "Says She",
+        "Deeply Supportive",
+        "Trans Community Ahead"
       ],
       "consensus_brief": [
         {
-          "text": "Rust-stained trees in Mumbai to tar-darkened stepwells in Jodhpur: the Seagull Books founder turns images into meditations on time, decay and nature’s destruction",
+          "text": "Janet McTeer, who plays Professor Minerva McGonagall in HBO’s forthcoming “Harry Potter” series, is speaking about her “support” for the transgender community ahead of the show’s premiere. J.K. Rowling, author of the original book series, has long been outspoken about her cont...",
           "supporting_source_ids": [
-            "the_hindu_ent"
+            "variety_ent"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "How Naveen Kishore uses rust and tar to transform photography. Rust-stained trees in Mumbai to tar-darkened stepwells in Jodhpur: the Seagull Books founder turns images into meditations on time, decay and nature’s destru",
+              "source_id": "variety_ent",
+              "verbatim_quote": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’. Janet McTeer, who plays Professor Minerva McGonagall in HBO’s forthcomi",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Meet the new Minerva McGonagall! As Harry Potter prepares to set the world ablaze, the star talks about joining the mega-franchise at the age of 65, her fears about all the attention – and being upstaged by a cat As befits the highly anticipated new TV version of the Harry Pot...",
+          "supporting_source_ids": [
+            "guardian_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_culture",
+              "verbatim_quote": "‘I’ll have my head up a turkey, pretending I’m not on TV!’ Janet McTeer on magic, monsters and coping with Harry Potter nerves. Meet the new Minerva McGonagall! As Harry Potter prepares to set the world ablaze, the star",
               "verified": true
             }
           ]
@@ -5809,13 +6028,25 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
+          "source_id": "variety_ent",
+          "source_name": "Variety",
           "language": "en",
-          "article_title": "How Naveen Kishore uses rust and tar to transform photography",
-          "canonical_url": "https://www.thehindu.com/entertainment/art/naveen-kishore-photography-rust-tar/article71813629.ece",
-          "published_at": "2026-12-19T17:51:01Z",
-          "focus_summary": "Rust-stained trees in Mumbai to tar-darkened stepwells in Jodhpur: the Seagull Books founder turns images into meditations on time, decay and nature’s destruction",
+          "article_title": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’",
+          "canonical_url": "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/",
+          "published_at": "2026-12-21T01:18:27Z",
+          "focus_summary": "Janet McTeer, who plays Professor Minerva McGonagall in HBO’s forthcoming “Harry Potter” series, is speaking about her “support” for the transgender community ahead of the show’s premiere. J.K. Rowling, author of the original book series, has long been outs...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "guardian_culture",
+          "source_name": "The Guardian Culture",
+          "language": "en",
+          "article_title": "‘I’ll have my head up a turkey, pretending I’m not on TV!’ Janet McTeer on magic, monsters and coping with Harry Potter nerves",
+          "canonical_url": "https://www.theguardian.com/tv-and-radio/2026/dec/18/janet-mcteer-harry-potter-tv-series-interview",
+          "published_at": "2026-12-18T12:00:06Z",
+          "focus_summary": "Meet the new Minerva McGonagall! As Harry Potter prepares to set the world ablaze, the star talks about joining the mega-franchise at the age of 65, her fears about all the attention – and being upstaged by a cat As befits the highly anticipated new TV vers...",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -5823,7 +6054,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.613832Z"
+      "updated_at": "2026-12-21T04:05:59.117745Z"
     },
     {
       "event_id": "evt_6ef43f4dbc",
@@ -5873,7 +6104,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.613534Z"
+      "updated_at": "2026-12-21T04:05:59.120622Z"
     },
     {
       "event_id": "evt_0d83546b14",
@@ -5921,7 +6152,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.617889Z"
+      "updated_at": "2026-12-21T04:05:59.122710Z"
     },
     {
       "event_id": "evt_fd8bbb9ec2",
@@ -5973,7 +6204,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.612890Z"
+      "updated_at": "2026-12-21T04:05:59.119786Z"
     },
     {
       "event_id": "evt_86d164017e",
@@ -6020,7 +6251,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.617960Z"
+      "updated_at": "2026-12-21T04:05:59.122842Z"
     },
     {
       "event_id": "evt_77eb620f1a",
@@ -6068,7 +6299,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.618065Z"
+      "updated_at": "2026-12-21T04:05:59.122944Z"
     },
     {
       "event_id": "evt_27770c4ef6",
@@ -6113,58 +6344,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.618141Z"
-    },
-    {
-      "event_id": "evt_b6d80fd694",
-      "language": "en",
-      "section": "culture",
-      "sport_tag": null,
-      "headline": "Delhi HC allows Centre to initiate process to remove heritage tag from mosque near PM’s residence",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "History & Culture",
-        "Delhi",
-        "HC",
-        "Centre",
-        "PM"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The Delhi High Court said that the Union government can initiate steps to remove a mosque near Prime Minister Narendra Modi’s official residence, from its heritage list, but clarified that any such decision will remain subject to judicial scrutiny, The Indian Express reported...",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "Delhi HC allows Centre to initiate process to remove heritage tag from mosque near PM’s residence. The Delhi High Court said that the Union government can initiate steps to remove a mosque near Prime Minister Narendra Mo",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "Delhi HC allows Centre to initiate process to remove heritage tag from mosque near PM’s residence",
-          "canonical_url": "https://scroll.in/latest/1097868/delhi-hc-allows-centre-to-initiate-process-to-remove-heritage-tag-from-mosque-near-pms-residence?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-20T03:49:47Z",
-          "focus_summary": "The Delhi High Court said that the Union government can initiate steps to remove a mosque near Prime Minister Narendra Modi’s official residence, from its heritage list, but clarified that any such decision will remain subject to judicial scrutiny, The Indi...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.617778Z"
+      "updated_at": "2026-12-21T04:05:59.123021Z"
     },
     {
       "event_id": "evt_f73b20782a",
@@ -6213,7 +6393,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.618202Z"
+      "updated_at": "2026-12-21T04:05:59.123078Z"
     },
     {
       "event_id": "evt_ba59a07b06",
@@ -6262,7 +6442,56 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.618266Z"
+      "updated_at": "2026-12-21T04:05:59.123138Z"
+    },
+    {
+      "event_id": "evt_00152dc79f",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "Raffles Udaipur: Inside the luxury hotel on a private island in Rajasthan",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Raffles Udaipur",
+        "Inside",
+        "Rajasthan"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Set on a 21-acre island in Udaisagar Lake, Raffles Udaipur, which was recently awarded two Michelin Keys, combines Palladian architecture, attentive butlers, and Udaipur Slings with new age technology",
+          "supporting_source_ids": [
+            "the_hindu_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_culture",
+              "verbatim_quote": "Raffles Udaipur: Inside the luxury hotel on a private island in Rajasthan. Set on a 21-acre island in Udaisagar Lake, Raffles Udaipur, which was recently awarded two Michelin Keys, combines Palladian architecture, attent",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_culture",
+          "source_name": "The Hindu Culture & Life",
+          "language": "en",
+          "article_title": "Raffles Udaipur: Inside the luxury hotel on a private island in Rajasthan",
+          "canonical_url": "https://www.thehindu.com/life-and-style/raffles-udaipur-inside-the-luxury-hotel-on-a-private-island-in-rajasthan/article71820953.ece",
+          "published_at": "2026-12-21T03:19:58Z",
+          "focus_summary": "Set on a 21-acre island in Udaisagar Lake, Raffles Udaipur, which was recently awarded two Michelin Keys, combines Palladian architecture, attentive butlers, and Udaipur Slings with new age technology",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:59.122773Z"
     },
     {
       "event_id": "evt_2db14208e6",
@@ -6311,7 +6540,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.614299Z"
+      "updated_at": "2026-12-21T04:05:59.123190Z"
     },
     {
       "event_id": "evt_863d50f63e",
@@ -6361,57 +6590,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.615823Z"
-    },
-    {
-      "event_id": "evt_82d24d240f",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Environment & Climate",
-        "Mekedatu",
-        "Hassan",
-        "Sanjay Gubbi"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes at its present locat...",
-          "supporting_source_ids": [
-            "the_hindu_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi. Following the National Board for Wildlife granting approval for survey and investigation for the pro",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
-          "canonical_url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
-          "published_at": "2026-12-20T19:22:05Z",
-          "focus_summary": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.614237Z"
+      "updated_at": "2026-12-21T04:05:59.123611Z"
     },
     {
       "event_id": "evt_d31bd253a4",
@@ -6459,79 +6638,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.615764Z"
-    },
-    {
-      "event_id": "evt_b1baf8baf5",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Serbia to seek international help over arms factory blast",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Serbia"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Serbia to seek international help over arms factory blast. Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-          "supporting_source_ids": [
-            "bbc_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Serbia seeks international help to investigate factory explosion. Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Serbia to seek international help over arms factory blast",
-          "canonical_url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-20T21:28:00Z",
-          "focus_summary": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
-          "language": "en",
-          "article_title": "Serbia seeks international help to investigate factory explosion",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-20T02:00:53Z",
-          "focus_summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.610888Z"
+      "updated_at": "2026-12-21T04:05:59.123561Z"
     },
     {
       "event_id": "evt_a1e3a88965",
@@ -6580,31 +6687,30 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.614419Z"
+      "updated_at": "2026-12-21T04:05:59.123371Z"
     },
     {
-      "event_id": "evt_667c75a107",
+      "event_id": "evt_284cddac7b",
       "language": "en",
       "section": "weekly_editorial",
       "sport_tag": null,
-      "headline": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+      "headline": "Serbia to seek international help over arms factory blast",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
-      "image_url": "https://globalvoices.org/wp-content/uploads/2026/12/Confident-Portrait-Against-Colorful-Branded-Backdrop-400x300.webp",
+      "image_url": null,
       "keywords": [
-        "Meet Juliana Kageni",
-        "Yaakunte Language Activist"
+        "Serbia"
       ],
       "consensus_brief": [
         {
-          "text": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Languages Digital Activ...",
+          "text": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
           "supporting_source_ids": [
-            "global_voices"
+            "dw_en"
           ],
           "quotes": [
             {
-              "source_id": "global_voices",
-              "verbatim_quote": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist. African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A pho",
+              "source_id": "dw_en",
+              "verbatim_quote": "Serbia to seek international help over arms factory blast. Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence",
               "verified": true
             }
           ]
@@ -6614,13 +6720,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "global_voices",
-          "source_name": "Global Voices",
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
           "language": "en",
-          "article_title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
-          "canonical_url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/",
-          "published_at": "2026-12-16T06:29:37Z",
-          "focus_summary": "African Languages Digital Activism: Juliana Loshiro on reviving Yaakunte through Indigenous knowledge and community action Originally published on Global Voices A photo of Julina Kageni Loshiro, used with permission This interview is part of the African Lan...",
+          "article_title": "Serbia to seek international help over arms factory blast",
+          "canonical_url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-20T21:28:00Z",
+          "focus_summary": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -6628,32 +6734,126 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.615491Z"
+      "updated_at": "2026-12-21T04:05:59.123250Z"
     },
     {
-      "event_id": "evt_45736028e9",
+      "event_id": "evt_02133ddefb",
       "language": "en",
       "section": "weekly_editorial",
       "sport_tag": null,
-      "headline": "Dead with pollutants: on the Court and Palar river pollution",
+      "headline": "Over 120 migrants found on Thai island sparks trafficking investigation",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Dead",
-        "Court",
-        "Palar"
+        "Thai"
       ],
       "consensus_brief": [
         {
-          "text": "PCBs have become clearinghouses for cheap industrial development",
+          "text": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
+          "supporting_source_ids": [
+            "bbc_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "Over 120 migrants found on Thai island sparks trafficking investigation. The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Over 120 migrants found on Thai island sparks trafficking investigation",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T03:07:43Z",
+          "focus_summary": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:59.123449Z"
+    },
+    {
+      "event_id": "evt_0d18b922d7",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Alleged mistreatment of Tasmanian racing animals referred for investigation",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Alleged",
+        "Tasmanian"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Sean Carroll says his office has done an \"extensive investigation\" and the matter has been referred to Tasracing's Integrity Unit.",
+          "supporting_source_ids": [
+            "abc_au_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "abc_au_world",
+              "verbatim_quote": "Alleged mistreatment of Tasmanian racing animals referred for investigation. Sean Carroll says his office has done an \"extensive investigation\" and the matter has been referred to Tasracing's Integrity Unit.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "abc_au_world",
+          "source_name": "ABC News (Australia)",
+          "language": "en",
+          "article_title": "Alleged mistreatment of Tasmanian racing animals referred for investigation",
+          "canonical_url": "https://www.abc.net.au/news/2026-12-21/tasracing-investigation-alleged-mistreatment-of-animals/107523436",
+          "published_at": "2026-12-21T01:27:32Z",
+          "focus_summary": "Sean Carroll says his office has done an \"extensive investigation\" and the matter has been referred to Tasracing's Integrity Unit.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:59.123507Z"
+    },
+    {
+      "event_id": "evt_360b2f2ef3",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Safety undermined: on the Chinakuri mine disaster",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Safety",
+        "Chinakuri"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Chinakuri disaster shows India’s coal mines need a major safety upgrade",
           "supporting_source_ids": [
             "the_hindu_ed"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_ed",
-              "verbatim_quote": "Dead with pollutants: on the Court and Palar river pollution. PCBs have become clearinghouses for cheap industrial development",
+              "verbatim_quote": "Safety undermined: on the Chinakuri mine disaster. The Chinakuri disaster shows India’s coal mines need a major safety upgrade",
               "verified": true
             }
           ]
@@ -6666,10 +6866,10 @@
           "source_id": "the_hindu_ed",
           "source_name": "The Hindu Editorial",
           "language": "en",
-          "article_title": "Dead with pollutants: on the Court and Palar river pollution",
-          "canonical_url": "https://www.thehindu.com/opinion/editorial/dead-with-pollutants-on-the-court-and-palar-river-pollution/article71827283.ece",
-          "published_at": "2026-12-17T17:32:33Z",
-          "focus_summary": "PCBs have become clearinghouses for cheap industrial development",
+          "article_title": "Safety undermined: on the Chinakuri mine disaster",
+          "canonical_url": "https://www.thehindu.com/opinion/editorial/safety-undermined-on-the-chinakuri-mine-disaster/article71831576.ece",
+          "published_at": "2026-12-19T06:12:20Z",
+          "focus_summary": "The Chinakuri disaster shows India’s coal mines need a major safety upgrade",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -6677,7 +6877,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.615876Z"
+      "updated_at": "2026-12-21T04:05:59.123661Z"
     },
     {
       "event_id": "evt_1253816052",
@@ -6724,7 +6924,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.616757Z"
+      "updated_at": "2026-12-21T04:05:59.121933Z"
     },
     {
       "event_id": "evt_940212b829",
@@ -6800,7 +7000,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.611274Z"
+      "updated_at": "2026-12-21T04:05:59.118130Z"
     },
     {
       "event_id": "evt_fddc35b526",
@@ -6849,7 +7049,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.616425Z"
+      "updated_at": "2026-12-21T04:05:59.121641Z"
     },
     {
       "event_id": "evt_6c8a3d6f3a",
@@ -6896,7 +7096,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.616118Z"
+      "updated_at": "2026-12-21T04:05:59.121366Z"
     },
     {
       "event_id": "evt_0c5d16367c",
@@ -6943,54 +7143,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.617089Z"
-    },
-    {
-      "event_id": "evt_575c19a732",
-      "language": "en",
-      "section": "environment_climate",
-      "sport_tag": null,
-      "headline": "New interactive map shows how El Niño could reshape rainfall and temperatures",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153533/Screenshot-2026-12-17-195750-768x512.png",
-      "keywords": [
-        "El"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027, when El Niño is e...",
-          "supporting_source_ids": [
-            "mongabay_env"
-          ],
-          "quotes": [
-            {
-              "source_id": "mongabay_env",
-              "verbatim_quote": "New interactive map shows how El Niño could reshape rainfall and temperatures. A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four c",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "mongabay_env",
-          "source_name": "Mongabay",
-          "language": "en",
-          "article_title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
-          "canonical_url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
-          "published_at": "2026-12-18T15:37:13Z",
-          "focus_summary": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 202...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.617418Z"
+      "updated_at": "2026-12-21T04:05:59.122212Z"
     },
     {
       "event_id": "evt_0baa37af7c",
@@ -7062,7 +7215,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.611536Z"
+      "updated_at": "2026-12-21T04:05:59.118382Z"
     },
     {
       "event_id": "evt_cd67d38c88",
@@ -7110,7 +7263,52 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.611762Z"
+      "updated_at": "2026-12-21T04:05:59.118581Z"
+    },
+    {
+      "event_id": "evt_60a7c2cba1",
+      "language": "en",
+      "section": "environment_climate",
+      "sport_tag": null,
+      "headline": "In memoriam: 94 lives devoted to nature",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/21011308/tributes-2026-16x9-1-768x512.jpg",
+      "keywords": [],
+      "consensus_brief": [
+        {
+          "text": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Delma Olvera, Marcilene Liana Guajajara, and Filip Damen. Some,...",
+          "supporting_source_ids": [
+            "mongabay_env"
+          ],
+          "quotes": [
+            {
+              "source_id": "mongabay_env",
+              "verbatim_quote": "In memoriam: 94 lives devoted to nature. 2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "mongabay_env",
+          "source_name": "Mongabay",
+          "language": "en",
+          "article_title": "In memoriam: 94 lives devoted to nature",
+          "canonical_url": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
+          "published_at": "2026-12-21T01:36:55Z",
+          "focus_summary": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Delma Olvera, Marcilene Liana Guajajara, an...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T04:05:59.121078Z"
     },
     {
       "event_id": "evt_92ef0a2497",
@@ -7158,7 +7356,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.618782Z"
+      "updated_at": "2026-12-21T04:05:59.123848Z"
     },
     {
       "event_id": "evt_52e1dde8fb",
@@ -7205,7 +7403,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.618659Z"
+      "updated_at": "2026-12-21T04:05:59.123743Z"
     },
     {
       "event_id": "evt_8221e6c908",
@@ -7253,7 +7451,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.618871Z"
+      "updated_at": "2026-12-21T04:05:59.123927Z"
     },
     {
       "event_id": "evt_d9435b160c",
@@ -7300,7 +7498,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.618959Z"
+      "updated_at": "2026-12-21T04:05:59.124010Z"
     },
     {
       "event_id": "evt_4ab7311402",
@@ -7345,7 +7543,79 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T00:47:30.619040Z"
+      "updated_at": "2026-12-21T04:05:59.124089Z"
+    },
+    {
+      "event_id": "evt_b1baf8baf5",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Serbia to seek international help over arms factory blast",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Serbia"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
+          "supporting_source_ids": [
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Serbia to seek international help over arms factory blast. Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+          "supporting_source_ids": [
+            "bbc_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "Serbia seeks international help to investigate factory explosion. Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Serbia to seek international help over arms factory blast",
+          "canonical_url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-20T21:28:00Z",
+          "focus_summary": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Serbia seeks international help to investigate factory explosion",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-20T02:00:53Z",
+          "focus_summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T00:47:30.610888Z"
     },
     {
       "event_id": "evt_7098ad5f1c",
@@ -7436,6 +7706,103 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T23:13:57.935227Z"
+    },
+    {
+      "event_id": "evt_82d24d240f",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Environment & Climate",
+        "Mekedatu",
+        "Hassan",
+        "Sanjay Gubbi"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes at its present locat...",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi. Following the National Board for Wildlife granting approval for survey and investigation for the pro",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
+          "canonical_url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
+          "published_at": "2026-12-20T19:22:05Z",
+          "focus_summary": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of human-elephant conflict if the project comes...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T00:47:30.614237Z"
+    },
+    {
+      "event_id": "evt_b4248203e7",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Measure the brain, don’t judge the mind",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Measure"
+      ],
+      "consensus_brief": [
+        {
+          "text": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Measure the brain, don’t judge the mind. While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Measure the brain, don’t judge the mind",
+          "canonical_url": "https://www.thehindu.com/opinion/op-ed/measure-the-brain-dont-judge-the-mind/article71839028.ece",
+          "published_at": "2026-12-20T19:08:40Z",
+          "focus_summary": "While the Digital Personal Data Protection Act, 2023 and its 2025 Rules expect data to be acquired with consent and ask designated firms to check their algorithms, they do not yet give individuals a right to challenge a purely automated decision",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T00:47:30.614072Z"
     },
     {
       "event_id": "evt_7906a7a69e",
@@ -7553,6 +7920,53 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T19:54:02.904526Z"
+    },
+    {
+      "event_id": "evt_5d00d789cd",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "Social status may influence immune system's response to infectious diseases: study",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Social"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said",
+          "supporting_source_ids": [
+            "the_hindu_scitech"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_scitech",
+              "verbatim_quote": "Social status may influence immune system's response to infectious diseases: study. Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests th",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_scitech",
+          "source_name": "The Hindu Sci-Tech",
+          "language": "en",
+          "article_title": "Social status may influence immune system's response to infectious diseases: study",
+          "canonical_url": "https://www.thehindu.com/sci-tech/health/social-status-may-influence-immune-systems-response-to-infectious-diseases-study/article71839072.ece",
+          "published_at": "2026-12-20T17:23:58Z",
+          "focus_summary": "Much of the research on how social factors affect health has focused on such chronic, non-communicable diseases -- the study suggests that social status affects the immune response to infectious diseases as well, the researchers said",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T00:47:30.614151Z"
     },
     {
       "event_id": "evt_4e8d600ba3",
@@ -8039,53 +8453,6 @@
       "updated_at": "2026-12-20T15:47:32.845569Z"
     },
     {
-      "event_id": "evt_28aa326e2c",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "Doctors discuss symptoms, diagnosis and management of thyroid disorders",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Doctors"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of timely evaluation and appropriate treatment",
-          "supporting_source_ids": [
-            "the_hindu_scitech"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "Doctors discuss symptoms, diagnosis and management of thyroid disorders. Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of ti",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "Doctors discuss symptoms, diagnosis and management of thyroid disorders",
-          "canonical_url": "https://www.thehindu.com/news/national/tamil-nadu/doctors-discuss-symptoms-diagnosis-and-management-of-thyroid-disorders/article71837772.ece",
-          "published_at": "2026-12-20T14:07:21Z",
-          "focus_summary": "Thyroid conditions can affect several aspects of health, including metabolism, menstrual health and fertility; doctors discuss the importance of timely evaluation and appropriate treatment",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T15:47:32.845620Z"
-    },
-    {
       "event_id": "evt_176334225e",
       "language": "en",
       "section": "war_peace",
@@ -8222,80 +8589,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T12:46:50.822816Z"
-    },
-    {
-      "event_id": "evt_41d4d8d116",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "SpaceX aims again for double catch on Starship rocket launch",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Starship",
-        "Here",
-        "Florida's Space Coast"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
-          "supporting_source_ids": [
-            "the_hindu_scitech"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_scitech",
-              "verbatim_quote": "SpaceX aims again for double catch on Starship rocket launch. Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a laun",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend. SpaceX rolled Starship's stai...",
-          "supporting_source_ids": [
-            "ars_technica"
-          ],
-          "quotes": [
-            {
-              "source_id": "ars_technica",
-              "verbatim_quote": "Here's the roadmap for Starship's first flight from Florida's Space Coast. A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rock",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_scitech",
-          "source_name": "The Hindu Sci-Tech",
-          "language": "en",
-          "article_title": "SpaceX aims again for double catch on Starship rocket launch",
-          "canonical_url": "https://www.thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
-          "published_at": "2026-12-20T12:07:13Z",
-          "focus_summary": "Elon Musk’s company made history last month with the first-ever “catch” of a rocket upper stage as that component nestled between mechanical arms above a launch tower at its Starbase in south Texas",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "language": "en",
-          "article_title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-          "canonical_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-          "published_at": "2026-12-18T21:06:44Z",
-          "focus_summary": "A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as teams prepare another Starship for liftoff from Texas this weekend. SpaceX ro...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T19:54:02.896416Z"
     },
     {
       "event_id": "evt_ca7e09db61",
@@ -8758,6 +9051,57 @@
       "updated_at": "2026-12-20T06:47:44.843247Z"
     },
     {
+      "event_id": "evt_b6d80fd694",
+      "language": "en",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "Delhi HC allows Centre to initiate process to remove heritage tag from mosque near PM’s residence",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "History & Culture",
+        "Delhi",
+        "HC",
+        "Centre",
+        "PM"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Delhi High Court said that the Union government can initiate steps to remove a mosque near Prime Minister Narendra Modi’s official residence, from its heritage list, but clarified that any such decision will remain subject to judicial scrutiny, The Indian Express reported...",
+          "supporting_source_ids": [
+            "scroll_in"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "Delhi HC allows Centre to initiate process to remove heritage tag from mosque near PM’s residence. The Delhi High Court said that the Union government can initiate steps to remove a mosque near Prime Minister Narendra Mo",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Delhi HC allows Centre to initiate process to remove heritage tag from mosque near PM’s residence",
+          "canonical_url": "https://scroll.in/latest/1097868/delhi-hc-allows-centre-to-initiate-process-to-remove-heritage-tag-from-mosque-near-pms-residence?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-20T03:49:47Z",
+          "focus_summary": "The Delhi High Court said that the Union government can initiate steps to remove a mosque near Prime Minister Narendra Modi’s official residence, from its heritage list, but clarified that any such decision will remain subject to judicial scrutiny, The Indi...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T00:47:30.617778Z"
+    },
+    {
       "event_id": "evt_01ad0a2f2f",
       "language": "en",
       "section": "culture",
@@ -9007,127 +9351,6 @@
       "updated_at": "2026-12-20T03:47:49.100166Z"
     },
     {
-      "event_id": "evt_cd4735b935",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Chile suspends Anglo American copper mine after pollution spill",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Chile",
-        "Anglo American"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Chile suspends Anglo American copper mine after pollution spill. Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Chile suspends Anglo American copper mine after pollution spill",
-          "canonical_url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-19T21:30:00Z",
-          "focus_summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T17:47:22.880820Z"
-    },
-    {
-      "event_id": "evt_1395e09481",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Chile suspends Anglo American copper mine after pollution spill",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Chile",
-        "Anglo American"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Chile suspends Anglo American copper mine after pollution spill. Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-          "supporting_source_ids": [
-            "bbc_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Anglo American copper mine in Chile ordered to suspend operations after spill. Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Chile suspends Anglo American copper mine after pollution spill",
-          "canonical_url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-19T21:30:00Z",
-          "focus_summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
-          "language": "en",
-          "article_title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-19T19:07:20Z",
-          "focus_summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T14:13:10.446304Z"
-    },
-    {
       "event_id": "evt_0fb6bac86d",
       "language": "en",
       "section": "entertainment",
@@ -9350,6 +9573,53 @@
       "updated_at": "2026-12-20T00:47:33.699855Z"
     },
     {
+      "event_id": "evt_4e1bc634df",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "How Naveen Kishore uses rust and tar to transform photography",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Naveen Kishore"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Rust-stained trees in Mumbai to tar-darkened stepwells in Jodhpur: the Seagull Books founder turns images into meditations on time, decay and nature’s destruction",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "How Naveen Kishore uses rust and tar to transform photography. Rust-stained trees in Mumbai to tar-darkened stepwells in Jodhpur: the Seagull Books founder turns images into meditations on time, decay and nature’s destru",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "How Naveen Kishore uses rust and tar to transform photography",
+          "canonical_url": "https://www.thehindu.com/entertainment/art/naveen-kishore-photography-rust-tar/article71813629.ece",
+          "published_at": "2026-12-19T17:51:01Z",
+          "focus_summary": "Rust-stained trees in Mumbai to tar-darkened stepwells in Jodhpur: the Seagull Books founder turns images into meditations on time, decay and nature’s destruction",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-21T00:47:30.613832Z"
+    },
+    {
       "event_id": "evt_4b473e60f5",
       "language": "en",
       "section": "war_peace",
@@ -9554,56 +9824,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-20T06:47:44.838150Z"
-    },
-    {
-      "event_id": "evt_fe367f0fb5",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Germany clears €7bn Elbit missile deal, largest-ever Israeli defence export contract",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Germany",
-        "War & Peace",
-        "Elbit",
-        "Israel"
-      ],
-      "consensus_brief": [
-        {
-          "text": "German lawmakers approved defence contracts worth nearly €21 billion, including missiles supplied by Israel's Elbit Systems. The missile agreement will equip EuroPULS launchers and establish production infrastructure in Germany. Israeli officials value the deal at €4.7 billion...",
-          "supporting_source_ids": [
-            "toi_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "toi_optin",
-              "verbatim_quote": "Germany clears €7bn Elbit missile deal, largest-ever Israeli defence export contract. German lawmakers approved defence contracts worth nearly €21 billion, including missiles supplied by Israel's Elbit Systems. The missi",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "toi_optin",
-          "source_name": "Times of India (Opt-In)",
-          "language": "en",
-          "article_title": "Germany clears €7bn Elbit missile deal, largest-ever Israeli defence export contract",
-          "canonical_url": "https://timesofindia.indiatimes.com/defence/international/germany-clears-7-billion-elbit-missile-deal-largest-ever-israeli-defence-export-contract-report/articleshow/136881840.cms",
-          "published_at": "2026-12-19T17:10:59Z",
-          "focus_summary": "German lawmakers approved defence contracts worth nearly €21 billion, including missiles supplied by Israel's Elbit Systems. The missile agreement will equip EuroPULS launchers and establish production infrastructure in Germany. Israeli officials value the...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T17:47:27.394762Z"
     },
     {
       "event_id": "evt_89938c007d",
@@ -9895,28 +10115,27 @@
       "updated_at": "2026-12-19T03:47:44.728697Z"
     },
     {
-      "event_id": "evt_6b0ac71525",
+      "event_id": "evt_575c19a732",
       "language": "en",
-      "section": "culture",
+      "section": "environment_climate",
       "sport_tag": null,
-      "headline": "Behenji, bua, bhabhi: UP’s female politicians campaign on social media as kin – not as women",
+      "headline": "New interactive map shows how El Niño could reshape rainfall and temperatures",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
-      "image_url": null,
+      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18153533/Screenshot-2026-12-17-195750-768x512.png",
       "keywords": [
-        "Behenji",
-        "UP"
+        "El"
       ],
       "consensus_brief": [
         {
-          "text": "On the eve of Raksha Bandhan in August, Baby Rani Maurya, Uttar Pradesh's Minister for Women Welfare and Child Development, announced on Instagram that the state government had made bus travel free lifelong for “mothers” above the age of 60. Maurya touted it as a festival gift...",
+          "text": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027, when El Niño is e...",
           "supporting_source_ids": [
-            "scroll_in"
+            "mongabay_env"
           ],
           "quotes": [
             {
-              "source_id": "scroll_in",
-              "verbatim_quote": "Behenji, bua, bhabhi: UP’s female politicians campaign on social media as kin – not as women. On the eve of Raksha Bandhan in August, Baby Rani Maurya, Uttar Pradesh's Minister for Women Welfare and Child Development, an",
+              "source_id": "mongabay_env",
+              "verbatim_quote": "New interactive map shows how El Niño could reshape rainfall and temperatures. A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four c",
               "verified": true
             }
           ]
@@ -9926,13 +10145,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
+          "source_id": "mongabay_env",
+          "source_name": "Mongabay",
           "language": "en",
-          "article_title": "Behenji, bua, bhabhi: UP’s female politicians campaign on social media as kin – not as women",
-          "canonical_url": "https://scroll.in/article/1097777/behenji-bua-bhabhi-ups-female-politicians-campaign-on-social-media-as-kin-not-as-women?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-19T01:00:01Z",
-          "focus_summary": "On the eve of Raksha Bandhan in August, Baby Rani Maurya, Uttar Pradesh's Minister for Women Welfare and Child Development, announced on Instagram that the state government had made bus travel free lifelong for “mothers” above the age of 60. Maurya touted i...",
+          "article_title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
+          "canonical_url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
+          "published_at": "2026-12-18T15:37:13Z",
+          "focus_summary": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 202...",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -9940,57 +10159,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T09:47:39.266604Z"
-    },
-    {
-      "event_id": "evt_0a2ed5945f",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Bujold",
-        "Anne",
-        "Thousand Days",
-        "Coma"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Frid...",
-          "supporting_source_ids": [
-            "guardian_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_world",
-              "verbatim_quote": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84. Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québé",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "guardian_world",
-          "source_name": "The Guardian",
-          "language": "en",
-          "article_title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-          "canonical_url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-          "published_at": "2026-12-18T20:48:02Z",
-          "focus_summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession an...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T23:14:54.975303Z"
+      "updated_at": "2026-12-21T00:47:30.617418Z"
     },
     {
       "event_id": "evt_f09d5d4fdb",
@@ -10089,54 +10258,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-19T04:38:36.997880Z"
-    },
-    {
-      "event_id": "evt_f14d58de08",
-      "language": "en",
-      "section": "environment_climate",
-      "sport_tag": null,
-      "headline": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://imgs.mongabay.com/wp-content/uploads/sites/20/2026/12/18134459/RS176750_madagascar_lemurs_0018-768x512.jpg",
-      "keywords": [
-        "Vantara",
-        "Madagascar"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organizatio...",
-          "supporting_source_ids": [
-            "mongabay_env"
-          ],
-          "quotes": [
-            {
-              "source_id": "mongabay_env",
-              "verbatim_quote": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny. Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservatio",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "mongabay_env",
-          "source_name": "Mongabay",
-          "language": "en",
-          "article_title": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
-          "canonical_url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
-          "published_at": "2026-12-18T14:21:35Z",
-          "focus_summary": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Van...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-19T06:47:29.205462Z"
     }
   ]
 }
