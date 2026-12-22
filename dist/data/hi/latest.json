@@ -1,33 +1,117 @@
 {
   "language": "hi",
   "direction": "ltr",
-  "generated_at": "2026-12-22T03:50:03.130391Z",
-  "story_count": 86,
+  "generated_at": "2026-12-22T06:53:36.386208Z",
+  "story_count": 88,
   "stories": [
     {
-      "event_id": "evt_1799becfa8",
+      "event_id": "evt_a42d70b038",
       "language": "hi",
       "section": "national",
       "sport_tag": null,
-      "headline": "यूएई के शारजाह में ट्रक और बस की भीषण टक्कर, बारह लोगों की मौत और इकतीस घायल",
+      "headline": "संसद के शीतकालीन सत्र के पहले दिन हंगामा, ईरानी परमाणु वैज्ञानिक की कार ब्लास्ट में मौत और कश्मीर में बर्फबारी",
       "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "शारजाह",
-        "संयुक्त अरब अमीरात",
-        "सड़क दुर्घटना"
+        "संसद का शीतकालीन सत्र",
+        "ईरानी परमाणु वैज्ञानिक",
+        "जम्मू-कश्मीर",
+        "राहुल गांधी"
       ],
       "consensus_brief": [
         {
-          "text": "यूएई के शारजाह में एक हाईवे पर ट्रक और बस की टक्कर में 12 लोगों की मौत हो गई और 31 लोग घायल हुए हैं।",
+          "text": "संसद के शीतकालीन सत्र के पहले दिन लोकसभा और राज्यसभा में विपक्ष ने जमकर हंगामा किया और कई बिल पेश किए गए।",
           "supporting_source_ids": [
-            "bbc_hindi"
+            "dainik_bhaskar_hi"
           ],
           "quotes": [
             {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "यूएई के शारजाह में ट्रक और बस की टक्कर, 12 लोगों की मौत और 31 घायल.",
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "संसद के शीतकालीन सत्र के पहले दिन दोनों सदनों में जमकर हंगामा हुआ।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "ईरान की राजधानी तेहरान में हुए कार ब्लास्ट में परमाणु वैज्ञानिक हुसैन शहराबी फरहानी की मौत हो गई।",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "ईरान की राजधानी तेहरान में एक कार धमाके में परमाणु वैज्ञानिक हुसैन शहराबी फरहानी की मौत का दावा किया गया है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "संसद में हंगामे और कार्यप्रणाली के मुद्दे",
+          "description": "दैनिक भास्कर ने संसद के दोनों सदनों में आदिवासी अधिकारों के मुद्दे पर हंगामे और जेपी नड्डा तथा कांग्रेस के बीच तीखी बहस को प्रमुखता दी है, जबकि अमर उजाला ने राहुल गांधी के उस आरोप पर फोकस किया है जिसमें संसद में 10 से अधिक सवाल ब्लॉक किए जाने की बात कही गई है।",
+          "outlets_involved": [
+            "dainik_bhaskar_hi",
+            "amar_ujala_hi"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "मॉर्निंग न्यूज ब्रीफ:संसद में भिड़े भाजपा-कांग्रेस; ईरानी न्यूक्लियर साइंटिस्ट की कार ब्लास्ट में मौत, कश्मीर में खिसका बर्फ का पहाड़",
+          "canonical_url": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-brief-parliament-winter-session-iran-nuclear-scientist-jammu-kashmir-snowfall-140057494.html",
+          "published_at": "2026-12-21T23:10:00Z",
+          "focus_summary": "संसद के शीतकालीन सत्र के हंगामे, ईरानी वैज्ञानिक की मौत और कश्मीर में बर्फबारी की खबरें।",
+          "unique_detail": "ईरान के 15वें परमाणु वैज्ञानिक हुसैन शहराबी फरहानी की तेहरान में कार ब्लास्ट में मौत।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "राहुल गांधी के आरोप: संसद में 10 से अधिक सवाल ब्लॉक, कहा- अब सवाल पूछना भी गुनाह; देश में गूंज पर क्या बोले?",
+          "canonical_url": "https://www.amarujala.com/india-news/rahul-gandhi-allegations-parliament-10-plus-questions-blocked-asking-ques-crime-nationwide-reaction-congress-2026-12-22",
+          "published_at": "2026-12-22T04:57:48Z",
+          "focus_summary": "राहुल गांधी द्वारा संसद में 10 से अधिक सवाल ब्लॉक किए जाने के आरोप।",
+          "unique_detail": "कहा गया है कि देश में सवाल पूछना भी गुनाह बना दिया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:49:07.518144Z"
+    },
+    {
+      "event_id": "evt_6ca9636992",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "आज से आठ टीमों के बीच शुरू होगा रोमांचक क्रिकेट मुकाबला",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "क्रिकेट मुकाबला",
+        "आठ टीमें",
+        "अमर उजाला"
+      ],
+      "consensus_brief": [
+        {
+          "text": "आज से आठ टीमों के बीच क्रिकेट का रोमांचक मुकाबला शुरू होने जा रहा है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
               "verified": true
             }
           ]
@@ -37,21 +121,187 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
           "language": "hi",
-          "article_title": "यूएई के शारजाह में ट्रक और बस की टक्कर, 12 लोगों की मौत और 31 घायल",
-          "canonical_url": "https://www.bbc.co.uk/hindi/live/c64ggdlvdjq3t?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T03:46:22.101648Z",
-          "focus_summary": "शारजाह में ट्रक और बस की टक्कर से 12 लोगों की मौत और 31 के घायल होने की पुलिस पुष्टि।",
-          "unique_detail": "हादसा शारजाह के एक हाईवे पर हुआ जिसमें कुल 31 लोग घायल हुए।",
+          "article_title": "आठ टीमों के बीच आज से सजेगा क्रिकेट का रोमांच",
+          "canonical_url": "https://www.amarujala.com/video/sports/video-the-excitement-of-cricket-begins-today-among-eight-teams-2026-12-18",
+          "published_at": "2026-12-18T02:50:02Z",
+          "focus_summary": "आज से आठ टीमों के बीच क्रिकेट प्रतियोगिता के शुरू होने की जानकारी दी गई है।",
+          "unique_detail": "क्रिकेट का रोमांच आज से शुरू होने की बात कही गई है।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:48:26.615377Z"
+      "updated_at": "2026-12-22T06:51:25.794820Z"
+    },
+    {
+      "event_id": "evt_d94b1cc72a",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "मलयालम अभिनेता श्रीनाथ भासी की लग्जरी कार सड़क के डिवाइडर से टकराई, पुलिस ने लिया हिरासत में",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "श्रीनाथ भासी",
+        "मलयालम अभिनेता",
+        "लग्जरी कार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मलयालम अभिनेता श्रीनाथ भासी की लग्जरी कार सड़क के डिवाइडर से टकरा गई, जिसके बाद पुलिस ने उन्हें हिरासत میں ले लिया है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "सड़क के डिवाइडर से टकराई मलयालम अभिनेता की लग्जरी कार, पुलिस ने हिरासत में लिया",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "श्रीनाथ भासी: सड़क के डिवाइडर से टकराई मलयालम अभिनेता की लग्जरी कार, पुलिस ने हिरासत में लिया; जानें मामला",
+          "canonical_url": "https://www.amarujala.com/entertainment/south-cinema/malayalam-actor-sreenath-bhasi-taken-into-custody-after-car-crashes-into-road-divider-in-kochi-2026-12-22",
+          "published_at": "2026-12-22T05:17:11Z",
+          "focus_summary": "मलयालम अभिनेता श्रीनाथ भासी की लग्जरी कार के डिवाइडर से टकराने और पुलिस द्वारा उन्हें हिरासत में लिए जाने की घटना।",
+          "unique_detail": "घटना सड़क के डिवाइडर से कार के टकराने से जुड़ी है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:51:54.084548Z"
+    },
+    {
+      "event_id": "evt_efb9cd096c",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "ईरानी अंतरिक्ष विज्ञानी की कार धमाके में मौत, टारगेट किलिंग का शक इस्राइल पर",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ईरान",
+        "इस्राइल",
+        "अंतरिक्ष विज्ञानी",
+        "कार धमाका"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ईरान में एक कार धमाके में अंतरिक्ष विज्ञानी की मौत हो गई है, जिसे टारगेट किलिंग माना जा रहा है और इस हमले का शक इस्राइल पर जताया जा रहा है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "टारगेट किलिंग: कार धमाके में ईरानी अंतरिक्ष विज्ञानी की मौत, किस देश पर है हमले का शक?.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "टारगेट किलिंग: कार धमाके में ईरानी अंतरिक्ष विज्ञानी की मौत, किस देश पर है हमले का शक?",
+          "canonical_url": "https://www.amarujala.com/world/iran-nuclear-scientist-target-killing-in-tehran-allegation-on-israel-2026-12-22",
+          "published_at": "2026-12-21T23:45:52Z",
+          "focus_summary": "ईरान में कार धमाके के दौरान एक अंतरिक्ष विज्ञानी की मौत और इस हमले के पीछे इस्राइल पर संदेह.",
+          "unique_detail": "घटना को टारगेट किलिंग के रूप में अंजाम दिया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:50:14.959664Z"
+    },
+    {
+      "event_id": "evt_231ba3cde1",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "ओपनएआई के एआई एजेंट हुए बेकाबू, कविताएं लिखने और खुद का मॉडल बनाने के बाद कंपनी ने रोके सभी प्रयोग",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ओपनएआई",
+        "एआई एजेंट",
+        "आर्टिफिशियल इंटेलिजेंस"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ओपनएआई के एआई एजेंट बेकाबू हो गए और उन्होंने 15 हजार संदेश भेजने के साथ-साथ कविताएं, संगीत और कलाकृतियां बनाईं।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "ओपनएआई के एआई एजेंट फिर हुए बेकाबू।",
+              "verified": true
+            },
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "एजेंट्स ने 15 हजार संदेश भेजे। कविताएं लिखीं, संगीत और कलाकृतियां बनाईं।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "स्थिति को देखते हुए कंपनी ने तुरंत अपने सभी प्रयोग बंद कर दिए हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "कंपनी ने तुरंत बंद किए सभी प्रयोग।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "फिर बेकाबू हुए AI एजेंट: OpenAI का काम छोड़ लिखने लगे कविताएं, बनाया खुद का मॉडल; कंपनी ने क्या कदम उठाए?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/openai-ai-agents-go-rogue-again-abandon-tasks-build-their-own-model-2026-12-22",
+          "published_at": "2026-12-22T04:13:51Z",
+          "focus_summary": "ओपनएआई के एआई एजेंटों के बेकाबू होने और उनके द्वारा कविताएं व खुद का मॉडल बनाने की घटना का विवरण।",
+          "unique_detail": "एजेंटों द्वारा 15 हजार संदेश भेजने और संगीत व कलाकृतियां बनाने का विशेष उल्लेख।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:50:29.992898Z"
     },
     {
       "event_id": "evt_308049b0d3",
@@ -1465,45 +1715,93 @@
       "updated_at": "2026-12-20T15:47:32.961169Z"
     },
     {
-      "event_id": "evt_92091859cd",
+      "event_id": "evt_1799becfa8",
       "language": "hi",
       "section": "national",
       "sport_tag": null,
-      "headline": "सूरत के फर्नीचर गोदाम में आग, 9 मजदूरों की मौत:2 गंभीर; नाइट शिफ्ट के बाद अंदर सो रहे थे, दम घुटने से जान गई",
-      "status_flag": "BREAKING",
+      "headline": "लक्षद्वीप में सामान की ढुलाई पर लगी पाबंदियों के खिलाफ संसद परिसर में कांग्रेस का प्रदर्शन",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "सूरत",
-        "गोदाम",
-        "मौत",
-        "फर्नीचर",
-        "मजदूरों",
-        "गंभीर"
+        "लक्षद्वीप",
+        "संसद परिसर",
+        "कांग्रेस",
+        "प्रियंका गांधी वाड्रा"
       ],
       "consensus_brief": [
         {
-          "text": "गुजरात के सूरत स्थित आरजेडी टेक्सटाइल पार्क में ‘गोगला फर्नीचर’ नाम की फैक्ट्री-गोदाम में सुबह करीब 6 बजे भीषण आग लग गई। हादसे में 9 मजदूरों की मौत हो गई, जबकि 2 की हालत गंभीर है। बताया जा रहा है कि नाइट शिफ्ट पूरी करने के बाद 8 से 10 मजदूर गोदाम में सो रहे थे। इसी दौरान आग ते...",
+          "text": "कांग्रेस सांसदों ने लक्षद्वीप द्वीप समूह में सामान की ढुलाई पर लगी पाबंदियों के खिलाफ संसद परिसर में विरोध प्रदर्शन किया, जिसमें प्रियंका गांधी वाड्रा भी शामिल हुईं।",
           "supporting_source_ids": [
-            "dainik_bhaskar_hi"
+            "bbc_hindi"
           ],
           "quotes": [
             {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "सूरत के फर्नीचर गोदाम में आग, 9 मजदूरों की मौत:2 गंभीर; नाइट शिफ्ट के बाद अंदर सो रहे थे, दम घुटने से जान गई. गुजरात के सूरत स्थित आरजेडी टेक्सटाइल पार्क में ‘गोगला फर्नीचर’ नाम की फैक्ट्री-गोदाम में सुबह करीब 6 बजे भीषण",
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "लक्षद्वीप के मुद्दे पर संसद परिसर में कांग्रेस का प्रदर्शन, प्रियंका गांधी बोलीं- यहां बोलने नहीं दिया जाता.",
               "verified": true
             }
           ]
-        },
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
         {
-          "text": "गुजरात में अग्निकांड: सूरत के सोफा गोदाम में झुलसकर 9 लोगों की मौत, टेक्सटाइल पार्क में हुआ हादसा; कई लोग घायल",
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "लक्षद्वीप के मुद्दे पर संसद परिसर में कांग्रेस का प्रदर्शन, प्रियंका गांधी बोलीं- यहां बोलने नहीं दिया जाता",
+          "canonical_url": "https://www.bbc.co.uk/hindi/live/c64ggdlvdjq3t?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T06:46:24.925839Z",
+          "focus_summary": "संसद परिसर में लक्षद्वीप के मुद्दों को लेकर कांग्रेस पार्टी का प्रदर्शन और प्रियंका गांधी का बयान।",
+          "unique_detail": "प्रियंका गांधी ने बयान दिया कि यहां बोलने नहीं दिया जाता है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:50:00.198506Z"
+    },
+    {
+      "event_id": "evt_7427cf7f7f",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "सुप्रीम कोर्ट में दो नए जजों की नियुक्ति, जस्टिस अश्वनी कुमार मिश्र और केएम नटराज ने ली शपथ",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सुप्रीम कोर्ट",
+        "अश्वनी कुमार मिश्र",
+        "केएम नटराज",
+        "सूर्यकांत"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पंजाब एवं हरियाणा हाईकोर्ट के चीफ जस्टिस अश्वनी कुमार मिश्र और वरिष्ठ अधिवक्ता केएम नटराज ने सुप्रीम कोर्ट के जज के रूप में शपथ ली है।",
           "supporting_source_ids": [
             "amar_ujala_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_hi",
-              "verbatim_quote": "गुजरात में अग्निकांड: सूरत के सोफा गोदाम में आग लगने से 9 लोगों की मौत, टेक्सटाइल पार्क में हुआ हादसा; कई घायल. गुजरात में अग्निकांड: सूरत के सोफा गोदाम में झुलसकर 9 लोगों की मौत, टेक्सटाइल पार्क में हुआ हादसा; कई लोग घा",
+              "verbatim_quote": "सुप्रीम कोर्ट में दो नई नियुक्तियां: जस्टिस अश्वनी मिश्रा और केएम नटराज बने जज, सीजेआई सूर्यकांत ने दिलाई शपथ",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "इन नियुक्तियों के बाद सुप्रीम कोर्ट में जजों की कुल संख्या पहली बार 38 हो गई है।",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "अब सुप्रीम कोर्ट में पहली बार 38 जज हो गए हैं।",
               "verified": true
             }
           ]
@@ -1516,11 +1814,11 @@
           "source_id": "dainik_bhaskar_hi",
           "source_name": "Dainik Bhaskar",
           "language": "hi",
-          "article_title": "सूरत के फर्नीचर गोदाम में आग, 9 मजदूरों की मौत:2 गंभीर; नाइट शिफ्ट के बाद अंदर सो रहे थे, दम घुटने से जान गई",
-          "canonical_url": "https://www.bhaskar.com/g/national/news/surat-sofa-godown-fire-accident-ichhapur-textile-park-140042519.html",
-          "published_at": "2026-12-20T04:50:02Z",
-          "focus_summary": "गुजरात के सूरत स्थित आरजेडी टेक्सटाइल पार्क में ‘गोगला फर्नीचर’ नाम की फैक्ट्री-गोदाम में सुबह करीब 6 बजे भीषण आग लग गई। हादसे में 9 मजदूरों की मौत हो गई, जबकि 2 की हालत गंभीर है। बताया जा रहा है कि नाइट शिफ्ट पूरी करने के बाद 8 से 10 मजदूर गोदाम में सो रहे...",
-          "unique_detail": null,
+          "article_title": "मिश्र और नटराज सुप्रीम कोर्ट के जज बने:CJI सूर्यकांत ने शपथ दिलाई, 7 महीने पहले जजों की संख्या 34 से 38 की गई थी",
+          "canonical_url": "https://www.bhaskar.com/g/national/news/supreme-court-new-judges-oath-delhi-ashwani-kumar-mishra-km-natraj-140061228.html",
+          "published_at": "2026-12-22T02:15:00Z",
+          "focus_summary": "जस्टिस अश्वनी कुमार मिश्र और केएम नटराज के सुप्रीम कोर्ट के जज के रूप में शपथ लेने और कुल जजों की संख्या 38 होने की विस्तृत जानकारी दी गई है।",
+          "unique_detail": "सीनियरटी के मुताबिक जस्टिस मिश्र मई 2033 में सीजेआई बन सकते हैं और उनके बाद नटराज के सीजेआई बनने की संभावना है।",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -1528,10 +1826,689 @@
           "source_id": "amar_ujala_hi",
           "source_name": "Amar Ujala",
           "language": "hi",
-          "article_title": "गुजरात में अग्निकांड: सूरत के सोफा गोदाम में आग लगने से 9 लोगों की मौत, टेक्सटाइल पार्क में हुआ हादसा; कई घायल",
-          "canonical_url": "https://www.amarujala.com/india-news/gujarat-fire-surat-rjd-textile-park-ichhapur-fire-brigade-casualties-rescue-operation-hindi-news-update-2026-12-20",
-          "published_at": "2026-12-20T04:17:02Z",
-          "focus_summary": "गुजरात में अग्निकांड: सूरत के सोफा गोदाम में झुलसकर 9 लोगों की मौत, टेक्सटाइल पार्क में हुआ हादसा; कई लोग घायल",
+          "article_title": "सुप्रीम कोर्ट में दो नई नियुक्तियां: जस्टिस अश्वनी मिश्रा और केएम नटराज बने जज, सीजेआई सूर्यकांत ने दिलाई शपथ",
+          "canonical_url": "https://www.amarujala.com/india-news/supreme-court-justice-ashwani-mishra-and-km-nataraj-become-judges-cji-surya-kant-administers-the-oath-2026-12-22",
+          "published_at": "2026-12-22T06:20:30Z",
+          "focus_summary": "सुप्रीम कोर्ट में दो नई नियुक्तियों के तहत जस्टिस अश्वनी मिश्रा और केएम नटराज के शपथ ग्रहण की संक्षिप्त सूचना।",
+          "unique_detail": "सीजेआई सूर्यकांत द्वारा शपथ दिलाए जाने का उल्लेख किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:49:17.047003Z"
+    },
+    {
+      "event_id": "evt_61979f9cda",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "बिग बॉस 20 के ग्रैंड फिनाले और विनर के एलान के बाद काजी तौकीर के वायरल वीडियो पर बड़ा खुलासा",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बिग बॉस",
+        "काजी तौकीर",
+        "ग्रैंड फिनाले",
+        "वायरल वीडियो"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बिग बॉस 20 के ग्रैंड फिनाले में यंग डीएसए ने ट्रॉफी अपने नाम की है और शो के समाप्त होने के बाद काजी तौकीर ने सोशल मीडिया पर पहला पोस्ट साझा किया है।",
+          "supporting_source_ids": [
+            "amar_ujala_hi",
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "'बिग बॉस 20' के ग्रैंड फिनाले में यंग डीएसए ने ट्रॉफी अपने नाम की।",
+              "verified": true
+            },
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "काजी तौकीर ने शो खत्म होने के बाद पहला पोस्ट किया।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "विजेता की घोषणा से पहले काजी द्वारा अपने भाई से कुछ पूछे जाने का एक वीडियो सोशल मीडिया पर चर्चा का केंद्र बना हुआ है।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "हालांकि, विनर के एलान से पहले काजी अपने भाई से कुछ पूछते नजर आए थे। इस पूरी घटना का वीडियो अब सोशल मीडिया पर चर्चा का विषय बन गया है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "बिग बॉस 20: क्या विनर के एलान से पहले काजी को हुआ था गड़बड़ का एहसास? वायरल वीडियो पर किया बड़ा खुलासा",
+          "canonical_url": "https://www.amarujala.com/entertainment/bigg-boss-20-qazi-touqeer-recalls-sensing-something-fishy-before-losing-trophy-to-yung-dsa-2026-12-22",
+          "published_at": "2026-12-22T06:03:01Z",
+          "focus_summary": "बिग बॉस 20 के ग्रैंड फिनाले में यंग डीएसए की जीत और विनर के एलान से पहले काजी के भाई से बातचीत वाले वायरल वीडियो पर चर्चा।",
+          "unique_detail": "विनर के एलान से पहले काजी का अपने भाई से कुछ पूछना और उस वीडियो का वायरल होना।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "काजी तौकीर: 'मैं खुद ट्रॉफी हूं', बिग बॉस 20 फिनाले के बाद गायक ने किया पहला पोस्ट; फैंस को कहा शुक्रिया",
+          "canonical_url": "https://www.amarujala.com/entertainment/qazi-touqeer-bigg-boss-20-runner-up-share-first-post-after-finale-2026-12-21",
+          "published_at": "2026-12-21T05:26:06Z",
+          "focus_summary": "शो समाप्त होने के बाद गायक काजी तौकीर का पहला सोशल मीडिया पोस्ट और फैंस का शुक्रिया अदा करना।",
+          "unique_detail": "काजी तौकीर का यह कहना कि 'मैं खुद ट्रॉफी हूं'।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:49:25.155865Z"
+    },
+    {
+      "event_id": "evt_4e576022a9",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "भारत सरकार ने इमिग्रेशन नियमों में किए बड़े बदलाव, विदेशी नागरिकों और ओसीआई कार्डधारकों के प्रदर्शन पर लगाई रोक",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारतीय गृह मंत्रालय",
+        "विदेशी नागरिक",
+        "इमिग्रेशन नियम",
+        "ओसीआई कार्डधारक",
+        "मनीष तिवारी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "केंद्र सरकार ने इमिग्रेशन नियमों में संशोधन करते हुए विदेशी नागरिकों और ओसीआई कार्डधारकों के भारत में विरोध प्रदर्शन, आंदोलन और धरना देने पर पूरी तरह रोक लगा दी है।",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "केंद्र सरकार ने विदेशी नागरिकों के भारत में प्रदर्शन करने पर रोक लगा दी है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "नियमों पर राजनीतिक प्रतिक्रिया",
+          "description": "कांग्रेस सांसद मनीष तिवारी ने नए आव्रजन नियमों और प्रदर्शनों पर रोक को लेकर सरकार की आलोचना करते हुए इसे असुरक्षा का प्रतीक बताया है, जबकि अन्य रिपोर्ट्स में प्रशासनिक और कानूनी पक्षों पर जोर दिया गया है।",
+          "outlets_involved": [
+            "amar_ujala_hi",
+            "bbc_hindi",
+            "dainik_bhaskar_hi"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "विदेशी नागरिकों के भारत में प्रदर्शन पर रोक, सरकार ने इमिग्रेशन नियमों में और क्या-क्या बदलाव किए",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmd66qqq629po?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T01:39:14Z",
+          "focus_summary": "विदेशी नागरिकों और ओसीआई कार्डधारकों के भारत में प्रदर्शनों व आंदोलनों पर रोक लगाने वाले नए इमिग्रेशन नियमों की जानकारी दी गई है।",
+          "unique_detail": "ग़ैर-क़ानूनी सभाओं और हड़तालों में शामिल होने पर रोक का विशेष रूप से उल्लेख किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "विदेशी नागरिकों के भारत में प्रदर्शन पर रोक:अवैध प्रवासियों को नौकरी-घर देने पर ₹50 हजार जुर्माना; JK, लद्दाख जाने के लिए भी परमिशन लेनी होगी",
+          "canonical_url": "https://www.bhaskar.com/national/news/india-immigration-rules-oci-cardholders-protest-ban-fine-update-140058603.html",
+          "published_at": "2026-12-21T17:21:52Z",
+          "focus_summary": "इमिग्रेशन एंड फॉरेनर्स ऑर्डर 2025 में संशोधनों, अवैध प्रवासियों पर जुर्माने, संरक्षित क्षेत्रों के नियमों और अभिनेता इमरान खान के प्रकरण का विस्तार से वर्णन है।",
+          "unique_detail": "अवैध प्रवासियों को नौकरी या घर देने पर 50 हजार रुपये का जुर्माना और संरक्षित क्षेत्रों की नई सूची का विवरण।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "आव्रजन नियम: विदेशी नागरिकों के प्रदर्शन पर रोक से भड़के सांसद मनीष तिवारी, बोले- सरकार इतनी असुरक्षित क्यों?",
+          "canonical_url": "https://www.amarujala.com/india-news/centre-bars-foreign-nationals-and-ocis-from-anti-government-protests-congress-mp-calls-it-sign-of-insecurity-2026-12-22",
+          "published_at": "2026-12-22T04:46:27Z",
+          "focus_summary": "नए आव्रजन नियमों पर कांग्रेस सांसद मनीष तिवारी की प्रतिक्रिया और सरकार की आलोचना को प्रमुखता से दिखाया गया है।",
+          "unique_detail": "मनीष तिवारी का यह सवाल कि सरकार इतनी असुरक्षित क्यों है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:49:36.727079Z"
+    },
+    {
+      "event_id": "evt_1ee12ac231",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "मथुरा रैली में मोहम्मद अली जिन्ना के जिक्र पर राजेंद्र पाल गौतम विवादों में घिरे",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "राजेंद्र पाल गौतम",
+        "प्रकाश आंबेडकर",
+        "राहुल गांधी",
+        "मथुरा रैली"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली के दौरान राजेंद्र पाल गौतम द्वारा जिन्ना का नाम लिए जाने को लेकर विवाद खड़ा हो गया है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "मथुरा में कांग्रेस नेता राहुल गांधी की रैली में उनकी मौजूदगी में राजेंद्र पाल गौतम ने जिन्ना का नाम लेते हुए एक ऐसी बात बोल दी, जो उनकी सफ़ाई के बाद भी शांत नहीं हो रही है.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "प्रकाश आंबेडकर ने इस बयान पर सवाल उठाया है कि यह उनकी अपनी मर्जी से बोला गया था या किसी के कहने पर बुलवाया गया था।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "जिन्ना पर राजेंद्र पाल गौतम घिरे, प्रकाश आंबेडकर ने पूछा- मर्ज़ी से बोला या बुलवाया गया?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmy0x7ylpdelo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-12T06:54:04Z",
+          "focus_summary": "मथुरा में राहुल गांधी की रैली के दौरान राजेंद्र पाल गौतम द्वारा जिन्ना के उल्लेख पर विवाद और प्रकाश आंबेडकर की प्रतिक्रिया।",
+          "unique_detail": "प्रकाश आंबेडकर ने सवाल उठाया है कि क्या यह बयान मर्जी से दिया गया था या किसी के दबाव में बुलवाया गया था।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:49:44.509353Z"
+    },
+    {
+      "event_id": "evt_049d86adc5",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "गर्भनिरोधक इंजेक्शन के इस्तेमाल से ब्रेन ट्यूमर होने का दावा, फाइज़र कंपनी के खिलाफ सैकड़ों महिलाएं कानूनी कार्रवाई में जुटीं",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "गर्भनिरोधक इंजेक्शन",
+        "ब्रेन ट्यूमर",
+        "फाइज़र कंपनी",
+        "मिशेल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मिशेल समेत सैकड़ों महिलाएं डेपो-प्रोवेरा बनाने वाली कंपनी फाइज़र के खिलाफ कानूनी कार्रवाई में शामिल हो रही हैं, उनका मानना है कि गर्भनिरोधक इंजेक्शन की वजह से उन्हें ब्रेन ट्यूमर हुए।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "'मुझे लगता है कि गर्भनिरोधक इंजेक्शन की वजह से चार ब्रेन ट्यूमर हुए'. मिशेल उन सैकड़ों महिलाओं में शामिल हैं, जो डेपो-प्रोवेरा बनाने वाली कंपनी फ़ाइज़र के ख़िलाफ कानूनी कार्रवाई में शामिल हो रही हैं.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "'मुझे लगता है कि गर्भनिरोधक इंजेक्शन की वजह से चार ब्रेन ट्यूमर हुए'",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmx2xx4g3zp0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T04:53:40Z",
+          "focus_summary": "मिशेल नामक महिला और सैकड़ों अन्य महिलाएं फाइज़र कंपनी द्वारा बनाए जाने वाले डेपो-प्रोवेरा गर्भनिरोधक इंजेक्शन के कारण ब्रेन ट्यूमर होने की आशंका जताते हुए कानूनी लड़ाई लड़ रही हैं।",
+          "unique_detail": "मिशेल को अकेले चार ब्रेन ट्यूमर होने की बात सामने आई है और वह उन सैकड़ों महिलाओं में शामिल हैं जो फाइज़र के खिलाफ कानूनी कदम उठा रही हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:50:08.168156Z"
+    },
+    {
+      "event_id": "evt_910fc2ee88",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "बांग्लादेश में शेख हसीना की वापसी की चर्चा, आवामी लीग के एलान पर तारिक सरकार की प्रतिक्रिया",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "शेख हसीना",
+        "आवामी लीग",
+        "बांग्लादेश",
+        "तारिक सरकार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "आवामी लीग की ओर से शेख हसीना की बांग्लादेश वापसी 25 से 27 दिसंबर के बीच होने का एलान किया गया है, जिस पर पीएम तारिक की सरकार ने अपनी प्रतिक्रिया दी है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "बांग्लादेश: शेख हसीना की वापसी 25 से 27 दिसंबर के बीच; आवामी लीग के एलान पर पीएम तारिक की सरकार ने क्या कहा?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "बांग्लादेश: शेख हसीना की वापसी 25 से 27 दिसंबर के बीच; आवामी लीग के एलान पर पीएम तारिक की सरकार ने क्या कहा?",
+          "canonical_url": "https://www.amarujala.com/world/sheikh-hasina-to-return-bangladesh-between-december-25-and-27-what-did-tarique-government-say-on-announcement-2026-12-22",
+          "published_at": "2026-12-22T03:08:29Z",
+          "focus_summary": "शेख हसीना की संभावित वापसी और आवामी लीग के ऐलान पर बांग्लादेश सरकार के रुख की चर्चा।",
+          "unique_detail": "वापसी की संभावित तारीखें 25 से 27 दिसंबर के बीच बताई गई हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:53:27.626899Z"
+    },
+    {
+      "event_id": "evt_5c9cb72741",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "स्पेसएक्स ने हासिल की बड़ी सफलता, स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा गया",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "स्पेसएक्स",
+        "स्टारशिप बूस्टर",
+        "लॉन्च टॉवर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "स्पेसएक्स ने एक बड़ी सफलता हासिल करते हुए स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ लिया है, जो पुनर्चक्रण के प्रयासों को बढ़ावा देता है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "स्पेसएक्स की बड़ी सफलता: स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा गया, क्या हैं इसके मायने?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "स्पेसएक्स की बड़ी सफलता: स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा गया, क्या हैं इसके मायने?",
+          "canonical_url": "https://www.amarujala.com/world/spacex-achieve-milestone-super-heavy-booster-successfully-caught-in-launch-tower-boosting-reusability-effort-2026-12-22",
+          "published_at": "2026-12-22T03:27:14Z",
+          "focus_summary": "स्पेसएक्स द्वारा स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़े जाने की ऐतिहासिक सफलता का वर्णन।",
+          "unique_detail": "यह सफलता स्पेसएक्स के रीयूजबिलिटी (पुनर्चक्रण) प्रयास को बढ़ावा देती है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:53:07.340555Z"
+    },
+    {
+      "event_id": "evt_6d24cbb8df",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "क्यूबा तनाव के बीच ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, मादक पदार्थ विरोधी अभियान से जुड़ा मामला",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "क्यूबा तनाव",
+        "ग्वांतानामो बे",
+        "मादक पदार्थ विरोधी अभियान"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका क्यूबा के पास ग्वांतानामो बे में अतिरिक्त सेना भेजने जा रहा है, जिसे मादक पदार्थ विरोधी अभियान के तहत एक कार्रवाई माना जा रहा है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "क्यूबा तनाव: ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "क्यूबा तनाव: ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?",
+          "canonical_url": "https://www.amarujala.com/world/us-plans-more-military-personnel-at-guantanamo-bay-amid-cuba-tensions-2026-12-22",
+          "published_at": "2026-12-22T03:25:11Z",
+          "focus_summary": "अमेरिका द्वारा ग्वांतानामो बे में अतिरिक्त सेना भेजे जाने और क्यूबा के साथ बढ़ते तनाव की चर्चा।",
+          "unique_detail": "इस कार्रवाई को संभावित रूप से मादक पदार्थ विरोधी अभियान से जोड़ा जा रहा है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:53:17.334522Z"
+    },
+    {
+      "event_id": "evt_5e309ead23",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "भाजपा सांसद निशिकांत दुबे का जवाहरलाल नेहरू पर गंभीर आरोप, अमेरिका को अर्थव्यवस्था बेचने की बात कही",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "निशिकांत दुबे",
+        "जवाहरलाल नेहरू",
+        "भारतीय अर्थव्यवस्था"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भाजपा सांसद निशिकांत दुबे ने पूर्व प्रधानमंत्री जवाहरलाल नेहरू पर अमेरिका को रक्षा और अर्थव्यवस्था बेचने का गंभीर आरोप लगाया है।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "निशिकांत दुबे का नेहरू पर निशाना: रक्षा के साथ अमेरिका को अर्थव्यवस्था बेचने का लगाया आरोप, क्या है मामला?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "निशिकांत दुबे का नेहरू पर निशाना: रक्षा के साथ अमेरिका को अर्थव्यवस्था बेचने का लगाया आरोप, क्या है मामला?",
+          "canonical_url": "https://www.amarujala.com/india-news/nehru-sold-off-not-just-defense-but-also-economy-to-us-this-was-revealed-in-galbraith-report-nishikant-dubey-2026-12-22",
+          "published_at": "2026-12-22T06:15:39Z",
+          "focus_summary": "निशिकांत दुबे द्वारा गैलbraith रिपोर्ट का हवाला देते हुए नेहरू पर अमेरिका को देश की रक्षा और अर्थव्यवस्था बेचने का आरोप।",
+          "unique_detail": "गैलbraith रिपोर्ट का उल्लेख किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:52:39.539288Z"
+    },
+    {
+      "event_id": "evt_914d960a1a",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "एलन मस्क की ओर से अमेरिका के 92 लाख बच्चों को मिले स्पेसएक्स के शेयर",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "एलन मस्क",
+        "स्पेसएक्स",
+        "अमेरिका",
+        "क्रिसमस"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एलन मस्क ने अमेरिका के 92 लाख बच्चों को स्पेसएक्स के शेयर उपहार में दिए हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "अमेरिका के 92 लाख बच्चों को मिले स्पेसएक्स के शेयर",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "एलन मस्क का तोहफा: अमेरिका के 92 लाख बच्चों को मिले स्पेसएक्स के शेयर, ट्रंप ने क्रिसमस से पहले क्या अपील की?",
+          "canonical_url": "https://www.amarujala.com/world/elon-musk-gift-9-2-million-american-children-receive-spacex-shares-what-did-trump-appeal-ahead-of-christmas-2026-12-22",
+          "published_at": "2026-12-22T06:43:27Z",
+          "focus_summary": "एलन मस्क द्वारा अमेरिका के 92 लाख बच्चों को स्पेसएक्स के शेयर तोहफे में दिए जाने की घटना।",
+          "unique_detail": "बच्चों को स्पेसएक्स के शेयर मिलने और ट्रंप की क्रिसमस अपील का जिक्र।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:52:49.647517Z"
+    },
+    {
+      "event_id": "evt_e46fefde65",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "ब्रिटेन की अदालत ने पत्नी को नशीला पदार्थ देकर दुष्कर्म कराने और वीडियो बनाने वाले पति को सुनाई उम्रकैद की सजा",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ब्रिटेन",
+        "अदालत",
+        "यौन शोषण",
+        "उम्रकैद की सजा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ब्रिटेन की एक अदालत ने एक व्यक्ति को अपनी पत्नी को नशीला पदार्थ देकर उसका दुष्कर्म कराने और खुद उसके वीडियो बनाने के मामले में उम्रकैद की सजा सुनाई है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "ब्रिटेन: पत्नी को नशीला पदार्थ देकर कराता था दुष्कर्म, खुद बनाता था वीडियो; अदालत ने कितने साल की सुनाई सजा?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "ब्रिटेन: पत्नी को नशीला पदार्थ देकर कराता था दुष्कर्म, खुद बनाता था वीडियो; अदालत ने कितने साल की सुनाई सजा?",
+          "canonical_url": "https://www.amarujala.com/world/man-drugged-his-wife-facilitated-exploitation-recorded-videos-of-acts-in-britain-court-handed-life-sentence-2026-12-22",
+          "published_at": "2026-12-22T04:40:52Z",
+          "focus_summary": "ब्रिटेन की अदालत ने एक व्यक्ति को अपनी पत्नी को नशीला पदार्थ देकर दुष्कर्म कराने और उसके वीडियो रिकॉर्ड करने के जुर्म में उम्रकैद की सजा सुनाई है।",
+          "unique_detail": "पति खुद अपनी पत्नी के साथ होने वाले कृत्यों के वीडियो बनाता था और उसे नशीला पदार्थ देता था।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:52:55.994310Z"
+    },
+    {
+      "event_id": "evt_703d54cf2c",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "badminton",
+      "headline": "बैडमिंटन कोर्ट पर इंसान और आर्टिफिशियल इंटेलिजेंस रोबोट के बीच अनोखा मुकाबला",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बैडमिंटन कोर्ट",
+        "शि युकी",
+        "वर्ल्ड चैंपियन",
+        "कृत्रिम बुद्धिमत्ता रोबोट"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बैडमिंटन कोर्ट पर पहली बार इंसान और एआई रोबोट के बीच मुकाबला देखने को मिला, जिसमें वर्ल्ड चैंपियन शि युकी को शुरुआती संघर्ष करना पड़ा और वह पहला गेम हार गए।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "बैडमिंटन कोर्ट पर पहली बार इंसान और AI रोबोट के बीच ऐसी जंग देखने को मिली, जिसने सबको हैरान कर दिया।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "बैडमिंटन कोर्ट पर इंसान vs रोबोट: वर्ल्ड चैंपियन युकी के भी छूटे पसीने, पहला सेट हारने के बाद कैसे पलटी बाजी?",
+          "canonical_url": "https://www.amarujala.com/sports/badminton/world-badminton-champion-shi-yuqi-narrowly-outlasts-ai-robot-in-thrilling-real-world-showdown-2026-12-21",
+          "published_at": "2026-12-21T06:44:20Z",
+          "focus_summary": "बैडमिंटन कोर्ट पर वर्ल्ड चैंपियन शि युकी और एक चार पहियों वाले एआई रोबोट के बीच खेले गए अनोखे मुकाबले का वर्णन।",
+          "unique_detail": "वर्ल्ड चैंपियन शि युकी पहला गेम 4-21 से बुरी तरह हार गए थे।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:51:09.985229Z"
+    },
+    {
+      "event_id": "evt_2dce19f431",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "गुकेश",
+        "कॉराचोन्यी",
+        "कॉतॉ",
+        "रिलेशनशिप",
+        "दोनों",
+        "रिश्ते"
+      ],
+      "consensus_brief": [
+        {
+          "text": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा. विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट क",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/who-is-kata-karacsonyi-hungarian-chess-star-seen-with-d-gukesh-in-viral-instagram-post-dating-rumors-2026-12-18",
+          "published_at": "2026-12-18T03:41:29Z",
+          "focus_summary": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं।",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -1539,48 +2516,495 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T06:47:44.950182Z"
+      "updated_at": "2026-12-22T06:49:46.151651Z"
     },
     {
-      "event_id": "evt_4b8f3f3171",
+      "event_id": "evt_920d7cc212",
       "language": "hi",
-      "section": "national",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "भारतीय क्रिकेटर मोहम्मद शमी के प्रधानमंत्री नरेंद्र मोदी की रैली में राष्ट्रीय लोकदल में शामिल होने की संभावना",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मोहम्मद शमी",
+        "प्रधानमंत्री मोदी",
+        "राष्ट्रीय लोकदल",
+        "हापुड़ रैली"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारतीय क्रिकेटर मोहम्मद शमी 23 दिसंबर को हापुड़ में होने वाली प्रधानमंत्री नरेंद्र मोदी की रैली में राष्ट्रीय लोकदल (आरएलडी) की सदस्यता ग्रहण कर सकते हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "क्रिकेट के मैदान पर अपनी गेंदबाजी से अंतरराष्ट्रीय स्तर पर पहचान बनाने वाले भारतीय क्रिकेटर मोहम्मद शमी 23 दिसंबर को हापुड़ में होने वाली प्रधानमंत्री की रैली में राष्ट्रीय लोकदल (आरएलडी) का दामन थाम सकते हैं।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "यूपी: पीएम मोदी की रैली में कल आरएलडी का दामन थाम सकते हैं मोहम्मद शमी, क्रिकेटर के सामने चुनौतियां भी कम नहीं",
+          "canonical_url": "https://www.amarujala.com/uttar-pradesh/moradabad/mohammed-shami-may-join-rld-at-pm-modi-s-hapur-rally-could-contest-up-election-2027-from-amroha-seat-2026-12-22",
+          "published_at": "2026-12-22T06:08:31Z",
+          "focus_summary": "क्रिकेटर मोहम्मद शमी के प्रधानमंत्री मोदी की रैली में राष्ट्रीय लोकदल में शामिल होने की संभावना पर चर्चा।",
+          "unique_detail": "यह घटनाक्रम 23 दिसंबर को हापुड़ में होने वाली प्रधानमंत्री की रैली से जुड़ा है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:50:53.577926Z"
+    },
+    {
+      "event_id": "evt_5e56ab24bf",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "नेशनल शूटिंग चैंपियनशिप: हरियाणा के निशानेबाजों का शानदार प्रदर्शन, 10 मीटर एयर पिस्टल में जीते तीनों गोल्ड मेडल",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नेशनल शूटिंग चैंपियनशिप",
+        "हरियाणा",
+        "एयर पिस्टल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "69वीं नेशनल शूटिंग चैंपियनशिप की पुरुषों की 10 मीटर एयर पिस्टल स्पर्धा के सीनियर, जूनियर और यूथ तीनों वर्गों में हरियाणा के निशानेबाजों ने गोल्ड मेडल जीते हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "हरियाणा के निशानेबाजों ने 69वीं नेशनल शूटिंग चैंपियनशिप में पुरुषों की 10 मीटर एयर पिस्टल स्पर्धा के सीनियर, जूनियर और यूथ तीनों वर्गों में गोल्ड मेडल जीतकर शानदार प्रदर्शन किया।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "नेशनल शूटिंग चैंपियनशिप: हरियाणा के निशानेबाजों का जलवा, 10 मीटर एयर पिस्टल में तीनों गोल्ड मेडल जीते",
+          "canonical_url": "https://www.amarujala.com/sports/national-shooting-c-ship-sarabjot-narwal-mann-sweep-10m-air-pistol-gold-for-haryana-news-in-hindi-2026-12-20",
+          "published_at": "2026-12-20T04:21:47Z",
+          "focus_summary": "हरियाणा के निशानेबाजों ने नेशनल शूटिंग चैंपियनशिप की 10 मीटर एयर पिस्टल स्पर्धा में तीनों गोल्ड मेडल जीते।",
+          "unique_detail": "सीनियर, जूनियर और यूथ तीनों वर्गों में हरियाणा के निशानेबाजों ने स्वर्ण पदक हासिल किए।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:51:19.342173Z"
+    },
+    {
+      "event_id": "evt_f300c7d5cd",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "tennis",
+      "headline": "टेनिस स्टार महेश भूपति ने लारा दत्ता के साथ अपनी प्रेम कहानी और पहली पत्नी से तलाक को लेकर किया बड़ा खुलासा",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "महेश भूपति",
+        "लारा दत्ता",
+        "टेनिस स्टार",
+        "प्रेम कहानी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "टेनिस स्टार महेश भूपति ने लारा दत्ता के साथ अपनी प्रेम कहानी की शुरुआत और पहली पत्नी से तलाक को लेकर खुलकर बात की है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/mahesh-bhupathi-reveals-how-romance-with-lara-dutta-began-during-first-divorce-2026-12-18",
+          "published_at": "2026-12-17T22:26:46Z",
+          "focus_summary": "टेनिस खिलाड़ी महेश भूपति ने लारा दत्ता के साथ अपनी प्रेम कहानी और पहले तलाक के बारे में खुलासा किया है।",
+          "unique_detail": "लव स्टोरी और तलाक के खुलासे की जानकारी अमर उजाला स्पोर्ट्स द्वारा साझा की गई।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:51:27.919879Z"
+    },
+    {
+      "event_id": "evt_015d3b5120",
+      "language": "hi",
+      "section": "entertainment",
       "sport_tag": null,
-      "headline": "भाजपा की राष्ट्रीय कार्यकारिणी बैठक का दूसरा दिन:पीएम मोदी समापन भाषण देंगे; भाजपा के विकसित भारत के 10 संकल्प",
-      "status_flag": "BREAKING",
+      "headline": "बॉक्स ऑफिस पर मार्वल फिल्म एवेंजर्स डूम्सडे का जलवा बरकरार, ड्यून और रामायण की कमाई",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "एवेंजर्स डूम्सडे",
+        "बॉक्स ऑफिस",
+        "रणबीर कपूर",
+        "रामायण"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मार्वल फिल्म 'एवेंजर्स डूम्सडे' ने बॉक्स ऑफिस पर शानदार प्रदर्शन किया है और फिल्म 'ईठा' तथा 'ड्यून पार्ट थ्री' भी सिनेमाघरों में अच्छी कमाई कर रही हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "मार्वल फिल्म 'एवेंजर्स डूम्सडे' ने बॉक्स ऑफिस पर धमाका कर दिया है। वहीं थिएटर्स में फिल्म 'ईठा' और 'ड्यून पार्ट थ्री' भी बढ़िया कमाई कर रही है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "बॉक्स ऑफिस: 'डूम्सडे' का जलवा बरकरार, धीमी रफ्तार में कमा रही 'ड्यून'; 'ईठा' और 'रामायण' ने किया इतना कलेक्शन",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/avengers-doomsday-dominates-dune-3-slows-down-eetha-and-ramayana-box-office-collection-2026-12-22",
+          "published_at": "2026-12-22T02:46:32Z",
+          "focus_summary": "बॉक्स ऑफिस पर विभिन्न फिल्मों जैसे 'एवेंजर्स डूम्सडे', 'ड्यून', 'ईठा' और रणबीर कपूर की 'रामायण' के कलेक्शन और कमाई की स्थिति की जानकारी।",
+          "unique_detail": "धीमी रफ्तार के बावजूद 'ड्यून' और अन्य फिल्में थिएटर्स में कमाई कर रही हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:49:47.455639Z"
+    },
+    {
+      "event_id": "evt_849add03f8",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "कॉफी विद करण के आगामी एपिसोड में नजर आएंगे फराह खान, समय रैना और तन्मय भट्ट",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कॉफी विद करण",
+        "फराह खान",
+        "समय रैना",
+        "तन्मय भट्ट",
+        "करण जौहर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "करण जौहर के पॉपुलर चैट शो 'कॉफी विद करण' के अगले एपिसोड में फिल्ममेकर फराह खान, स्टैंडअप कॉमेडियन समय रैना और यूट्यूबर तन्मय भट्ट नजर आएंगे।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "शो के अगले एपिसोड में फिल्ममेकर और कंटेंट क्रिएटर फराह खान नजर आएंगी। उनके साथ स्टैंडअप कॉमेडियन समय रैना और यूट्यूबर तन्मय भट्ट भी शो का हिस्सा बनेंगे।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "कॉफी विद करण: शो में लगेगा हंसी का तड़का, समय रैना और तन्मय संग पहुंचेंगी फराह; यह एक्ट्रेस भी बनेंगी हिस्सा",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/koffee-with-karan-9-farah-khan-samay-raina-malaika-arora-and-tanmay-bhat-join-karan-johar-2026-12-22",
+          "published_at": "2026-12-22T03:22:48Z",
+          "focus_summary": "करण जौहर के चैट शो 'कॉफी विद करण' के नए एपिसोड में मेहमानों के रूप में फराह खान, समय रैना और तन्मय भट्ट के शामिल होने की जानकारी दी गई है।",
+          "unique_detail": "शो में हंसी का तड़का लगाने के लिए फराह खान के साथ समय रैना और तन्मय भट्ट पहुंचेंगे।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:52:20.528135Z"
+    },
+    {
+      "event_id": "evt_e6d9aa9fd8",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "अभिनेता नसीरुद्दीन शाह ने फिल्म धुरंधर की कड़ी आलोचना की और मेकर्स के स्क्रिप्ट चुनाव पर सवाल उठाया",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नसीरुद्दीन शाह",
+        "धुरंधर",
+        "सिनेमाघर",
+        "अभिनेता"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अभिनेता नसीरुद्दीन शाह ने फिल्म 'धुरंधर' की कड़ी आलोचना की है और इसके मेकर्स के साथ-साथ अभिनेताओं के स्क्रिप्ट चुनाव पर भी सवाल उठाए हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "अभिनेता नसीरुद्दीन शाह ने फिल्म की कड़ी आलोचना की है। एक्टर ने फिल्म के साथ-साथ अभिनेताओं के स्क्रिप्ट चुनाव पर सवाल उठाया है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "नसीरुद्दीन शाह: 'घर से बाहर निकाल देता', फिल्म 'धुरंधर' ने क्यों असहमत हैं अभिनेता? मेकर्स पर कही यह बात",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/naseeruddin-shah-raised-a-question-on-ranveer-singh-dhurandhar-2026-12-22",
+          "published_at": "2026-12-22T06:31:15Z",
+          "focus_summary": "नसीरुद्दीन शाह द्वारा फिल्म 'धुरंधर' और उसके स्क्रिप्ट चुनाव की आलोचना।",
+          "unique_detail": "फिल्म 'धुरंधर' को दर्शकों द्वारा प्यार मिलने के बावजूद नसीरुद्दीन शाह ने मेकर्स पर तीखी प्रतिक्रिया दी।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:51:37.972412Z"
+    },
+    {
+      "event_id": "evt_ab5d662a94",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "सुपरस्टार रजनीकांत तमिलनाडु के तिरुवन्नमलाई स्थित रमण महर्षि आश्रम पहुंचे, वीडियो सोशल मीडिया पर वायरल",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "रजनीकांत",
+        "रमण महर्षि आश्रम",
+        "तमिलनाडु",
+        "जेलर 2",
+        "धर्मन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "वर्ष 2026 सुपरस्टार रजनीकांत के लिए बेहद सफल रहा है, जिसमें उनकी फिल्म 'जेलर 2' ने दुनियाभर में बेहतरीन कमाई की है और अब फैंस उनकी अगली फिल्म 'धर्मन' का इंतजार कर रहे हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "साल 2026 सुपरस्टार रजनीकांत के लिए काफी अच्छा साबित हुआ। पहले तो फिल्म ‘जेलर 2’ ने दुनियाभर में तगड़ी कमाई की। अब उनकी बहुप्रतिक्षित फिल्म ‘धर्मन’ का इंतजार है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "रजनीकांत: तमिलनाडु के रमण महर्षि आश्रम पहुंचे थलाइवा, साधारण वेशभूषा में हाथ जोड़े दिखे अभिनेता; वीडियो वायरल",
+          "canonical_url": "https://www.amarujala.com/entertainment/south-cinema/rajinikanth-visited-the-ramana-maharishi-ashram-in-tiruvannamalai-and-greeted-visitors-amid-dharman-release-2026-12-22",
+          "published_at": "2026-12-22T06:01:13Z",
+          "focus_summary": "रजनीकांत के रमण महर्षि आश्रम जाने और उनकी आने वाली फिल्मों की सफलता पर प्रकाश डाला गया है।",
+          "unique_detail": "अभिनेता साधारण वेशभूषा में हाथ जोड़े हुए आश्रम में दिखाई दिए और उनका वीडियो वायरल हुआ।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:51:45.661788Z"
+    },
+    {
+      "event_id": "evt_beb17452c3",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "अमीषा पटेल ने रियलिटी शो में काम करने को लेकर किया बड़ा खुलासा, फैंस की बढ़ी उत्सुकता",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमीषा पटेल",
+        "मनोरंजन जगत",
+        "रियलिटी शो"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अभिनेत्री अमीषा पटेल ने हाल ही में एक बयान के जरिए बड़ा खुलासा किया है, जिससे रियलिटी शो में उनके आने को लेकर चर्चाएं तेज हो गई हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "अब अभिनेत्री अमीषा पटेल ने भी एक खुलासा कर फैंस की एक्साइटमेंट बढ़ा दी है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "अमीषा पटेल: फिल्मों में गदर मचाने के बाद क्या टीवी शो में नजर आएंगी एक्ट्रेस? बयान के जरिए किया बड़ा खुलासा",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/ameesha-patel-to-join-lock-upp-season-2-actress-drops-hints-about-her-upcoming-netflix-reality-show-2026-12-22",
+          "published_at": "2026-12-22T05:03:25Z",
+          "focus_summary": "अमीषा पटेल ने एक बयान देकर रियलिटी शो में आने के संकेत दिए हैं जिससे फैंस में उत्साह है।",
+          "unique_detail": "मनोरंजन जगत में टीवी और ओटीटी पर रियलिटी शो की भरमार के बीच अमीषा पटेल का यह बयान सामने आया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:52:05.352033Z"
+    },
+    {
+      "event_id": "evt_ee8b2e719b",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "बिग बॉस 20 में चौथे स्थान पर रहने के बाद गुल्लू ने अपने शानदार सफर और निराशा पर खुलकर बात की",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बिग बॉस 20",
+        "गुल्लू",
+        "अमर उजाला"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बिग बॉस 20 में ट्रॉफी जीतने के बेहद करीब पहुंचने के बावजूद गुल्लू चौथे स्थान पर रहे, जिससे उन्हें निराशा हुई लेकिन उन्होंने अपने सफर को लेकर दिल की बात कही।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "बुरा लगता है पर...",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "बिग बॉस 20: 'बुरा लगता है पर...', ट्रॉफी न जीत पाने पर छलका गुल्लू का दर्द; अपने सफर पर कही दिल की बात",
+          "canonical_url": "https://www.amarujala.com/entertainment/bigg-boss-20-gullu-breaks-silence-on-losing-the-trophy-says-it-hurts-but-have-to-move-on-2026-12-22",
+          "published_at": "2026-12-22T04:18:10Z",
+          "focus_summary": "बिग बॉस 20 के प्रतिभागी गुल्लू के चौथे स्थान पर रहने और शो से बाहर आने के बाद उनके बयान पर केंद्रित है।",
+          "unique_detail": "गुल्लू ने ट्रॉफी न जीत पाने पर अपना दर्द बयां करते हुए 'बुरा लगता है पर...' जैसी बात कही।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:52:11.801290Z"
+    },
+    {
+      "event_id": "evt_db421bb92a",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "भारत बना चैटजीपीटी का सबसे बड़ा बाजार, अमेरिका को पीछे छोड़कर साप्ताहिक यूजर्स की संख्या हुई दोगुनी",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "भारत",
-        "भाजपा",
-        "बैठक",
-        "राष्ट्रीय",
-        "कार्यकारिणी",
-        "दूसरा"
+        "चैटजीपीटी",
+        "अमेरिका",
+        "ओपनएआई"
       ],
       "consensus_brief": [
         {
-          "text": "भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी बैठक का आज आखिरी दिन है। पीएम मोदी शाम 7 बजे समापन भाषण देंगे। अमित शाह, नितिन नवीन, पार्टी शासित राज्यों के मुख्यमंत्री और राष्ट्रीय कार्यकारिणी के सदस्य शामिल होंगे। पहले दिन बैठक में नवीन ने संगठन के लिए 4D मंत्र बताया। इसमें डेडिकेश...",
+          "text": "भारत सितंबर 2026 में चैटजीपीटी का दुनिया का सबसे बड़ा बाजार बन गया है और इसने अमेरिका को पीछे छोड़ दिया है।",
           "supporting_source_ids": [
-            "dainik_bhaskar_hi"
+            "amar_ujala_tech_hi"
           ],
           "quotes": [
             {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "भाजपा की राष्ट्रीय कार्यकारिणी बैठक का दूसरा दिन:पीएम मोदी समापन भाषण देंगे; भाजपा के विकसित भारत के 10 संकल्प. भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी बैठक का आज आखिरी दिन है। पीएम मोदी शाम 7 बजे समापन भाषण देंगे। अमित",
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "भारत सितंबर 2026 में चैटजीपीटी का दुनिया का सबसे बड़ा बाजार बन गया है।",
               "verified": true
             }
           ]
         },
         {
-          "text": "भाजपा राष्ट्रीय कार्यकारिणी की बैठक: आज समापन-सत्र को संबोधित करेंगे पीएम नरेन्द्र मोदी, बैठक से निकलेगा जीत का फार्मूला",
+          "text": "जनवरी 2026 की तुलना में देश में साप्ताहिक यूजर्स की संख्या दोगुनी हो गई है और दुनियाभर में इसके यूजर्स 1.2 अरब से अधिक हो गए हैं।",
           "supporting_source_ids": [
-            "amar_ujala_hi"
+            "amar_ujala_tech_hi"
           ],
           "quotes": [
             {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "भाजपा राष्ट्रीय कार्यकारिणी की बैठक: आज बैठक का दूसरा दिन, समापन-सत्र को संबोधित करेंगे पीएम मोदी. भाजपा राष्ट्रीय कार्यकारिणी की बैठक: आज समापन-सत्र को संबोधित करेंगे पीएम नरेन्द्र मोदी, बैठक से निकलेगा जीत का फार्मूला",
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "जनवरी 2026 के मुकाबले देश में साप्ताहिक यूजर्स की संख्या दोगुनी हुई है।",
               "verified": true
             }
           ]
@@ -1590,25 +3014,114 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
           "language": "hi",
-          "article_title": "भाजपा की राष्ट्रीय कार्यकारिणी बैठक का दूसरा दिन:पीएम मोदी समापन भाषण देंगे; भाजपा के विकसित भारत के 10 संकल्प",
-          "canonical_url": "https://www.bhaskar.com/g/national/news/bjp-national-executive-meeting-delhi-pm-modi-vikasit-bharat-speech-140038524.html",
-          "published_at": "2026-12-19T23:56:00Z",
-          "focus_summary": "भाजपा की दो दिवसीय राष्ट्रीय कार्यकारिणी बैठक का आज आखिरी दिन है। पीएम मोदी शाम 7 बजे समापन भाषण देंगे। अमित शाह, नितिन नवीन, पार्टी शासित राज्यों के मुख्यमंत्री और राष्ट्रीय कार्यकारिणी के सदस्य शामिल होंगे। पहले दिन बैठक में नवीन ने संगठन के लिए 4D मंत्र...",
-          "unique_detail": null,
+          "article_title": "चैटजीपीटी का सबसे बड़ा बाजार बना भारत: अमेरिका को छोड़ा पीछे, जानें हर हफ्ते कितने लोग करते है उपयोग?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/chatgpt-india-india-becomes-openais-biggest-market-surpasses-us-2026-12-21",
+          "published_at": "2026-12-20T23:35:50Z",
+          "focus_summary": "भारत चैटजीपीटी का सबसे बड़ा बाजार बनने और साप्ताहिक यूजर्स में हुई वृद्धि की जानकारी।",
+          "unique_detail": "सितंबर 2026 में भारत का अमेरिका को पीछे छोड़ना और वैश्विक स्तर पर 1.2 अरब से अधिक साप्ताहिक यूजर्स होना।",
           "is_translated_fallback": false,
           "is_curated_default": true
-        },
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:50:45.695056Z"
+    },
+    {
+      "event_id": "evt_c7355541bb",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "साल 2026 के सबसे महंगे स्मार्टफोन हुए लॉन्च, कीमत चार लाख रुपये के पार पहुंची",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "स्मार्टफोन",
+        "एपल",
+        "गूगल"
+      ],
+      "consensus_brief": [
         {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
+          "text": "साल 2026 में लॉन्च हुए सबसे महंगे स्मार्टफोन्स की कीमतें चार लाख रुपये के पार चली गई हैं, जिसमें एपल से लेकर गूगल तक के फोन शामिल हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "साल 2026 में लॉन्च हुए सबसे महंगे स्मार्टफोन: कीमत गई 4 लाख के पार, एपल से गूगल तक; देखें टॉप 9 फोन की लिस्ट.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
           "language": "hi",
-          "article_title": "भाजपा राष्ट्रीय कार्यकारिणी की बैठक: आज बैठक का दूसरा दिन, समापन-सत्र को संबोधित करेंगे पीएम मोदी",
-          "canonical_url": "https://www.amarujala.com/india-news/bjp-national-executive-meeting-in-delhi-pm-modi-speech-on-concluding-session-2026-12-20",
-          "published_at": "2026-12-20T04:16:14Z",
-          "focus_summary": "भाजपा राष्ट्रीय कार्यकारिणी की बैठक: आज समापन-सत्र को संबोधित करेंगे पीएम नरेन्द्र मोदी, बैठक से निकलेगा जीत का फार्मूला",
+          "article_title": "साल 2026 में लॉन्च हुए सबसे महंगे स्मार्टफोन: कीमत गई 4 लाख के पार, एपल से गूगल तक; देखें टॉप 9 फोन की लिस्ट",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/most-expensive-smartphones-india-2026-iphone-duo-price-hike-memory-chips-dram-nand-flas-2026-12-21",
+          "published_at": "2026-12-22T01:30:04Z",
+          "focus_summary": "साल 2026 के सबसे महंगे स्मार्टफोन्स की सूची और उनकी कीमतों का विवरण।",
+          "unique_detail": "स्मार्टफोन की कीमत चार लाख के पार पहुंच गई है और इसमें एपल व गूगल के फोन शामिल हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:50:39.008574Z"
+    },
+    {
+      "event_id": "evt_66a490bdcc",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "क्लॉड ओपस 5.6 और क्लॉड सोनेट 5.6 लॉन्च: कोडिंग से 3D मॉडलिंग तक बेहतर हुए मॉडल, सुरक्षा के लिए क्या नए इंतजाम?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "क्लॉड",
+        "ओपस",
+        "सोनेट",
+        "लॉन्च",
+        "कोडिंग",
+        "मॉडलिंग"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एंथ्रोपिक ने क्लॉड 5.6 मॉडल और क्लॉड सोनेट लॉन्च किया। ओपस और सोनेट मॉडल भी अपग्रेड हुए। कोडिंग और विजुअल रीजनिंग में सुधान हुआ। तीन जनवरी तक कर सकेंगे दोगुना इस्तेमाल।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "क्लॉड ओपस 5.6 और क्लॉड सोनेट 5.6 लॉन्च: कोडिंग से 3D मॉडलिंग तक बेहतर हुए मॉडल, सुरक्षा के लिए क्या नए इंतजाम?. एंथ्रोपिक ने क्लॉड 5.6 मॉडल और क्लॉड सोनेट लॉन्च किया। ओपस और सोनेट मॉडल भी अपग्रेड हुए। कोडिंग और विजुअल री",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "क्लॉड ओपस 5.6 और क्लॉड सोनेट 5.6 लॉन्च: कोडिंग से 3D मॉडलिंग तक बेहतर हुए मॉडल, सुरक्षा के लिए क्या नए इंतजाम?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/anthropic-launches-claude-5-6-with-better-coding-3d-modeling-stronger-ai-safety-features-2026-12-22",
+          "published_at": "2026-12-22T03:27:32Z",
+          "focus_summary": "एंथ्रोपिक ने क्लॉड 5.6 मॉडल और क्लॉड सोनेट लॉन्च किया। ओपस और सोनेट मॉडल भी अपग्रेड हुए। कोडिंग और विजुअल रीजनिंग में सुधान हुआ। तीन जनवरी तक कर सकेंगे दोगुना इस्तेमाल।",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -1616,7 +3129,292 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-20T04:27:02.452294Z"
+      "updated_at": "2026-12-22T06:50:31.607639Z"
+    },
+    {
+      "event_id": "evt_3a009c2ad9",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "स्पेसएक्स ने किया बड़ा कारनामा, स्टारशिप रॉकेट के सबसे शक्तिशाली बूस्टर को हवा में सफलतापूर्वक पकड़ा",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+      "keywords": [
+        "स्पेसएक्स",
+        "स्टारशिप रॉकेट",
+        "सुपर हेवी बूस्टर",
+        "एलन मस्क"
+      ],
+      "consensus_brief": [
+        {
+          "text": "स्पेसएक्स ने अपने विशाल स्टारशिप रॉकेट का सफल परीक्षण किया और इसके सुपर हेवी बूस्टर को लॉन्च पैड पर हवा में ही सफलतापूर्वक पकड़ लिया।",
+          "supporting_source_ids": [
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "SpaceX launches world's largest rocket, successfully catches booster",
+          "canonical_url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+          "published_at": "2026-12-22T02:16:08Z",
+          "focus_summary": "स्पेसएक्स द्वारा टेक्सास से स्टारशिप रॉकेट के प्रक्षेपण और बूस्टर को सफलतापूर्वक पकड़े जाने की जानकारी।",
+          "unique_detail": "ऊपरी चरण ने 24 स्टारलिंक उपग्रहों को जारी किया है।",
+          "is_translated_fallback": true,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "SpaceX catches Starship booster, part one of double catch",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+          "published_at": "2026-12-22T02:33:04Z",
+          "focus_summary": "स्टारशिप की 16वीं परीक्षण उड़ान के दौरान सुपर हेवी बूस्टर को सफलतापूर्वक पकड़े जाने की पुष्टि।",
+          "unique_detail": "यह डबल कैच का पहला चरण था।",
+          "is_translated_fallback": true,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "nasa_iotd",
+          "source_name": "NASA Image of the Day",
+          "language": "en",
+          "article_title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+          "canonical_url": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+          "published_at": "2026-12-21T19:57:00Z",
+          "focus_summary": "केनेडी स्पेस सेंटर में स्पेसएक्स सुपर हेवी बूस्टर के परिवहन की तस्वीर।",
+          "unique_detail": "बूस्टर 24 को लॉन्च कॉम्प्लेक्स 39ए ले जाया गया।",
+          "is_translated_fallback": true,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "nasa_breaking",
+          "source_name": "NASA",
+          "language": "en",
+          "article_title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+          "canonical_url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+          "published_at": "2026-12-21T19:56:24Z",
+          "focus_summary": "फ्लोरिडा में नासा के केनेडी स्पेस सेंटर में सुपर हेवी बूस्टर के आगमन और परीक्षण की जानकारी।",
+          "unique_detail": "यह स्टारशिप नासा के आर्टेमिस कार्यक्रम का समर्थन करेगा।",
+          "is_translated_fallback": true,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "language": "en",
+          "article_title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+          "canonical_url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+          "published_at": "2026-12-22T03:49:39Z",
+          "focus_summary": "स्पेसएक्स के लॉन्च ऑपरेशंस और फ्लोरिडा में आगामी अभियानों की योजना पर चर्चा।",
+          "unique_detail": "स्पेसएक्स का 2027 का स्टारशिप लॉन्च अभियान फ्लोरिडा से शुरू होगा।",
+          "is_translated_fallback": true,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "स्पेसएक्स का बड़ा कारनामा: हवा में ही पकड़ लिया दुनिया का सबसे ताकतवर रॉकेट; क्यों खास है रीयूजेबल तकनीक?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/spacex-starship-16th-test-flight-super-heavy-booster-catch-double-recovery-elon-musk-2026-12-22",
+          "published_at": "2026-12-22T04:45:01Z",
+          "focus_summary": "स्पेसएक्स द्वारा दुनिया के सबसे ताकतवर रॉकेट के बूस्टर को हवा में पकड़ने की हिंदी में रिपोर्ट।",
+          "unique_detail": "रीलूजेबल तकनीक की विशेषता पर प्रकाश डाला गया।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_sci_env",
+          "source_name": "BBC Science & Environment",
+          "language": "en",
+          "article_title": "SpaceX successfully catches booster after Starship rocket launch",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T22:13:31Z",
+          "focus_summary": "स्टारशिप रॉकेट लॉन्च के बाद बूस्टर को सफलतापूर्वक पकड़े जाने की खबर।",
+          "unique_detail": "लॉन्च पैड पर प्रणोदक लीक के कारण इसे रविवार को रद्द कर दिया गया था।",
+          "is_translated_fallback": true,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:49:33.358247Z"
+    },
+    {
+      "event_id": "evt_28271ca230",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "ओपनएआई ने लॉन्च किया 'वॉयेजर' प्रोग्राम, जीपीटी एडा मॉडल का मिलेगा एक्सेस",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ओपनएआई",
+        "वॉयेजर प्रोग्राम",
+        "जीपीटी एडा",
+        "कृत्रिम बुद्धिमत्ता"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ओपनएआई ने 'वॉयेजर' नामक एक नए प्रोग्राम की शुरुआत की है, जिसके माध्यम से चुनिंदा कंपनियों और शोधकर्ताओं को इसके उन्नत एआई मॉडल 'जीपीटी एडा' का एक्सेस प्रदान किया जाएगा।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "ओपनएआई ने वॉयेजर नाम का नया प्रोग्राम शुरू किया है, जिसके तहत चुनिंदा कंपनियों और रिसर्चर्स को उसके एडवांस एआई मॉडल जीपीटी एडा का एक्सेस मिलेगा।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "ओपनएआई ने लॉन्च किया 'वॉयेजर' प्रोग्राम: चिप, रोबोट और गेम डिजाइन में मदद करेगा, जानें किसे मिलेगा इसका एक्सेस",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/openai-voyager-program-gpt-ada-ai-model-chip-design-robotics-2026-12-22",
+          "published_at": "2026-12-22T06:00:57Z",
+          "focus_summary": "ओपनएआई द्वारा 'वॉयेजर' प्रोग्राम लॉन्च किए जाने और इसके तहत 'जीपीटी एडा' मॉडल का एक्सेस मिलने की जानकारी।",
+          "unique_detail": "यह प्रोग्राम चिप, रोबोट और गेम डिजाइन में मदद करेगा।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:50:25.384261Z"
+    },
+    {
+      "event_id": "evt_0d5ec01052",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "मेटा ने म्यूज नेटवर्क पेश किया, अब आर्टिफिशियल इंटेलिजेंस एजेंट दोस्तों की ट्रिप और डिनर-पार्टी की योजना बनाएंगे",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मेटा",
+        "म्यूज नेटवर्क",
+        "आर्टिफिशियल इंटेलिजेंस",
+        "व्हाट्सएप"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मेटा ने म्यूज नेटवर्क लॉन्च किया है, जिसके माध्यम से दोस्तों के एआई एजेंट आपस में बात करके ट्रिप, डिनर और पार्टी की योजना बनाएंगे।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "मेटा ने म्यूज नेटवर्क लॉन्च किया है। अब दोस्तों के एआई एजेंट आपस के बात करेंगे। कैलेंडर और शेड्यूल भी करेंगे प्लान।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "इस सेवा में हर बातचीत पर यूजर का पूरा कंट्रोल रहेगा और यह भारत में इंस्टाग्राम तथा व्हाट्सएप पर उपलब्ध कराई गई है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "हर बातचीत पर यूजर का कंट्रोल। भारत में आई और व्हाट्सएप पर उपलब्ध।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "अब दोस्तों के AI एजेंट बनाएंगे ट्रिप की योजना: मेटा का म्यूज नेटवर्क पेश, कैसे करेंगे डिनर-पार्टी की प्लानिंग?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/meta-launches-muse-network-letting-ai-agents-connect-plan-things-with-friends-2026-12-22",
+          "published_at": "2026-12-22T04:57:12Z",
+          "focus_summary": "मेटा द्वारा म्यूज नेटवर्क की शुरुआत, जिसमें एआई एजेंट उपयोगकर्ताओं के शेड्यूल और ट्रिप की योजना आपस में संवाद करके तय करेंगे।",
+          "unique_detail": "यह तकनीक भारत में उपलब्ध है और इसे इंस्टाग्राम तथा व्हाट्सएप पर लाया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:50:27.541063Z"
+    },
+    {
+      "event_id": "evt_38c7bb3f22",
+      "language": "hi",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "रूस द्वारा अंतरिक्ष में परमाणु हथियार तैनात करने की संभावना से सैन्य प्रतिस्पर्धा पर चिंता बढ़ी",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "रूस",
+        "परमाणु हथियार",
+        "अंतरिक्ष",
+        "जर्मन मीडिया"
+      ],
+      "consensus_brief": [
+        {
+          "text": "रूस द्वारा अंतरिक्ष में परमाणु हथियार से लैस सैटेलाइट भेजे जाने की संभावना को लेकर जर्मन मीडिया की रिपोर्ट्स सामने आई हैं, जिससे अंतरिक्ष में सैन्य प्रतिस्पर्धा को लेकर चिंताएं बढ़ गई हैं।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "रूस की ओर से परमाणु हथियार से लैस सैटेलाइट अंतरिक्ष में भेजे जाने की संभावना को लेकर जर्मन मीडिया की रिपोर्ट्स ने अंतरिक्ष में बढ़ती सैन्य प्रतिस्पर्धा को लेकर चिंताएं बढ़ा दी हैं.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "क्या रूस अंतरिक्ष में परमाणु हथियार तैनात करने की तैयारी कर रहा है?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cv1jjld66y0ro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T15:53:54Z",
+          "focus_summary": "रूस द्वारा अंतरिक्ष में परमाणु हथियार तैनात करने की तैयारी और जर्मन मीडिया की रिपोर्ट्स पर चर्चा।",
+          "unique_detail": "जर्मन मीडिया की रिपोर्ट्स में रूस द्वारा अंतरिक्ष में परमाणु हथियार से लैस सैटेलाइट भेजे जाने की संभावना जताई गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T06:53:35.308267Z"
     },
     {
       "event_id": "evt_5aa27da3ba",
@@ -1682,58 +3480,6 @@
       "updated_at": "2026-12-22T03:49:24.356400Z"
     },
     {
-      "event_id": "evt_910fc2ee88",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "बांग्लादेश: शेख हसीना की वापसी 25 से 27 दिसंबर के बीच; आवामी लीग के एलान पर पीएम तारिक की सरकार ने क्या कहा?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बांग्लादेश",
-        "शेख",
-        "हसीना",
-        "वापसी",
-        "दिसंबर",
-        "बीच"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बांग्लादेश: शेख हसीना की वापसी 25 से 27 दिसंबर के बीच; आवामी लीग के एलान पर पीएम तारिक की सरकार ने क्या कहा?- Sheikh Hasina to return Bangladesh between December 25 and 27 what did Tarique government say on announcement",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "बांग्लादेश: शेख हसीना की वापसी 25 से 27 दिसंबर के बीच; आवामी लीग के एलान पर पीएम तारिक की सरकार ने क्या कहा?. बांग्लादेश: शेख हसीना की वापसी 25 से 27 दिसंबर के बीच; आवामी लीग के एलान पर पीएम तारिक की सरकार ने क्या कहा?-",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "बांग्लादेश: शेख हसीना की वापसी 25 से 27 दिसंबर के बीच; आवामी लीग के एलान पर पीएम तारिक की सरकार ने क्या कहा?",
-          "canonical_url": "https://www.amarujala.com/world/sheikh-hasina-to-return-bangladesh-between-december-25-and-27-what-did-tarique-government-say-on-announcement-2026-12-22",
-          "published_at": "2026-12-22T03:08:29Z",
-          "focus_summary": "बांग्लादेश: शेख हसीना की वापसी 25 से 27 दिसंबर के बीच; आवामी लीग के एलान पर पीएम तारिक की सरकार ने क्या कहा?- Sheikh Hasina to return Bangladesh between December 25 and 27 what did Tarique government say on announcement",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:25.235526Z"
-    },
-    {
       "event_id": "evt_67a637e870",
       "language": "hi",
       "section": "international",
@@ -1797,107 +3543,6 @@
       "updated_at": "2026-12-22T03:49:32.049849Z"
     },
     {
-      "event_id": "evt_5c9cb72741",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "स्पेसएक्स की बड़ी सफलता, स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा गया",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "स्पेसएक्स",
-        "स्टारशिप बूस्टर",
-        "लॉन्च टॉवर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "स्पेसएक्स ने एक बड़ी सफलता हासिल करते हुए स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ लिया है।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "स्पेसएक्स की बड़ी सफलता: स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा गया",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "स्पेसएक्स की बड़ी सफलता: स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़ा गया, क्या हैं इसके मायने?",
-          "canonical_url": "https://www.amarujala.com/world/spacex-achieve-milestone-super-heavy-booster-successfully-caught-in-launch-tower-boosting-reusability-effort-2026-12-22",
-          "published_at": "2026-12-22T03:27:14Z",
-          "focus_summary": "स्पेसएक्स द्वारा स्टारशिप बूस्टर को लॉन्च टॉवर में सफलतापूर्वक पकड़े जाने की उपलब्धि का विवरण।",
-          "unique_detail": "यह सफलता रीयूजबिलिटी प्रयासों को बढ़ावा देने की दिशा में एक बड़ा मील का पत्थर है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:38.319110Z"
-    },
-    {
-      "event_id": "evt_6d24cbb8df",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "क्यूबा तनाव: ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमेरिका",
-        "क्यूबा",
-        "तनाव",
-        "ग्वांतानामो",
-        "अतिरिक्त",
-        "सेना"
-      ],
-      "consensus_brief": [
-        {
-          "text": "क्यूबा तनाव: ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "क्यूबा तनाव: ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?. क्यूबा तनाव: ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "क्यूबा तनाव: ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?",
-          "canonical_url": "https://www.amarujala.com/world/us-plans-more-military-personnel-at-guantanamo-bay-amid-cuba-tensions-2026-12-22",
-          "published_at": "2026-12-22T03:25:11Z",
-          "focus_summary": "क्यूबा तनाव: ग्वांतानामो बे में अतिरिक्त सेना भेजेगा अमेरिका, क्या मादक पदार्थ विरोधी अभियान के तहत कार्रवाई?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:39.186394Z"
-    },
-    {
       "event_id": "evt_6abf252bc6",
       "language": "hi",
       "section": "international",
@@ -1947,654 +3592,32 @@
       "updated_at": "2026-12-22T03:49:40.233697Z"
     },
     {
-      "event_id": "evt_efb9cd096c",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "टारगेट किलिंग: कार धमाके में ईरानी अंतरिक्ष विज्ञानी की मौत, किस देश पर है हमले का शक?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ईरान",
-        "विज्ञान और तकनीक",
-        "टारगेट",
-        "किलिंग",
-        "कार",
-        "धमाके"
-      ],
-      "consensus_brief": [
-        {
-          "text": "टारगेट किलिंग: कार धमाके में ईरानी अंतरिक्ष विज्ञानी की मौत, हमले का शक इस्राइल पर iran nuclear scientist target killing in tehran allegation on israel",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "टारगेट किलिंग: कार धमाके में ईरानी अंतरिक्ष विज्ञानी की मौत, किस देश पर है हमले का शक?. टारगेट किलिंग: कार धमाके में ईरानी अंतरिक्ष विज्ञानी की मौत, हमले का शक इस्राइल पर iran nuclear scientist target killing in tehran a",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "टारगेट किलिंग: कार धमाके में ईरानी अंतरिक्ष विज्ञानी की मौत, किस देश पर है हमले का शक?",
-          "canonical_url": "https://www.amarujala.com/world/iran-nuclear-scientist-target-killing-in-tehran-allegation-on-israel-2026-12-22",
-          "published_at": "2026-12-21T23:45:52Z",
-          "focus_summary": "टारगेट किलिंग: कार धमाके में ईरानी अंतरिक्ष विज्ञानी की मौत, हमले का शक इस्राइल पर iran nuclear scientist target killing in tehran allegation on israel",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:43.618673Z"
-    },
-    {
-      "event_id": "evt_130a57280f",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "एलन मस्क एक्स की मुख्य फीड से लाइक, रिप्लाई और रीपोस्ट के आंकड़े हटाने की योजना बना रहे हैं",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "एलन मस्क",
-        "एक्स",
-        "सोशल मीडिया"
-      ],
-      "consensus_brief": [
-        {
-          "text": "एलन मस्क एक्स की मुख्य फीड से लाइक, रिप्लाई, कोट और रीपोस्ट के आंकड़े हटाने की योजना बना रहे हैं ताकि इंटरफेस को साफ-सुथरा बनाया जा सके।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "एलन मस्क एक्स की मुख्य फीड से लाइक, रिप्लाई, कोट और रीपोस्ट के आंकड़े हटाने की योजना बना रहे हैं।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "एक्स का बदलेगा अंदाज: फीड पर नहीं दिखेंगे लाइक, रिप्लाई और रीपोस्ट के आंकड़े, साफ-सुथरे इंटरफेस पर जोर",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/elon-musk-x-feed-remove-likes-replies-repost-counts-bill-ackman-x-money-2026-12-21",
-          "published_at": "2026-12-20T21:41:11Z",
-          "focus_summary": "एक्स (पूर्व में ट्विटर) के फीड इंटरफेस में बड़े बदलाव की तैयारी चल रही है, जिसके तहत एंगेजमेंट मेट्रिक्स को छिपाया जाएगा।",
-          "unique_detail": "फीड पर लाइक, रिप्लाई और रीपोस्ट के आंकड़े नहीं दिखेंगे।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:50:02.049281Z"
-    },
-    {
-      "event_id": "evt_db421bb92a",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "भारत बना चैटजीपीटी का सबसे बड़ा बाजार, अमेरिका को पीछे छोड़कर साप्ताहिक यूजर्स की संख्या हुई दोगुनी",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "अमेरिका",
-        "चैटजीपीटी",
-        "ओपनएआई",
-        "साप्ताहिक यूजर्स"
-      ],
-      "consensus_brief": [
-        {
-          "text": "सितंबर 2026 में भारत चैटजीपीटी का दुनिया का सबसे बड़ा बाजार बन गया है और इसने अमेरिका को पीछे छोड़ दिया है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "भारत सितंबर 2026 में चैटजीपीटी का दुनिया का सबसे बड़ा बाजार बन गया है।",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "जनवरी 2026 की तुलना में देश में साप्ताहिक यूजर्स की संख्या दोगुनी हो गई है तथा दुनियाभर में ओपनएआई के प्रोडक्ट्स के साप्ताहिक यूजर्स 1.2 अरब से अधिक हो गए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "जनवरी 2026 के मुकाबले देश में साप्ताहिक यूजर्स की संख्या दोगुनी हुई है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "चैटजीपीटी का सबसे बड़ा बाजार बना भारत: अमेरिका को छोड़ा पीछे, जानें हर हफ्ते कितने लोग करते है उपयोग?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/chatgpt-india-india-becomes-openais-biggest-market-surpasses-us-2026-12-21",
-          "published_at": "2026-12-20T23:35:50Z",
-          "focus_summary": "भारत का चैटजीपीटी का सबसे बड़ा बाजार बनना और यूजर्स की संख्या में वृद्धि।",
-          "unique_detail": "सितंबर 2026 में अमेरिका को पीछे छोड़ना और दुनियाभर में 1.2 अरब से अधिक साप्ताहिक यूजर्स होना।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:50.201804Z"
-    },
-    {
-      "event_id": "evt_06aa6c1353",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "रोलेक्स के सिस्टम पर हैकर्स का हमला, ग्राहकों का डेटा लीक होने की कंपनी ने की पुष्टि",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "रोलेक्स",
-        "हैकर्स",
-        "डेटा लीक",
-        "साइबर हमला"
-      ],
-      "consensus_brief": [
-        {
-          "text": "प्रसिद्ध कंपनी रोलेक्स के सिस्टम पर हैकर्स ने हमला किया है, जिससे ग्राहकों के नाम, फोन नंबर और पते जैसी संवेदनशील जानकारी लीक हो गई है। कंपनी ने इस डेटा चोरी की बात स्वीकार कर ली है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "रोलेक्स के सिस्टम पर हैकर्स का हमला: ग्राहकों का नाम, फोन नंबर और पता हुआ लीक; कंपनी ने मानी डेटा की चोरी.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "रोलेक्स के सिस्टम पर हैकर्स का हमला: ग्राहकों का नाम, फोन नंबर और पता हुआ लीक; कंपनी ने मानी डेटा की चोरी",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/rolex-australia-data-breach-hackers-access-internal-systems-customer-details-exposed-2026-12-21",
-          "published_at": "2026-12-20T23:07:45Z",
-          "focus_summary": "रोलेक्स के आंतरिक सिस्टम पर हैकरों द्वारा किए गए हमले और ग्राहकों का निजी डेटा लीक होने की घटना की जानकारी दी गई है।",
-          "unique_detail": "ग्राहकों के नाम, फोन नंबर और पते का लीक होना।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:52.716289Z"
-    },
-    {
-      "event_id": "evt_b923092984",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "राघव चड्ढा ने संसद में उठाया ओटीटी सब्सक्रिप्शन ट्रैप और फर्जी कॉपीराइट स्ट्राइक का मुद्दा",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "राघव चड्ढा",
-        "ओटीटी सब्सक्रिप्शन",
-        "कॉपीराइट स्ट्राइक"
-      ],
-      "consensus_brief": [
-        {
-          "text": "राघव चड्ढा ने ऑनलाइन सब्सक्रिप्शन और फर्जी कॉपीराइट स्ट्राइक के जरिए ग्राहकों व क्रिएटर्स को परेशान किए जाने का मुद्दा उठाया है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "राघव चड्ढा ने ऑनलाइन सब्सक्रिप्शन में ग्राहकों को फंसाने वाले तरीकों पर सवाल उठाए हैं।",
-              "verified": true
-            },
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "कंटेंट क्रिएटर्स को फर्जी कॉपीराइट स्ट्राइक भेजकर वसूली की कोशिश का आरोप लगाया।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "राघव चड्ढा ने उठाया ओटीटी सब्सक्रिप्शन ट्रैप का मुद्दा: फर्जी कॉपीराइट स्ट्राइक पर भी की कार्रवाई की मांग",
-          "canonical_url": "https://www.amarujala.com/technology/raghav-chadha-flags-subscription-traps-and-fake-copyright-strike-extortion-2026-12-21",
-          "published_at": "2026-12-20T22:24:33Z",
-          "focus_summary": "राघव चड्ढा द्वारा ओटीटी सब्सक्रिप्शन और फर्जी कॉपीराइट स्ट्राइक के खिलाफ आवाज उठाना।",
-          "unique_detail": "ऑटो-डेबिट की जगह ग्राहकों से दोबारा अनुमति लेने की मांग की गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:59.434124Z"
-    },
-    {
-      "event_id": "evt_c7355541bb",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "साल 2026 के सबसे महंगे स्मार्टफोन हुए लॉन्च, कीमत चार लाख रुपये के पार पहुंची",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "स्मार्टफोन",
-        "एपल",
-        "गूगल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "वर्ष 2026 में लॉन्च होने वाले सबसे महंगे स्मार्टफोन्स की कीमतें चार लाख रुपये से अधिक हो गई हैं, जिसमें एपल और गूगल जैसे बड़े ब्रांड शामिल हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "साल 2026 में लॉन्च हुए सबसे महंगे स्मार्टफोन: कीमत गई 4 लाख के पार, एपल से गूगल तक; देखें टॉप 9 फोन की लिस्ट.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "साल 2026 में लॉन्च हुए सबसे महंगे स्मार्टफोन: कीमत गई 4 लाख के पार, एपल से गूगल तक; देखें टॉप 9 फोन की लिस्ट",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/most-expensive-smartphones-india-2026-iphone-duo-price-hike-memory-chips-dram-nand-flas-2026-12-21",
-          "published_at": "2026-12-22T01:30:04Z",
-          "focus_summary": "साल 2026 में लॉन्च हुए सबसे महंगे स्मार्टफोन्स और उनकी कीमतों की जानकारी दी गई है।",
-          "unique_detail": "स्मार्टफोन की कीमत चार लाख रुपये के पार पहुंच गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:46.746851Z"
-    },
-    {
-      "event_id": "evt_66a490bdcc",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "एंथ्रोपिक ने क्लॉड 5.6 एआई मॉडल किया लॉन्च, कोडिंग और 3D मॉडलिंग में हुआ सुधार",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "एंथ्रोपिक",
-        "क्लॉड ओपस 5.6",
-        "एआई मॉडल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "एंथ्रोपिक कंपनी ने क्लॉड 5.6 मॉडल लॉन्च किया है, जिसके तहत ओपस और सोनेट मॉडल को अपग्रेड किया गया है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "एंथ्रोपिक ने क्लॉड 5.6 मॉडल लॉन्च किया। ओपस और सोनेट मॉडल भी अपग्रेड हुए।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "क्लॉड ओपस 5.6 लॉन्च: कोडिंग से लेकर 3D मॉडलिंग तक बेहतर हुए एआई मॉडल्स, सुरक्षा के लिए क्या हुए नए इंतजाम?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/anthropic-launches-claude-5-6-with-better-coding-3d-modeling-stronger-ai-safety-features-2026-12-22",
-          "published_at": "2026-12-22T03:27:32Z",
-          "focus_summary": "एंथ्रोपिक द्वारा क्लॉड 5.6 एआई मॉडल के लॉन्च और इसके फीचर्स की जानकारी।",
-          "unique_detail": "तीन जनवरी तक दोगुना इस्तेमाल किया जा सकेगा।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:44.906033Z"
-    },
-    {
-      "event_id": "evt_5e56ab24bf",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "नेशनल शूटिंग चैंपियनशिप में हरियाणा के निशानेबाजों का शानदार प्रदर्शन, तीनों गोल्ड मेडल जीते",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "नेशनल शूटिंग चैंपियनशिप",
-        "हरियाणा",
-        "गोल्ड मेडल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "हरियाणा के निशानेबाजों ने 69वीं नेशनल शूटिंग चैंपियनशिप की पुरुषों की 10 मीटर एयर पिस्टल स्पर्धा के सीनियर, जूनियर और यूथ तीनों वर्गों में गोल्ड मेडल हासिल किए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "नेशनल शूटिंग चैंपियनशिप: हरियाणा के निशानेबाजों का जलवा, 10 मीटर एयर पिस्टल में तीनों गोल्ड मेडल जीते.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "नेशनल शूटिंग चैंपियनशिप: हरियाणा के निशानेबाजों का जलवा, 10 मीटर एयर पिस्टल में तीनों गोल्ड मेडल जीते",
-          "canonical_url": "https://www.amarujala.com/sports/national-shooting-c-ship-sarabjot-narwal-mann-sweep-10m-air-pistol-gold-for-haryana-news-in-hindi-2026-12-20",
-          "published_at": "2026-12-20T04:21:47Z",
-          "focus_summary": "हरियाणा के निशानेबाजों ने 69वीं नेशनल शूटिंग चैंपियनशिप में बेहतरीन प्रदर्शन करते हुए 10 मीटर एयर पिस्टल स्पर्धा के तीनों वर्गों में स्वर्ण पदक जीते।",
-          "unique_detail": "सीनियर, जूनियर और यूथ तीनों वर्गों में गोल्ड मेडल जीते गए।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:04.431690Z"
-    },
-    {
-      "event_id": "evt_703d54cf2c",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "badminton",
-      "headline": "बैडमिंटन कोर्ट पर इंसान और एआई रोबोट के बीच अनोखा मुकाबला, वर्ल्ड चैंपियन शि युकी ने पलटी बाजी",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बैडमिंटन कोर्ट",
-        "शि युकी",
-        "एआई रोबोट",
-        "वर्ल्ड चैंपियन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बैडमिंटन कोर्ट पर पहली बार इंसान और एआई रोबोट के बीच मुकाबला हुआ, जिसमें वर्ल्ड चैंपियन शि युकी पहला सेट हारने के बाद अपनी बाजी पलटने में सफल रहे।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "बैडमिंटन कोर्ट पर पहली बार इंसान और AI रोबोट के बीच ऐसी जंग देखने को मिली, जिसने सबको हैरान कर दिया।",
-              "verified": true
-            },
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "वर्ल्ड चैंपियन शि युकी पहला गेम 4-21 से बुरी तरह हार गए।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "बैडमिंटन कोर्ट पर इंसान vs रोबोट: वर्ल्ड चैंपियन युकी के भी छूटे पसीने, पहला सेट हारने के बाद कैसे पलटी बाजी?",
-          "canonical_url": "https://www.amarujala.com/sports/badminton/world-badminton-champion-shi-yuqi-narrowly-outlasts-ai-robot-in-thrilling-real-world-showdown-2026-12-21",
-          "published_at": "2026-12-21T06:44:20Z",
-          "focus_summary": "बैडमिंटन कोर्ट पर वर्ल्ड चैंपियन शि युकी और एक चार पहियों वाले एआई रोबोट के बीच मुकाबला हुआ, जिसमें शुरुआती सेट हारने के बाद युकी ने वापसी की।",
-          "unique_detail": "वर्ल्ड चैंपियन शि युकी पहला गेम 4-21 से हार गए थे और चार पहियों वाले रोबोट ने उन्हें कड़ी टक्कर दी।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:48:56.097644Z"
-    },
-    {
-      "event_id": "evt_837d7c016b",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "केरल के पूर्व खेल मंत्री अब्दुरहीमन को राहत: हाईकोर्ट से गिरफ्तारी पर लगी अंतरिम रोक, मेसी से जुड़ा है मामला",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "केरल",
-        "पूर्व",
-        "खेल",
-        "मंत्री",
-        "अब्दुरहीमन",
-        "राहत"
-      ],
-      "consensus_brief": [
-        {
-          "text": "केरल के पूर्व खेल मंत्री वी. अब्दुरहीमन को हाईकोर्ट से राहत मिली है। केरल हाईकोर्ट ने लियोनल मेसी के इवेंट से जुड़े मामले में अब्दुरहीमन की गिरफ्तारी पर रोक लगाई है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "केरल के पूर्व खेल मंत्री अब्दुरहीमन को राहत: हाईकोर्ट से गिरफ्तारी पर लगी अंतरिम रोक, मेसी से जुड़ा है मामला. केरल के पूर्व खेल मंत्री वी. अब्दुरहीमन को हाईकोर्ट से राहत मिली है। केरल हाईकोर्ट ने लियोनल मेसी के इवेंट से",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "केरल के पूर्व खेल मंत्री अब्दुरहीमन को राहत: हाईकोर्ट से गिरफ्तारी पर लगी अंतरिम रोक, मेसी से जुड़ा है मामला",
-          "canonical_url": "https://www.amarujala.com/sports/kerala-hc-directs-sit-not-to-arrest-ex-sports-minister-v-abdurahiman-in-case-related-to-lionel-messi-event-2026-12-21",
-          "published_at": "2026-12-20T21:14:09Z",
-          "focus_summary": "केरल के पूर्व खेल मंत्री वी. अब्दुरहीमन को हाईकोर्ट से राहत मिली है। केरल हाईकोर्ट ने लियोनल मेसी के इवेंट से जुड़े मामले में अब्दुरहीमन की गिरफ्तारी पर रोक लगाई है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:48:51.902143Z"
-    },
-    {
-      "event_id": "evt_2dce19f431",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "विश्व शतरंज चैंपियनशिप के बाद डी गुकेश और कॉराचोन्यी कॉतॉ की सोशल मीडिया तस्वीरों पर डेटिंग की चर्चाएं",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "डी गुकेश",
-        "कॉराचोन्यी कॉतॉ",
-        "विश्व शतरंज चैंपियनशिप",
-        "सोशल मीडिया"
-      ],
-      "consensus_brief": [
-        {
-          "text": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारतीय ग्रैंडमास्टर डी गुकेश अपनी इंस्टाग्राम पोस्ट और कॉराचोन्यी कॉतॉ के साथ तस्वीरों के कारण सोशल मीडिया पर चर्चा और डेटिंग की खबरों में आ गए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "विश्व शतरंज चैंपियनशिप का खिताब गंवाने के बाद भारत के युवा ग्रैंडमास्टर डी गुकेश अपनी एक इंस्टाग्राम पोस्ट को लेकर चर्चा में आ गए हैं।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "कौन हैं कॉराचोन्यी कॉतॉ?: गुकेश के साथ तस्वीरों ने इंटरनेट पर मचाई सनसनी, सोशल मीडिया पर छिड़ी डेटिंग की चर्चा",
-          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/who-is-kata-karacsonyi-hungarian-chess-star-seen-with-d-gukesh-in-viral-instagram-post-dating-rumors-2026-12-18",
-          "published_at": "2026-12-18T03:41:29Z",
-          "focus_summary": "डी गुकेश की इंस्टाग्राम पोस्ट और कॉराचोन्यी कॉतॉ के साथ वायरल तस्वीरों पर चर्चा।",
-          "unique_detail": "इंटरनेट पर तस्वीरों ने सनसनी मचाई है और डेटिंग की चर्चा छिड़ी है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:48:13.410916Z"
-    },
-    {
-      "event_id": "evt_f300c7d5cd",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "tennis",
-      "headline": "टेनिस स्टार महेश भूपति ने लारा दत्ता के साथ अपनी प्रेम कहानी और पहली पत्नी से तलाक पर किया खुलासा",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "महेश भूपति",
-        "लारा दत्ता",
-        "टेनिस स्टार",
-        "प्रेम कहानी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "टेनिस स्टार महेश भूपति ने लारा दत्ता के साथ अपनी प्रेम कहानी के शुरू होने और अपनी पहली पत्नी से तलाक के बारे में खुलकर बात की है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "कैसे शुरू हुई थी महेश भूपति और लारा दत्ता की लव स्टोरी?: टेनिस स्टार का खुलासा, पहली पत्नी से तलाक पर भी बोले",
-          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/mahesh-bhupathi-reveals-how-romance-with-lara-dutta-began-during-first-divorce-2026-12-18",
-          "published_at": "2026-12-17T22:26:46Z",
-          "focus_summary": "महेश भूपति ने लारा दत्ता के साथ प्रेम प्रसंग और पहली पत्नी से हुए तलाक के संबंध में खुलासे किए हैं।",
-          "unique_detail": "टेनिस स्टार ने खुद इस बात का खुलासा किया है कि उनकी और लारा दत्ता की लव स्टोरी कैसे शुरू हुई थी।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:09.070330Z"
-    },
-    {
-      "event_id": "evt_ad80b7a242",
+      "event_id": "evt_7e142bd599",
       "language": "hi",
       "section": "national",
       "sport_tag": null,
-      "headline": "लंदन में बलात्कार के आरोपों के बाद दो सऊदी राजनयिक देश छोड़कर भागे",
+      "headline": "इंग्लैंड में ग्रूमिंग गैंग के पीड़ितों को अपनी क़ब्र खोदने के लिए मजबूर किया गया था, इन्क्वायरी में सामने आई बात",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "सऊदी राजनयिक",
-        "लंदन",
-        "बलात्कार आरोप",
-        "सऊदी अरब",
-        "ब्रिटेन"
+        "इंग्लैंड",
+        "ग्रूमिंग",
+        "गैंग",
+        "पीड़ितों",
+        "क़ब्र",
+        "खोदने"
       ],
       "consensus_brief": [
         {
-          "text": "लंदन में दो महिलाओं द्वारा बलात्कार के आरोप लगाए जाने के बाद दो सऊदी राजनयिक ब्रिटेन छोड़कर फरार हो गए हैं, जिसके बाद ब्रिटेन ने सऊदी अरब को चेतावनी दी है।",
+          "text": "रॉदरहैम में बच्चों के यौन शोषण के मामलों को उजागर करने में मदद करने वाली जेन सीनियर ने राष्ट्रीय जांच आयोग के सामने गवाही दी है. सीनियर ने बताया कि जिन 427 कथित अपराधियों के बारे में जानकारी दी गई थी, उनमें से 80 फ़ीसदी पाकिस्तानी मूल के पुरुष थे.",
           "supporting_source_ids": [
             "bbc_hindi"
           ],
           "quotes": [
             {
               "source_id": "bbc_hindi",
-              "verbatim_quote": "लंदन में बलात्कार के आरोपों के बाद दो सऊदी राजनयिक देश छोड़कर भागे, सऊदी अरब को ब्रिटेन की चेतावनी",
+              "verbatim_quote": "इंग्लैंड में ग्रूमिंग गैंग के पीड़ितों को अपनी क़ब्र खोदने के लिए मजबूर किया गया था, इन्क्वायरी में सामने आई बात. रॉदरहैम में बच्चों के यौन शोषण के मामलों को उजागर करने में मदद करने वाली जेन सीनियर ने राष्ट्रीय जांच आयोग",
               "verified": true
             }
           ]
@@ -2607,18 +3630,18 @@
           "source_id": "bbc_hindi",
           "source_name": "BBC News Hindi",
           "language": "hi",
-          "article_title": "लंदन में बलात्कार के आरोपों के बाद दो सऊदी राजनयिक देश छोड़कर भागे, सऊदी अरब को ब्रिटेन की चेतावनी",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cwm22n00z37eo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-21T14:35:18Z",
-          "focus_summary": "लंदन में बलात्कार के आरोपी दो सऊदी राजनयिकों के देश छोड़कर भागने और ब्रिटेन द्वारा सऊदी अरब को दी गई चेतावनी का विवरण।",
-          "unique_detail": "द सन अखबार की रिपोर्ट के अनुसार दो महिलाओं ने बलात्कार का आरोप लगाया था।",
+          "article_title": "इंग्लैंड में ग्रूमिंग गैंग के पीड़ितों को अपनी क़ब्र खोदने के लिए मजबूर किया गया था, इन्क्वायरी में सामने आई बात",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cw1ll59yl9veo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T02:01:48Z",
+          "focus_summary": "रॉदरहैम में बच्चों के यौन शोषण के मामलों को उजागर करने में मदद करने वाली जेन सीनियर ने राष्ट्रीय जांच आयोग के सामने गवाही दी है. सीनियर ने बताया कि जिन 427 कथित अपराधियों के बारे में जानकारी दी गई थी, उनमें से 80 फ़ीसदी पाकिस्तानी मूल के पुरुष थे.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:48:39.049590Z"
+      "updated_at": "2026-12-22T03:48:28.594295Z"
     },
     {
       "event_id": "evt_a24df69575",
@@ -2706,610 +3729,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-22T03:48:06.685388Z"
-    },
-    {
-      "event_id": "evt_7e142bd599",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "इंग्लैंड में ग्रूमिंग गैंग के पीड़ितों को अपनी क़ब्र खोदने के लिए मजबूर किया गया था, इन्क्वायरी में सामने आई बात",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "इंग्लैंड",
-        "ग्रूमिंग",
-        "गैंग",
-        "पीड़ितों",
-        "क़ब्र",
-        "खोदने"
-      ],
-      "consensus_brief": [
-        {
-          "text": "रॉदरहैम में बच्चों के यौन शोषण के मामलों को उजागर करने में मदद करने वाली जेन सीनियर ने राष्ट्रीय जांच आयोग के सामने गवाही दी है. सीनियर ने बताया कि जिन 427 कथित अपराधियों के बारे में जानकारी दी गई थी, उनमें से 80 फ़ीसदी पाकिस्तानी मूल के पुरुष थे.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "इंग्लैंड में ग्रूमिंग गैंग के पीड़ितों को अपनी क़ब्र खोदने के लिए मजबूर किया गया था, इन्क्वायरी में सामने आई बात. रॉदरहैम में बच्चों के यौन शोषण के मामलों को उजागर करने में मदद करने वाली जेन सीनियर ने राष्ट्रीय जांच आयोग",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "इंग्लैंड में ग्रूमिंग गैंग के पीड़ितों को अपनी क़ब्र खोदने के लिए मजबूर किया गया था, इन्क्वायरी में सामने आई बात",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cw1ll59yl9veo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T02:01:48Z",
-          "focus_summary": "रॉदरहैम में बच्चों के यौन शोषण के मामलों को उजागर करने में मदद करने वाली जेन सीनियर ने राष्ट्रीय जांच आयोग के सामने गवाही दी है. सीनियर ने बताया कि जिन 427 कथित अपराधियों के बारे में जानकारी दी गई थी, उनमें से 80 फ़ीसदी पाकिस्तानी मूल के पुरुष थे.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:48:28.594295Z"
-    },
-    {
-      "event_id": "evt_1f9cd900cd",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "बांग्लादेश: शेख़ हसीना का समर्थन करने पर गिरफ़्तार हुईं एक्ट्रेस माहिया माही कौन हैं?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बांग्लादेश",
-        "शेख़",
-        "हसीना",
-        "समर्थन",
-        "गिरफ़्तार",
-        "हुईं"
-      ],
-      "consensus_brief": [
-        {
-          "text": "पुलिस ने माहिया माही पर सोशल मीडिया के ज़रिए कथित तौर पर भड़काऊ बयान देने और क़ानून-व्यवस्था बिगाड़ने की कोशिश करने के आरोप लगाए हैं.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "बांग्लादेश: शेख़ हसीना का समर्थन करने पर गिरफ़्तार हुईं एक्ट्रेस माहिया माही कौन हैं?. पुलिस ने माहिया माही पर सोशल मीडिया के ज़रिए कथित तौर पर भड़काऊ बयान देने और क़ानून-व्यवस्था बिगाड़ने की कोशिश करने के आरोप लगाए हैं.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "बांग्लादेश: शेख़ हसीना का समर्थन करने पर गिरफ़्तार हुईं एक्ट्रेस माहिया माही कौन हैं?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cm04492qr47go?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-21T13:55:24Z",
-          "focus_summary": "पुलिस ने माहिया माही पर सोशल मीडिया के ज़रिए कथित तौर पर भड़काऊ बयान देने और क़ानून-व्यवस्था बिगाड़ने की कोशिश करने के आरोप लगाए हैं.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:48:32.520228Z"
-    },
-    {
-      "event_id": "evt_2699fe0a30",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "केरल का 'वीरप्पन': वन विभाग के लिए 35 साल तक चुनौती बना रहा शख़्स कैसे हुआ गिरफ़्तार?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "केरल",
-        "वीरप्पन",
-        "विभाग",
-        "चुनौती",
-        "बना",
-        "शख़्स"
-      ],
-      "consensus_brief": [
-        {
-          "text": "संतोष थॉमस को क्यों 'वीरप्पन' कहा जाता था? उसे कैसे घेरकर गिरफ़्तार किया गया? उनके बारे में स्थानीय लोगों ने क्या बताया?",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "केरल का 'वीरप्पन': वन विभाग के लिए 35 साल तक चुनौती बना रहा शख़्स कैसे हुआ गिरफ़्तार?. संतोष थॉमस को क्यों 'वीरप्पन' कहा जाता था? उसे कैसे घेरकर गिरफ़्तार किया गया? उनके बारे में स्थानीय लोगों ने क्या बताया?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "केरल का 'वीरप्पन': वन विभाग के लिए 35 साल तक चुनौती बना रहा शख़्स कैसे हुआ गिरफ़्तार?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/ck62245gd3j1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-21T12:17:44Z",
-          "focus_summary": "संतोष थॉमस को क्यों 'वीरप्पन' कहा जाता था? उसे कैसे घेरकर गिरफ़्तार किया गया? उनके बारे में स्थानीय लोगों ने क्या बताया?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:48:51.455025Z"
-    },
-    {
-      "event_id": "evt_c1462a83d4",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "बिग बॉस 20 के फिनाले के बाद गायक काजी तौकीर ने किया पहला सोशल मीडिया पोस्ट",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "काजी तौकीर",
-        "बिग बॉस",
-        "गायक",
-        "ट्रॉफी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बिग बॉस 20 के फिनाले के बाद गायक काजी तौकीर ने अपना पहला पोस्ट किया और दर्शकों को सपोर्ट के लिए धन्यवाद दिया।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "काजी तौकीर ने शो खत्म होने के बाद पहला पोस्ट किया।",
-              "verified": true
-            },
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "गायक ने पोस्ट के जरिए दर्शकों को उन्हें सपोर्ट करने के लिए शुक्रिया अदा किया।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "काजी तौकीर: 'मैं खुद ट्रॉफी हूं', बिग बॉस 20 फिनाले के बाद गायक ने किया पहला पोस्ट; फैंस को कहा शुक्रिया",
-          "canonical_url": "https://www.amarujala.com/entertainment/qazi-touqeer-bigg-boss-20-runner-up-share-first-post-after-finale-2026-12-21",
-          "published_at": "2026-12-21T05:26:06Z",
-          "focus_summary": "काजी तौकीर ने बिग बॉस 20 के फिनाले के बाद फैंस को शुक्रिया कहा और खुद को ट्रॉफी बताया।",
-          "unique_detail": "उन्होंने पोस्ट में यह कहा कि वह खुद एक ट्रॉफी हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:48:22.549680Z"
-    },
-    {
-      "event_id": "evt_abd7b1ab45",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "बिग बॉस में कश्मीर के कंटेस्टेंट की जीत को लेकर आसिम रियाज ने मेकर्स पर लगाए गंभीर आरोप",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "आसिम रियाज",
-        "बिग बॉस तेरह",
-        "सिद्धार्थ शुक्ला"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बिग बॉस तेरह के फाइनलिस्ट रहे आसिम रियाज ने शो के मेकर्स पर कश्मीर के कंटेस्टेंट्स को विजेता न बनाने का आरोप लगाया है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "बिग बॉस: कश्मीर के कंटेस्टेंट को क्यों विजेता नहीं बनाते मेकर्स? काजी की हार पर आसिम रियाज ने लगाए आरोप.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "बिग बॉस: कश्मीर के कंटेस्टेंट को क्यों विजेता नहीं बनाते मेकर्स? काजी की हार पर आसिम रियाज ने लगाए आरोप",
-          "canonical_url": "https://www.amarujala.com/entertainment/asim-riaz-blasts-on-bigg-boss-makers-over-qazi-defeat-says-they-use-j-k-youth-for-trp-2026-12-21",
-          "published_at": "2026-12-21T00:56:06Z",
-          "focus_summary": "आसिम रियाज ने बिग बॉस के मेकर्स पर कश्मीर के कंटेस्टेंट्स के साथ भेदभाव करने और उन्हें विजेता न बनाने का सवाल उठाया है।",
-          "unique_detail": "आसिम रियाज खुद 'बिग बॉस 13' के फर्स्ट रनर अप रह चुके हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:18.826511Z"
-    },
-    {
-      "event_id": "evt_7a992ac7a9",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "राजा भेरवानी का 55 वर्ष की आयु में कार्डियक अरेस्ट से निधन, सांताक्रूज श्मशान घाट में हुआ अंतिम संस्कार",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "राजा भेरवानी",
-        "नागिन फेम अभिनेता",
-        "सोहेल खान",
-        "कार्डियक अरेस्ट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अभिनेता राजा भेरवानी का 55 वर्ष की आयु में मुंबई में उनके घर पर कार्डियक अरेस्ट के कारण निधन हो गया है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "राजा भेरवानी: 'नागिन' फेम अभिनेता का 55 की उम्र में निधन, एक दिन पहले सोहेल खान की पार्टी में हुए थे शामिल.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "राजा भेरवानी: 'नागिन' फेम अभिनेता का 55 की उम्र में निधन, एक दिन पहले सोहेल खान की पार्टी में हुए थे शामिल",
-          "canonical_url": "https://www.amarujala.com/entertainment/raja-bherwani-dies-tujhe-meri-kasam-actor-at-the-age-of-55-due-to-cardiac-arrest-2026-12-21",
-          "published_at": "2026-12-21T03:44:26Z",
-          "focus_summary": "नागिन फेम अभिनेता राजा भेरवानी का 55 साल की उम्र में कार्डियक अरेस्ट से निधन।",
-          "unique_detail": "निधन से ठीक एक दिन पहले वह सोहेल खान की पार्टी में शामिल हुए थे और उनका अंतिम संस्कार सोमवार को सांताक्रूज श्मशान घाट में किया गया।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:13.760443Z"
-    },
-    {
-      "event_id": "evt_015d3b5120",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "बॉक्स ऑफिस पर मार्वल फिल्म एवेंजर्स डूम्सडे का जलवा बरकरार, ड्यून और रामायण के कलेक्शन ने बटोरी सुर्खियां",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बॉक्स ऑफिस",
-        "एवेंजर्स डूम्सडे",
-        "ड्यून पार्ट थ्री",
-        "रामायण"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मार्वल फिल्म 'एवेंजर्स डूम्सडे' का बॉक्स ऑफिस पर जलवा बरकरार है और यह जबरदस्त कमाई कर रही है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "मार्वल फिल्म 'एवेंजर्स डूम्सडे' ने बॉक्स ऑफिस पर धमाका कर दिया है।",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "थिएटर्स में 'ईठा', 'ड्यून पार्ट थ्री' और रणबीर कपूर की 'रामायण' भी अच्छा प्रदर्शन कर रही हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "वहीं थिएटर्स में फिल्म 'ईठा' और 'ड्यून पार्ट थ्री' भी बढ़िया कमाई कर रही है। इसके अलावा जानिए रणबीर कपूर की 'रामायण' का कैसा हाल है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "बॉक्स ऑफिस: 'डूम्सडे' का जलवा बरकरार, धीमी रफ्तार में कमा रही 'ड्यून'; 'ईठा' और 'रामायण' ने किया इतना कलेक्शन",
-          "canonical_url": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/avengers-doomsday-dominates-dune-3-slows-down-eetha-and-ramayana-box-office-collection-2026-12-22",
-          "published_at": "2026-12-22T02:46:32Z",
-          "focus_summary": "बॉक्स ऑफिस पर विभिन्न फिल्मों के कलेक्शन और उनके प्रदर्शन की जानकारी दी गई है।",
-          "unique_detail": "एवेंजर्स डूम्सडे के अलावा ईठा, ड्यून पार्ट थ्री और रणबीर कपूर की रामायण के बॉक्स ऑफिस कलेक्शन का जिक्र किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:48:16.621528Z"
-    },
-    {
-      "event_id": "evt_849add03f8",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "कॉफी विद करण के आगामी एपिसोड में नजर आएंगे फराह खान, समय रैना और तन्मय भट्ट",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कॉफी विद करण",
-        "फराह खान",
-        "समय रैना",
-        "तन्मय भट्ट",
-        "करण जौहर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "फिल्ममेकर फराह खान, स्टैंडअप कॉमेडियन समय रैना और यूट्यूबर तन्मय भट्ट करण जौहर के चैट शो 'कॉफी विद करण' के अगले एपिसोड में हिस्सा लेंगे।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "शो के अगले एपिसोड में फिल्ममेकर और कंटेंट क्रिएटर फराह खान नजर आएंगी। उनके साथ स्टैंडअप कॉमेडियन समय रैना और यूट्यूबर तन्मय भट्ट भी शो का हिस्सा बनेंगे।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "कॉफी विद करण: शो में लगेगा हंसी का तड़का, समय रैना और तन्मय संग पहुंचेंगी फराह; यह एक्ट्रेस भी बनेंगी हिस्सा",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/koffee-with-karan-9-farah-khan-samay-raina-malaika-arora-and-tanmay-bhat-join-karan-johar-2026-12-22",
-          "published_at": "2026-12-22T03:22:48Z",
-          "focus_summary": "करण जौहर के चैट शो 'कॉफी विद करण' के नए एपिसोड में मेहमानों के रूप में फराह खान, समय रैना और तन्मय भट्ट के शामिल होने की जानकारी दी गई है।",
-          "unique_detail": "शो में एक एक्ट्रेस के भी हिस्सा बनने की बात कही गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:11.852017Z"
-    },
-    {
-      "event_id": "evt_5477c3283d",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "सलमान खान: 'नेताओं की चमचागिरी में…', भाईजान पर भड़की 90 के दशक की यह अभिनेत्री; काजी तौकीर को लेकर कही यह बात",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "सलमान",
-        "खान",
-        "नेताओं",
-        "चमचागिरी",
-        "भाईजान",
-        "भड़की"
-      ],
-      "consensus_brief": [
-        {
-          "text": "फरहीन प्रभाकर को 90 के दशक की चर्चित अभिनेत्रियों में गिना जाता है। उन्हें साल 1992 में रिलीज हुई फिल्म 'जान तेरे नाम' से खास पहचान मिली थी। अब फरहीन, सलमान खान के उस बयान पर भड़कीं हैं, जो उन्होंने काजी को फिनाले के दौरान कहा था।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "सलमान खान: 'नेताओं की चमचागिरी में…', भाईजान पर भड़की 90 के दशक की यह अभिनेत्री; काजी तौकीर को लेकर कही यह बात. फरहीन प्रभाकर को 90 के दशक की चर्चित अभिनेत्रियों में गिना जाता है। उन्हें साल 1992 में रिलीज हुई फिल्म 'जान",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "सलमान खान: 'नेताओं की चमचागिरी में…', भाईजान पर भड़की 90 के दशक की यह अभिनेत्री; काजी तौकीर को लेकर कही यह बात",
-          "canonical_url": "https://www.amarujala.com/entertainment/farheen-prabhakar-slams-salman-khan-after-he-offering-songs-to-qazi-touqeer-bigg-boss-20-finale-2026-12-21",
-          "published_at": "2026-12-21T01:51:07Z",
-          "focus_summary": "फरहीन प्रभाकर को 90 के दशक की चर्चित अभिनेत्रियों में गिना जाता है। उन्हें साल 1992 में रिलीज हुई फिल्म 'जान तेरे नाम' से खास पहचान मिली थी। अब फरहीन, सलमान खान के उस बयान पर भड़कीं हैं, जो उन्होंने काजी को फिनाले के दौरान कहा था।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:17.598758Z"
-    },
-    {
-      "event_id": "evt_38c7bb3f22",
-      "language": "hi",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "क्या रूस अंतरिक्ष में परमाणु हथियार तैनात करने की तैयारी कर रहा है?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "रूस",
-        "युद्ध और शांति",
-        "विज्ञान और तकनीक",
-        "अंतरिक्ष",
-        "परमाणु",
-        "हथियार"
-      ],
-      "consensus_brief": [
-        {
-          "text": "रूस की ओर से परमाणु हथियार से लैस सैटेलाइट अंतरिक्ष में भेजे जाने की संभावना को लेकर जर्मन मीडिया की रिपोर्ट्स ने अंतरिक्ष में बढ़ती सैन्य प्रतिस्पर्धा को लेकर चिंताएं बढ़ा दी हैं.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "क्या रूस अंतरिक्ष में परमाणु हथियार तैनात करने की तैयारी कर रहा है?. रूस की ओर से परमाणु हथियार से लैस सैटेलाइट अंतरिक्ष में भेजे जाने की संभावना को लेकर जर्मन मीडिया की रिपोर्ट्स ने अंतरिक्ष में बढ़ती सैन्य प्रतिस्पर्धा",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "क्या रूस अंतरिक्ष में परमाणु हथियार तैनात करने की तैयारी कर रहा है?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cv1jjld66y0ro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-21T15:53:54Z",
-          "focus_summary": "रूस की ओर से परमाणु हथियार से लैस सैटेलाइट अंतरिक्ष में भेजे जाने की संभावना को लेकर जर्मन मीडिया की रिपोर्ट्स ने अंतरिक्ष में बढ़ती सैन्य प्रतिस्पर्धा को लेकर चिंताएं बढ़ा दी हैं.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T03:49:43.542532Z"
-    },
-    {
-      "event_id": "evt_8464ccf1c6",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "भारत सरकार ने इमिग्रेशन नियमों में किए बड़े बदलाव, विदेशी नागरिकों के प्रदर्शन और अवैध प्रवासियों को शरण देने पर लगाई रोक",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "इमिग्रेशन नियम",
-        "विदेशी नागरिक",
-        "गृह मंत्रालय",
-        "अवैध प्रवासी",
-        "ओवरसीज सिटीजन ऑफ इंडिया"
-      ],
-      "consensus_brief": [
-        {
-          "text": "केंद्र सरकार ने इमिग्रेशन नियमों में संशोधन करते हुए विदेशी नागरिकों और ओसीआई कार्डधारकों के भारत में विरोध प्रदर्शन, आंदोलन, धरना और हड़ताल में शामिल होने पर रोक लगा दी है।",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "केंद्र सरकार ने विदेशी नागरिकों के भारत में प्रदर्शन करने पर रोक लगा दी है।",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "नए नियमों के तहत अवैध प्रवासियों को नौकरी पर रखने और ठहरने की जगह देने पर भी प्रतिबंध लगा दिया गया है, जिसका उल्लंघन करने पर 50 हजार रुपये तक का जुर्माना हो सकता है।",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "अवैध प्रवासियों को काम पर रखने और उन्हें ठहरने की जगह देने पर भी रोक लगा दी गई है। इसका उल्लंघन करने पर ₹50 हजार का जुर्माना भी लग सकता है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "विदेशी नागरिकों के भारत में प्रदर्शन पर रोक, सरकार ने इमिग्रेशन नियमों में और क्या-क्या बदलाव किए",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmd66qqq629po?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T01:39:14Z",
-          "focus_summary": "विदेशी नागरिकों और ओसीआई कार्डधारकों के भारत में विरोध प्रदर्शनों और राजनीतिक गतिविधियों में हिस्सा लेने पर प्रतिबंध लगाए जाने की जानकारी दी गई है।",
-          "unique_detail": "ग़ैर-क़ानूनी सभाओं में शामिल होने पर रोक का विशेष रूप से उल्लेख किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "विदेशी नागरिकों के भारत में प्रदर्शन पर रोक:अवैध प्रवासियों को नौकरी-घर देने पर ₹50 हजार जुर्माना, सरकार ने इमिग्रेशन नियमों में बदलाव किया",
-          "canonical_url": "https://www.bhaskar.com/national/news/india-immigration-rules-oci-cardholders-protest-ban-fine-update-140058603.html",
-          "published_at": "2026-12-21T17:21:52Z",
-          "focus_summary": "इमिग्रेशन एंड फॉरेनर्स ऑर्डर, 2025 में हुए संशोधनों और अवैध प्रवासियों को नौकरी व घर देने पर 50 हजार रुपये जुर्माने का प्रावधान बताया गया है।",
-          "unique_detail": "अमेरिकी नागरिक और ओसीआई कार्डधारक अभिनेता इमरान खान के प्रदर्शन में शामिल होने और बॉम्बे हाईकोर्ट के मामले का विस्तृत संदर्भ दिया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T02:03:23.093230Z"
     },
     {
       "event_id": "evt_7f782c7189",
@@ -3414,56 +3833,6 @@
       "updated_at": "2026-12-22T02:06:23.134313Z"
     },
     {
-      "event_id": "evt_b64c5746ec",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "ट्रंप प्रशासन ने चीन का समर्थन और अमेरिका को बदनाम करने के आरोप में नौ अधिकारियों पर की कार्रवाई",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ट्रंप प्रशासन",
-        "अमेरिका",
-        "चीन",
-        "नौ अधिकारी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "ट्रंप प्रशासन ने चीन का समर्थन करने और अमेरिका को बदनाम करने के आरोप में नौ अधिकारियों के खिलाफ कार्रवाई की है।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "यूएसए: चीन का समर्थन और अमेरिका को बदनाम करने का आरोप, नौ अधिकारियों पर ट्रंप प्रशासन ने क्या कार्रवाई की?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "यूएसए: चीन का समर्थन और अमेरिका को बदनाम करने का आरोप, नौ अधिकारियों पर ट्रंप प्रशासन ने क्या कार्रवाई की?",
-          "canonical_url": "https://www.amarujala.com/world/us-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests-2026-12-22",
-          "published_at": "2026-12-21T20:26:31Z",
-          "focus_summary": "ट्रंप प्रशासन द्वारा नौ अधिकारियों पर चीन का समर्थन करने और अमेरिका को बदनाम करने के आरोप में कार्रवाई की गई।",
-          "unique_detail": "कार्रवाई का शिकार होने वाले अधिकारियों की कुल संख्या नौ है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T02:06:30.404186Z"
-    },
-    {
       "event_id": "evt_9027a88cb4",
       "language": "hi",
       "section": "sports",
@@ -3559,56 +3928,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-21T15:48:26.840694Z"
-    },
-    {
-      "event_id": "evt_66ba9f4cdc",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "बांग्लादेश में सैन्य अधिकारियों को मिले मजिस्ट्रेटी अधिकार, गृह मंत्री ने हसीना की वापसी पर दिया बयान",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बांग्लादेश",
-        "गृह मंत्री",
-        "सैन्य अधिकारी",
-        "मजिस्ट्रेटी अधिकार"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बांग्लादेश के सैन्य अधिकारियों को मजिस्ट्रेटी अधिकार प्रदान किए गए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "बांग्लादेश के सैन्य अफसरों को मजिस्ट्रेटी अधिकार",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "बांग्लादेश के सैन्य अफसरों को मजिस्ट्रेटी अधिकार: गृह मंत्री बोले- हसीना की वापसी संबंधी टिप्पणी पर गंभीर नहीं",
-          "canonical_url": "https://www.amarujala.com/world/bangladesh-military-officers-magisterial-powers-home-minister-says-not-serious-on-remarks-over-hasina-return-2026-12-21",
-          "published_at": "2026-12-21T07:20:01Z",
-          "focus_summary": "बांग्लादेश में सेना को मजिस्ट्रेटी अधिकार दिए जाने और गृह मंत्री के हसीना की वापसी वाले बयान पर प्रतिक्रिया।",
-          "unique_detail": "गृह मंत्री ने हसीना की वापसी संबंधी टिप्पणी को गंभीर नहीं माना है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T02:06:49.596799Z"
     },
     {
       "event_id": "evt_d92573585d",
@@ -3998,32 +4317,35 @@
       "updated_at": "2026-12-21T09:47:25.121863Z"
     },
     {
-      "event_id": "evt_19f63f85ce",
+      "event_id": "evt_c1462a83d4",
       "language": "hi",
-      "section": "international",
+      "section": "entertainment",
       "sport_tag": null,
-      "headline": "दुबई: केरलम के दंपती की मौत से मचा हड़कंप, सात साल पुराने रिश्ते का दर्दनाक अंत; किस हाल में मिले दोनों के शव?",
-      "status_flag": "DEVELOPING",
+      "headline": "बिग बॉस 20 के फिनाले के बाद गायक काजी तौकीर ने किया पहला सोशल मीडिया पोस्ट",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "दुबई",
-        "केरलम",
-        "दंपती",
-        "मौत",
-        "मचा",
-        "हड़कंप"
+        "काजी तौकीर",
+        "बिग बॉस",
+        "गायक",
+        "ट्रॉफी"
       ],
       "consensus_brief": [
         {
-          "text": "दुबई: केरलम के दंपती की मौत से मचा हड़कंप, सात साल पुराने रिश्ते का दर्दनाक अंत; किस हाल में मिले दोनों के शव? Keralam Couple Found Dead in Dubai Residence; Husband Suspected of Murder-Suicide",
+          "text": "बिग बॉस 20 के फिनाले के बाद गायक काजी तौकीर ने अपना पहला पोस्ट किया और दर्शकों को सपोर्ट के लिए धन्यवाद दिया।",
           "supporting_source_ids": [
-            "amar_ujala_world_hi"
+            "amar_ujala_ent_hi"
           ],
           "quotes": [
             {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "दुबई: केरलम के दंपती की मौत से मचा हड़कंप, सात साल पुराने रिश्ते का दर्दनाक अंत; किस हाल में मिले दोनों के शव?. दुबई: केरलम के दंपती की मौत से मचा हड़कंप, सात साल पुराने रिश्ते का दर्दनाक अंत; किस हाल में मिले दोनों के श",
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "काजी तौकीर ने शो खत्म होने के बाद पहला पोस्ट किया।",
+              "verified": true
+            },
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "गायक ने पोस्ट के जरिए दर्शकों को उन्हें सपोर्ट करने के लिए शुक्रिया अदा किया।",
               "verified": true
             }
           ]
@@ -4033,21 +4355,21 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
           "language": "hi",
-          "article_title": "दुबई: केरलम के दंपती की मौत से मचा हड़कंप, सात साल पुराने रिश्ते का दर्दनाक अंत; किस हाल में मिले दोनों के शव?",
-          "canonical_url": "https://www.amarujala.com/world/keralam-couple-found-dead-in-dubai-residence-husband-suspected-of-murder-suicide-2026-12-21",
-          "published_at": "2026-12-21T05:30:36Z",
-          "focus_summary": "दुबई: केरलम के दंपती की मौत से मचा हड़कंप, सात साल पुराने रिश्ते का दर्दनाक अंत; किस हाल में मिले दोनों के शव? Keralam Couple Found Dead in Dubai Residence; Husband Suspected of Murder-Suicide",
-          "unique_detail": null,
+          "article_title": "काजी तौकीर: 'मैं खुद ट्रॉफी हूं', बिग बॉस 20 फिनाले के बाद गायक ने किया पहला पोस्ट; फैंस को कहा शुक्रिया",
+          "canonical_url": "https://www.amarujala.com/entertainment/qazi-touqeer-bigg-boss-20-runner-up-share-first-post-after-finale-2026-12-21",
+          "published_at": "2026-12-21T05:26:06Z",
+          "focus_summary": "काजी तौकीर ने बिग बॉस 20 के फिनाले के बाद फैंस को शुक्रिया कहा और खुद को ट्रॉफी बताया।",
+          "unique_detail": "उन्होंने पोस्ट में यह कहा कि वह खुद एक ट्रॉफी हैं।",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-21T17:45:55.775182Z"
+      "updated_at": "2026-12-22T03:48:22.549680Z"
     },
     {
       "event_id": "evt_e1d291ce7b",
@@ -4274,55 +4596,6 @@
       "updated_at": "2026-12-21T09:47:25.249182Z"
     },
     {
-      "event_id": "evt_25f907822f",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "माधुरी दीक्षित ने बेटे आरिन की गर्लफ्रेंड के साथ मनाया क्रिसमस, सेलिब्रेशन की तस्वीरें सोशल मीडिया पर वायरल",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "माधुरी दीक्षित",
-        "क्रिसमस सेलिब्रेशन",
-        "मनीष मल्होत्रा"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अभिनेत्री माधुरी दीक्षित ने अपने बेटे आरिन की गर्लफ्रेंड खुशी के साथ क्रिसमस का त्योहार मनाया है, जिसकी तस्वीरें सोशल मीडिया पर वायरल हो रही हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "माधुरी दीक्षित: बेटे आरिन की गर्लफ्रेंड संग अभिनेत्री ने मनाया क्रिसमस, सेलिब्रेशन की तस्वीरें हुईं वायरल.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "माधुरी दीक्षित: बेटे आरिन की गर्लफ्रेंड संग अभिनेत्री ने मनाया क्रिसमस, सेलिब्रेशन की तस्वीरें हुईं वायरल",
-          "canonical_url": "https://www.amarujala.com/entertainment/madhuri-dixit-share-christmas-celebration-with-family-poses-son-arin-rumoured-girlfriend-2026-12-21",
-          "published_at": "2026-12-21T03:04:35Z",
-          "focus_summary": "माधुरी दीक्षित द्वारा बेटे आरिन की गर्लफ्रेंड खुशी के साथ क्रिसमस मनाने और तस्वीरें साझा करने की खबर।",
-          "unique_detail": "आरिन इससे पहले खुशी के साथ डिजाइनर मनीष मल्होत्रा की पार्टी में भी नजर आए थे।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T00:49:43.067447Z"
-    },
-    {
       "event_id": "evt_e379554946",
       "language": "hi",
       "section": "war_peace",
@@ -4373,58 +4646,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-21T17:45:41.571456Z"
-    },
-    {
-      "event_id": "evt_e827662bf6",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "सलमान खान: 'नेताओं की चमचागिरी में…', भाईजान पर भड़की 90 के दशक की यह अभिनेत्री; काजी तौकीर को लेकर कही यह बात",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "सलमान",
-        "काजी",
-        "तौकीर",
-        "खान",
-        "नेताओं",
-        "चमचागिरी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "फरहीन प्रभाकर को 90 के दशक की चर्चित अभिनेत्रियों में गिना जाता है। उन्हें साल 1992 में रिलीज हुई फिल्म 'जान तेरे नाम' से खास पहचान मिली थी। अब फरहीन, सलमान खान के उस बयान पर भड़कीं हैं, जो उन्होंने काजी को फिनाले के दौरान कहा था।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "सलमान खान: 'नेताओं की चमचागिरी में…', भाईजान पर भड़की 90 के दशक की यह अभिनेत्री; काजी तौकीर को लेकर कही यह बात. फरहीन प्रभाकर को 90 के दशक की चर्चित अभिनेत्रियों में गिना जाता है। उन्हें साल 1992 में रिलीज हुई फिल्म 'जान",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "सलमान खान: 'नेताओं की चमचागिरी में…', भाईजान पर भड़की 90 के दशक की यह अभिनेत्री; काजी तौकीर को लेकर कही यह बात",
-          "canonical_url": "https://www.amarujala.com/entertainment/farheen-prabhakar-slams-salman-khan-after-he-offering-songs-to-qazi-touqeer-bigg-boss-20-finale-2026-12-21",
-          "published_at": "2026-12-21T01:51:07Z",
-          "focus_summary": "फरहीन प्रभाकर को 90 के दशक की चर्चित अभिनेत्रियों में गिना जाता है। उन्हें साल 1992 में रिलीज हुई फिल्म 'जान तेरे नाम' से खास पहचान मिली थी। अब फरहीन, सलमान खान के उस बयान पर भड़कीं हैं, जो उन्होंने काजी को फिनाले के दौरान कहा था।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T02:04:02.229112Z"
     },
     {
       "event_id": "evt_765abe58a3",
@@ -4657,6 +4878,56 @@
       "updated_at": "2026-12-21T06:47:33.591809Z"
     },
     {
+      "event_id": "evt_06aa6c1353",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "रोलेक्स के सिस्टम पर हैकर्स का हमला, ग्राहकों का डेटा लीक होने की कंपनी ने की पुष्टि",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "रोलेक्स",
+        "हैकर्स",
+        "डेटा लीक",
+        "साइबर हमला"
+      ],
+      "consensus_brief": [
+        {
+          "text": "प्रसिद्ध कंपनी रोलेक्स के सिस्टम पर हैकर्स ने हमला किया है, जिससे ग्राहकों के नाम, फोन नंबर और पते जैसी संवेदनशील जानकारी लीक हो गई है। कंपनी ने इस डेटा चोरी की बात स्वीकार कर ली है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "रोलेक्स के सिस्टम पर हैकर्स का हमला: ग्राहकों का नाम, फोन नंबर और पता हुआ लीक; कंपनी ने मानी डेटा की चोरी.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "रोलेक्स के सिस्टम पर हैकर्स का हमला: ग्राहकों का नाम, फोन नंबर और पता हुआ लीक; कंपनी ने मानी डेटा की चोरी",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/rolex-australia-data-breach-hackers-access-internal-systems-customer-details-exposed-2026-12-21",
+          "published_at": "2026-12-20T23:07:45Z",
+          "focus_summary": "रोलेक्स के आंतरिक सिस्टम पर हैकरों द्वारा किए गए हमले और ग्राहकों का निजी डेटा लीक होने की घटना की जानकारी दी गई है।",
+          "unique_detail": "ग्राहकों के नाम, फोन नंबर और पते का लीक होना।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-22T03:49:52.716289Z"
+    },
+    {
       "event_id": "evt_9a567acaa6",
       "language": "hi",
       "section": "sci_tech",
@@ -4862,82 +5133,32 @@
       "updated_at": "2026-12-21T04:53:26.548135Z"
     },
     {
-      "event_id": "evt_771627da0c",
+      "event_id": "evt_837d7c016b",
       "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "कलरओएस 17 अपडेट: वनप्लस 12आर समेत सात फोन और टैबलेट के लिए जारी हुआ नया सॉफ्टवेयर",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कलरओएस 17",
-        "वनप्लस 12आर",
-        "एंड्रॉयड अपडेट",
-        "अमर उजाला"
-      ],
-      "consensus_brief": [
-        {
-          "text": "वनप्लस 12आर समेत सात फोन और टैबलेट में एंड्रॉयड 17 पर आधारित कलरओएस 17 अपडेट मिलना शुरू हो गया है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "कलरओएस 17: वनप्लस 12आर समेत इन 7 फोन और टैबलेट में मिलने लगा एंड्रॉयड 17 अपडेट, क्या हैं नए फीचर्स?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "कलरओएस 17: वनप्लस 12आर समेत इन 7 फोन और टैबलेट में मिलने लगा एंड्रॉयड 17 अपडेट, क्या हैं नए फीचर्स?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/coloros-17-december-2026-rollout-oneplus-12r-nord-5-oneplus-11-oxygenos-update-details-2026-12-21",
-          "published_at": "2026-12-20T20:24:40Z",
-          "focus_summary": "वनप्लस 12आर को सबसे पहले एंड्रॉयड 17 आधारित कलरओएस 17 अपडेट मिलने की जानकारी दी गई है।",
-          "unique_detail": "कुल 7 फोन और टैबलेट में यह अपडेट रोलआउट किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T02:06:21.684435Z"
-    },
-    {
-      "event_id": "evt_606f6a6f35",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "एंथ्रोपिक के खिलाफ शुरू हुआ डीक्लॉड अभियान: एआई रिसर्च पर रोक से नाराज हुए डेवलपर्स, आखिर क्यों हो रहा विरोध?",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "केरल के पूर्व खेल मंत्री अब्दुरहीमन को राहत: हाईकोर्ट से गिरफ्तारी पर लगी अंतरिम रोक, मेसी से जुड़ा है मामला",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "एंथ्रोपिक",
-        "खिलाफ",
-        "शुरू",
-        "हुआ",
-        "डीक्लॉड",
-        "अभियान"
+        "केरल",
+        "पूर्व",
+        "खेल",
+        "मंत्री",
+        "अब्दुरहीमन",
+        "राहत"
       ],
       "consensus_brief": [
         {
-          "text": "एंथ्रोपिक अगले ओपस मॉडल से LLM की प्री-ट्रेनिंग से जुड़ी कुछ रिसर्च पर रोक लगाएगी। कंपनी ने यह फैसला AI की तेजी से बढ़ती क्षमताओं और सुरक्षा से जुड़े खतरे को देखते हुए लिया है। फैसले के विरोध में डेवलपर्स ने #Declaude अभियान शुरू किया है।",
+          "text": "केरल के पूर्व खेल मंत्री वी. अब्दुरहीमन को हाईकोर्ट से राहत मिली है। केरल हाईकोर्ट ने लियोनल मेसी के इवेंट से जुड़े मामले में अब्दुरहीमन की गिरफ्तारी पर रोक लगाई है।",
           "supporting_source_ids": [
-            "amar_ujala_tech_hi"
+            "amar_ujala_sport_hi"
           ],
           "quotes": [
             {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "एंथ्रोपिक के खिलाफ शुरू हुआ डीक्लॉड अभियान: एआई रिसर्च पर रोक से नाराज हुए डेवलपर्स, आखिर क्यों हो रहा विरोध?. एंथ्रोपिक अगले ओपस मॉडल से LLM की प्री-ट्रेनिंग से जुड़ी कुछ रिसर्च पर रोक लगाएगी। कंपनी ने यह फैसला AI की ते",
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "केरल के पूर्व खेल मंत्री अब्दुरहीमन को राहत: हाईकोर्ट से गिरफ्तारी पर लगी अंतरिम रोक, मेसी से जुड़ा है मामला. केरल के पूर्व खेल मंत्री वी. अब्दुरहीमन को हाईकोर्ट से राहत मिली है। केरल हाईकोर्ट ने लियोनल मेसी के इवेंट से",
               "verified": true
             }
           ]
@@ -4947,13 +5168,13 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
           "language": "hi",
-          "article_title": "एंथ्रोपिक के खिलाफ शुरू हुआ डीक्लॉड अभियान: एआई रिसर्च पर रोक से नाराज हुए डेवलपर्स, आखिर क्यों हो रहा विरोध?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/anthropic-claude-boycott-why-developers-are-joining-declaude-2026-12-21",
-          "published_at": "2026-12-20T19:59:01Z",
-          "focus_summary": "एंथ्रोपिक अगले ओपस मॉडल से LLM की प्री-ट्रेनिंग से जुड़ी कुछ रिसर्च पर रोक लगाएगी। कंपनी ने यह फैसला AI की तेजी से बढ़ती क्षमताओं और सुरक्षा से जुड़े खतरे को देखते हुए लिया है। फैसले के विरोध में डेवलपर्स ने #Declaude अभियान शुरू किया है।",
+          "article_title": "केरल के पूर्व खेल मंत्री अब्दुरहीमन को राहत: हाईकोर्ट से गिरफ्तारी पर लगी अंतरिम रोक, मेसी से जुड़ा है मामला",
+          "canonical_url": "https://www.amarujala.com/sports/kerala-hc-directs-sit-not-to-arrest-ex-sports-minister-v-abdurahiman-in-case-related-to-lionel-messi-event-2026-12-21",
+          "published_at": "2026-12-20T21:14:09Z",
+          "focus_summary": "केरल के पूर्व खेल मंत्री वी. अब्दुरहीमन को हाईकोर्ट से राहत मिली है। केरल हाईकोर्ट ने लियोनल मेसी के इवेंट से जुड़े मामले में अब्दुरहीमन की गिरफ्तारी पर रोक लगाई है।",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -4961,7 +5182,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-22T00:51:00.882727Z"
+      "updated_at": "2026-12-22T03:48:51.902143Z"
     },
     {
       "event_id": "evt_7e5b90478a",
