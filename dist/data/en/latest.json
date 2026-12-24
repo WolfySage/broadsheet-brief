@@ -1,40 +1,54 @@
 {
   "language": "en",
   "direction": "ltr",
-  "generated_at": "2026-12-24T00:07:01.647751Z",
+  "generated_at": "2026-12-24T00:47:51.807205Z",
   "story_count": 148,
   "stories": [
     {
-      "event_id": "evt_43e40e4139",
+      "event_id": "evt_715f7cdc16",
       "language": "en",
-      "section": "international",
+      "section": "war_peace",
       "sport_tag": null,
-      "headline": "Severe El Niño Rains Cause Deadly Floods and Trap Miners Across South America",
+      "headline": "Fragile Christmas Truce Begins in Ukraine Following Deadly Russian Missile and Drone Strikes",
       "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Bolivian miners",
-        "El Niño",
-        "Paraguay",
-        "La Paz"
+        "Russia",
+        "Ukraine",
+        "Christmas truce",
+        "Volodymyr Zelenskyy",
+        "Donald Trump"
       ],
       "consensus_brief": [
         {
-          "text": "Unusually powerful El Niño conditions have unleashed torrential rains and deadly floods in South America, trapping miners in Bolivia and causing widespread displacement in Paraguay and Peru.",
+          "text": "A temporary Christmas ceasefire between Russia and Ukraine has taken effect, preceded by a wave of deadly Russian missile and drone strikes across Ukrainian territory.",
           "supporting_source_ids": [
-            "guardian_world",
+            "france24_en",
             "aljazeera_en"
           ],
           "quotes": [
             {
-              "source_id": "guardian_world",
-              "verbatim_quote": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites.",
+              "source_id": "france24_en",
+              "verbatim_quote": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late Wednesday, following a wave of Russian missile and drone attacks that killed at least 12 people across the country.",
               "verified": true
             },
             {
               "source_id": "aljazeera_en",
-              "verbatim_quote": "Record El Nino unleashes deadly South American floods ahead of holidays.",
+              "verbatim_quote": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "International leaders, including US President Donald Trump, have expressed expectations that both sides will fully honor the temporary pause in fighting.",
+          "supporting_source_ids": [
+            "ndtv_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "US President Donald Trump said Wednesday he expects Russia and Ukraine to \"fully honor\" their ceasefire that began hours earlier",
               "verified": true
             }
           ]
@@ -42,25 +56,49 @@
       ],
       "divergences": [
         {
-          "topic": "Number of trapped miners",
-          "description": "The Guardian reports 36 workers are believed to be trapped, whereas Al Jazeera reports 34 trapped Bolivian miners.",
+          "topic": "Death toll from pre-truce strikes",
+          "description": "Different outlets report varying initial death tolls from the Russian strikes preceding the ceasefire, with France 24 citing at least 12 deaths and BBC News reporting at least 14.",
           "outlets_involved": [
-            "The Guardian",
-            "Al Jazeera English"
+            "france24_en",
+            "bbc_world"
           ]
         }
       ],
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "guardian_world",
-          "source_name": "The Guardian",
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
           "language": "en",
-          "article_title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-          "canonical_url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-          "published_at": "2026-12-23T22:46:32Z",
-          "focus_summary": "Details the situation in Bolivia where dozens of miners are trapped after flash floods north of La Paz, and notes Paraguay's disaster declaration.",
-          "unique_detail": "States that 36 workers are believed trapped with two reported dead, according to the mayor of Sorata.",
+          "article_title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "canonical_url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-23T13:17:00Z",
+          "focus_summary": "Analyzes whether a short-term Christmas and New Year truce could pave the way for a longer ceasefire.",
+          "unique_detail": "Discusses expert perspectives on why both Russia and Ukraine need the brief pauses in fighting right now.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+          "canonical_url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+          "published_at": "2026-12-23T23:38:15Z",
+          "focus_summary": "Reports on the start of a 48-hour Christmas ceasefire following deadly Russian attacks.",
+          "unique_detail": "Notes that both sides have threatened immediate retaliation if the truce is breached.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T18:43:15Z",
+          "focus_summary": "Covers the Russian strikes killing civilians in Ukraine just as the Christmas ceasefire approaches.",
+          "unique_detail": "Highlights specific casualties, including a mother and her two daughters in Zaporizhzhia, and power cuts in Kyiv.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -68,18 +106,30 @@
           "source_id": "aljazeera_en",
           "source_name": "Al Jazeera English",
           "language": "en",
-          "article_title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-          "canonical_url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
-          "published_at": "2026-12-23T21:32:01Z",
-          "focus_summary": "Reports on record El Niño rains causing deadly floods across South America, displacing thousands ahead of the holidays.",
-          "unique_detail": "Mentions that 34 Bolivian miners are trapped and thousands are displaced specifically across Paraguay and Peru.",
+          "article_title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+          "published_at": "2026-12-23T23:23:27Z",
+          "focus_summary": "Focuses on the reaction of Ukrainian leadership to the strikes preceding the truce.",
+          "unique_detail": "Highlights Ukrainian President Volodymyr Zelenskyy's condemnation of the Russian missile and drone attacks.",
           "is_translated_fallback": false,
           "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "Ukraine-Russia Christmas Truce Begins, Trump Expects Both Sides To \"Fully Honour\" It",
+          "canonical_url": "https://www.ndtv.com/world-news/ukraine-russia-christmas-truce-begins-donald-trump-expects-both-sides-to-fully-honour-it-12506414#publisher=newsstand",
+          "published_at": "2026-12-24T00:31:01Z",
+          "focus_summary": "Reports on the commencement of the Ukraine-Russia Christmas truce and international reactions.",
+          "unique_detail": "Quotes US President Donald Trump expressing hope that the pause will mark progress toward ending the war.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:04:52.882530Z"
+      "updated_at": "2026-12-24T00:46:47.964547Z"
     },
     {
       "event_id": "evt_92a39b2414",
@@ -191,36 +241,36 @@
       "updated_at": "2026-12-24T00:04:45.185039Z"
     },
     {
-      "event_id": "evt_ec38f48505",
+      "event_id": "evt_43e40e4139",
       "language": "en",
-      "section": "war_peace",
+      "section": "international",
       "sport_tag": null,
-      "headline": "Finland Shoots Down Suspected Drone or Missile Near Russian Border",
+      "headline": "Severe El Niño Rains Cause Deadly Floods and Trap Miners Across South America",
       "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Finland",
-        "Russian border",
-        "unmanned aircraft",
-        "airspace"
+        "Bolivian miners",
+        "El Niño",
+        "Paraguay",
+        "La Paz"
       ],
       "consensus_brief": [
         {
-          "text": "Finland's air force intercepted and shot down a suspected drone or missile in the country's airspace on Wednesday, marking the first such incident since the 1940s.",
+          "text": "Unusually powerful El Niño conditions have unleashed torrential rains and deadly floods in South America, trapping miners in Bolivia and causing widespread displacement in Paraguay and Peru.",
           "supporting_source_ids": [
-            "livemint_nat",
-            "bbc_world"
+            "guardian_world",
+            "aljazeera_en"
           ],
           "quotes": [
             {
-              "source_id": "livemint_nat",
-              "verbatim_quote": "Finland’s air force shot down a suspected drone or missile in the country’s airspace on Wednesday, the first time such an incident has occurred since the 1940s.",
+              "source_id": "guardian_world",
+              "verbatim_quote": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites.",
               "verified": true
             },
             {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Finland says unmanned object shot down after crossing eastern border with Russia.",
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Record El Nino unleashes deadly South American floods ahead of holidays.",
               "verified": true
             }
           ]
@@ -228,44 +278,44 @@
       ],
       "divergences": [
         {
-          "topic": "Origin of the projectile",
-          "description": "While the object crossed the eastern border with Russia, officials have refused to confirm whether it was actually fired from Russia.",
+          "topic": "Number of trapped miners",
+          "description": "The Guardian reports 36 workers are believed to be trapped, whereas Al Jazeera reports 34 trapped Bolivian miners.",
           "outlets_involved": [
-            "livemint_nat",
-            "bbc_world"
+            "The Guardian",
+            "Al Jazeera English"
           ]
         }
       ],
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "livemint_nat",
-          "source_name": "LiveMint",
+          "source_id": "guardian_world",
+          "source_name": "The Guardian",
           "language": "en",
-          "article_title": "Finland Shoots Down Suspect Drone or Missile in Its Airspace",
-          "canonical_url": "https://www.livemint.com/news/finland-shoots-down-suspect-drone-or-missile-in-its-airspace-11798059622218.html",
-          "published_at": "2026-12-23T21:00:21Z",
-          "focus_summary": "Reports that Finland's air force shot down a suspected drone or missile in its airspace, noting it is the first incident since the 1940s.",
-          "unique_detail": "Highlights that this is the first time an incident of this nature has occurred in Finnish airspace since the 1940s.",
+          "article_title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+          "canonical_url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+          "published_at": "2026-12-23T22:46:32Z",
+          "focus_summary": "Details the situation in Bolivia where dozens of miners are trapped after flash floods north of La Paz, and notes Paraguay's disaster declaration.",
+          "unique_detail": "States that 36 workers are believed trapped with two reported dead, according to the mayor of Sorata.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
         {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
           "language": "en",
-          "article_title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T16:54:36Z",
-          "focus_summary": "Details the interception of an unmanned object crossing the eastern border with Russia.",
-          "unique_detail": "Mentions that officials declined to state whether the object was fired directly from Russia.",
+          "article_title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+          "canonical_url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+          "published_at": "2026-12-23T21:32:01Z",
+          "focus_summary": "Reports on record El Niño rains causing deadly floods across South America, displacing thousands ahead of the holidays.",
+          "unique_detail": "Mentions that 34 Bolivian miners are trapped and thousands are displaced specifically across Paraguay and Peru.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:17.114456Z"
+      "updated_at": "2026-12-24T00:04:52.882530Z"
     },
     {
       "event_id": "evt_ed24e52444",
@@ -6116,492 +6166,81 @@
       "updated_at": "2026-12-21T04:53:01.299159Z"
     },
     {
-      "event_id": "evt_0c399b49a9",
+      "event_id": "evt_ec38f48505",
       "language": "en",
-      "section": "entertainment",
+      "section": "war_peace",
       "sport_tag": null,
-      "headline": "India bans foreigners from joining anti-government protests",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-          "supporting_source_ids": [
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "India bans foreigners from joining anti-government protests. The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "India bans foreigners from joining anti-government protests",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T07:46:08Z",
-          "focus_summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.527716Z"
-    },
-    {
-      "event_id": "evt_74b06e496a",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "The joy of singing: how pop-up choirs and flash jams are bringing Indians together in 2026",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Organisers insist that no musical background or training is required, only a willingness and enthusiasm to sing",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "The joy of singing: how pop-up choirs and flash jams are bringing Indians together in 2026. Organisers insist that no musical background or training is required, only a willingness and enthusiasm to sing",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "The joy of singing: how pop-up choirs and flash jams are bringing Indians together in 2026",
-          "canonical_url": "https://www.thehindu.com/entertainment/music/joy-of-singing-2026-pop-up-choirs-flash-jams-bringing-indians-together/article71844114.ece",
-          "published_at": "2026-12-23T15:18:23Z",
-          "focus_summary": "Organisers insist that no musical background or training is required, only a willingness and enthusiasm to sing",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.528692Z"
-    },
-    {
-      "event_id": "evt_0bc2824489",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Young Carnatic",
-        "Bhavya Hari"
-      ],
-      "consensus_brief": [
-        {
-          "text": "With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival.",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety. With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety",
-          "canonical_url": "https://www.thehindu.com/entertainment/music/bhavya-hari-music-academy-carnatic-concert-review/article71848510.ece",
-          "published_at": "2026-12-23T17:06:44Z",
-          "focus_summary": "With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.528583Z"
-    },
-    {
-      "event_id": "evt_26549f3970",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "From ‘Ikkis’ to ‘Satluj’: Best Hindi films of 2026",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Ikkis",
-        "Satluj",
-        "Best Hindi"
-      ],
-      "consensus_brief": [
-        {
-          "text": "2026 turned out to be a year that saw blockbusters like ‘Dhurandhar The Revenge’ and ‘Ramayana’ re-write box-office history. Beyond the talk of numbers, however, a host of films stood out with stronger storylines and lasting themes.",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "From ‘Ikkis’ to ‘Satluj’: Best Hindi films of 2026. 2026 turned out to be a year that saw blockbusters like ‘Dhurandhar The Revenge’ and ‘Ramayana’ re-write box-office history. Beyond the talk of numbers, however, a host",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "From ‘Ikkis’ to ‘Satluj’: Best Hindi films of 2026",
-          "canonical_url": "https://www.thehindu.com/entertainment/movies/from-ikkis-to-satluj-best-hindi-films-of-2026-main-vaapas-aaunga-ramayana-pyre-drishyam-3/article71826695.ece",
-          "published_at": "2026-12-23T13:17:15Z",
-          "focus_summary": "2026 turned out to be a year that saw blockbusters like ‘Dhurandhar The Revenge’ and ‘Ramayana’ re-write box-office history. Beyond the talk of numbers, however, a host of films stood out with stronger storylines and lasting themes.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.528820Z"
-    },
-    {
-      "event_id": "evt_19dd1f8d1d",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Legendary Hollywood Actor and Director Clint Eastwood Dies at 96",
+      "headline": "Finland Shoots Down Suspected Drone or Missile Near Russian Border in Historic Airspace Incident",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Clint Eastwood",
-        "Hollywood",
-        "Carmel California",
-        "American Cinema"
+        "Finland",
+        "Russia",
+        "Airspace Incident",
+        "Unmanned Aircraft"
       ],
       "consensus_brief": [
         {
-          "text": "Legendary Hollywood actor and filmmaker Clint Eastwood has died at the age of 96 of natural causes at his ranch in Carmel, California.",
+          "text": "Finland's air force intercepted and shot down a suspected drone or missile in the country's airspace on Wednesday, marking the first such incident since the 1940s.",
           "supporting_source_ids": [
-            "the_hindu_ent",
-            "guardian_culture"
+            "livemint_nat",
+            "bbc_world"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy.",
+              "source_id": "livemint_nat",
+              "verbatim_quote": "Finland’s air force shot down a suspected drone or missile in the country’s airspace on Wednesday, the first time such an incident has occurred since the 1940s.",
               "verified": true
             },
             {
-              "source_id": "guardian_culture",
-              "verbatim_quote": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Family spokesperson Susie Arons announced his peaceful passing, prompting tributes from fellow stars including Arnold Schwarzenegger.",
-          "supporting_source_ids": [
-            "guardian_culture"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_culture",
-              "verbatim_quote": "‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood",
+              "source_id": "bbc_world",
+              "verbatim_quote": "Finland says unmanned object shot down after crossing eastern border with Russia.",
               "verified": true
             }
           ]
         }
       ],
-      "divergences": [],
+      "divergences": [
+        {
+          "topic": "Origin of the projectile",
+          "description": "While the object crossed the eastern border with Russia, officials have declined to confirm whether it was fired directly from Russia.",
+          "outlets_involved": [
+            "livemint_nat",
+            "bbc_world"
+          ]
+        }
+      ],
       "timeline_updates": [],
       "sources": [
+        {
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
+          "language": "en",
+          "article_title": "Finland Shoots Down Suspect Drone or Missile in Its Airspace",
+          "canonical_url": "https://www.livemint.com/news/finland-shoots-down-suspect-drone-or-missile-in-its-airspace-11798059622218.html",
+          "published_at": "2026-12-23T21:00:21Z",
+          "focus_summary": "Reports on the interception of a suspected drone or missile by Finland's air force, noting the historical significance as the first incident since the 1940s.",
+          "unique_detail": "Highlights that this is the first time such an incident has occurred since the 1940s.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
         {
           "source_id": "bbc_world",
           "source_name": "BBC News World",
           "language": "en",
-          "article_title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T16:02:19Z",
-          "focus_summary": "Covers the death of Clint Eastwood at age 96 and highlights Arnold Schwarzenegger's tribute.",
-          "unique_detail": "Notes Arnold Schwarzenegger is among the stars paying tribute.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
-          "canonical_url": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
-          "published_at": "2026-12-23T09:32:32Z",
-          "focus_summary": "Outlines Eastwood's life, career, and peaceful death of natural causes at his ranch.",
-          "unique_detail": "Specifies that he died on December 22, 2026, over a career spanning more than seven decades.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_ent",
-          "source_name": "BBC Entertainment & Arts",
-          "language": "en",
-          "article_title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T02:27:39Z",
-          "focus_summary": "Discusses Eastwood's impact on the western genre and his success behind the camera.",
-          "unique_detail": "Describes him as the Man with No Name who became a giant of American cinema.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "guardian_culture",
-          "source_name": "The Guardian Culture",
-          "language": "en",
-          "article_title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-          "canonical_url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-          "published_at": "2026-12-23T02:07:09Z",
-          "focus_summary": "Details his career spanning over eight decades and includes statements from spokesperson Susie Arons.",
-          "unique_detail": "Mentions that Arons stated he died 'among the rolling hills and old growth oaks, madrones and pines' in Carmel, where he once served as mayor.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ars_technica",
-          "source_name": "Ars Technica",
-          "language": "en",
-          "article_title": "In Memoriam: Clint Eastwood",
-          "canonical_url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-          "published_at": "2026-12-23T23:10:59Z",
-          "focus_summary": "Reviews Eastwood's cinematic legacy as an actor, director, and jazz aficionado.",
-          "unique_detail": "Highlights his final directorial feature, 2024's Juror #2 starring Nicholas Hoult.",
+          "article_title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T16:54:36Z",
+          "focus_summary": "Details the shooting down of an unmanned object after crossing the eastern border with Russia.",
+          "unique_detail": "Mentions that officials refused to comment on whether the object was fired from Russia.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:04:42.051482Z"
-    },
-    {
-      "event_id": "evt_29b0685dd2",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Celebrating the Legendary Hollywood Career and Iconic Films of Clint Eastwood",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Clint Eastwood",
-        "Dirty Harry",
-        "Million Dollar Baby",
-        "Hollywood Career"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Clint Eastwood built a legendary Hollywood career spanning iconic roles from Dirty Harry to directing award-winning films like Million Dollar Baby.",
-          "supporting_source_ids": [
-            "abc_au_world",
-            "bbc_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "abc_au_world",
-              "verbatim_quote": "Clint Eastwood in Dirty Harry.",
-              "verified": true
-            },
-            {
-              "source_id": "bbc_ent",
-              "verbatim_quote": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Starting as a Californian cowboy, he transitioned into diverse roles and self-directed movies that accumulated numerous Oscars.",
-          "supporting_source_ids": [
-            "bbc_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_ent",
-              "verbatim_quote": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "abc_au_world",
-          "source_name": "ABC News (Australia)",
-          "language": "en",
-          "article_title": "Clint Eastwood's biggest hits and where to watch them",
-          "canonical_url": "https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210",
-          "published_at": "2026-12-23T22:38:37Z",
-          "focus_summary": "Highlights Clint Eastwood's major cinematic hits and streaming availability.",
-          "unique_detail": "References his role specifically in Dirty Harry in the context of where to watch his films.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_ent",
-          "source_name": "BBC Entertainment & Arts",
-          "language": "en",
-          "article_title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
-          "canonical_url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-23T05:21:15Z",
-          "focus_summary": "Traces his progression from a Californian cowboy to an Oscar-winning director and actor.",
-          "unique_detail": "Notes his physical stature as a 6'4\" Californian cowboy and his self-directed Oscar-winning films.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:04:50.468874Z"
-    },
-    {
-      "event_id": "evt_3c3e114f58",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Clint Eastwood (1930-2026): Hollywood legend was never content being just a movie star",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Entertainment",
-        "Clint Eastwood",
-        "Hollywood"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Born in 1930, Clinton Eastwood Jr, who has died age 96, worked until he retired at 95 as an actor, producer and director, having a huge impact on Hollywood. His films grossed $2 billion in the United States alone. His work as an actor in well over 50 films, and as a director o...",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "Clint Eastwood (1930-2026): Hollywood legend was never content being just a movie star. Born in 1930, Clinton Eastwood Jr, who has died age 96, worked until he retired at 95 as an actor, producer and director, having a h",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "Clint Eastwood (1930-2026): Hollywood legend was never content being just a movie star",
-          "canonical_url": "https://scroll.in/reel/1097950/clint-eastwood-1930-2026-hollywood-legend-was-never-content-being-just-a-movie-star?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-23T14:02:45Z",
-          "focus_summary": "Born in 1930, Clinton Eastwood Jr, who has died age 96, worked until he retired at 95 as an actor, producer and director, having a huge impact on Hollywood. His films grossed $2 billion in the United States alone. His work as an actor in well over 50 films,...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.528054Z"
-    },
-    {
-      "event_id": "evt_f9c9f2d340",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Review: A supremely cool Brad Pitt lords over ‘The Further Mis-adventures of Cliff Booth’",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Review",
-        "Brad Pitt",
-        "Further Mis",
-        "Cliff Booth"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Eight years after the events of Quentin Tarantino’s Once Upon A Time in Hollywood , Cliff Booth (Brad Pitt) is back, as hot and cool as ever. In the Netflix release The Further Mis-Adventures of Cliff Booth , the stunt double with movie star looks is all kinds of other doubles...",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "Review: A supremely cool Brad Pitt lords over ‘The Further Mis-adventures of Cliff Booth’. Eight years after the events of Quentin Tarantino’s Once Upon A Time in Hollywood , Cliff Booth (Brad Pitt) is back, as hot and c",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "Review: A supremely cool Brad Pitt lords over ‘The Further Mis-adventures of Cliff Booth’",
-          "canonical_url": "https://scroll.in/reel/1097899/review-a-supremely-cool-brad-pitt-lords-over-the-further-mis-adventures-of-cliff-booth?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-23T12:43:44Z",
-          "focus_summary": "Eight years after the events of Quentin Tarantino’s Once Upon A Time in Hollywood , Cliff Booth (Brad Pitt) is back, as hot and cool as ever. In the Netflix release The Further Mis-Adventures of Cliff Booth , the stunt double with movie star looks is all ki...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.528421Z"
+      "updated_at": "2026-12-24T00:47:21.307526Z"
     },
     {
       "event_id": "evt_9131f9eaec",
@@ -6650,7 +6289,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.528941Z"
+      "updated_at": "2026-12-24T00:47:23.732204Z"
     },
     {
       "event_id": "evt_89c4dbe4cc",
@@ -6701,7 +6340,489 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.529056Z"
+      "updated_at": "2026-12-24T00:47:23.732333Z"
+    },
+    {
+      "event_id": "evt_0c399b49a9",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "India bans foreigners from joining anti-government protests",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+          "supporting_source_ids": [
+            "bbc_india"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_india",
+              "verbatim_quote": "India bans foreigners from joining anti-government protests. The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_india",
+          "source_name": "BBC News India",
+          "language": "en",
+          "article_title": "India bans foreigners from joining anti-government protests",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T07:46:08Z",
+          "focus_summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:47:23.732442Z"
+    },
+    {
+      "event_id": "evt_74b06e496a",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "The joy of singing: how pop-up choirs and flash jams are bringing Indians together in 2026",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Organisers insist that no musical background or training is required, only a willingness and enthusiasm to sing",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "The joy of singing: how pop-up choirs and flash jams are bringing Indians together in 2026. Organisers insist that no musical background or training is required, only a willingness and enthusiasm to sing",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "The joy of singing: how pop-up choirs and flash jams are bringing Indians together in 2026",
+          "canonical_url": "https://www.thehindu.com/entertainment/music/joy-of-singing-2026-pop-up-choirs-flash-jams-bringing-indians-together/article71844114.ece",
+          "published_at": "2026-12-23T15:18:23Z",
+          "focus_summary": "Organisers insist that no musical background or training is required, only a willingness and enthusiasm to sing",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:47:23.733505Z"
+    },
+    {
+      "event_id": "evt_0bc2824489",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Young Carnatic",
+        "Bhavya Hari"
+      ],
+      "consensus_brief": [
+        {
+          "text": "With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival.",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety. With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety",
+          "canonical_url": "https://www.thehindu.com/entertainment/music/bhavya-hari-music-academy-carnatic-concert-review/article71848510.ece",
+          "published_at": "2026-12-23T17:06:44Z",
+          "focus_summary": "With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:47:23.733392Z"
+    },
+    {
+      "event_id": "evt_26549f3970",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "From ‘Ikkis’ to ‘Satluj’: Best Hindi films of 2026",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Ikkis",
+        "Satluj",
+        "Best Hindi"
+      ],
+      "consensus_brief": [
+        {
+          "text": "2026 turned out to be a year that saw blockbusters like ‘Dhurandhar The Revenge’ and ‘Ramayana’ re-write box-office history. Beyond the talk of numbers, however, a host of films stood out with stronger storylines and lasting themes.",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "From ‘Ikkis’ to ‘Satluj’: Best Hindi films of 2026. 2026 turned out to be a year that saw blockbusters like ‘Dhurandhar The Revenge’ and ‘Ramayana’ re-write box-office history. Beyond the talk of numbers, however, a host",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "From ‘Ikkis’ to ‘Satluj’: Best Hindi films of 2026",
+          "canonical_url": "https://www.thehindu.com/entertainment/movies/from-ikkis-to-satluj-best-hindi-films-of-2026-main-vaapas-aaunga-ramayana-pyre-drishyam-3/article71826695.ece",
+          "published_at": "2026-12-23T13:17:15Z",
+          "focus_summary": "2026 turned out to be a year that saw blockbusters like ‘Dhurandhar The Revenge’ and ‘Ramayana’ re-write box-office history. Beyond the talk of numbers, however, a host of films stood out with stronger storylines and lasting themes.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:47:23.733635Z"
+    },
+    {
+      "event_id": "evt_19dd1f8d1d",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Hollywood Legend and Oscar-Winning Director Clint Eastwood Dies at Age 96",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Clint Eastwood",
+        "Hollywood",
+        "Carmel California",
+        "Arnold Schwarzenegger"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Legendary Hollywood actor and filmmaker Clint Eastwood passed away at the age of 96 of natural causes at his ranch in Carmel, California.",
+          "supporting_source_ids": [
+            "the_hindu_ent",
+            "guardian_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy.",
+              "verified": true
+            },
+            {
+              "source_id": "guardian_culture",
+              "verbatim_quote": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Family spokesperson Susie Arons announced his death, noting he passed away peacefully on his ranch surrounded by nature.",
+          "supporting_source_ids": [
+            "guardian_culture"
+          ],
+          "quotes": [
+            {
+              "source_id": "guardian_culture",
+              "verbatim_quote": "Eastwood’s death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Fellow actor and former California Governor Arnold Schwarzenegger led tributes honoring the iconic star and director.",
+          "supporting_source_ids": [
+            "bbc_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T16:02:19Z",
+          "focus_summary": "Reports on the death of Clint Eastwood at 96 and highlights tributes from stars like Arnold Schwarzenegger.",
+          "unique_detail": "Explicitly mentions Arnold Schwarzenegger's tribute alongside the news of death at 96.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
+          "canonical_url": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
+          "published_at": "2026-12-23T09:32:32Z",
+          "focus_summary": "Provides an overview of Eastwood's seven-decade career, noting he died peacefully of natural causes at his Carmel ranch.",
+          "unique_detail": "Highlights his career spanning more than seven decades and details the family spokesperson's statement on natural causes.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_ent",
+          "source_name": "BBC Entertainment & Arts",
+          "language": "en",
+          "article_title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T02:27:39Z",
+          "focus_summary": "Focuses on Eastwood's impact on American cinema, specifically reviving the western genre and directing.",
+          "unique_detail": "Describes him as the Man with No Name who became a giant of American cinema.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "guardian_culture",
+          "source_name": "The Guardian Culture",
+          "language": "en",
+          "article_title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+          "canonical_url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+          "published_at": "2026-12-23T02:07:09Z",
+          "focus_summary": "Covers his monumental eight-decade career as a western star, cop thriller antihero, and Oscar-winning director, along with details from spokesperson Susie Arons.",
+          "unique_detail": "Quotes Susie Arons describing his ranch location among rolling hills, old growth oaks, madrones, and pines.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ars_technica",
+          "source_name": "Ars Technica",
+          "language": "en",
+          "article_title": "In Memoriam: Clint Eastwood",
+          "canonical_url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "published_at": "2026-12-23T23:10:59Z",
+          "focus_summary": "Remembered his cinematic output, spanning spaghetti westerns, comedies, jazz biographies, and his final 2024 directorial feature Juror #2.",
+          "unique_detail": "Mentions his final directorial feature from 2024, Juror #2, starring Nicholas Hoult.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:46:51.131860Z"
+    },
+    {
+      "event_id": "evt_29b0685dd2",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Celebrating the Legendary Hollywood Career and Iconic Films of Clint Eastwood",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Clint Eastwood",
+        "Dirty Harry",
+        "Hollywood Career",
+        "Million Dollar Baby"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Clint Eastwood built a legendary Hollywood career transitioning from a Californian cowboy to starring in and self-directing multiple Oscar-winning films.",
+          "supporting_source_ids": [
+            "bbc_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_ent",
+              "verbatim_quote": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "abc_au_world",
+          "source_name": "ABC News (Australia)",
+          "language": "en",
+          "article_title": "Clint Eastwood's biggest hits and where to watch them",
+          "canonical_url": "https://www.abc.net.au/news/2026-12-24/clint-eastwood-top-films/107533210",
+          "published_at": "2026-12-23T22:38:37Z",
+          "focus_summary": "Highlights Clint Eastwood's biggest cinematic hits and provides information on where to watch them, referencing Dirty Harry.",
+          "unique_detail": "Directly highlights his role in Dirty Harry as one of his biggest hits.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_ent",
+          "source_name": "BBC Entertainment & Arts",
+          "language": "en",
+          "article_title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+          "canonical_url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T05:21:15Z",
+          "focus_summary": "Retrospective look at Clint Eastwood's Hollywood career from Dirty Harry to Million Dollar Baby.",
+          "unique_detail": "Describes him as a 6'4\" Californian cowboy who transitioned into self-directed movies winning multiple Oscars.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:47:16.244320Z"
+    },
+    {
+      "event_id": "evt_3c3e114f58",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Clint Eastwood (1930-2026): Hollywood legend was never content being just a movie star",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Entertainment",
+        "Clint Eastwood",
+        "Hollywood"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Born in 1930, Clinton Eastwood Jr, who has died age 96, worked until he retired at 95 as an actor, producer and director, having a huge impact on Hollywood. His films grossed $2 billion in the United States alone. His work as an actor in well over 50 films, and as a director o...",
+          "supporting_source_ids": [
+            "scroll_in"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "Clint Eastwood (1930-2026): Hollywood legend was never content being just a movie star. Born in 1930, Clinton Eastwood Jr, who has died age 96, worked until he retired at 95 as an actor, producer and director, having a h",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Clint Eastwood (1930-2026): Hollywood legend was never content being just a movie star",
+          "canonical_url": "https://scroll.in/reel/1097950/clint-eastwood-1930-2026-hollywood-legend-was-never-content-being-just-a-movie-star?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-23T14:02:45Z",
+          "focus_summary": "Born in 1930, Clinton Eastwood Jr, who has died age 96, worked until he retired at 95 as an actor, producer and director, having a huge impact on Hollywood. His films grossed $2 billion in the United States alone. His work as an actor in well over 50 films,...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:47:23.732819Z"
+    },
+    {
+      "event_id": "evt_f9c9f2d340",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Review: A supremely cool Brad Pitt lords over ‘The Further Mis-adventures of Cliff Booth’",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Review",
+        "Brad Pitt",
+        "Further Mis",
+        "Cliff Booth"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Eight years after the events of Quentin Tarantino’s Once Upon A Time in Hollywood , Cliff Booth (Brad Pitt) is back, as hot and cool as ever. In the Netflix release The Further Mis-Adventures of Cliff Booth , the stunt double with movie star looks is all kinds of other doubles...",
+          "supporting_source_ids": [
+            "scroll_in"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "Review: A supremely cool Brad Pitt lords over ‘The Further Mis-adventures of Cliff Booth’. Eight years after the events of Quentin Tarantino’s Once Upon A Time in Hollywood , Cliff Booth (Brad Pitt) is back, as hot and c",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Review: A supremely cool Brad Pitt lords over ‘The Further Mis-adventures of Cliff Booth’",
+          "canonical_url": "https://scroll.in/reel/1097899/review-a-supremely-cool-brad-pitt-lords-over-the-further-mis-adventures-of-cliff-booth?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-23T12:43:44Z",
+          "focus_summary": "Eight years after the events of Quentin Tarantino’s Once Upon A Time in Hollywood , Cliff Booth (Brad Pitt) is back, as hot and cool as ever. In the Netflix release The Further Mis-Adventures of Cliff Booth , the stunt double with movie star looks is all ki...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:47:23.733224Z"
     },
     {
       "event_id": "evt_233f7a2fe6",
@@ -6748,7 +6869,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.532965Z"
+      "updated_at": "2026-12-24T00:47:23.737419Z"
     },
     {
       "event_id": "evt_cd02dde567",
@@ -6798,7 +6919,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.533407Z"
+      "updated_at": "2026-12-24T00:47:23.738027Z"
     },
     {
       "event_id": "evt_cb0c625c92",
@@ -6845,57 +6966,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.533490Z"
-    },
-    {
-      "event_id": "evt_f979a324ed",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "tennis",
-      "headline": "National ranking Table tennis: Naman rallies to get the better of Sathiyan",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "National",
-        "Table",
-        "Naman",
-        "Sathiyan"
-      ],
-      "consensus_brief": [
-        {
-          "text": "National ranking Table tennis: Naman rallies to get the better of Sathiyan",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "National ranking Table tennis: Naman rallies to get the better of Sathiyan.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "National ranking Table tennis: Naman rallies to get the better of Sathiyan",
-          "canonical_url": "https://www.thehindu.com/sport/national-ranking-table-tennis-naman-rallies-to-get-the-better-of-sathiyan/article71849988.ece",
-          "published_at": "2026-12-23T15:49:29Z",
-          "focus_summary": "National ranking Table tennis: Naman rallies to get the better of Sathiyan",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.533569Z"
+      "updated_at": "2026-12-24T00:47:23.738101Z"
     },
     {
       "event_id": "evt_b524b56831",
@@ -6971,105 +7042,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:26.340831Z"
-    },
-    {
-      "event_id": "evt_d7fe4276ec",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Naman Dhir fined 15% of match fee for ICC Code of Conduct breach",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Naman Dhir",
-        "ICC",
-        "Code",
-        "Conduct"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Additionally, one demerit point has been added to Dhir’s disciplinary record for the Level 1 offence. It was his first offence in a 24-month period.",
-          "supporting_source_ids": [
-            "the_hindu_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Naman Dhir fined 15% of match fee for ICC Code of Conduct breach. Additionally, one demerit point has been added to Dhir’s disciplinary record for the Level 1 offence. It was his first offence in a 24-month period.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "Naman Dhir fined 15% of match fee for ICC Code of Conduct breach",
-          "canonical_url": "https://www.thehindu.com/sport/cricket/naman-dhir-fined-15-of-match-fee-for-icc-code-of-conduct-breach/article71850380.ece",
-          "published_at": "2026-12-23T21:31:49Z",
-          "focus_summary": "Additionally, one demerit point has been added to Dhir’s disciplinary record for the Level 1 offence. It was his first offence in a 24-month period.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.532579Z"
-    },
-    {
-      "event_id": "evt_3af220b741",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "football",
-      "headline": "Stokes named Kolkata Knight Riders captain",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Stokes",
-        "Kolkata Knight Riders"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
-          "supporting_source_ids": [
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "Stokes named Kolkata Knight Riders captain. Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "Stokes named Kolkata Knight Riders captain",
-          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-21T15:34:29Z",
-          "focus_summary": "Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.532688Z"
+      "updated_at": "2026-12-24T00:47:22.419214Z"
     },
     {
       "event_id": "evt_39a06f3510",
@@ -7116,7 +7089,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.533104Z"
+      "updated_at": "2026-12-24T00:47:23.737653Z"
     },
     {
       "event_id": "evt_673d66b434",
@@ -7165,7 +7138,153 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.533204Z"
+      "updated_at": "2026-12-24T00:47:23.737837Z"
+    },
+    {
+      "event_id": "evt_3af220b741",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "football",
+      "headline": "Stokes named Kolkata Knight Riders captain",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Stokes",
+        "Kolkata Knight Riders"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
+          "supporting_source_ids": [
+            "bbc_india"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_india",
+              "verbatim_quote": "Stokes named Kolkata Knight Riders captain. Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_india",
+          "source_name": "BBC News India",
+          "language": "en",
+          "article_title": "Stokes named Kolkata Knight Riders captain",
+          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-21T15:34:29Z",
+          "focus_summary": "Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:47:23.737116Z"
+    },
+    {
+      "event_id": "evt_747aa8a61f",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "combat",
+      "headline": "Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Retired",
+        "UFC",
+        "Dustin Poirier"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Dustin Poirier says he has been dealing with brain damage since a 2017 fight.",
+          "supporting_source_ids": [
+            "abc_au_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "abc_au_world",
+              "verbatim_quote": "Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage. Dustin Poirier says he has been dealing with brain damage since a 2017 fight.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "abc_au_world",
+          "source_name": "ABC News (Australia)",
+          "language": "en",
+          "article_title": "Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage",
+          "canonical_url": "https://www.abc.net.au/news/2026-12-24/retired-ufc-star-dustin-poirier-reveals-brain-damage/107534514",
+          "published_at": "2026-12-24T00:38:00Z",
+          "focus_summary": "Dustin Poirier says he has been dealing with brain damage since a 2017 fight.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:47:23.737560Z"
+    },
+    {
+      "event_id": "evt_6667b47bb8",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "Talent hunt: on the IPL mini-auction in Goa",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Talent",
+        "IPL",
+        "Goa"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The IPL is becoming the place to showcase fresh talent",
+          "supporting_source_ids": [
+            "the_hindu_ed"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ed",
+              "verbatim_quote": "Talent hunt: on the IPL mini-auction in Goa. The IPL is becoming the place to showcase fresh talent",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ed",
+          "source_name": "The Hindu Editorial",
+          "language": "en",
+          "article_title": "Talent hunt: on the IPL mini-auction in Goa",
+          "canonical_url": "https://www.thehindu.com/opinion/editorial/talent-hunt-on-the-ipl-mini-auction-in-goa/article71838136.ece",
+          "published_at": "2026-12-21T09:36:04Z",
+          "focus_summary": "The IPL is becoming the place to showcase fresh talent",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:47:23.737740Z"
     },
     {
       "event_id": "evt_d951976926",
@@ -7213,7 +7332,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.539332Z"
+      "updated_at": "2026-12-24T00:47:23.743831Z"
     },
     {
       "event_id": "evt_a416820ede",
@@ -7261,7 +7380,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.538654Z"
+      "updated_at": "2026-12-24T00:47:23.743153Z"
     },
     {
       "event_id": "evt_ebb52268f9",
@@ -7309,7 +7428,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.539444Z"
+      "updated_at": "2026-12-24T00:47:23.743927Z"
     },
     {
       "event_id": "evt_6a1b51a115",
@@ -7360,7 +7479,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.527557Z"
+      "updated_at": "2026-12-24T00:47:23.732025Z"
     },
     {
       "event_id": "evt_2e5af5b48b",
@@ -7412,7 +7531,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.539232Z"
+      "updated_at": "2026-12-24T00:47:23.743730Z"
     },
     {
       "event_id": "evt_883dba429b",
@@ -7461,7 +7580,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.534563Z"
+      "updated_at": "2026-12-24T00:47:23.739096Z"
     },
     {
       "event_id": "evt_b38d25701b",
@@ -7509,7 +7628,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.536503Z"
+      "updated_at": "2026-12-24T00:47:23.741021Z"
     },
     {
       "event_id": "evt_a906eb4486",
@@ -7557,7 +7676,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.539133Z"
+      "updated_at": "2026-12-24T00:47:23.743631Z"
     },
     {
       "event_id": "evt_53b1b904bf",
@@ -7629,7 +7748,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.521655Z"
+      "updated_at": "2026-12-24T00:47:23.726918Z"
     },
     {
       "event_id": "evt_1aba91555e",
@@ -7679,7 +7798,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.523720Z"
+      "updated_at": "2026-12-24T00:47:23.728131Z"
     },
     {
       "event_id": "evt_c15ced0076",
@@ -7752,7 +7871,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.523144Z"
+      "updated_at": "2026-12-24T00:47:23.727598Z"
     },
     {
       "event_id": "evt_fc66db189b",
@@ -7825,7 +7944,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.523526Z"
+      "updated_at": "2026-12-24T00:47:23.727953Z"
     },
     {
       "event_id": "evt_49c5b6ebba",
@@ -7899,7 +8018,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.522819Z"
+      "updated_at": "2026-12-24T00:47:23.727281Z"
     },
     {
       "event_id": "evt_f7b82980aa",
@@ -7951,56 +8070,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.526983Z"
-    },
-    {
-      "event_id": "evt_157e6fd6ad",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "A Colorful View from the International Space Station",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-      "keywords": [
-        "Space Station Festivities",
-        "Colorful View",
-        "International Space Station"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
-          "supporting_source_ids": [
-            "nasa_iotd"
-          ],
-          "quotes": [
-            {
-              "source_id": "nasa_iotd",
-              "verbatim_quote": "A Colorful View from the International Space Station. The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited abov",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "nasa_iotd",
-          "source_name": "NASA Image of the Day",
-          "language": "en",
-          "article_title": "A Colorful View from the International Space Station",
-          "canonical_url": "https://www.nasa.gov/image-detail/iss075e0292191/",
-          "published_at": "2026-12-09T18:52:00Z",
-          "focus_summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.523844Z"
+      "updated_at": "2026-12-24T00:47:23.731469Z"
     },
     {
       "event_id": "evt_4ad2a865de",
@@ -8052,7 +8122,56 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.525845Z"
+      "updated_at": "2026-12-24T00:47:23.730323Z"
+    },
+    {
+      "event_id": "evt_157e6fd6ad",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "A Colorful View from the International Space Station",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+      "keywords": [
+        "Space Station Festivities",
+        "Colorful View",
+        "International Space Station"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
+          "supporting_source_ids": [
+            "nasa_iotd"
+          ],
+          "quotes": [
+            {
+              "source_id": "nasa_iotd",
+              "verbatim_quote": "A Colorful View from the International Space Station. The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited abov",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "nasa_iotd",
+          "source_name": "NASA Image of the Day",
+          "language": "en",
+          "article_title": "A Colorful View from the International Space Station",
+          "canonical_url": "https://www.nasa.gov/image-detail/iss075e0292191/",
+          "published_at": "2026-12-09T18:52:00Z",
+          "focus_summary": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this long exposure photograph from the International Space Station as it orbited above Earth.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-24T00:47:23.728275Z"
     },
     {
       "event_id": "evt_bd52accffd",
@@ -8100,7 +8219,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.531950Z"
+      "updated_at": "2026-12-24T00:47:23.736524Z"
     },
     {
       "event_id": "evt_c9a1d5b72a",
@@ -8148,7 +8267,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.530304Z"
+      "updated_at": "2026-12-24T00:47:23.734827Z"
     },
     {
       "event_id": "evt_bb5585a6d3",
@@ -8196,7 +8315,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.530747Z"
+      "updated_at": "2026-12-24T00:47:23.735271Z"
     },
     {
       "event_id": "evt_21b5987578",
@@ -8244,7 +8363,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.531236Z"
+      "updated_at": "2026-12-24T00:47:23.735780Z"
     },
     {
       "event_id": "evt_dabda378e3",
@@ -8289,26 +8408,26 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.531697Z"
+      "updated_at": "2026-12-24T00:47:23.736259Z"
     },
     {
       "event_id": "evt_a517d71021",
       "language": "en",
       "section": "environment_climate",
       "sport_tag": null,
-      "headline": "SpaceX Achieves Historic First Full Recovery of Both Stages of Starship Rocket",
+      "headline": "SpaceX Achieves Full Recovery of Both Starship Rocket Stages in Historic Flight",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "SpaceX",
-        "Starship rocket",
+        "Starship Rocket",
         "NASA",
-        "orbital rocket"
+        "Rocket Recovery"
       ],
       "consensus_brief": [
         {
-          "text": "SpaceX successfully recovered both the first and second stages of its Starship rocket, marking a major milestone toward full and rapid reusability.",
+          "text": "SpaceX successfully recovered both the first and second stages of its massive Starship rocket, marking a major milestone toward full and rapid reusability.",
           "supporting_source_ids": [
             "ars_technica",
             "bbc_sci_env"
@@ -8337,8 +8456,8 @@
           "article_title": "Starship’s triumph in Texas this week is a victory for NASA, too",
           "canonical_url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
           "published_at": "2026-12-23T15:34:47Z",
-          "focus_summary": "Details the broader significance of SpaceX's Starship triumph in Texas as a victory for NASA and the culmination of decades of effort toward rapid reusability.",
-          "unique_detail": "Notes that SpaceX has spent nearly a quarter of a century working toward the goal of launching, landing, and launching again.",
+          "focus_summary": "Discusses the broader implications of the Starship recovery as a monumental achievement for SpaceX and NASA after decades of effort toward reusability.",
+          "unique_detail": "Notes that SpaceX has spent nearly a quarter of a century working toward this goal.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8349,15 +8468,15 @@
           "article_title": "SpaceX completes first full recovery of Starship rocket",
           "canonical_url": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T01:19:18Z",
-          "focus_summary": "Reports on the completion of the first full recovery of the Starship rocket, specifically highlighting the catch of the upper stage.",
-          "unique_detail": "Identifies the flight as Starship Flight 16 and notes it is the first time both stages of an orbital rocket have been recovered.",
+          "focus_summary": "Reports on the completion of the first full recovery of the Starship rocket, specifically highlighting Flight 16's upper stage catch.",
+          "unique_detail": "Mentions that this is the first time both stages of an orbital rocket have been recovered.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:14.045760Z"
+      "updated_at": "2026-12-24T00:47:19.093017Z"
     },
     {
       "event_id": "evt_0842423861",
@@ -8404,7 +8523,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.529862Z"
+      "updated_at": "2026-12-24T00:47:23.734389Z"
     },
     {
       "event_id": "evt_4dc686ddb6",
@@ -8455,7 +8574,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.532350Z"
+      "updated_at": "2026-12-24T00:47:23.736923Z"
     },
     {
       "event_id": "evt_e058732559",
@@ -8502,7 +8621,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.534290Z"
+      "updated_at": "2026-12-24T00:47:23.738837Z"
     },
     {
       "event_id": "evt_c25f3e01d3",
@@ -8549,7 +8668,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.534187Z"
+      "updated_at": "2026-12-24T00:47:23.738733Z"
     },
     {
       "event_id": "evt_dd2e9f322c",
@@ -8596,7 +8715,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.533723Z"
+      "updated_at": "2026-12-24T00:47:23.738270Z"
     },
     {
       "event_id": "evt_9d6ae38cba",
@@ -8646,7 +8765,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.533846Z"
+      "updated_at": "2026-12-24T00:47:23.738397Z"
     },
     {
       "event_id": "evt_7175b0f86e",
@@ -8693,7 +8812,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.533967Z"
+      "updated_at": "2026-12-24T00:47:23.738519Z"
     },
     {
       "event_id": "evt_518c157736",
@@ -8741,39 +8860,48 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.534082Z"
+      "updated_at": "2026-12-24T00:47:23.738623Z"
     },
     {
       "event_id": "evt_8fa451b9d6",
       "language": "en",
       "section": "culture",
       "sport_tag": null,
-      "headline": "Robert Eggers Returns With Muddy Medieval Folk-Horror Film Werwulf Set in England",
+      "headline": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Robert Eggers",
+        "History & Culture",
         "Werwulf",
-        "folk horror",
-        "medieval England"
+        "Robert Eggers",
+        "England",
+        "Is",
+        "Filmmaker"
       ],
       "consensus_brief": [
         {
-          "text": "Director Robert Eggers has released a new folk-horror film titled Werwulf, which is set in medieval England and explores the mythology of the werewolf.",
+          "text": "Eggers’ choices of a washed-out colour palette and numbingly abstract violence create an arty, handsome, allegorical film that could have done with more bite Robert Eggers has created a tiring folk horror about the mythology of the werewolf, rampaging through medieval England...",
           "supporting_source_ids": [
-            "guardian_culture",
-            "smithsonian_culture"
+            "guardian_culture"
           ],
           "quotes": [
             {
               "source_id": "guardian_culture",
-              "verbatim_quote": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England.",
+              "verbatim_quote": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England. Eggers’ choices of a washed-out colour palette and numbingly abstract violence create an arty, handsome, allegorical film that",
               "verified": true
-            },
+            }
+          ]
+        },
+        {
+          "text": "From Greek mythology to real-life werewolf trials, stories about the legendary creature are rife with violence, madness and fascination",
+          "supporting_source_ids": [
+            "smithsonian_culture"
+          ],
+          "quotes": [
             {
               "source_id": "smithsonian_culture",
-              "verbatim_quote": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet.",
+              "verbatim_quote": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You See It, Catch Up on the Cultural History of Werewolves. From Greek mythology to real-life werewolf trials, stories about the legendary cr",
               "verified": true
             }
           ]
@@ -8789,8 +8917,8 @@
           "article_title": "Werwulf review – Robert Eggers’ muddy, bloody folk-horror rampages through medieval England",
           "canonical_url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
           "published_at": "2026-12-23T15:00:37Z",
-          "focus_summary": "Review of Robert Eggers' folk-horror film Werwulf, focusing on its visual style, muddy setting, and archaic dialogue.",
-          "unique_detail": "The film utilizes a washed-out color palette, near-monochrome visuals, and characters speaking in an exaggerated old-English dialect.",
+          "focus_summary": "Eggers’ choices of a washed-out colour palette and numbingly abstract violence create an arty, handsome, allegorical film that could have done with more bite Robert Eggers has created a tiring folk horror about the mythology of the werewolf, rampaging throu...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8801,15 +8929,15 @@
           "article_title": "Robert Eggers' 'Werwulf' Is the Filmmaker's 'Darkest Horror Movie' Yet. Before You See It, Catch Up on the Cultural History of Werewolves",
           "canonical_url": "https://www.smithsonianmag.com/history/robert-eggers-werwulf-is-the-filmmakers-darkest-horror-movie-yet-before-you-see-it-catch-up-on-the-cultural-history-of-werewolves-180990077/",
           "published_at": "2026-12-23T13:30:00Z",
-          "focus_summary": "Introduction to the cultural history of werewolves in conjunction with the release of Robert Eggers' dark horror movie.",
-          "unique_detail": "The publication frames the film as the filmmaker's darkest horror movie yet while prompting readers to explore real-life werewolf trials and Greek mythology.",
+          "focus_summary": "From Greek mythology to real-life werewolf trials, stories about the legendary creature are rife with violence, madness and fascination",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:27.649300Z"
+      "updated_at": "2026-12-24T00:47:23.725814Z"
     },
     {
       "event_id": "evt_5c0f250dfa",
@@ -8857,7 +8985,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.534429Z"
+      "updated_at": "2026-12-24T00:47:23.738958Z"
     },
     {
       "event_id": "evt_416c45f61a",
@@ -8904,7 +9032,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.539573Z"
+      "updated_at": "2026-12-24T00:47:23.744050Z"
     },
     {
       "event_id": "evt_2e882446d9",
@@ -8949,7 +9077,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.539695Z"
+      "updated_at": "2026-12-24T00:47:23.744184Z"
     },
     {
       "event_id": "evt_a29e16f099",
@@ -8996,7 +9124,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.539836Z"
+      "updated_at": "2026-12-24T00:47:23.744328Z"
     },
     {
       "event_id": "evt_78760fa9c9",
@@ -9043,7 +9171,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-24T00:05:28.539982Z"
+      "updated_at": "2026-12-24T00:47:23.744475Z"
     },
     {
       "event_id": "evt_af5ddbcad4",
@@ -10260,55 +10388,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-23T12:47:38.797433Z"
-    },
-    {
-      "event_id": "evt_530dd95df4",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "US",
-        "Cuba",
-        "Havana"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned that any invasion w...",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "US forces conduct military exercises near Cuba as pressure mounts on Havana. The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-          "canonical_url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-          "published_at": "2026-12-23T02:22:24Z",
-          "focus_summary": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-23T11:18:13.616203Z"
     },
     {
       "event_id": "evt_575ce76efa",
