@@ -1,17 +1,19 @@
 {
   "month": "2026-12",
   "language": "en",
-  "generated_at": "2026-12-25T15:38:16.373799Z",
+  "generated_at": "2026-12-25T15:50:34.266887Z",
   "top_keywords": [
     {
       "keyword": "india",
-      "mention_count": 333,
+      "mention_count": 335,
       "event_ids": [
         "evt_badb0623f7",
-        "evt_6d6e3ccf49",
         "evt_0c399b49a9",
-        "evt_a0d38ff1a4",
+        "evt_6d6e3ccf49",
         "evt_15cdf9fc8a",
+        "evt_049f509acd",
+        "evt_ce8a717d5d",
+        "evt_a0d38ff1a4",
         "evt_ed15fb3a17",
         "evt_35eedafbbc",
         "evt_4911780ca1",
@@ -344,8 +346,9 @@
     },
     {
       "keyword": "geopolitics",
-      "mention_count": 181,
+      "mention_count": 182,
       "event_ids": [
+        "evt_049f509acd",
         "evt_ed15fb3a17",
         "evt_8170c9f858",
         "evt_d892a6483f",
@@ -531,9 +534,10 @@
     },
     {
       "keyword": "us",
-      "mention_count": 157,
+      "mention_count": 158,
       "event_ids": [
         "evt_f3f5e8c23f",
+        "evt_e10d57ad8b",
         "evt_8170c9f858",
         "evt_d892a6483f",
         "evt_5fddbd3871",
@@ -1539,8 +1543,9 @@
     },
     {
       "keyword": "bangladesh",
-      "mention_count": 61,
+      "mention_count": 62,
       "event_ids": [
+        "evt_34f94c9e8f",
         "evt_ed15fb3a17",
         "evt_6f24f5f6dd",
         "evt_1bb2eca47d",
@@ -1799,69 +1804,6 @@
       ]
     },
     {
-      "keyword": "united states",
-      "mention_count": 57,
-      "event_ids": [
-        "evt_5bdf587246",
-        "evt_0f9326fcbd",
-        "evt_f4343e513d",
-        "evt_0e9b94c5c1",
-        "evt_0a594f663f",
-        "evt_57c7c51934",
-        "evt_61a3e51d1e",
-        "evt_a098048fff",
-        "evt_1ec39010e9",
-        "evt_bc70fc82d9",
-        "evt_9319f9c0ef",
-        "evt_ed2ede86d1",
-        "evt_4845f05a75",
-        "evt_d780a2de24",
-        "evt_625b6532a0",
-        "evt_2d625de39d",
-        "evt_e21953a97a",
-        "evt_0024c66fcd",
-        "evt_c76aeecb47",
-        "evt_9dcf389858",
-        "evt_e3f6324b42",
-        "evt_9ebb515cdc",
-        "evt_ec2466abbc",
-        "evt_25019f033a",
-        "evt_74b37f7994",
-        "evt_dfe12eedcb",
-        "evt_3821aa3d72",
-        "evt_9d89f9edc7",
-        "evt_d213f5af32",
-        "evt_e150403f21",
-        "evt_128b7a08a4",
-        "evt_85efce3d4d",
-        "evt_468abd65d3",
-        "evt_7cae054f3e",
-        "evt_111eb522e9",
-        "evt_9f810770c8",
-        "evt_4f1f288473",
-        "evt_7156f1a5ad",
-        "evt_9b9084c3d4",
-        "evt_df0b84b854",
-        "evt_79974e6231",
-        "evt_9a693c234d",
-        "evt_84b6dd38fa",
-        "evt_894d7a35b1",
-        "evt_2712ed3d38",
-        "evt_558a5d5471",
-        "evt_f7609169c1",
-        "evt_d7b01dc791",
-        "evt_13fb7d8e95",
-        "evt_ce1e421207",
-        "evt_a4e67c28b5",
-        "evt_e013d87a44",
-        "evt_4806e1eaff",
-        "evt_21fdbf3692",
-        "evt_eb27eaac88",
-        "evt_7b9532e7d5",
-        "evt_4e67d95984"
-      ]
-    },
-    {
       "keyword": "ai",
       "mention_count": 56,
       "event_ids": [
@@ -1986,6 +1928,128 @@
       ]
     },
     {
+      "keyword": "united states",
+      "mention_count": 56,
+      "event_ids": [
+        "evt_0f9326fcbd",
+        "evt_f4343e513d",
+        "evt_0e9b94c5c1",
+        "evt_0a594f663f",
+        "evt_57c7c51934",
+        "evt_61a3e51d1e",
+        "evt_a098048fff",
+        "evt_1ec39010e9",
+        "evt_bc70fc82d9",
+        "evt_9319f9c0ef",
+        "evt_ed2ede86d1",
+        "evt_4845f05a75",
+        "evt_d780a2de24",
+        "evt_625b6532a0",
+        "evt_2d625de39d",
+        "evt_e21953a97a",
+        "evt_0024c66fcd",
+        "evt_c76aeecb47",
+        "evt_9dcf389858",
+        "evt_e3f6324b42",
+        "evt_9ebb515cdc",
+        "evt_ec2466abbc",
+        "evt_25019f033a",
+        "evt_74b37f7994",
+        "evt_dfe12eedcb",
+        "evt_3821aa3d72",
+        "evt_9d89f9edc7",
+        "evt_d213f5af32",
+        "evt_e150403f21",
+        "evt_128b7a08a4",
+        "evt_85efce3d4d",
+        "evt_468abd65d3",
+        "evt_7cae054f3e",
+        "evt_111eb522e9",
+        "evt_9f810770c8",
+        "evt_4f1f288473",
+        "evt_7156f1a5ad",
+        "evt_9b9084c3d4",
+        "evt_df0b84b854",
+        "evt_79974e6231",
+        "evt_9a693c234d",
+        "evt_84b6dd38fa",
+        "evt_894d7a35b1",
+        "evt_2712ed3d38",
+        "evt_558a5d5471",
+        "evt_f7609169c1",
+        "evt_d7b01dc791",
+        "evt_13fb7d8e95",
+        "evt_ce1e421207",
+        "evt_a4e67c28b5",
+        "evt_e013d87a44",
+        "evt_4806e1eaff",
+        "evt_21fdbf3692",
+        "evt_eb27eaac88",
+        "evt_7b9532e7d5",
+        "evt_4e67d95984"
+      ]
+    },
+    {
+      "keyword": "entertainment",
+      "mention_count": 54,
+      "event_ids": [
+        "evt_e10d57ad8b",
+        "evt_bae93f0159",
+        "evt_98698d2430",
+        "evt_1accbddcf1",
+        "evt_be7ccf0761",
+        "evt_cd6aca1918",
+        "evt_3c3e114f58",
+        "evt_1d0cd90aef",
+        "evt_eb426cca20",
+        "evt_5d1e71a5dc",
+        "evt_de12a778f5",
+        "evt_32af46b9e6",
+        "evt_8b7cdc1e38",
+        "evt_57ba5c72a8",
+        "evt_4dc462ec00",
+        "evt_aa0e7797b0",
+        "evt_5d78b7483a",
+        "evt_a0f37fec33",
+        "evt_cf0d919468",
+        "evt_3e177e7501",
+        "evt_5f0769ed57",
+        "evt_23fae261a8",
+        "evt_a22f88ce04",
+        "evt_25eb7ae0ca",
+        "evt_21753e7e4a",
+        "evt_de536de312",
+        "evt_d93d17a1e4",
+        "evt_a105ebc5cb",
+        "evt_98aaa4efce",
+        "evt_8cd2f15fc2",
+        "evt_e7b359ee3a",
+        "evt_46440cc56a",
+        "evt_813f74cd99",
+        "evt_db1f1f107b",
+        "evt_cc6f3443f9",
+        "evt_aa409eba65",
+        "evt_6e2ff67971",
+        "evt_89c32bd6b3",
+        "evt_226a766270",
+        "evt_f23714f25d",
+        "evt_46ee142c16",
+        "evt_19937fa7fb",
+        "evt_7fefa81611",
+        "evt_a233eee092",
+        "evt_87e83361a1",
+        "evt_988f465347",
+        "evt_f78035c7bb",
+        "evt_5b39120491",
+        "evt_df932d52d5",
+        "evt_0315b5589e",
+        "evt_f3a7f213ed",
+        "evt_94135019c3",
+        "evt_acf3fb6985",
+        "evt_2e0e27e714"
+      ]
+    },
+    {
       "keyword": "pm",
       "mention_count": 54,
       "event_ids": [
@@ -2102,65 +2166,6 @@
         "evt_cdfadfa9bc",
         "evt_fa5cd4365e",
         "evt_8b0a61c4d6"
-      ]
-    },
-    {
-      "keyword": "entertainment",
-      "mention_count": 53,
-      "event_ids": [
-        "evt_bae93f0159",
-        "evt_98698d2430",
-        "evt_1accbddcf1",
-        "evt_be7ccf0761",
-        "evt_cd6aca1918",
-        "evt_3c3e114f58",
-        "evt_1d0cd90aef",
-        "evt_eb426cca20",
-        "evt_5d1e71a5dc",
-        "evt_de12a778f5",
-        "evt_32af46b9e6",
-        "evt_8b7cdc1e38",
-        "evt_57ba5c72a8",
-        "evt_4dc462ec00",
-        "evt_aa0e7797b0",
-        "evt_5d78b7483a",
-        "evt_a0f37fec33",
-        "evt_cf0d919468",
-        "evt_3e177e7501",
-        "evt_5f0769ed57",
-        "evt_23fae261a8",
-        "evt_a22f88ce04",
-        "evt_25eb7ae0ca",
-        "evt_21753e7e4a",
-        "evt_de536de312",
-        "evt_d93d17a1e4",
-        "evt_a105ebc5cb",
-        "evt_98aaa4efce",
-        "evt_8cd2f15fc2",
-        "evt_e7b359ee3a",
-        "evt_46440cc56a",
-        "evt_813f74cd99",
-        "evt_db1f1f107b",
-        "evt_cc6f3443f9",
-        "evt_aa409eba65",
-        "evt_6e2ff67971",
-        "evt_89c32bd6b3",
-        "evt_226a766270",
-        "evt_f23714f25d",
-        "evt_46ee142c16",
-        "evt_19937fa7fb",
-        "evt_7fefa81611",
-        "evt_a233eee092",
-        "evt_87e83361a1",
-        "evt_988f465347",
-        "evt_f78035c7bb",
-        "evt_5b39120491",
-        "evt_df932d52d5",
-        "evt_0315b5589e",
-        "evt_f3a7f213ed",
-        "evt_94135019c3",
-        "evt_acf3fb6985",
-        "evt_2e0e27e714"
       ]
     },
     {
@@ -2751,9 +2756,10 @@
     },
     {
       "keyword": "bjp",
-      "mention_count": 36,
+      "mention_count": 37,
       "event_ids": [
         "evt_363db413bf",
+        "evt_ce8a717d5d",
         "evt_d2803f4aec",
         "evt_eedaec61f1",
         "evt_eb2f9118fa",
@@ -3033,8 +3039,9 @@
     },
     {
       "keyword": "sheikh hasina",
-      "mention_count": 32,
+      "mention_count": 33,
       "event_ids": [
+        "evt_34f94c9e8f",
         "evt_ed15fb3a17",
         "evt_6f24f5f6dd",
         "evt_1bb2eca47d",
@@ -3144,6 +3151,42 @@
       ]
     },
     {
+      "keyword": "artificial intelligence",
+      "mention_count": 30,
+      "event_ids": [
+        "evt_5bdf587246",
+        "evt_84eb6c1be4",
+        "evt_57c7c51934",
+        "evt_49348f5e4b",
+        "evt_9e198159a1",
+        "evt_3ab50307c6",
+        "evt_79ca2a6da0",
+        "evt_e74abdaac9",
+        "evt_0e099cf4b8",
+        "evt_b7b7c0378a",
+        "evt_d5224420f4",
+        "evt_d3ac0b1932",
+        "evt_128b7a08a4",
+        "evt_7cae054f3e",
+        "evt_111eb522e9",
+        "evt_273febb870",
+        "evt_aab00192db",
+        "evt_cd281f5a78",
+        "evt_e6964f3be6",
+        "evt_a4a74249d7",
+        "evt_894d7a35b1",
+        "evt_d5e53b6e7b",
+        "evt_f6e0e06bfb",
+        "evt_ea50b62b4d",
+        "evt_499abbac76",
+        "evt_e12a48623c",
+        "evt_d51b89a4e1",
+        "evt_0837b6c687",
+        "evt_2eaf438ae7",
+        "evt_05724fb075"
+      ]
+    },
+    {
       "keyword": "modi",
       "mention_count": 30,
       "event_ids": [
@@ -3213,41 +3256,6 @@
         "evt_ae1b2cee06",
         "evt_36600a8b85",
         "evt_5b9c4f36b7"
-      ]
-    },
-    {
-      "keyword": "artificial intelligence",
-      "mention_count": 29,
-      "event_ids": [
-        "evt_84eb6c1be4",
-        "evt_57c7c51934",
-        "evt_49348f5e4b",
-        "evt_9e198159a1",
-        "evt_3ab50307c6",
-        "evt_79ca2a6da0",
-        "evt_e74abdaac9",
-        "evt_0e099cf4b8",
-        "evt_b7b7c0378a",
-        "evt_d5224420f4",
-        "evt_d3ac0b1932",
-        "evt_128b7a08a4",
-        "evt_7cae054f3e",
-        "evt_111eb522e9",
-        "evt_273febb870",
-        "evt_aab00192db",
-        "evt_cd281f5a78",
-        "evt_e6964f3be6",
-        "evt_a4a74249d7",
-        "evt_894d7a35b1",
-        "evt_d5e53b6e7b",
-        "evt_f6e0e06bfb",
-        "evt_ea50b62b4d",
-        "evt_499abbac76",
-        "evt_e12a48623c",
-        "evt_d51b89a4e1",
-        "evt_0837b6c687",
-        "evt_2eaf438ae7",
-        "evt_05724fb075"
       ]
     },
     {
@@ -3517,35 +3525,6 @@
       ]
     },
     {
-      "keyword": "south africa",
-      "mention_count": 23,
-      "event_ids": [
-        "evt_d210246157",
-        "evt_9345f46db4",
-        "evt_5f965fbabb",
-        "evt_5fd7a3beb7",
-        "evt_97d13cb57e",
-        "evt_3ced0e42a5",
-        "evt_5908332673",
-        "evt_1f5517c78c",
-        "evt_e1441cb029",
-        "evt_68a116a687",
-        "evt_08e0b48858",
-        "evt_a8783e1673",
-        "evt_5f2ba14ad8",
-        "evt_6f14296067",
-        "evt_701bf06930",
-        "evt_0666ee4e08",
-        "evt_68eaf47562",
-        "evt_78d1992f04",
-        "evt_0ef78f5755",
-        "evt_fe011bfeaf",
-        "evt_08abadc665",
-        "evt_4dcdb26f63",
-        "evt_f171fc5c27"
-      ]
-    },
-    {
       "keyword": "elon musk",
       "mention_count": 22,
       "event_ids": [
@@ -3571,34 +3550,6 @@
         "evt_d4d0e9e8ac",
         "evt_55d405ebfe",
         "evt_7bf0537981"
-      ]
-    },
-    {
-      "keyword": "england",
-      "mention_count": 22,
-      "event_ids": [
-        "evt_8fa451b9d6",
-        "evt_d210246157",
-        "evt_384d2f5590",
-        "evt_2c621657be",
-        "evt_5fd7a3beb7",
-        "evt_0014a2eae0",
-        "evt_3ced0e42a5",
-        "evt_3e0bfec182",
-        "evt_5908332673",
-        "evt_1f5517c78c",
-        "evt_e1441cb029",
-        "evt_08e0b48858",
-        "evt_5f2ba14ad8",
-        "evt_bacbb689ae",
-        "evt_0666ee4e08",
-        "evt_68eaf47562",
-        "evt_c9b3867b03",
-        "evt_ad8c6775ea",
-        "evt_9d4739da45",
-        "evt_21fdbf3692",
-        "evt_eb27eaac88",
-        "evt_8e30d0e3bb"
       ]
     },
     {
@@ -3686,6 +3637,34 @@
       ]
     },
     {
+      "keyword": "south africa",
+      "mention_count": 22,
+      "event_ids": [
+        "evt_9345f46db4",
+        "evt_5f965fbabb",
+        "evt_5fd7a3beb7",
+        "evt_97d13cb57e",
+        "evt_3ced0e42a5",
+        "evt_5908332673",
+        "evt_1f5517c78c",
+        "evt_e1441cb029",
+        "evt_68a116a687",
+        "evt_08e0b48858",
+        "evt_a8783e1673",
+        "evt_5f2ba14ad8",
+        "evt_6f14296067",
+        "evt_701bf06930",
+        "evt_0666ee4e08",
+        "evt_68eaf47562",
+        "evt_78d1992f04",
+        "evt_0ef78f5755",
+        "evt_fe011bfeaf",
+        "evt_08abadc665",
+        "evt_4dcdb26f63",
+        "evt_f171fc5c27"
+      ]
+    },
+    {
       "keyword": "spacex",
       "mention_count": 22,
       "event_ids": [
@@ -3766,6 +3745,33 @@
         "evt_0973b3453e",
         "evt_1fc161b3b0",
         "evt_f740a40ada"
+      ]
+    },
+    {
+      "keyword": "england",
+      "mention_count": 21,
+      "event_ids": [
+        "evt_8fa451b9d6",
+        "evt_384d2f5590",
+        "evt_2c621657be",
+        "evt_5fd7a3beb7",
+        "evt_0014a2eae0",
+        "evt_3ced0e42a5",
+        "evt_3e0bfec182",
+        "evt_5908332673",
+        "evt_1f5517c78c",
+        "evt_e1441cb029",
+        "evt_08e0b48858",
+        "evt_5f2ba14ad8",
+        "evt_bacbb689ae",
+        "evt_0666ee4e08",
+        "evt_68eaf47562",
+        "evt_c9b3867b03",
+        "evt_ad8c6775ea",
+        "evt_9d4739da45",
+        "evt_21fdbf3692",
+        "evt_eb27eaac88",
+        "evt_8e30d0e3bb"
       ]
     },
     {
@@ -3872,32 +3878,6 @@
         "evt_61127fe853",
         "evt_145109e100",
         "evt_f201ce48b4"
-      ]
-    },
-    {
-      "keyword": "bharatiya janata party",
-      "mention_count": 20,
-      "event_ids": [
-        "evt_d49a6b29f0",
-        "evt_ce8a717d5d",
-        "evt_795a427949",
-        "evt_788c2846c9",
-        "evt_75e50e26f9",
-        "evt_3f27bc0354",
-        "evt_a785cca397",
-        "evt_f88c0b7275",
-        "evt_56823abe78",
-        "evt_a904800d61",
-        "evt_d7b01dc791",
-        "evt_dde91a7c56",
-        "evt_ac7bef6e2f",
-        "evt_797e4f46fd",
-        "evt_9ecf381c45",
-        "evt_163f6284a6",
-        "evt_fdbe8bf410",
-        "evt_09938a22d0",
-        "evt_cc9e5c36ff",
-        "evt_6df27a08a0"
       ]
     },
     {
@@ -4027,6 +4007,31 @@
         "evt_8bac5db767",
         "evt_0e529040d9",
         "evt_46a3252691"
+      ]
+    },
+    {
+      "keyword": "bharatiya janata party",
+      "mention_count": 19,
+      "event_ids": [
+        "evt_d49a6b29f0",
+        "evt_795a427949",
+        "evt_788c2846c9",
+        "evt_75e50e26f9",
+        "evt_3f27bc0354",
+        "evt_a785cca397",
+        "evt_f88c0b7275",
+        "evt_56823abe78",
+        "evt_a904800d61",
+        "evt_d7b01dc791",
+        "evt_dde91a7c56",
+        "evt_ac7bef6e2f",
+        "evt_797e4f46fd",
+        "evt_9ecf381c45",
+        "evt_163f6284a6",
+        "evt_fdbe8bf410",
+        "evt_09938a22d0",
+        "evt_cc9e5c36ff",
+        "evt_6df27a08a0"
       ]
     },
     {
@@ -4179,6 +4184,30 @@
       ]
     },
     {
+      "keyword": "hollywood",
+      "mention_count": 18,
+      "event_ids": [
+        "evt_e10d57ad8b",
+        "evt_be7ccf0761",
+        "evt_eba2b15694",
+        "evt_3c3e114f58",
+        "evt_19dd1f8d1d",
+        "evt_0e39e96914",
+        "evt_eb426cca20",
+        "evt_b6bbf67c2b",
+        "evt_de12a778f5",
+        "evt_32af46b9e6",
+        "evt_8b7cdc1e38",
+        "evt_57ba5c72a8",
+        "evt_7bb536bbf9",
+        "evt_aa0e7797b0",
+        "evt_958ae20c8a",
+        "evt_a8e5a73842",
+        "evt_813f74cd99",
+        "evt_87e83361a1"
+      ]
+    },
+    {
       "keyword": "karnataka",
       "mention_count": 18,
       "event_ids": [
@@ -4200,30 +4229,6 @@
         "evt_00f704e4f6",
         "evt_0ee5a1b930",
         "evt_21a4006069"
-      ]
-    },
-    {
-      "keyword": "punjab",
-      "mention_count": 18,
-      "event_ids": [
-        "evt_049f509acd",
-        "evt_d2803f4aec",
-        "evt_0b74168c56",
-        "evt_d31bd253a4",
-        "evt_35ad00ceb8",
-        "evt_2b6f2d6d5a",
-        "evt_f98f4a894d",
-        "evt_8d8ab23418",
-        "evt_03505264b6",
-        "evt_c8a6f5ea18",
-        "evt_d8ea067afc",
-        "evt_41665205e2",
-        "evt_344f932a85",
-        "evt_09d5f61dde",
-        "evt_2cb7b157d3",
-        "evt_d7b01dc791",
-        "evt_bb163102ba",
-        "evt_d086e46f45"
       ]
     },
     {
@@ -4321,49 +4326,49 @@
       ]
     },
     {
-      "keyword": "hollywood",
+      "keyword": "it",
       "mention_count": 17,
       "event_ids": [
-        "evt_be7ccf0761",
-        "evt_eba2b15694",
-        "evt_3c3e114f58",
-        "evt_19dd1f8d1d",
-        "evt_0e39e96914",
-        "evt_eb426cca20",
-        "evt_b6bbf67c2b",
-        "evt_de12a778f5",
-        "evt_32af46b9e6",
-        "evt_8b7cdc1e38",
-        "evt_57ba5c72a8",
-        "evt_7bb536bbf9",
-        "evt_aa0e7797b0",
-        "evt_958ae20c8a",
-        "evt_a8e5a73842",
-        "evt_813f74cd99",
-        "evt_87e83361a1"
+        "evt_b3c950245e",
+        "evt_855a5c609e",
+        "evt_3fe64151cc",
+        "evt_ee181dbb86",
+        "evt_0fa548887d",
+        "evt_6ef43f4dbc",
+        "evt_244401be03",
+        "evt_521427937b",
+        "evt_0524f72550",
+        "evt_988f465347",
+        "evt_69d881859c",
+        "evt_75c566697c",
+        "evt_30b976fca6",
+        "evt_edca0cd8c0",
+        "evt_d9453acb74",
+        "evt_cdb6b9795a",
+        "evt_8afe6c4143"
       ]
     },
     {
-      "keyword": "uttar pradesh",
+      "keyword": "punjab",
       "mention_count": 17,
       "event_ids": [
-        "evt_ce8a717d5d",
-        "evt_57a26528e4",
-        "evt_ab5adfd79a",
-        "evt_b40185367d",
-        "evt_d6db097061",
-        "evt_6d24ce8749",
-        "evt_13221b8eb8",
-        "evt_219fe76d18",
-        "evt_29b2dd2c7d",
-        "evt_eb8b76160f",
-        "evt_bd5490a3f3",
-        "evt_772a610f69",
-        "evt_707f3f8e70",
-        "evt_2427eae0c6",
-        "evt_b8285bbb7a",
-        "evt_027577da34",
-        "evt_cc9e5c36ff"
+        "evt_d2803f4aec",
+        "evt_0b74168c56",
+        "evt_d31bd253a4",
+        "evt_35ad00ceb8",
+        "evt_2b6f2d6d5a",
+        "evt_f98f4a894d",
+        "evt_8d8ab23418",
+        "evt_03505264b6",
+        "evt_c8a6f5ea18",
+        "evt_d8ea067afc",
+        "evt_41665205e2",
+        "evt_344f932a85",
+        "evt_09d5f61dde",
+        "evt_2cb7b157d3",
+        "evt_d7b01dc791",
+        "evt_bb163102ba",
+        "evt_d086e46f45"
       ]
     },
     {
@@ -4478,28 +4483,6 @@
       ]
     },
     {
-      "keyword": "it",
-      "mention_count": 16,
-      "event_ids": [
-        "evt_855a5c609e",
-        "evt_3fe64151cc",
-        "evt_ee181dbb86",
-        "evt_0fa548887d",
-        "evt_6ef43f4dbc",
-        "evt_244401be03",
-        "evt_521427937b",
-        "evt_0524f72550",
-        "evt_988f465347",
-        "evt_69d881859c",
-        "evt_75c566697c",
-        "evt_30b976fca6",
-        "evt_edca0cd8c0",
-        "evt_d9453acb74",
-        "evt_cdb6b9795a",
-        "evt_8afe6c4143"
-      ]
-    },
-    {
       "keyword": "sc",
       "mention_count": 16,
       "event_ids": [
@@ -4519,6 +4502,28 @@
         "evt_00fbc9d464",
         "evt_63a420bae3",
         "evt_7e3e8c8b53"
+      ]
+    },
+    {
+      "keyword": "uttar pradesh",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_57a26528e4",
+        "evt_ab5adfd79a",
+        "evt_b40185367d",
+        "evt_d6db097061",
+        "evt_6d24ce8749",
+        "evt_13221b8eb8",
+        "evt_219fe76d18",
+        "evt_29b2dd2c7d",
+        "evt_eb8b76160f",
+        "evt_bd5490a3f3",
+        "evt_772a610f69",
+        "evt_707f3f8e70",
+        "evt_2427eae0c6",
+        "evt_b8285bbb7a",
+        "evt_027577da34",
+        "evt_cc9e5c36ff"
       ]
     },
     {
@@ -4673,7 +4678,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.104709Z"
+      "updated_at": "2026-12-25T15:47:55.601814Z"
     },
     {
       "event_id": "evt_a29e16f099",
@@ -4720,7 +4725,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.104584Z"
+      "updated_at": "2026-12-25T15:47:55.601741Z"
     },
     {
       "event_id": "evt_2e882446d9",
@@ -4765,7 +4770,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.104466Z"
+      "updated_at": "2026-12-25T15:47:55.601676Z"
     },
     {
       "event_id": "evt_416c45f61a",
@@ -4812,7 +4817,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.104357Z"
+      "updated_at": "2026-12-25T15:47:55.601619Z"
     },
     {
       "event_id": "evt_ae2ead4d76",
@@ -4860,7 +4865,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.104243Z"
+      "updated_at": "2026-12-25T15:47:55.601552Z"
     },
     {
       "event_id": "evt_0d01dea5cf",
@@ -4908,7 +4913,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.104142Z"
+      "updated_at": "2026-12-25T15:47:55.601492Z"
     },
     {
       "event_id": "evt_badb0623f7",
@@ -4958,7 +4963,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.104065Z"
+      "updated_at": "2026-12-25T15:47:55.601438Z"
     },
     {
       "event_id": "evt_ec0ceb3bb6",
@@ -5005,7 +5010,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.103974Z"
+      "updated_at": "2026-12-25T15:47:55.601384Z"
     },
     {
       "event_id": "evt_e970e90750",
@@ -5050,7 +5055,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.103881Z"
+      "updated_at": "2026-12-25T15:47:55.601326Z"
     },
     {
       "event_id": "evt_e0333c19ad",
@@ -5098,7 +5103,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.103777Z"
+      "updated_at": "2026-12-25T15:47:55.601261Z"
     },
     {
       "event_id": "evt_37ae757853",
@@ -5146,7 +5151,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.103684Z"
+      "updated_at": "2026-12-25T15:47:55.601208Z"
     },
     {
       "event_id": "evt_dd2e9f322c",
@@ -5193,7 +5198,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.103573Z"
+      "updated_at": "2026-12-25T15:47:55.601145Z"
     },
     {
       "event_id": "evt_a906eb4486",
@@ -5241,7 +5246,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.103407Z"
+      "updated_at": "2026-12-25T15:47:55.601060Z"
     },
     {
       "event_id": "evt_2e5af5b48b",
@@ -5293,7 +5298,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.103329Z"
+      "updated_at": "2026-12-25T15:47:55.601013Z"
     },
     {
       "event_id": "evt_1431085b9e",
@@ -5341,7 +5346,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.103249Z"
+      "updated_at": "2026-12-25T15:47:55.600966Z"
     },
     {
       "event_id": "evt_1ccba3e44b",
@@ -5389,7 +5394,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.103171Z"
+      "updated_at": "2026-12-25T15:47:55.600922Z"
     },
     {
       "event_id": "evt_a416820ede",
@@ -5437,7 +5442,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.102743Z"
+      "updated_at": "2026-12-25T15:47:55.600672Z"
     },
     {
       "event_id": "evt_b38d25701b",
@@ -5485,7 +5490,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.100708Z"
+      "updated_at": "2026-12-25T15:47:55.599426Z"
     },
     {
       "event_id": "evt_363db413bf",
@@ -5536,7 +5541,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.098896Z"
+      "updated_at": "2026-12-25T15:47:55.598263Z"
     },
     {
       "event_id": "evt_17028cbe25",
@@ -5584,7 +5589,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.098491Z"
+      "updated_at": "2026-12-25T15:47:55.598006Z"
     },
     {
       "event_id": "evt_eef6f19add",
@@ -5632,7 +5637,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.098097Z"
+      "updated_at": "2026-12-25T15:47:55.597765Z"
     },
     {
       "event_id": "evt_57cbe2cf6d",
@@ -5679,7 +5684,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.097773Z"
+      "updated_at": "2026-12-25T15:47:55.597564Z"
     },
     {
       "event_id": "evt_0a3d64bda1",
@@ -5726,7 +5731,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.097532Z"
+      "updated_at": "2026-12-25T15:47:55.597410Z"
     },
     {
       "event_id": "evt_7358792f2c",
@@ -5774,7 +5779,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.097132Z"
+      "updated_at": "2026-12-25T15:47:55.597178Z"
     },
     {
       "event_id": "evt_ff13da812d",
@@ -5821,352 +5826,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.096729Z"
-    },
-    {
-      "event_id": "evt_49d9fb9013",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "athletics",
-      "headline": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Marsh",
-        "PSL",
-        "Commercially"
-      ],
-      "consensus_brief": [
-        {
-          "text": "\"We have got a couple of big World Cups and the Olympics, which I want to take part in. When you work back from those, you start making decisions\"",
-          "supporting_source_ids": [
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'. \"We have got a couple of big World Cups and the Olympics, which I want to take part in. When you work back from those, you start making",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-24T17:56:14Z",
-          "focus_summary": "\"We have got a couple of big World Cups and the Olympics, which I want to take part in. When you work back from those, you start making decisions\"",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.096390Z"
-    },
-    {
-      "event_id": "evt_76f2a4c5b1",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "IND vs SL T20I series: Aim is to keep building on what we’ve done well this year, says Ishan Kishan",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "IND",
-        "SL",
-        "Aim",
-        "Ishan Kishan"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Kishan took the challenge positively after India was asked to bat on a tricky pitch",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "IND vs SL T20I series: Aim is to keep building on what we’ve done well this year, says Ishan Kishan. Kishan took the challenge positively after India was asked to bat on a tricky pitch",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "IND vs SL T20I series: Aim is to keep building on what we’ve done well this year, says Ishan Kishan",
-          "canonical_url": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-second-t20-international/article71855922.ece",
-          "published_at": "2026-12-25T08:36:07Z",
-          "focus_summary": "Kishan took the challenge positively after India was asked to bat on a tricky pitch",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.096302Z"
-    },
-    {
-      "event_id": "evt_d889e50d41",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "Positano wins the Chief Minister’s Trophy",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Positano",
-        "Chief Minister",
-        "Trophy"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Positano wins the Chief Minister’s Trophy",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "Positano wins the Chief Minister’s Trophy.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "Positano wins the Chief Minister’s Trophy",
-          "canonical_url": "https://www.thehindu.com/sport/races/horse-racing/article71856600.ece",
-          "published_at": "2026-12-25T13:27:36Z",
-          "focus_summary": "Positano wins the Chief Minister’s Trophy",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.096225Z"
-    },
-    {
-      "event_id": "evt_6f98d9bbcd",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "IPL will just go from strength to strength: DC co-owner Parth Jindal",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "IPL",
-        "DC",
-        "Parth Jindal"
-      ],
-      "consensus_brief": [
-        {
-          "text": "He says the franchise’s latest buys Baker and Beardman would want to carve their reputation in the league",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "IPL will just go from strength to strength: DC co-owner Parth Jindal. He says the franchise’s latest buys Baker and Beardman would want to carve their reputation in the league",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "IPL will just go from strength to strength: DC co-owner Parth Jindal",
-          "canonical_url": "https://www.thehindu.com/sport/cricket/ipl-will-just-go-from-strength-to-strength-dc-co-owner-parth-jindal/article71856892.ece",
-          "published_at": "2026-12-25T15:00:20Z",
-          "focus_summary": "He says the franchise’s latest buys Baker and Beardman would want to carve their reputation in the league",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.096154Z"
-    },
-    {
-      "event_id": "evt_6d6e3ccf49",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "chess",
-      "headline": "Want to take everything from Indian chess to Turkey but not ecosystem: R.B. Ramesh",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Turkey",
-        "Want",
-        "India",
-        "Ramesh"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Want to take everything from Indian chess to Turkey but not ecosystem: R.B. Ramesh",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "Want to take everything from Indian chess to Turkey but not ecosystem: R.B. Ramesh.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "Want to take everything from Indian chess to Turkey but not ecosystem: R.B. Ramesh",
-          "canonical_url": "https://www.thehindu.com/sport/want-to-take-everything-from-indian-chess-to-turkey-but-not-ecosystem-rb-ramesh/article71857002.ece",
-          "published_at": "2026-12-25T15:07:32Z",
-          "focus_summary": "Want to take everything from Indian chess to Turkey but not ecosystem: R.B. Ramesh",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.096072Z"
-    },
-    {
-      "event_id": "evt_6667b47bb8",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Talent hunt: on the IPL mini-auction in Goa",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Talent",
-        "IPL",
-        "Goa"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The IPL is becoming the place to showcase fresh talent",
-          "supporting_source_ids": [
-            "the_hindu_ed"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ed",
-              "verbatim_quote": "Talent hunt: on the IPL mini-auction in Goa. The IPL is becoming the place to showcase fresh talent",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ed",
-          "source_name": "The Hindu Editorial",
-          "language": "en",
-          "article_title": "Talent hunt: on the IPL mini-auction in Goa",
-          "canonical_url": "https://www.thehindu.com/opinion/editorial/talent-hunt-on-the-ipl-mini-auction-in-goa/article71838136.ece",
-          "published_at": "2026-12-21T09:36:04Z",
-          "focus_summary": "The IPL is becoming the place to showcase fresh talent",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.096003Z"
-    },
-    {
-      "event_id": "evt_458fb4fcc2",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "football",
-      "headline": "Premier League: Manchester United's strange Christmas, between crisis and festivities",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Premier League",
-        "Manchester United",
-        "Christmas"
-      ],
-      "consensus_brief": [
-        {
-          "text": "A Christmas of contrasts for Manchester United. Keeping up with tradition, the Red Devils handed out presents to children in hospital, despite the club's historic struggles on the pitch.",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Premier League: Manchester United's strange Christmas, between crisis and festivities. A Christmas of contrasts for Manchester United. Keeping up with tradition, the Red Devils handed out presents to children in hospital",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "Premier League: Manchester United's strange Christmas, between crisis and festivities",
-          "canonical_url": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities",
-          "published_at": "2026-12-25T10:24:36Z",
-          "focus_summary": "A Christmas of contrasts for Manchester United. Keeping up with tradition, the Red Devils handed out presents to children in hospital, despite the club's historic struggles on the pitch.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.095918Z"
+      "updated_at": "2026-12-25T15:47:55.596924Z"
     },
     {
       "event_id": "evt_aaca63fe4e",
@@ -6215,7 +5875,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.095818Z"
+      "updated_at": "2026-12-25T15:47:55.596716Z"
     },
     {
       "event_id": "evt_122ebf415f",
@@ -6263,7 +5923,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.095706Z"
+      "updated_at": "2026-12-25T15:47:55.596652Z"
     },
     {
       "event_id": "evt_cf52103bd3",
@@ -6314,7 +5974,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.095547Z"
+      "updated_at": "2026-12-25T15:47:55.596596Z"
     },
     {
       "event_id": "evt_f7b697369f",
@@ -6363,7 +6023,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.095443Z"
+      "updated_at": "2026-12-25T15:47:55.596537Z"
     },
     {
       "event_id": "evt_0c399b49a9",
@@ -6410,7 +6070,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.095333Z"
+      "updated_at": "2026-12-25T15:47:55.596473Z"
     },
     {
       "event_id": "evt_07355e3718",
@@ -6455,7 +6115,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.095254Z"
+      "updated_at": "2026-12-25T15:47:55.596413Z"
     },
     {
       "event_id": "evt_3ad1057cf2",
@@ -6504,7 +6164,303 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.095161Z"
+      "updated_at": "2026-12-25T15:47:55.596356Z"
+    },
+    {
+      "event_id": "evt_49d9fb9013",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "athletics",
+      "headline": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Marsh",
+        "PSL",
+        "Commercially"
+      ],
+      "consensus_brief": [
+        {
+          "text": "\"We have got a couple of big World Cups and the Olympics, which I want to take part in. When you work back from those, you start making decisions\"",
+          "supporting_source_ids": [
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'. \"We have got a couple of big World Cups and the Olympics, which I want to take part in. When you work back from those, you start making",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "Marsh on PSL deal: 'Commercially, it's an amazing opportunity for me and my family'",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1568260.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-24T17:56:14Z",
+          "focus_summary": "\"We have got a couple of big World Cups and the Olympics, which I want to take part in. When you work back from those, you start making decisions\"",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:47:55.596305Z"
+    },
+    {
+      "event_id": "evt_76f2a4c5b1",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "IND vs SL T20I series: Aim is to keep building on what we’ve done well this year, says Ishan Kishan",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "IND",
+        "SL",
+        "Aim",
+        "Ishan Kishan"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Kishan took the challenge positively after India was asked to bat on a tricky pitch",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "IND vs SL T20I series: Aim is to keep building on what we’ve done well this year, says Ishan Kishan. Kishan took the challenge positively after India was asked to bat on a tricky pitch",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "IND vs SL T20I series: Aim is to keep building on what we’ve done well this year, says Ishan Kishan",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-second-t20-international/article71855922.ece",
+          "published_at": "2026-12-25T08:36:07Z",
+          "focus_summary": "Kishan took the challenge positively after India was asked to bat on a tricky pitch",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:47:55.596244Z"
+    },
+    {
+      "event_id": "evt_6f98d9bbcd",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "IPL will just go from strength to strength: DC co-owner Parth Jindal",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "IPL",
+        "DC",
+        "Parth Jindal"
+      ],
+      "consensus_brief": [
+        {
+          "text": "He says the franchise’s latest buys Baker and Beardman would want to carve their reputation in the league",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "IPL will just go from strength to strength: DC co-owner Parth Jindal. He says the franchise’s latest buys Baker and Beardman would want to carve their reputation in the league",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "IPL will just go from strength to strength: DC co-owner Parth Jindal",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/ipl-will-just-go-from-strength-to-strength-dc-co-owner-parth-jindal/article71856892.ece",
+          "published_at": "2026-12-25T15:00:20Z",
+          "focus_summary": "He says the franchise’s latest buys Baker and Beardman would want to carve their reputation in the league",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:47:55.596125Z"
+    },
+    {
+      "event_id": "evt_6d6e3ccf49",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "chess",
+      "headline": "Want to take everything from Indian chess to Turkey but not ecosystem: R.B. Ramesh",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Turkey",
+        "Want",
+        "India",
+        "Ramesh"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Want to take everything from Indian chess to Turkey but not ecosystem: R.B. Ramesh",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Want to take everything from Indian chess to Turkey but not ecosystem: R.B. Ramesh.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "Want to take everything from Indian chess to Turkey but not ecosystem: R.B. Ramesh",
+          "canonical_url": "https://www.thehindu.com/sport/want-to-take-everything-from-indian-chess-to-turkey-but-not-ecosystem-rb-ramesh/article71857002.ece",
+          "published_at": "2026-12-25T15:07:32Z",
+          "focus_summary": "Want to take everything from Indian chess to Turkey but not ecosystem: R.B. Ramesh",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:47:55.596074Z"
+    },
+    {
+      "event_id": "evt_6667b47bb8",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "Talent hunt: on the IPL mini-auction in Goa",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Talent",
+        "IPL",
+        "Goa"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The IPL is becoming the place to showcase fresh talent",
+          "supporting_source_ids": [
+            "the_hindu_ed"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ed",
+              "verbatim_quote": "Talent hunt: on the IPL mini-auction in Goa. The IPL is becoming the place to showcase fresh talent",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ed",
+          "source_name": "The Hindu Editorial",
+          "language": "en",
+          "article_title": "Talent hunt: on the IPL mini-auction in Goa",
+          "canonical_url": "https://www.thehindu.com/opinion/editorial/talent-hunt-on-the-ipl-mini-auction-in-goa/article71838136.ece",
+          "published_at": "2026-12-21T09:36:04Z",
+          "focus_summary": "The IPL is becoming the place to showcase fresh talent",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:47:55.596032Z"
+    },
+    {
+      "event_id": "evt_458fb4fcc2",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "football",
+      "headline": "Premier League: Manchester United's strange Christmas, between crisis and festivities",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Premier League",
+        "Manchester United",
+        "Christmas"
+      ],
+      "consensus_brief": [
+        {
+          "text": "A Christmas of contrasts for Manchester United. Keeping up with tradition, the Red Devils handed out presents to children in hospital, despite the club's historic struggles on the pitch.",
+          "supporting_source_ids": [
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "Premier League: Manchester United's strange Christmas, between crisis and festivities. A Christmas of contrasts for Manchester United. Keeping up with tradition, the Red Devils handed out presents to children in hospital",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Premier League: Manchester United's strange Christmas, between crisis and festivities",
+          "canonical_url": "https://www.france24.com/en/tv-shows/sports/20261225-premier-league-manchester-united-s-strange-christmas-between-crisis-and-festivities",
+          "published_at": "2026-12-25T10:24:36Z",
+          "focus_summary": "A Christmas of contrasts for Manchester United. Keeping up with tradition, the Red Devils handed out presents to children in hospital, despite the club's historic struggles on the pitch.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:47:55.595987Z"
     },
     {
       "event_id": "evt_ce86bfbe42",
@@ -6554,7 +6510,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.095081Z"
+      "updated_at": "2026-12-25T15:47:55.595931Z"
     },
     {
       "event_id": "evt_df16e193a6",
@@ -6601,54 +6557,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.094992Z"
-    },
-    {
-      "event_id": "evt_a0d38ff1a4",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "Indian-origin man arrested in U.S. for murdering wife",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The couple’s 13-year-old daughter discovered her mother’s body before leaving for school, police said",
-          "supporting_source_ids": [
-            "the_hindu_nat"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Indian-origin man arrested in U.S. for murdering wife. The couple’s 13-year-old daughter discovered her mother’s body before leaving for school, police said",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "Indian-origin man arrested in U.S. for murdering wife",
-          "canonical_url": "https://www.thehindu.com/news/national/indian-origin-man-arrested-in-us-for-murdering-wife/article71857063.ece",
-          "published_at": "2026-12-25T15:27:57Z",
-          "focus_summary": "The couple’s 13-year-old daughter discovered her mother’s body before leaving for school, police said",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.094900Z"
+      "updated_at": "2026-12-25T15:47:55.595879Z"
     },
     {
       "event_id": "evt_ad6adf5c4f",
@@ -6696,7 +6605,55 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.094821Z"
+      "updated_at": "2026-12-25T15:47:55.595822Z"
+    },
+    {
+      "event_id": "evt_c26d0b2574",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "Srisailam sees huge influx of devotees from three States",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Srisailam",
+        "States"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Authorities make special arrangements and caution pilgrims against visiting over the weekend",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Srisailam sees huge influx of devotees from three States. Authorities make special arrangements and caution pilgrims against visiting over the weekend",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Srisailam sees huge influx of devotees from three States",
+          "canonical_url": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-sees-huge-influx-of-devotees-from-three-states/article71857029.ece",
+          "published_at": "2026-12-25T15:37:26Z",
+          "focus_summary": "Authorities make special arrangements and caution pilgrims against visiting over the weekend",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:47:55.595778Z"
     },
     {
       "event_id": "evt_9bdeb03b56",
@@ -6744,56 +6701,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.094739Z"
-    },
-    {
-      "event_id": "evt_5714882dda",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "Take on BBC Sport's Christmas crossword",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Take",
-        "Sport's Christmas",
-        "Christmas Day"
-      ],
-      "consensus_brief": [
-        {
-          "text": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-          "supporting_source_ids": [
-            "bbc_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_sport",
-              "verbatim_quote": "Take on BBC Sport's Christmas crossword. All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_sport",
-          "source_name": "BBC Sport",
-          "language": "en",
-          "article_title": "Take on BBC Sport's Christmas crossword",
-          "canonical_url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T06:27:38Z",
-          "focus_summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.094644Z"
+      "updated_at": "2026-12-25T15:47:55.595730Z"
     },
     {
       "event_id": "evt_32b6937257",
@@ -6845,7 +6753,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.094514Z"
+      "updated_at": "2026-12-25T15:47:55.595655Z"
     },
     {
       "event_id": "evt_4ad2a865de",
@@ -6897,7 +6805,56 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.094073Z"
+      "updated_at": "2026-12-25T15:47:55.595388Z"
+    },
+    {
+      "event_id": "evt_5714882dda",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "Take on BBC Sport's Christmas crossword",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Take",
+        "Sport's Christmas",
+        "Christmas Day"
+      ],
+      "consensus_brief": [
+        {
+          "text": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+          "supporting_source_ids": [
+            "bbc_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_sport",
+              "verbatim_quote": "Take on BBC Sport's Christmas crossword. All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_sport",
+          "source_name": "BBC Sport",
+          "language": "en",
+          "article_title": "Take on BBC Sport's Christmas crossword",
+          "canonical_url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T06:27:38Z",
+          "focus_summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:47:55.594236Z"
     },
     {
       "event_id": "evt_15cdf9fc8a",
@@ -6949,7 +6906,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.092159Z"
+      "updated_at": "2026-12-25T15:47:55.594135Z"
     },
     {
       "event_id": "evt_5d0dce3040",
@@ -7001,7 +6958,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.091646Z"
+      "updated_at": "2026-12-25T15:47:55.593820Z"
     },
     {
       "event_id": "evt_8fa451b9d6",
@@ -7078,7 +7035,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.090399Z"
+      "updated_at": "2026-12-25T15:47:55.593056Z"
     },
     {
       "event_id": "evt_c4219ad354",
@@ -7151,7 +7108,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.090097Z"
+      "updated_at": "2026-12-25T15:47:55.592871Z"
     },
     {
       "event_id": "evt_d78a96b892",
@@ -7228,7 +7185,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.089584Z"
+      "updated_at": "2026-12-25T15:47:55.592557Z"
     },
     {
       "event_id": "evt_c15ced0076",
@@ -7301,7 +7258,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.087550Z"
+      "updated_at": "2026-12-25T15:47:55.591314Z"
     },
     {
       "event_id": "evt_6c4ad20dd2",
@@ -7377,7 +7334,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.087237Z"
+      "updated_at": "2026-12-25T15:47:55.591134Z"
     },
     {
       "event_id": "evt_f3f5e8c23f",
@@ -7451,39 +7408,48 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:37:00.087026Z"
+      "updated_at": "2026-12-25T15:47:55.591023Z"
     },
     {
       "event_id": "evt_049f509acd",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "Cross-Border Drug Drones Fuel Addiction and Crime Crisis in Punjab",
-      "status_flag": "DEVELOPING",
+      "headline": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Punjab",
+        "India",
         "Pakistan",
-        "Heroin Consignments",
-        "Drug Syndicate"
+        "Geopolitics",
+        "Drug",
+        "India's Punjab",
+        "Heroin Consignments"
       ],
       "consensus_brief": [
         {
-          "text": "Cross-border drug trafficking networks are utilizing drones to smuggle heroin from Pakistan into India's Punjab, contributing to severe addiction and overdoses.",
+          "text": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
           "supporting_source_ids": [
-            "bbc_india",
-            "ndtv_optin"
+            "bbc_india"
           ],
           "quotes": [
             {
               "source_id": "bbc_india",
-              "verbatim_quote": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+              "verbatim_quote": "Drug-carrying drones leave India's Punjab gripped by fear and addiction. As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
               "verified": true
-            },
+            }
+          ]
+        },
+        {
+          "text": "The agency has recovered 15 kg of heroin from the suspected Pakistan-linked trafficking network, which allegedly used drones to ferry narcotics across the border.",
+          "supporting_source_ids": [
+            "ndtv_optin"
+          ],
+          "quotes": [
             {
               "source_id": "ndtv_optin",
-              "verbatim_quote": "The agency has recovered 15 kg of heroin from the suspected Pakistan-linked trafficking network, which allegedly used drones to ferry narcotics across the border.",
+              "verbatim_quote": "24 Heroin Consignments, 2 Cops And A Pakistan-Linked Drug Syndicate. The agency has recovered 15 kg of heroin from the suspected Pakistan-linked trafficking network, which allegedly used drones to ferry narcotics across",
               "verified": true
             }
           ]
@@ -7499,8 +7465,8 @@
           "article_title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-21T00:12:22Z",
-          "focus_summary": "Focuses on the human cost and fear in Punjab communities as families lose children to drug overdoses caused by drone-delivered narcotics.",
-          "unique_detail": "Highlights that the influx of drug-carrying drones has left the region gripped by fear and widespread addiction.",
+          "focus_summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -7511,30 +7477,30 @@
           "article_title": "24 Heroin Consignments, 2 Cops And A Pakistan-Linked Drug Syndicate",
           "canonical_url": "https://www.ndtv.com/india-news/2-cops-a-civil-service-aspirant-and-a-drone-trail-to-pakistans-drug-network-12512389#publisher=newsstand",
           "published_at": "2026-12-25T13:22:50Z",
-          "focus_summary": "Reports on law enforcement actions against a Pakistan-linked drug syndicate involving corrupt police officers.",
-          "unique_detail": "Mentions specific figures including 24 heroin consignments, 2 cops involved, and 15 kg of recovered heroin.",
+          "focus_summary": "The agency has recovered 15 kg of heroin from the suspected Pakistan-linked trafficking network, which allegedly used drones to ferry narcotics across the border.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:59.286362Z"
+      "updated_at": "2026-12-25T15:47:55.590841Z"
     },
     {
       "event_id": "evt_4d1c5b815b",
       "language": "en",
       "section": "environment_climate",
       "sport_tag": null,
-      "headline": "Christmas Day Tragedy Strikes Phillip Island While Scientist Studies Red Crabs on Christmas Island",
+      "headline": "Tragic Christmas Day Drowning Reported at Victoria Phillip Island While Scientist Studies Red Crab Migration on Christmas Island",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "Phillip Island",
         "Christmas Island",
-        "Christmas Day",
-        "Red Crabs"
+        "Christmas Day tragedy",
+        "red crabs migration"
       ],
       "consensus_brief": [
         {
@@ -7551,7 +7517,7 @@
           ]
         },
         {
-          "text": "A Scotland-based scientist is spending Christmas Day on Christmas Island working to study the annual migration of red crabs.",
+          "text": "A Scotland-based scientist spent Christmas Day on Christmas Island observing the annual migration of 100 million red crabs.",
           "supporting_source_ids": [
             "bbc_sci_env"
           ],
@@ -7574,8 +7540,8 @@
           "article_title": "Man drowns at Phillip Island in Christmas Day tragedy",
           "canonical_url": "https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948",
           "published_at": "2026-12-25T05:03:54Z",
-          "focus_summary": "Reports a fatal drowning incident at Phillip Island in Victoria on Christmas Day.",
-          "unique_detail": "A man drowned at a beach on Phillip Island during a Christmas Day tragedy.",
+          "focus_summary": "Reports a fatal drowning incident involving a man at Phillip Island in Victoria on Christmas Day.",
+          "unique_detail": "A man drowned at a beach on Phillip Island during Christmas Day.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -7586,15 +7552,93 @@
           "article_title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
           "canonical_url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-25T09:14:22Z",
-          "focus_summary": "Details a scientist's fieldwork observing the annual red crab migration on Christmas Island.",
-          "unique_detail": "A Scotland-based scientist is spending Christmas Day among 100 million crabs.",
+          "focus_summary": "Highlights a scientist's fieldwork studying the massive red crab migration on Christmas Island on Christmas Day.",
+          "unique_detail": "Involves 100 million crabs and a Scotland-based scientist working on Christmas Island.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:56.775178Z"
+      "updated_at": "2026-12-25T15:47:54.790308Z"
+    },
+    {
+      "event_id": "evt_e708448c00",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Critical Reviews Tear Into Siddharth Anand's New Bollywood Action Film King Starring Shah Rukh Khan",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "King",
+        "Bollywood",
+        "Red Chillies VFX"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Critics from major entertainment outlets have released negative reviews for Siddharth Anand's new action movie King, starring Bollywood megastar Shah Rukh Khan.",
+          "supporting_source_ids": [
+            "the_hindu_ent",
+            "variety_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "Shah Rukh Khan is back as KING.",
+              "verified": true
+            },
+            {
+              "source_id": "variety_ent",
+              "verbatim_quote": "With megastar Shah Rukh Khan in the title role — echoing his real-world nickname, “King Khan” — Siddharth Anand’s unpleasant action outing “King” is more meta-text than actual […]",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Film Production and Visuals Quality",
+          "description": "The Hindu Entertainment questions whether Red Chillies VFX can save the film from bad writing, whereas Variety characterizes the movie specifically as an A.I. action slog.",
+          "outlets_involved": [
+            "The Hindu Entertainment",
+            "Variety"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "Shah Rukh Khan’s King review - A drinking game?",
+          "canonical_url": "https://www.thehindu.com/videos/shah-rukh-khans-king-review-a-drinking-game/article71856247.ece",
+          "published_at": "2026-12-25T11:16:01Z",
+          "focus_summary": "Reviews the film King as a mixture of fan service, nostalgic needle drops, and plot holes.",
+          "unique_detail": "Asks whether Red Chillies VFX can save a film from bad writing.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "variety_ent",
+          "source_name": "Variety",
+          "language": "en",
+          "article_title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+          "canonical_url": "https://variety.com/2026/film/news/king-review-1236984165/",
+          "published_at": "2026-12-24T16:33:50Z",
+          "focus_summary": "Presents a harsh review panning the movie as an unpleasant action outing and an A.I. action slog.",
+          "unique_detail": "Compares Bollywood's current state to Hollywood and refers to the film as more meta-text than actual cinema.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:47:49.565705Z"
     },
     {
       "event_id": "evt_d210246157",
@@ -7607,14 +7651,14 @@
       "image_url": null,
       "keywords": [
         "Asa Tribe",
-        "South Africa",
-        "England",
+        "South Africa Tour",
         "Jamie Smith",
-        "Jordon Cox"
+        "Jordon Cox",
+        "England Cricket"
       ],
       "consensus_brief": [
         {
-          "text": "Asa Tribe has been ruled out of the remainder of England's tour of South Africa after undergoing an eye operation on Christmas Eve.",
+          "text": "Asa Tribe has been ruled out of the remainder of England's tour of South Africa, including the Boxing Day Test, after undergoing an eye operation on Christmas Eve.",
           "supporting_source_ids": [
             "espncricinfo",
             "bbc_sport"
@@ -7633,7 +7677,16 @@
           ]
         }
       ],
-      "divergences": [],
+      "divergences": [
+        {
+          "topic": "Team Replacements",
+          "description": "ESPNcricinfo provides specific details on team adjustments, noting that Jamie Smith is likely to bat at No. 3 while Jordon Cox will retain the wicketkeeping gloves at No. 7 for the second Test.",
+          "outlets_involved": [
+            "espncricinfo",
+            "bbc_sport"
+          ]
+        }
+      ],
       "timeline_updates": [],
       "sources": [
         {
@@ -7643,8 +7696,8 @@
           "article_title": "Asa Tribe ruled out of South Africa tour after eye operation",
           "canonical_url": "https://www.cricinfo.com/ci/content/story/1568299.html?ex_cid=OTC-RSS",
           "published_at": "2026-12-25T09:24:53Z",
-          "focus_summary": "Asa Tribe is ruled out of the South Africa tour due to an eye operation, with Jamie Smith and Jordon Cox expected to take up specific roles in the XI.",
-          "unique_detail": "Jamie Smith is likely to slot back into the XI at No. 3 while Jordon Cox will keep the gloves and stay at No. 7 for the second Test.",
+          "focus_summary": "Reports on Asa Tribe's withdrawal from the South Africa tour and outlines likely batting and fielding replacements for the second Test.",
+          "unique_detail": "Jamie Smith is expected to slot into the XI at No. 3 and Jordon Cox will keep the gloves at No. 7.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -7655,91 +7708,22 @@
           "article_title": "Tribe out of tour after Christmas Eve eye surgery",
           "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-25T09:43:10Z",
-          "focus_summary": "Asa Tribe misses the Boxing Day Test and the rest of the South Africa tour following eye surgery on Christmas Eve.",
-          "unique_detail": "Tribe out of tour after Christmas Eve eye surgery.",
+          "focus_summary": "Announces that Asa Tribe is out of the Boxing Day Test and the rest of the tour following eye surgery.",
+          "unique_detail": "Specifies that the eye operation took place on Christmas Eve.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:54.753326Z"
-    },
-    {
-      "event_id": "evt_e708448c00",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Critics Panning Siddharth Anand's Action Film King Starring Shah Rukh Khan",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Shah Rukh Khan",
-        "King",
-        "Siddharth Anand",
-        "Bollywood",
-        "Red Chillies VFX"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Critics review Siddharth Anand's action film King starring Bollywood megastar Shah Rukh Khan unfavorably.",
-          "supporting_source_ids": [
-            "the_hindu_ent",
-            "variety_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "Shah Rukh Khan is back as KING.",
-              "verified": true
-            },
-            {
-              "source_id": "variety_ent",
-              "verbatim_quote": "Siddharth Anand’s unpleasant action outing “King” is more meta-text than actual",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "Shah Rukh Khan’s King review - A drinking game?",
-          "canonical_url": "https://www.thehindu.com/videos/shah-rukh-khans-king-review-a-drinking-game/article71856247.ece",
-          "published_at": "2026-12-25T11:16:01Z",
-          "focus_summary": "Reviews the film as a collection of SRK fan service, nostalgic needle drops, and plot holes.",
-          "unique_detail": "Mentions whether Red Chillies VFX can save the film from bad writing.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "variety_ent",
-          "source_name": "Variety",
-          "language": "en",
-          "article_title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
-          "canonical_url": "https://variety.com/2026/film/news/king-review-1236984165/",
-          "published_at": "2026-12-24T16:33:50Z",
-          "focus_summary": "Harshly pans the Hindi-language action film as an unpleasant A.I. action slog.",
-          "unique_detail": "Compares Bollywood's state to Hollywood and refers to the film as more meta-text than actual movie.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:52.360614Z"
+      "updated_at": "2026-12-25T15:47:47.345292Z"
     },
     {
       "event_id": "evt_fb5b73e480",
       "language": "en",
       "section": "sports",
       "sport_tag": "combat",
-      "headline": "Tom Latham Set to Join Elite Group of New Zealand Cricketers with 100th Test in Melbourne",
+      "headline": "Tom Latham Set to Play Landmark 100th Test as New Zealand Faces Australia in Melbourne",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
@@ -7747,19 +7731,19 @@
         "Tom Latham",
         "New Zealand",
         "Australia",
-        "Test Cricket",
-        "Melbourne Cricket Ground"
+        "Melbourne Cricket Ground",
+        "Test Cricket"
       ],
       "consensus_brief": [
         {
-          "text": "Tom Latham is set to reach the milestone of playing 100 Test matches for New Zealand during the third Test against Australia in Melbourne.",
+          "text": "Tom Latham is set to reach the milestone of playing 100 Tests for New Zealand in the upcoming third Test against Australia in Melbourne.",
           "supporting_source_ids": [
             "the_hindu_sport"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_sport",
-              "verbatim_quote": "‘Proud’ Tom Latham joins elite few New Zealanders to play 100 Tests.",
+              "verbatim_quote": "The 34-year-old, who made his debut against India at home in 2014, will bring up the milestone in the third Test against Australia in Melbourne",
               "verified": true
             }
           ]
@@ -7775,8 +7759,8 @@
           "article_title": "AUS vs NZ third Test: ‘Proud’ Tom Latham joins elite few New Zealanders to play 100 Tests",
           "canonical_url": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-third-test-tom-latham-100th-test/article71855501.ece",
           "published_at": "2026-12-25T03:08:22Z",
-          "focus_summary": "Focuses on Tom Latham reaching his 100th Test milestone and his debut history against India.",
-          "unique_detail": "Latham made his Test debut against India at home in 2014.",
+          "focus_summary": "Focuses on Tom Latham reaching his 100th Test match milestone and his debut history.",
+          "unique_detail": "Tom Latham is 34 years old and made his debut against India at home in 2014.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -7787,66 +7771,68 @@
           "article_title": "MCG could be a defining Test for New Zealand, and Australia",
           "canonical_url": "https://www.cricinfo.com/ci/content/story/1568204.html?ex_cid=OTC-RSS",
           "published_at": "2026-12-25T02:16:12Z",
-          "focus_summary": "Previews the third Test match at the MCG between Australia and New Zealand.",
-          "unique_detail": "Australia welcomes back Pat Cummins and Josh Hazlewood among four team changes.",
+          "focus_summary": "Previews the third Test context at the MCG for both New Zealand and Australia.",
+          "unique_detail": "Australia welcomes back Pat Cummins and Josh Hazlewood among four changes for the match.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:50.438830Z"
+      "updated_at": "2026-12-25T15:47:42.751223Z"
     },
     {
       "event_id": "evt_e10d57ad8b",
       "language": "en",
       "section": "entertainment",
       "sport_tag": null,
-      "headline": "Legendary Hollywood Actor and Director Clint Eastwood Passes Away at Age 96",
+      "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
+        "Entertainment",
         "Clint Eastwood",
-        "Arnold Schwarzenegger",
-        "American cinema",
-        "Carmel California"
+        "Hollywood",
+        "US",
+        "Memoriam"
       ],
       "consensus_brief": [
         {
-          "text": "Acclaimed actor, director, and Hollywood legend Clint Eastwood has died at the age of 96 at his ranch in Carmel, California.",
+          "text": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
           "supporting_source_ids": [
-            "guardian_culture",
-            "ars_technica"
+            "bbc_ent"
           ],
           "quotes": [
             {
-              "source_id": "guardian_culture",
-              "verbatim_quote": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96.",
-              "verified": true
-            },
-            {
-              "source_id": "ars_technica",
-              "verbatim_quote": "Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes.",
+              "source_id": "bbc_ent",
+              "verbatim_quote": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96. Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
               "verified": true
             }
           ]
         },
         {
-          "text": "Fellow actor Arnold Schwarzenegger led public tributes honoring the iconic filmmaker's monumental career.",
+          "text": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental...",
           "supporting_source_ids": [
-            "bbc_ent",
             "guardian_culture"
           ],
           "quotes": [
             {
-              "source_id": "bbc_ent",
-              "verbatim_quote": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-              "verified": true
-            },
-            {
               "source_id": "guardian_culture",
-              "verbatim_quote": "The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood",
+              "verbatim_quote": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96. After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Holl",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes. Per a statement from Eastwood's spokesperson, \"He passed away peacefully at his ranch in Carmel, California, among the rolling hills and old-growth oaks, madrones, and pines.” We'll leave it t...",
+          "supporting_source_ids": [
+            "ars_technica"
+          ],
+          "quotes": [
+            {
+              "source_id": "ars_technica",
+              "verbatim_quote": "In Memoriam: Our top 12 Clint Eastwood films. Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes. Per a statement from Eastwood's spokesperson, \"He passed away peacefully at his ranch in",
               "verified": true
             }
           ]
@@ -7862,8 +7848,8 @@
           "article_title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-23T16:02:19Z",
-          "focus_summary": "Focuses on the initial news of Clint Eastwood's death at 96 and Arnold Schwarzenegger's tribute.",
-          "unique_detail": "Highlights Arnold Schwarzenegger specifically as a key star paying tribute.",
+          "focus_summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -7874,8 +7860,8 @@
           "article_title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
           "canonical_url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
           "published_at": "2026-12-23T02:07:09Z",
-          "focus_summary": "Details Eastwood's eight-decade career spanning TV westerns, cop thrillers, and Oscar-winning directing, announced via spokesperson Susie Arons.",
-          "unique_detail": "Includes statements from family spokesperson Susie Arons about his passing on his ranch in Carmel, California.",
+          "focus_summary": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint East...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -7886,15 +7872,15 @@
           "article_title": "In Memoriam: Our top 12 Clint Eastwood films",
           "canonical_url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
           "published_at": "2026-12-23T23:10:59Z",
-          "focus_summary": "Provides a look back at Eastwood's filmography, career highlights, and final directorial work.",
-          "unique_detail": "Mentions that he died of natural causes and notes his 2024 final directorial feature 'Juror #2'.",
+          "focus_summary": "Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes. Per a statement from Eastwood's spokesperson, \"He passed away peacefully at his ranch in Carmel, California, among the rolling hills and old-growth oaks, madrones, and pine...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:48.413348Z"
+      "updated_at": "2026-12-25T15:47:41.702684Z"
     },
     {
       "event_id": "evt_674f17491f",
@@ -7913,7 +7899,7 @@
       ],
       "consensus_brief": [
         {
-          "text": "A Christmas Eve spacewalk aimed at replacing a failing coolant pump on the International Space Station was disrupted when astronauts encountered repeated problems with a finicky connector.",
+          "text": "A Christmas Eve spacewalk aimed at replacing a faulty coolant pump on the International Space Station was disrupted by a difficult connector.",
           "supporting_source_ids": [
             "bbc_world",
             "bbc_sci_env"
@@ -7926,20 +7912,7 @@
             },
             {
               "source_id": "bbc_sci_env",
-              "verbatim_quote": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Two astronauts floated outside for the urgent mission but were unable to disconnect one of the four ammonia lines.",
-          "supporting_source_ids": [
-            "bbc_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+              "verbatim_quote": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair.",
               "verified": true
             }
           ]
@@ -7955,8 +7928,8 @@
           "article_title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-24T20:54:43Z",
-          "focus_summary": "Reports on the disruption of the Christmas Eve spacewalk due to a finicky connector.",
-          "unique_detail": "Notes that two astronauts could not disconnect one of four ammonia lines on the failing coolant pump.",
+          "focus_summary": "Reports on the disruption of the Christmas Eve spacewalk due to a problematic connector.",
+          "unique_detail": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -7967,8 +7940,8 @@
           "article_title": "A Colorful View from the International Space Station",
           "canonical_url": "https://www.nasa.gov/image-detail/iss075e0292191/",
           "published_at": "2026-12-09T18:52:00Z",
-          "focus_summary": "Shares a long-exposure photograph taken from the International Space Station.",
-          "unique_detail": "Shows the colorful lights of fishing boats and cities across Southeast Asia.",
+          "focus_summary": "Presents a long-exposure photograph taken from the International Space Station.",
+          "unique_detail": "Features the colorful lights of fishing boats and cities across Southeast Asia illuminating the view from orbit.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -7979,55 +7952,60 @@
           "article_title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
           "canonical_url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-24T21:34:42Z",
-          "focus_summary": "Covers the urgent repair mission complications on the space station.",
-          "unique_detail": "Highlights that the crew encountered repeated problems and quotes NASA regarding the finicky connector.",
+          "focus_summary": "Details the challenges faced by the crew during the emergency repair mission.",
+          "unique_detail": "Nasa stated that the spacewalk meant to replace a faulty pump on the International Space Station was derailed by a 'finicky' connector.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:45.566791Z"
+      "updated_at": "2026-12-25T15:47:40.814349Z"
     },
     {
       "event_id": "evt_5bdf587246",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "US and China Tech Tensions Escalate as Trump Prepares to Sign AI Chip Export Bill",
-      "status_flag": "BREAKING",
+      "headline": "US President Trump Prepares to Sign Bill Tightening AI Chip Exports to China",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "United States",
-        "China",
         "Donald Trump",
-        "Artificial Intelligence Chips",
-        "Export Controls"
+        "China",
+        "Artificial Intelligence",
+        "Semiconductor"
       ],
       "consensus_brief": [
         {
-          "text": "President Donald Trump announced plans to sign legislation tightening restrictions on China's access to advanced US computing and AI chips.",
+          "text": "US President Donald Trump announced plans to sign legislation tightening export controls and restricting China's access to advanced computing and AI chips.",
           "supporting_source_ids": [
+            "livemint_nat",
             "npr_news"
           ],
           "quotes": [
             {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "US President Donald Trump plans to sign a bill tightening China's access to advanced US AI chips, introducing stricter export controls and chip-tracking requirements.",
+              "verified": true
+            },
+            {
               "source_id": "npr_news",
-              "verbatim_quote": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips.",
+              "verbatim_quote": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
               "verified": true
             }
           ]
         },
         {
-          "text": "The upcoming legislation includes measures such as chip-tracking requirements to prevent smuggling and illegal exports to Beijing.",
+          "text": "The new legislation includes provisions for chip-tracking requirements to prevent smuggling into China.",
           "supporting_source_ids": [
-            "livemint_nat"
+            "abc_au_world"
           ],
           "quotes": [
             {
-              "source_id": "livemint_nat",
-              "verbatim_quote": "introducing stricter export controls and chip-tracking requirements.",
+              "source_id": "abc_au_world",
+              "verbatim_quote": "The bill requires chip-tracking to combat smuggling.",
               "verified": true
             }
           ]
@@ -8035,19 +8013,11 @@
       ],
       "divergences": [
         {
-          "topic": "Presidential Discretion and Chip Sales",
-          "description": "While Trump stated he will use presidential discretion to decide which chips to sell and protect leading technology, figures like Kevin O'Leary cautioned against total export bans, suggesting older chips should be allowed to keep Beijing dependent.",
+          "topic": "Economic and Technological Impact of Export Bans",
+          "description": "Kevin O'Leary cautioned against a total ban on semiconductor exports to China, warning it could drive Beijing to develop rival technologies, whereas the US government is moving forward with tightening export restrictions.",
           "outlets_involved": [
-            "npr_news",
-            "toi_optin"
-          ]
-        },
-        {
-          "topic": "Geopolitical Retaliation and Smuggling Concerns",
-          "description": "China has vowed to take measures against the US restrictions, a move underscored by congressional scrutiny over Nvidia regarding the smuggling of chips into China.",
-          "outlets_involved": [
-            "bbc_tech",
-            "abc_au_world"
+            "toi_optin",
+            "livemint_nat"
           ]
         }
       ],
@@ -8060,8 +8030,8 @@
           "article_title": "US-China tech war escalates as Trump prepares to sign bill tightening AI chip exports to Beijing",
           "canonical_url": "https://www.livemint.com/news/us-news/uschina-tech-war-escalates-as-trump-prepares-to-sign-bill-tightening-ai-chip-exports-to-beijing-11798168589123.html",
           "published_at": "2026-12-25T03:21:40Z",
-          "focus_summary": "Focuses on the escalation of the US-China tech war as Trump prepares to sign a bill tightening AI chip exports.",
-          "unique_detail": "Mentions introduction of stricter export controls and chip-tracking requirements specifically for Beijing.",
+          "focus_summary": "Covers Donald Trump's plans to sign a bill tightening China's access to US AI chips with stricter export controls.",
+          "unique_detail": "Mentions specific chip-tracking requirements introduced by the bill.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8072,8 +8042,8 @@
           "article_title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
           "canonical_url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
           "published_at": "2026-12-25T10:56:42Z",
-          "focus_summary": "Covers Trump's confirmation that he will sign the legislation curbing China's access to computing chips.",
-          "unique_detail": "Highlights that Trump will use presidential discretion to decide which specific chips are sold.",
+          "focus_summary": "Reports on Trump's confirmation that he will sign legislation curbing China's access to advanced computing chips.",
+          "unique_detail": "Notes that Trump intends to use presidential discretion to decide which specific chips are sold.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8084,8 +8054,8 @@
           "article_title": "The US is tightening its grip on AI chips. Here's what it means",
           "canonical_url": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
           "published_at": "2026-12-25T02:45:23Z",
-          "focus_summary": "Explores the tightening grip of the US on AI chips and its broader implications.",
-          "unique_detail": "Emphasizes that the bill requires chip-tracking specifically to combat smuggling.",
+          "focus_summary": "Explains the tightening US grip on AI chips and its implications.",
+          "unique_detail": "Highlights that the bill specifically requires chip-tracking to combat smuggling.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8096,8 +8066,8 @@
           "article_title": "China vows measures against US laws to restrict AI chip exports",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-21T15:54:41Z",
-          "focus_summary": "Reports on China's reaction and countermeasures against the new US export laws.",
-          "unique_detail": "Notes that Nvidia's Jensen Huang was grilled by Congress regarding chip smuggling into China.",
+          "focus_summary": "Reports on China's vow to take measures against US laws restricting AI chip exports.",
+          "unique_detail": "Mentions Nvidia's Jensen Huang being grilled by Congress regarding chip smuggling into China.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8108,35 +8078,34 @@
           "article_title": "Kevin O'Leary against US chip export ban to China; suggests which chips to allow",
           "canonical_url": "https://timesofindia.indiatimes.com/technology/tech-news/canadian-billionaire-kevin-oleary-does-not-agree-with-us-banning-chips-export-to-china-suggests-which-chips-companies-should-be-allowed-to-sell-says-america-needs-to-focus-its-attention-on-/articleshow/137039053.cms",
           "published_at": "2026-12-25T11:10:22Z",
-          "focus_summary": "Details Kevin O'Leary's opposition to a total semiconductor export ban and the link to AI infrastructure.",
-          "unique_detail": "Warns that banning exports could push Beijing to develop rival technologies and highlights US power capacity needs.",
+          "focus_summary": "Presents Kevin O'Leary's perspective warning against semiconductor bans and advocating for the sale of older chips.",
+          "unique_detail": "Highlights O'Leary's comments on US power capacity, data centres, and China's electricity additions.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:43.184187Z"
+      "updated_at": "2026-12-25T15:47:36.033860Z"
     },
     {
       "event_id": "evt_2d5f6c5231",
       "language": "en",
       "section": "war_peace",
       "sport_tag": null,
-      "headline": "Ukraine-Russia Christmas Ceasefire Mostly Holds Despite Mutual Accusations of Violations",
-      "status_flag": "CONFIRMED",
+      "headline": "Ukraine-Russia Christmas ceasefire holds despite mutual accusations of thousands of violations along the front line",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "Ukraine",
         "Russia",
         "Christmas ceasefire",
-        "Kyiv",
         "Kremlin"
       ],
       "consensus_brief": [
         {
-          "text": "A temporary two-day Christmas ceasefire brokered by the US between Ukraine and Russia is largely holding despite mutual accusations of violations along the front line.",
+          "text": "A temporary two-day Christmas ceasefire brokered between Ukraine and Russia is largely holding despite mutual accusations of violations along the front line.",
           "supporting_source_ids": [
             "dw_en",
             "france24_en"
@@ -8155,7 +8124,7 @@
           ]
         },
         {
-          "text": "The 48-hour truce is the first of three planned short ceasefires over the holiday period, though broader peace negotiations remain deadlocked and the Kremlin resists calls to extend the truce.",
+          "text": "The 48-hour truce is the first of three planned short ceasefires over the holiday period, though broader peace negotiations remain deadlocked and the Kremlin resists extending the pause.",
           "supporting_source_ids": [
             "france24_en",
             "bbc_world"
@@ -8176,8 +8145,8 @@
       ],
       "divergences": [
         {
-          "topic": "Scale of reported ceasefire violations",
-          "description": "While general reports indicate the truce is holding without major strikes, Al Jazeera specifically notes that Ukraine reported 4,000 kamikaze drones in 24 hours while Russia accused Kyiv of over 3,000 truce violations.",
+          "topic": "Scale of ceasefire violations reported",
+          "description": "While general reports indicate the truce is largely holding without major strikes, Al Jazeera specifically reported that Ukraine noted 4,000 kamikaze drones in 24 hours while Russia accused Kyiv of over 3,000 violations.",
           "outlets_involved": [
             "aljazeera_en",
             "bbc_world"
@@ -8193,8 +8162,8 @@
           "article_title": "Ukraine: Christmas ceasefire largely holding despite minor violations",
           "canonical_url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926?maca=en-rss-en-all-1573-rdf",
           "published_at": "2026-12-25T10:03:00Z",
-          "focus_summary": "Reports that the Christmas ceasefire was holding on Friday despite mutual accusations of minor violations.",
-          "unique_detail": "Notes explicitly that this is the first of three ceasefires over the holiday period.",
+          "focus_summary": "Reports that the Christmas ceasefire is largely holding on Friday despite mutual accusations of minor violations.",
+          "unique_detail": "Notes this is the first of three ceasefires over the holiday period.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8205,8 +8174,8 @@
           "article_title": "Kyiv, Moscow trade blame over ceasefire violations",
           "canonical_url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
           "published_at": "2026-12-25T11:33:43Z",
-          "focus_summary": "Covers the US-brokered Christmas truce holding between Kyiv and Moscow amid mutual blame.",
-          "unique_detail": "Mentions that negotiations to end the war remain deadlocked.",
+          "focus_summary": "Covers the US-brokered Christmas truce holding between Kyiv and Moscow amid mutual blame and deadlocked war negotiations.",
+          "unique_detail": "Mentions reporting by Jack Pownall and that negotiations to end the war remain deadlocked.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8217,8 +8186,8 @@
           "article_title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-25T13:03:48Z",
-          "focus_summary": "Details that the truce is holding on the second day without major strikes.",
-          "unique_detail": "Highlights that the Kremlin resists calls to extend the truce.",
+          "focus_summary": "Highlights that the truce is holding and the Kremlin is resisting calls to extend it.",
+          "unique_detail": "Notes that neither side reported major strikes on the second of three short ceasefires.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8229,8 +8198,8 @@
           "article_title": "Russia says ceasefire holding as both sides report thousands of violations",
           "canonical_url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
           "published_at": "2026-12-25T13:23:27Z",
-          "focus_summary": "Reports on the ceasefire holding while highlighting extensive violation claims from both sides.",
-          "unique_detail": "Cites specific figures: Ukraine reporting 4,000 kamikaze drones in 24 hours and Russia alleging over 3,000 violations.",
+          "focus_summary": "Reports that the ceasefire is holding while detailing thousands of alleged violations from both sides.",
+          "unique_detail": "Provides specific figures of 4,000 kamikaze drones reported by Ukraine and over 3,000 violations claimed by Russia.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8241,38 +8210,38 @@
           "article_title": "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
           "canonical_url": "https://news.sky.com/story/two-day-ukraine-russia-ceasefire-begins-as-both-sides-warn-they-will-respond-to-violations-13627170",
           "published_at": "2026-12-23T22:56:00Z",
-          "focus_summary": "Announced the start of the two-day ceasefire with warnings from both sides about responding to violations.",
-          "unique_detail": "Included visual reporting of a man carrying belongings from rubble in Kyiv.",
+          "focus_summary": "Reports on the commencement of the two-day ceasefire alongside warnings from both sides to respond to violations.",
+          "unique_detail": "Includes a photo description of a man carrying belongings from rubble in Kyiv following a Wednesday strike.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:38.984545Z"
+      "updated_at": "2026-12-25T15:47:33.030474Z"
     },
     {
       "event_id": "evt_0f9326fcbd",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "Severe Winter Storms Disrupt Christmas Travel and Leave Hundreds of Thousands Without Power Across the United States",
-      "status_flag": "BREAKING",
+      "headline": "Severe Winter Storms Cause Holiday Travel Chaos and Power Outages Across the United States",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "United States",
+        "Winter Storm",
         "Christmas Travel",
-        "Winter Storms",
-        "Power Outages"
+        "Power Outages",
+        "East Coast"
       ],
       "consensus_brief": [
         {
-          "text": "Powerful winter storms featuring heavy rain, snow, and winds have caused widespread travel chaos and flight cancellations across the United States during the Christmas holiday period.",
+          "text": "Powerful winter storms featuring heavy rain, snow, and strong winds have disrupted holiday travel across the United States, resulting in thousands of delayed or grounded flights.",
           "supporting_source_ids": [
             "dw_en",
-            "france24_en",
-            "bbc_world"
+            "france24_en"
           ],
           "quotes": [
             {
@@ -8284,6 +8253,20 @@
               "source_id": "france24_en",
               "verbatim_quote": "A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday, after heavy rain, snow and winds caused flight disruptions across the country.",
               "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Approximately 239,000 customers, predominantly along the East Coast, experienced power outages due to the severe weather conditions.",
+          "supporting_source_ids": [
+            "france24_en",
+            "bbc_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "About 239,000 customers, mainly on the East Coast, had lost power as of 05:20 EST (10:00 GMT), according to Poweroutage.us.",
+              "verified": true
             },
             {
               "source_id": "bbc_world",
@@ -8291,22 +8274,18 @@
               "verified": true
             }
           ]
-        },
+        }
+      ],
+      "divergences": [
         {
-          "text": "Approximately 239,000 customers, predominantly located along the East Coast, lost power due to the severe weather conditions.",
-          "supporting_source_ids": [
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "About 239,000 customers, mainly on the East Coast, had lost power as of 05:20 EST (10:00 GMT), according to Poweroutage.us.",
-              "verified": true
-            }
+          "topic": "Flood Warnings and Affected Regions",
+          "description": "While general storm and travel disruptions were widely reported, BBC Science & Environment specifically highlighted flood warnings issued for coastal areas in the US and Canada, including parts of Connecticut.",
+          "outlets_involved": [
+            "bbc_sci_env",
+            "aljazeera_en"
           ]
         }
       ],
-      "divergences": [],
       "timeline_updates": [],
       "sources": [
         {
@@ -8316,8 +8295,8 @@
           "article_title": "Storms spark US holiday travel chaos",
           "canonical_url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
           "published_at": "2026-12-24T21:31:00Z",
-          "focus_summary": "Focuses on the widespread US holiday travel chaos caused by storms, resulting in thousands of delayed or grounded flights.",
-          "unique_detail": "Notes that the disruption occurs at one of the busiest times of the year for air travel.",
+          "focus_summary": "Focuses on the widespread US holiday travel chaos caused by storms.",
+          "unique_detail": "Notes that thousands of flights were affected during one of the busiest travel times of the year.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8328,8 +8307,8 @@
           "article_title": "Wretched weather in US sparks holiday travel chaos",
           "canonical_url": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
           "published_at": "2026-12-25T10:09:40Z",
-          "focus_summary": "Details the winter storm impacting US holiday celebrations with heavy rain, snow, and winds.",
-          "unique_detail": "Provides specific outage figures and timestamp from Poweroutage.us indicating 239,000 customers lost power as of 05:20 EST.",
+          "focus_summary": "Details the winter storm threatening holiday celebrations with rain, snow, and wind.",
+          "unique_detail": "Provides precise power outage statistics of about 239,000 customers at 05:20 EST via Poweroutage.us.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8340,8 +8319,8 @@
           "article_title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
           "canonical_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-25T13:26:26Z",
-          "focus_summary": "Reports on power outages exceeding 200,000 and cancelled flights on Christmas Day due to US storms.",
-          "unique_detail": "Specifies that the disruptions occurred directly on Christmas Day.",
+          "focus_summary": "Reports on power loss and travel disruptions occurring specifically on Christmas Day.",
+          "unique_detail": "Highlights that hundreds of flights were explicitly cancelled alongside the power cuts.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8352,8 +8331,8 @@
           "article_title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
           "canonical_url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
           "published_at": "2026-12-25T12:38:55Z",
-          "focus_summary": "Covers the Christmas travel disruption alongside storms and floods hitting the United States.",
-          "unique_detail": "Highlights that roads have been flooded in addition to flight disruptions.",
+          "focus_summary": "Covers the disruption of Christmas travel due to ongoing storms and floods.",
+          "unique_detail": "Mentions that severe weather and floods also impacted roadways.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8364,34 +8343,109 @@
           "article_title": "Christmas Eve storms bring flight chaos and flood warnings to US",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-25T01:21:15Z",
-          "focus_summary": "Highlights Christmas Eve storm impacts including flight chaos and flood warnings.",
-          "unique_detail": "Mentions flood warnings in place for coastal areas of the US and Canada, including Connecticut.",
+          "focus_summary": "Covers Christmas Eve storm impacts including flight chaos and flood warnings.",
+          "unique_detail": "Notes flood warnings extending to coastal areas of Canada and parts of Connecticut.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:35.578036Z"
+      "updated_at": "2026-12-25T15:47:26.536304Z"
+    },
+    {
+      "event_id": "evt_00dba9ddf5",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "Rizvi breaks Gaikwad's record by smashing 17 sixes in blazing ton",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Rizvi",
+        "Gaikwad",
+        "RCB",
+        "List"
+      ],
+      "consensus_brief": [
+        {
+          "text": "He made 159 off 82 balls and is now the batter with the most sixes in an innings in the Vijay Hazare Trophy",
+          "supporting_source_ids": [
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "Rizvi breaks Gaikwad's record by smashing 17 sixes in blazing ton. He made 159 off 82 balls and is now the batter with the most sixes in an innings in the Vijay Hazare Trophy",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Batting at No. 7, Shreyanka scored 124 off just 59 balls, with eight sixes and 13 fours. She reached her century in 53 deliveries and helped Karnataka recover from 182/5 to post 367/8 in their 50 overs. Karnataka eventually won the match by 170 runs.",
+          "supporting_source_ids": [
+            "toi_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "toi_optin",
+              "verbatim_quote": "RCB batter scripts history, smashes List A world record with 5 sixes in 5 balls. Batting at No. 7, Shreyanka scored 124 off just 59 balls, with eight sixes and 13 fours. She reached her century in 53 deliveries and helpe",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "Rizvi breaks Gaikwad's record by smashing 17 sixes in blazing ton",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1568227.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-24T11:41:55Z",
+          "focus_summary": "He made 159 off 82 balls and is now the batter with the most sixes in an innings in the Vijay Hazare Trophy",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "toi_optin",
+          "source_name": "Times of India (Opt-In)",
+          "language": "en",
+          "article_title": "RCB batter scripts history, smashes List A world record with 5 sixes in 5 balls",
+          "canonical_url": "https://timesofindia.indiatimes.com/sports/cricket/news/rcb-batter-scripts-history-smashes-list-a-world-record-with-five-sixes-in-five-balls/articleshow/137043768.cms",
+          "published_at": "2026-12-25T15:31:54Z",
+          "focus_summary": "Batting at No. 7, Shreyanka scored 124 off just 59 balls, with eight sixes and 13 fours. She reached her century in 53 deliveries and helped Karnataka recover from 182/5 to post 367/8 in their 50 overs. Karnataka eventually won the match by 170 runs.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:47:24.325863Z"
     },
     {
       "event_id": "evt_d49a6b29f0",
       "language": "en",
       "section": "national",
       "sport_tag": null,
-      "headline": "Motorcycle-borne assailants open fire at BJP leader Rajesh Pradhan's office in Rohtak, leaving one injured",
+      "headline": "Motorcycle-Borne Assailants Open Fire at BJP Leader Rajesh Pradhan's Office in Rohtak, Leaving One Injured",
       "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "Rajesh Pradhan",
-        "Rohtak",
         "Bharatiya Janata Party",
+        "Rohtak",
         "Haryana Police"
       ],
       "consensus_brief": [
         {
-          "text": "Gunmen on a motorcycle opened fire at BJP leader Rajesh Pradhan's office in Rohtak, Haryana, resulting in one injury.",
+          "text": "Gunmen on a motorcycle opened fire at the Rohtak office of BJP leader Rajesh Pradhan, resulting in injuries to a 22-year-old youth named Sonu.",
           "supporting_source_ids": [
             "toi_optin",
             "ht_optin"
@@ -8410,7 +8464,7 @@
           ]
         },
         {
-          "text": "The primary target, BJP leader Rajesh Pradhan, managed to escape unhurt by ducking during the attack, while a 22-year-old named Sonu was struck in the face and subsequently hospitalized.",
+          "text": "Rajesh Pradhan narrowly escaped unhurt by ducking during the attack, while the injured youth was hospitalized for treatment.",
           "supporting_source_ids": [
             "toi_optin",
             "ht_optin"
@@ -8439,8 +8493,8 @@
           "article_title": "Motorcycle-borne assailants open fire at BJP leader's office in Haryana; 1 injured",
           "canonical_url": "https://timesofindia.indiatimes.com/city/gurgaon/22-year-old-injured-as-motorcycle-borne-assailants-open-fire-at-bjp-leader-rajesh-pradhans-office-in-haryana/articleshow/137042242.cms",
           "published_at": "2026-12-25T13:56:43Z",
-          "focus_summary": "Covers the shooting at BJP leader Rajesh Pradhan's Rohtak office, the injury to 22-year-old Sonu, and the police response including CCTV review and checkpoints.",
-          "unique_detail": "Provides specific medical details about Sonu's wound stating the bullet entered his mouth, crossed his cheek, and exited behind his neck, along with mentions of PGIMS treatment and districtwide searches.",
+          "focus_summary": "Detailed report on the shooting at BJP leader Rajesh Pradhan's Rohtak office, specifying the victim's injuries and police response.",
+          "unique_detail": "Mentioned specific medical details about Sonu's wound and police reviewing CCTV footage with districtwide checkpoints.",
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -8451,15 +8505,15 @@
           "article_title": "Shots fired outside BJP leader Rajesh Pradhan's Rohtak office; 22-year-old injured",
           "canonical_url": "https://www.hindustantimes.com/india-news/shots-fired-outside-bjp-leader-rajesh-pradhans-rohtak-office-22-year-old-injured-101798210170965.html",
           "published_at": "2026-12-25T15:24:14Z",
-          "focus_summary": "Reports on the gunfire outside the office of BJP leader Rajesh Pradhan in Rohtak and the resulting facial injury to a 22-year-old youth.",
-          "unique_detail": "Highlights that the attackers allegedly targeted Pradhan directly and that he saved himself by ducking when the firing began.",
+          "focus_summary": "Brief report focusing on the attack targeting BJP leader Rajesh Pradhan and the resulting injury to a 22-year-old.",
+          "unique_detail": "Highlighted that the attackers allegedly specifically targeted Pradhan before he ducked to save himself.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:32.224844Z"
+      "updated_at": "2026-12-25T15:47:20.323914Z"
     },
     {
       "event_id": "evt_9e273599ab",
@@ -8478,20 +8532,19 @@
       ],
       "consensus_brief": [
         {
-          "text": "Defence Minister Rajnath Singh addressed the ABVP national conference, where he encouraged youth to read Indian philosophers and recalled their historical role in separate State movements.",
+          "text": "Defence Minister Rajnath Singh addressed the ABVP national conference, where he encouraged youth and activists to engage with Indian philosophers and practise self-reliance.",
           "supporting_source_ids": [
-            "the_hindu_nat",
             "ht_optin"
           ],
           "quotes": [
             {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "ABVP national conference: Rajnath Singh recalls youth’s role in separate State movement.",
+              "source_id": "ht_optin",
+              "verbatim_quote": "Read Indian philosophers before glorifying Western thinkers: Rajnath Singh.",
               "verified": true
             },
             {
               "source_id": "ht_optin",
-              "verbatim_quote": "Read Indian philosophers before glorifying Western thinkers: Rajnath Singh.",
+              "verbatim_quote": "Defence Minister Rajnath Singh called on ABVP activists to practise self-reliance, align actions with beliefs and bring positive change.",
               "verified": true
             }
           ]
@@ -8507,8 +8560,8 @@
           "article_title": "ABVP national conference: Rajnath Singh recalls youth’s role in separate State movement",
           "canonical_url": "https://www.thehindu.com/news/national/telangana/abvp-national-conference-rajnath-singh-recalls-youths-role-in-separate-state-movement/article71856843.ece",
           "published_at": "2026-12-25T15:24:12Z",
-          "focus_summary": "Focuses on Rajnath Singh's remarks at the ABVP national conference regarding the youth's historical role in separate State movements.",
-          "unique_detail": "Recalled youth's role in separate State movement.",
+          "focus_summary": "Reports on Rajnath Singh recalling the youth's role in a separate State movement during the ABVP national conference.",
+          "unique_detail": "Recalled the youth's role in a separate State movement.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8519,22 +8572,22 @@
           "article_title": "Read Indian philosophers before glorifying Western thinkers: Rajnath Singh",
           "canonical_url": "https://www.hindustantimes.com/india-news/read-indian-philosophers-before-glorifying-western-thinkers-rajnath-singh-101798199549297.html",
           "published_at": "2026-12-25T12:10:07Z",
-          "focus_summary": "Highlights Rajnath Singh's call for ABVP activists to study Indian philosophers and practice self-reliance.",
-          "unique_detail": "Urged activists to practise self-reliance, align actions with beliefs and bring positive change.",
+          "focus_summary": "Highlights Rajnath Singh's call for ABVP activists to read Indian philosophers and embrace self-reliance.",
+          "unique_detail": "Advised reading Indian philosophers instead of glorifying Western thinkers and urged aligning actions with beliefs.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:29.756043Z"
+      "updated_at": "2026-12-25T15:47:14.323926Z"
     },
     {
       "event_id": "evt_c0605917ee",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "Severe Flooding and Landslides in Kinshasa Claim at Least 115 Lives Following Torrential Rains",
+      "headline": "Severe Flooding and Landslides in Kinshasa Leave at Least 115 Dead as Ndjili River Overflows",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
@@ -8542,11 +8595,11 @@
         "Democratic Republic of Congo",
         "Kinshasa",
         "Ndjili River",
-        "Flooding"
+        "Severe Flooding"
       ],
       "consensus_brief": [
         {
-          "text": "Severe flooding and landslides caused by torrential rains in the capital of the Democratic Republic of Congo have resulted in the deaths of at least 115 people.",
+          "text": "Severe flooding and landslides caused by torrential rainfall in Kinshasa have resulted in the deaths of at least 115 people.",
           "supporting_source_ids": [
             "france24_en",
             "bbc_world"
@@ -8563,25 +8616,6 @@
               "verified": true
             }
           ]
-        },
-        {
-          "text": "Victims lost their lives due to drowning, electrocution, or building collapses as inadequate drainage and infrastructure failed to handle the heavy downpour.",
-          "supporting_source_ids": [
-            "france24_en",
-            "bbc_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Torrential rain began on Monday and continued into Thursday, triggering landslides and overwhelming the city’s already inadequate drainage systems, clogged waterways and poor infrastructure.",
-              "verified": true
-            },
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-              "verified": true
-            }
-          ]
         }
       ],
       "divergences": [],
@@ -8594,8 +8628,8 @@
           "article_title": "Ndjili River overflows banks, causing landslides",
           "canonical_url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
           "published_at": "2026-12-25T13:54:41Z",
-          "focus_summary": "Details the meteorological timeline and infrastructure failures contributing to the disaster in Kinshasa.",
-          "unique_detail": "Notes that the torrential rain began on Monday and continued into Thursday, causing the Ndjili River to overflow its banks.",
+          "focus_summary": "Reports on the Ndjili River overflowing and triggering landslides due to days of torrential rain.",
+          "unique_detail": "Torrential rain began on Monday and continued into Thursday, overwhelming inadequate drainage systems and poor infrastructure.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8606,67 +8640,69 @@
           "article_title": "DR Congo floods kill at least 115 in Kinshasa",
           "canonical_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-24T23:14:26Z",
-          "focus_summary": "Outlines the specific causes of death among the victims of the Kinshasa floods.",
-          "unique_detail": "Specifies that victims died from drowning, electrocution, or building collapses.",
+          "focus_summary": "Details the specific causes of death among the victims in Kinshasa.",
+          "unique_detail": "Some victims drowned while others were electrocuted or killed when buildings collapsed.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:25.045313Z"
+      "updated_at": "2026-12-25T15:47:10.209533Z"
     },
     {
       "event_id": "evt_ce8a717d5d",
       "language": "en",
       "section": "national",
       "sport_tag": null,
-      "headline": "UP BJP Leader Calls For Reservation-Free India By 2047, Prompting Sharp Criticism From Rahul Gandhi",
-      "status_flag": "CONFIRMED",
+      "headline": "UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning",
+      "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Udaybhan Karwariya",
+        "India",
+        "BJP",
+        "UP",
         "Rahul Gandhi",
-        "Uttar Pradesh",
-        "Bharatiya Janata Party",
-        "Reservation System"
+        "Leader Calls For",
+        "Reservation"
       ],
       "consensus_brief": [
         {
-          "text": "Former Uttar Pradesh MLA and BJP leader Udaybhan Karwariya called for a reservation-free India by the year 2047 during a Brahmin conclave in Lucknow.",
+          "text": "\"Decide on some time limit, at least, such that when India completes 100 years of Independence, India shall be reservation-free. Only then will India be called 'Vishwaguru',\" said ex-MLA Udaybhan Karwariya at the BJP's Brahmin conclave in Lucknow.",
           "supporting_source_ids": [
-            "ndtv_optin",
-            "ht_optin"
+            "ndtv_optin"
           ],
           "quotes": [
             {
               "source_id": "ndtv_optin",
-              "verbatim_quote": "Decide on some time limit, at least, such that when India completes 100 years of Independence, India shall be reservation-free.",
-              "verified": true
-            },
-            {
-              "source_id": "ht_optin",
-              "verbatim_quote": "former UP MLA and BJP leader Uday Bhan Karwariya can purportedly be heard advocating the removal of reservation system.",
+              "verbatim_quote": "UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning. \"Decide on some time limit, at least, such that when India completes 100 years of Independence, India shall be reservation-free. Only then wi",
               "verified": true
             }
           ]
         },
         {
-          "text": "Congress leader Rahul Gandhi responded to the remarks, targeting Prime Minister Narendra Modi over his silence on the matter.",
+          "text": "'By 2047 India should be reservation free,' says UP BJP leader; Rahul Gandhi responds",
           "supporting_source_ids": [
-            "ndtv_optin",
+            "toi_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "toi_optin",
+              "verbatim_quote": "'By 2047 India should be reservation free,' says UP BJP leader; Rahul Gandhi responds.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Gandhi shared a video in which former UP MLA and BJP leader Uday Bhan Karwariya can purportedly be heard advocating the removal of reservation system.",
+          "supporting_source_ids": [
             "ht_optin"
           ],
           "quotes": [
             {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning.",
-              "verified": true
-            },
-            {
               "source_id": "ht_optin",
-              "verbatim_quote": "‘Modi ji, why are you silent?’ Rahul Gandhi targets BJP as former Uttar Pradesh MLA seeks ‘reservation-free’ India.",
+              "verbatim_quote": "‘Modi ji, why are you silent?’ Rahul Gandhi targets BJP as former Uttar Pradesh MLA seeks ‘reservation-free’ India. Gandhi shared a video in which former UP MLA and BJP leader Uday Bhan Karwariya can purportedly be heard",
               "verified": true
             }
           ]
@@ -8682,8 +8718,8 @@
           "article_title": "UP BJP Leader Calls For 'Reservation-Free India', Gets A Rahul Gandhi Warning",
           "canonical_url": "https://www.ndtv.com/india-news/up-bjp-leader-calls-for-reservation-free-india-gets-a-rahul-gandhi-warning-12512528#publisher=newsstand",
           "published_at": "2026-12-25T14:47:32Z",
-          "focus_summary": "Covers Udaybhan Karwariya's speech at a Brahmin conclave in Lucknow demanding a reservation-free India by the centenary of independence.",
-          "unique_detail": "Mentioned the specific context of the Brahmin conclave in Lucknow and the quotation about achieving 'Vishwaguru' status.",
+          "focus_summary": "\"Decide on some time limit, at least, such that when India completes 100 years of Independence, India shall be reservation-free. Only then will India be called 'Vishwaguru',\" said ex-MLA Udaybhan Karwariya at the BJP's Brahmin conclave in Lucknow.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -8694,8 +8730,8 @@
           "article_title": "'By 2047 India should be reservation free,' says UP BJP leader; Rahul Gandhi responds",
           "canonical_url": "https://timesofindia.indiatimes.com/india/by-2047-india-should-be-reservation-free-says-up-bjp-leader-udaybhan-karwariya-congress-hits-out/articleshow/137039464.cms",
           "published_at": "2026-12-25T11:33:40Z",
-          "focus_summary": "Highlights the demand made by the UP BJP leader to make India reservation-free by 2047 and Rahul Gandhi's subsequent response.",
-          "unique_detail": "Explicitly referenced the target year 2047 in the headline.",
+          "focus_summary": "'By 2047 India should be reservation free,' says UP BJP leader; Rahul Gandhi responds",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -8706,35 +8742,34 @@
           "article_title": "‘Modi ji, why are you silent?’ Rahul Gandhi targets BJP as former Uttar Pradesh MLA seeks ‘reservation-free’ India",
           "canonical_url": "https://www.hindustantimes.com/india-news/rahul-gandhi-targets-bjp-after-former-up-mla-seeks-reservation-free-india-101798205427470.html",
           "published_at": "2026-12-25T13:47:06Z",
-          "focus_summary": "Reports on Rahul Gandhi sharing a video of the BJP leader's remarks and questioning Prime Minister Narendra Modi's silence.",
-          "unique_detail": "Highlighted Rahul Gandhi's direct question directed at Prime Minister Narendra Modi.",
+          "focus_summary": "Gandhi shared a video in which former UP MLA and BJP leader Uday Bhan Karwariya can purportedly be heard advocating the removal of reservation system.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:18.585669Z"
+      "updated_at": "2026-12-25T15:47:06.121597Z"
     },
     {
       "event_id": "evt_f4343e513d",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "China Warns of Global Economic Chaos and Supply Chain Disruptions Over US Chip Export Controls",
+      "headline": "China warns US export control bill risks global economic chaos and rare earth restrictions",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "China",
         "United States",
-        "Chip Export Controls",
-        "Global Trade War",
-        "Rare Earths"
+        "US export control bill",
+        "rare earth export restrictions"
       ],
       "consensus_brief": [
         {
-          "text": "China has issued warnings that sweeping US chip export controls and legislation risk triggering severe disruptions and chaos in international industrial and supply chains.",
+          "text": "China has issued warnings that sweeping US export controls and chip legislation could cause widespread disruption and economic chaos in international supply chains.",
           "supporting_source_ids": [
             "bbc_world",
             "aljazeera_en"
@@ -8753,30 +8788,20 @@
           ]
         },
         {
-          "text": "Trump has acknowledged that the export legislation could potentially cause a large-scale trade war.",
+          "text": "Reports indicate that Beijing is considering retaliatory measures, including tightening rare earth export restrictions, if the US chip laws are strictly implemented.",
           "supporting_source_ids": [
-            "bbc_world"
+            "ars_technica"
           ],
           "quotes": [
             {
-              "source_id": "bbc_world",
-              "verbatim_quote": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+              "source_id": "ars_technica",
+              "verbatim_quote": "Beijing has raised the prospect of tightening rare earth export restrictions if the strict US export controls are implemented without any changes.",
               "verified": true
             }
           ]
         }
       ],
-      "divergences": [
-        {
-          "topic": "Potential Chinese Retaliation and Timeline",
-          "description": "Ars Technica details specific potential retaliation from Beijing—such as tightening rare earth export restrictions or outright bans—and notes that a chip crunch is expected to worsen in 2027, whereas BBC News World and Al Jazeera English focus primarily on the initial warnings regarding global economic and supply ch...",
-          "outlets_involved": [
-            "ars_technica",
-            "bbc_world",
-            "aljazeera_en"
-          ]
-        }
-      ],
+      "divergences": [],
       "timeline_updates": [],
       "sources": [
         {
@@ -8786,8 +8811,8 @@
           "article_title": "China warns of global economic chaos over US chip law",
           "canonical_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
           "published_at": "2026-12-25T14:01:20Z",
-          "focus_summary": "Covers China's warnings of global economic chaos due to the US chip law and Trump's acknowledgment of a potential trade war.",
-          "unique_detail": "Quotes Trump directly regarding the legislation 'likely caus[ing] a large-scale trade war, and worse'.",
+          "focus_summary": "Focuses on China's warning of global economic chaos and Donald Trump's acknowledgment that the legislation could cause a large-scale trade war.",
+          "unique_detail": "Highlights Donald Trump's explicit acknowledgment that the legislation would likely cause a large-scale trade war.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8798,8 +8823,8 @@
           "article_title": "Supply chain ‘chaos’: China warns US against signing export bill",
           "canonical_url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
           "published_at": "2026-12-25T15:02:20Z",
-          "focus_summary": "Reports on Beijing's stance that the US export control bill threatens international industrial and supply chains.",
-          "unique_detail": "Emphasizes the specific threat to international industrial and supply chains.",
+          "focus_summary": "Covers Beijing's response to the US export bill, emphasizing the risk of chaos in international industrial and supply chains.",
+          "unique_detail": "Uses the specific term 'industrial and supply chains' to describe the areas at risk.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8810,37 +8835,38 @@
           "article_title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
           "canonical_url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
           "published_at": "2026-12-23T17:22:03Z",
-          "focus_summary": "Analyzes the worsening chip crunch expected by 2027 and potential Chinese retaliation involving rare earth export restrictions.",
-          "unique_detail": "Reports that Beijing has raised the prospect of tightening rare earth export restrictions in response to strict US enforcement.",
+          "focus_summary": "Analyzes the worsening chip crunch expected by 2027 and potential Chinese retaliation involving rare earth export bans.",
+          "unique_detail": "Cites sources stating Beijing raised the prospect of tightening rare earth restrictions as retaliation against US export controls.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:12.037366Z"
+      "updated_at": "2026-12-25T15:47:01.449300Z"
     },
     {
       "event_id": "evt_9bc2aa5e93",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "Pope Leo XIV Delivers Christmas Message Urging Peace in Gaza, Sudan, and Ukraine",
+      "headline": "Pope Leo XIV Delivers Christmas Blessing Demanding Peace in Gaza, Sudan, and Ukraine",
       "status_flag": "CONFIRMED",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "Pope Leo XIV",
-        "Christmas Message",
+        "Christmas blessing",
         "Gaza",
         "Sudan",
         "Ukraine"
       ],
       "consensus_brief": [
         {
-          "text": "Pope Leo XIV delivered his traditional Christmas message and blessing, lamenting the ongoing conflicts and suffering of children in Gaza, Sudan, and Ukraine.",
+          "text": "Pope Leo XIV delivered his traditional Christmas message and 'Urbi et Orbi' blessing, lamenting the suffering and conflicts in Gaza, Sudan, and Ukraine.",
           "supporting_source_ids": [
             "france24_en",
+            "aljazeera_en",
             "npr_news"
           ],
           "quotes": [
@@ -8850,8 +8876,13 @@
               "verified": true
             },
             {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing.",
+              "verified": true
+            },
+            {
               "source_id": "npr_news",
-              "verbatim_quote": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+              "verbatim_quote": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message.",
               "verified": true
             }
           ]
@@ -8859,8 +8890,8 @@
       ],
       "divergences": [
         {
-          "topic": "Additional Themes Addressed",
-          "description": "Al Jazeera highlighted the pope's specific warnings regarding the threat of artificial intelligence and humanity's 'thirst for profit and success', whereas France 24 and NPR focused primarily on the global conflicts and the suffering of children.",
+          "topic": "Additional thematic warnings",
+          "description": "Al Jazeera explicitly highlighted the pope's warnings regarding the threat of artificial intelligence and humanity's thirst for profit, a detail not emphasized in the other source excerpts.",
           "outlets_involved": [
             "aljazeera_en",
             "france24_en",
@@ -8877,8 +8908,8 @@
           "article_title": "Pope seeks end to humanity's darkness",
           "canonical_url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
           "published_at": "2026-12-25T12:18:27Z",
-          "focus_summary": "Reported on the pope's 'Urbi et Orbi' blessing praying for an end to conflicts in Gaza, Sudan, and Ukraine.",
-          "unique_detail": "Mentioned that France 24 correspondent Seema Gupta was reporting live from Rome.",
+          "focus_summary": "Reported on the 'Urbi et Orbi' blessing given by Pope Leo XIV in Rome addressing global conflicts.",
+          "unique_detail": "Included on-the-ground reporting by France 24 correspondent Seema Gupta in Rome.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8889,8 +8920,8 @@
           "article_title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
           "canonical_url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
           "published_at": "2026-12-25T14:29:32Z",
-          "focus_summary": "Covered the Christmas blessing focusing on suffering in conflict zones as well as modern ethical threats.",
-          "unique_detail": "Highlighted the pope's warnings against the threat of AI and people's 'thirst for profit and success'.",
+          "focus_summary": "Covered the Christmas blessing focusing on global suffering and contemporary societal threats.",
+          "unique_detail": "Mentioned the pope's decried threat of AI and people's thirst for profit and success.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8901,15 +8932,15 @@
           "article_title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
           "canonical_url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
           "published_at": "2026-12-25T12:21:37Z",
-          "focus_summary": "Detailed the Christmas Day message emphasizing the plight of children experiencing darkness and cold in war zones.",
-          "unique_detail": "Cited the pope's call for an 'awakening of the world's conscience'.",
+          "focus_summary": "Highlighted the pope's Christmas Day message calling for an awakening of conscience regarding children.",
+          "unique_detail": "Specifically emphasized the 'darkness and cold' suffered by children in the conflict zones.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:07.373490Z"
+      "updated_at": "2026-12-25T15:46:57.107185Z"
     },
     {
       "event_id": "evt_5c7bafac13",
@@ -8923,22 +8954,16 @@
       "keywords": [
         "Finland",
         "Russian cruise missile",
-        "Kh-101",
-        "Russian ambassador"
+        "Alexander Stubb",
+        "Kh-101 missile"
       ],
       "consensus_brief": [
         {
-          "text": "Finland summoned the Russian ambassador following an airspace violation where a Finnish fighter jet shot down an object identified as a Russian cruise missile.",
+          "text": "Finland summoned the Russian ambassador following a serious airspace violation where a Finnish fighter jet shot down an object highly likely to be a Russian cruise missile.",
           "supporting_source_ids": [
-            "france24_en",
             "dw_en"
           ],
           "quotes": [
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace.",
-              "verified": true
-            },
             {
               "source_id": "dw_en",
               "verbatim_quote": "Finland downed suspected Russian cruise missile, Stubb says.",
@@ -8947,14 +8972,20 @@
           ]
         },
         {
-          "text": "The Finnish president stated that there is currently no evidence to suggest the incident was a deliberate targeting of the country.",
+          "text": "The Finnish president stated that there is currently no evidence to suggest the incident was a deliberate or intentional targeting of Finland.",
           "supporting_source_ids": [
-            "dw_en"
+            "dw_en",
+            "aljazeera_en"
           ],
           "quotes": [
             {
               "source_id": "dw_en",
               "verbatim_quote": "The Finnish president said the incident didn't seem to be deliberate.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
               "verified": true
             }
           ]
@@ -8970,8 +9001,8 @@
           "article_title": "Finland downed suspected Russian cruise missile, Stubb says",
           "canonical_url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
           "published_at": "2026-12-25T13:45:00Z",
-          "focus_summary": "Reports on the Finnish president's statement that a suspected Russian cruise missile was downed and NATO's reaction regarding eastern flank defenses.",
-          "unique_detail": "Mentions NATO's chief stating the alliance will continue strengthening its defenses on its eastern flank.",
+          "focus_summary": "Focuses on President Stubb's statements regarding the non-deliberate nature of the downed missile and NATO's response.",
+          "unique_detail": "Highlights NATO's commitment to continue strengthening defenses on its eastern flank.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8982,8 +9013,8 @@
           "article_title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
           "canonical_url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
           "published_at": "2026-12-25T14:42:36Z",
-          "focus_summary": "Covers the summoning of the Russian ambassador and details about the specific missile type involved.",
-          "unique_detail": "Identifies the downed cruise missile as a Kh-101, noting its extensive use in Russian attacks on Ukrainian cities and energy infrastructure.",
+          "focus_summary": "Reports on the diplomatic summons and provides technical details about the missile model.",
+          "unique_detail": "Identifies the downed projectile as a Kh-101 cruise missile extensively used in Russian attacks on Ukrainian cities and energy infrastructure.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -8994,8 +9025,8 @@
           "article_title": "Finland says it likely shot down an armed Russian cruise missile",
           "canonical_url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
           "published_at": "2026-12-25T15:10:00Z",
-          "focus_summary": "Highlights Finland's assessment that it likely shot down an armed Russian cruise missile and the lack of evidence for deliberate targeting.",
-          "unique_detail": "Explicitly notes that the cruise missile was described as armed.",
+          "focus_summary": "Highlights that Finland likely shot down an armed Russian cruise missile and summoned the ambassador.",
+          "unique_detail": "Mentions that the missile was characterized specifically as an armed Russian cruise missile.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -9006,58 +9037,71 @@
           "article_title": "'Highly likely' object shot down was Russian cruise missile, Finland's president says",
           "canonical_url": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377",
           "published_at": "2026-12-25T11:41:00Z",
-          "focus_summary": "Reports on the likelihood that the object shot down was a Russian cruise missile based on the Finnish president's statements.",
-          "unique_detail": "References visual evidence of wreckage from the missile burning after being shot down, credited to the Finnish Air Force and Reuters.",
+          "focus_summary": "Emphasizes the president's assessment that the object was 'highly likely' a Russian cruise missile.",
+          "unique_detail": "Includes photographic evidence details showing wreckage from the missile burning after being shot down.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:36:02.053464Z"
+      "updated_at": "2026-12-25T15:46:52.626941Z"
     },
     {
       "event_id": "evt_c313f0646a",
       "language": "en",
       "section": "national",
       "sport_tag": null,
-      "headline": "Deadly Explosion at Illegal Rat-Hole Coal Mine in Meghalaya's East Jaintia Hills Leaves Multiple Workers Dead and Trapped",
+      "headline": "Five Assam workers killed in explosion at illegal Meghalaya coal mine",
       "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Meghalaya coal mine",
-        "East Jaintia Hills",
-        "Rat-hole coal mine",
-        "Thangsko village"
+        "Meghalaya",
+        "Assam"
       ],
       "consensus_brief": [
         {
-          "text": "An explosion occurred at an illegal rat-hole coal mine near Thangsko village in Meghalaya's East Jaintia Hills district, resulting in multiple fatalities and workers being trapped.",
+          "text": "Several other people are feared to be trapped after the explosion at an illegal rat-hole coal mine near Thangsko village in East Jaintia Hills",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Five Assam workers killed in explosion at illegal Meghalaya coal mine. Several other people are feared to be trapped after the explosion at an illegal rat-hole coal mine near Thangsko village in East Jaintia Hills",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "An explosion at an illegal rat-hole coal mine near Thangsko village in Meghalaya’s East Jaintia Hills district on December 24 has reportedly killed at least eight people, with several others feared trapped. Authorities have confirmed the blast and initiated a response. The inc...",
+          "supporting_source_ids": [
+            "toi_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "toi_optin",
+              "verbatim_quote": "At least 8 dead, several feared trapped after explosion at illegal coal mine in Meghalaya. An explosion at an illegal rat-hole coal mine near Thangsko village in Meghalaya’s East Jaintia Hills district on December 24 has",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "East Jaintia Hills Deputy Commissioner Manish Kumar tells ANI, “It is confirmed that a blast happened at an illegal coal mine.",
           "supporting_source_ids": [
             "ht_optin"
           ],
           "quotes": [
             {
               "source_id": "ht_optin",
-              "verbatim_quote": "It is confirmed that a blast happened at an illegal coal mine.",
+              "verbatim_quote": "At least 7 feared dead after blast at rat-hole coal mine in Meghalaya, says police. East Jaintia Hills Deputy Commissioner Manish Kumar tells ANI, “It is confirmed that a blast happened at an illegal coal mine.",
               "verified": true
             }
           ]
         }
       ],
-      "divergences": [
-        {
-          "topic": "Death Toll Discrepancy",
-          "description": "Different news outlets reported varying initial casualty numbers, ranging from 5 to at least 8 dead following the explosion.",
-          "outlets_involved": [
-            "The Hindu",
-            "Times of India (Opt-In)",
-            "Hindustan Times (Opt-In)",
-            "India Today (Opt-In)"
-          ]
-        }
-      ],
+      "divergences": [],
       "timeline_updates": [],
       "sources": [
         {
@@ -9067,8 +9111,8 @@
           "article_title": "Five Assam workers killed in explosion at illegal Meghalaya coal mine",
           "canonical_url": "https://www.thehindu.com/elections/meghalaya-assembly/meghalaya-coal-mine-workers-trapped/article71856166.ece",
           "published_at": "2026-12-25T15:13:31Z",
-          "focus_summary": "Reported five Assam workers killed in the blast at an illegal Meghalaya coal mine.",
-          "unique_detail": "Specified that the victims were workers from Assam.",
+          "focus_summary": "Several other people are feared to be trapped after the explosion at an illegal rat-hole coal mine near Thangsko village in East Jaintia Hills",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -9079,8 +9123,8 @@
           "article_title": "At least 8 dead, several feared trapped after explosion at illegal coal mine in Meghalaya",
           "canonical_url": "https://timesofindia.indiatimes.com/city/shillong/after-west-bengal-several-feared-trapped-after-explosion-at-illegal-rat-hole-coal-mine-in-meghalaya/articleshow/137040922.cms",
           "published_at": "2026-12-25T12:33:30Z",
-          "focus_summary": "Reported at least 8 dead with several feared trapped after the December 24 explosion.",
-          "unique_detail": "Mentioned the incident renews concerns over mining safety following a deadly explosion in West Bengal.",
+          "focus_summary": "An explosion at an illegal rat-hole coal mine near Thangsko village in Meghalaya’s East Jaintia Hills district on December 24 has reportedly killed at least eight people, with several others feared trapped. Authorities have confirmed the blast and initiated...",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -9091,8 +9135,8 @@
           "article_title": "At least 7 feared dead after blast at rat-hole coal mine in Meghalaya, says police",
           "canonical_url": "https://www.hindustantimes.com/india-news/several-feared-trapped-after-blast-at-illegal-coal-mine-in-meghalaya-thangsko-village-101798200894354.html",
           "published_at": "2026-12-25T12:17:02Z",
-          "focus_summary": "Reported at least 7 feared dead based on statements from East Jaintia Hills Deputy Commissioner Manish Kumar.",
-          "unique_detail": "Included official confirmation from Deputy Commissioner Manish Kumar via ANI.",
+          "focus_summary": "East Jaintia Hills Deputy Commissioner Manish Kumar tells ANI, “It is confirmed that a blast happened at an illegal coal mine.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -9103,81 +9147,75 @@
           "article_title": "5 workers killed after blast at illegal Meghalaya rat mine, rescue ops underway",
           "canonical_url": "https://www.indiatoday.in/india/story/several-workers-feared-trapped-after-blast-at-illegal-rat-hole-mine-in-meghalayas-east-jaintia-hills-ani-3068820-2026-12-25?utm_source=rss",
           "published_at": "2026-12-25T12:16:09Z",
-          "focus_summary": "Covered 5 workers killed and noted that rescue operations are currently underway.",
-          "unique_detail": "Highlighted that rescue operations are underway at the illegal rat mine.",
+          "focus_summary": "workers killed after blast at illegal Meghalaya rat mine rescue ops underway",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:35:55.805521Z"
+      "updated_at": "2026-12-25T15:46:48.911500Z"
     },
     {
       "event_id": "evt_b3c950245e",
       "language": "en",
       "section": "national",
       "sport_tag": null,
-      "headline": "Goa Police Arrest Accused Boyfriend for Coimbatore Techie Murder as Search for Missing Head Continues",
-      "status_flag": "DEVELOPING",
+      "headline": "Coimbatore IT woman’s murder: Goa police arrest accused from Colva beach",
+      "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Coimbatore Techie Murder",
-        "Goa Police",
-        "Sanjay",
-        "Colva Beach"
+        "Coimbatore",
+        "Goa",
+        "IT",
+        "Colva",
+        "Day After Coimbatore",
+        "Techie Beheading"
       ],
       "consensus_brief": [
         {
-          "text": "The accused boyfriend, identified as Sanjay, has been arrested in Goa by police at Colva beach following the murder of the Coimbatore techie.",
+          "text": "The accused, identified as Sanjay, was arrested around 4 p.m. after police received information about his presence in the coastal area and tracked him down at Colva beach, a senior police officer said",
           "supporting_source_ids": [
-            "the_hindu_nat",
-            "toi_optin"
+            "the_hindu_nat"
           ],
           "quotes": [
             {
               "source_id": "the_hindu_nat",
-              "verbatim_quote": "The accused, identified as Sanjay, was arrested around 4 p.m. after police received information about his presence in the coastal area and tracked him down at Colva beach, a senior police officer said",
-              "verified": true
-            },
-            {
-              "source_id": "toi_optin",
-              "verbatim_quote": "According to police, Sanjay confessed to murdering S Swathi and disclosed the location where he had disposed of her head.",
+              "verbatim_quote": "Coimbatore IT woman’s murder: Goa police arrest accused from Colva beach. The accused, identified as Sanjay, was arrested around 4 p.m. after police received information about his presence in the coastal area and tracked",
               "verified": true
             }
           ]
         },
         {
-          "text": "Authorities have reported that the search for the victim's missing head is ongoing after the accused disclosed where it was dumped.",
+          "text": "The Goa police said a special team from Tamil Nadu, formed to catch the accused, will arrive in Goa on December 26 to take him into custody.",
           "supporting_source_ids": [
-            "toi_optin",
-            "indiatoday_optin"
+            "ndtv_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "Day After Coimbatore Techie Beheading, Accused Boyfriend Arrested In Goa. The Goa police said a special team from Tamil Nadu, formed to catch the accused, will arrive in Goa on December 26 to take him into custody.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "According to police, Sanjay confessed to murdering S Swathi and disclosed the location where he had disposed of her head.",
+          "supporting_source_ids": [
+            "toi_optin"
           ],
           "quotes": [
             {
               "source_id": "toi_optin",
-              "verbatim_quote": "Coimbatore techie murder: Boyfriend arrested in Goa; search for missing head continues.",
-              "verified": true
-            },
-            {
-              "source_id": "indiatoday_optin",
-              "verbatim_quote": "Coimbatore techie's boyfriend caught in Goa after murder, dumped her head in lake.",
+              "verbatim_quote": "Coimbatore techie murder: Boyfriend arrested in Goa; search for missing head continues. According to police, Sanjay confessed to murdering S Swathi and disclosed the location where he had disposed of her head.",
               "verified": true
             }
           ]
         }
       ],
-      "divergences": [
-        {
-          "topic": "Custody and Transit Details",
-          "description": "NDTV reports that a special team from Tamil Nadu will arrive in Goa on December 26 to take the accused into custody, whereas Hindustan Times states he was detained by the special team in association with Goa Police.",
-          "outlets_involved": [
-            "ndtv_optin",
-            "ht_optin"
-          ]
-        }
-      ],
+      "divergences": [],
       "timeline_updates": [],
       "sources": [
         {
@@ -9187,8 +9225,8 @@
           "article_title": "Coimbatore IT woman’s murder: Goa police arrest accused from Colva beach",
           "canonical_url": "https://www.thehindu.com/news/national/tamil-nadu/coimbatore-woman-it-professionals-murder-goa-police-arrest-accused-from-colva-beach/article71857005.ece",
           "published_at": "2026-12-25T15:12:18Z",
-          "focus_summary": "Details the arrest of the accused named Sanjay at Colva beach by Goa police.",
-          "unique_detail": "Mentioned the arrest occurred around 4 p.m. after receiving information about his presence in the coastal area.",
+          "focus_summary": "The accused, identified as Sanjay, was arrested around 4 p.m. after police received information about his presence in the coastal area and tracked him down at Colva beach, a senior police officer said",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -9199,8 +9237,8 @@
           "article_title": "Day After Coimbatore Techie Beheading, Accused Boyfriend Arrested In Goa",
           "canonical_url": "https://www.ndtv.com/india-news/boyfriend-accused-of-beheading-coimbatore-techie-arrested-in-goa-12512657#publisher=newsstand",
           "published_at": "2026-12-25T14:31:03Z",
-          "focus_summary": "Reports on the arrest of the boyfriend a day after the Coimbatore techie beheading.",
-          "unique_detail": "State that a special team from Tamil Nadu will arrive in Goa on December 26 to take him into custody.",
+          "focus_summary": "The Goa police said a special team from Tamil Nadu, formed to catch the accused, will arrive in Goa on December 26 to take him into custody.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -9211,8 +9249,8 @@
           "article_title": "Coimbatore techie murder: Boyfriend arrested in Goa; search for missing head continues",
           "canonical_url": "https://timesofindia.indiatimes.com/city/coimbatore/woman-techie-murder-in-coimbatore-boyfriend-arrested-in-goa-police-intensify-searches-for-her-missing-head-in-valankulam-lake/articleshow/137042755.cms",
           "published_at": "2026-12-25T14:16:53Z",
-          "focus_summary": "Covers the arrest in Goa and the ongoing search for the missing head.",
-          "unique_detail": "Notes that Sanjay confessed to murdering S Swathi and disclosed the disposal location of her head.",
+          "focus_summary": "According to police, Sanjay confessed to murdering S Swathi and disclosed the location where he had disposed of her head.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -9223,8 +9261,8 @@
           "article_title": "Coimbatore techie’s boyfriend detained day after woman’s headless body found",
           "canonical_url": "https://www.hindustantimes.com/india-news/coimbatore-techie-s-boyfriend-arrested-hours-after-woman-s-headless-body-found-101798207345839.html",
           "published_at": "2026-12-25T14:06:10Z",
-          "focus_summary": "Confirms the detention of Sanjay following the discovery of the headless body.",
-          "unique_detail": "A top official of Goa Police confirmed detention by the special team from Tamil Nadu in association with local police.",
+          "focus_summary": "A top official of Goa Police confirmed to HT that Sanjay has been detained by the special team from Tamil Nadu in association with the Goa Police team.",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         },
@@ -9232,18 +9270,259 @@
           "source_id": "indiatoday_optin",
           "source_name": "India Today (Opt-In)",
           "language": "en",
-          "article_title": "Coimbatore techie's boyfriend caught in Goa after murder, dumped her head in lake",
+          "article_title": "Coimbatore techie's boyfriend arrested in Goa after murder, dumped her head in lake",
           "canonical_url": "https://www.indiatoday.in/india/story/boyfriend-of-murdered-coimbatore-techie-caught-in-goa-cops-say-he-threw-victims-head-into-a-lake-3068823-2026-12-25?utm_source=rss",
           "published_at": "2026-12-25T12:21:02Z",
-          "focus_summary": "Highlights the capture in Goa and provides details on the disposal of the victim's head.",
-          "unique_detail": "States that the accused dumped her head in a lake.",
+          "focus_summary": "Coimbatore techies boyfriend arrested in Goa after murder dumped her head in lake",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T15:35:46.802128Z"
+      "updated_at": "2026-12-25T15:46:48.342938Z"
+    },
+    {
+      "event_id": "evt_34f94c9e8f",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Ousted Prime Minister Sheikh Hasina Plans Return to Bangladesh Amid Rising Political Tensions and Protests",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Sheikh Hasina",
+        "Bangladesh",
+        "Awami League",
+        "Petrapole-Benapole border"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Former Bangladeshi Prime Minister Sheikh Hasina is planning to return to Bangladesh by land on Monday, December 28, according to her Awami League party.",
+          "supporting_source_ids": [
+            "scroll_in"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "Sheikh Hasina to return to Bangladesh on December 28, says party.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Hasina's announced return and her outstanding death sentence for crimes against humanity have sparked widespread unrest, protests, and increased political tensions across Bangladesh.",
+          "supporting_source_ids": [
+            "bbc_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Exact Timing and Delays of the Return",
+          "description": "While the Awami League stated she will cross the border on December 28, previous reports indicated different timelines, including claims she might return between Friday and Sunday or that plans faced delays due to lack of cooperation from the Dhaka government.",
+          "outlets_involved": [
+            "scroll_in",
+            "france24_en",
+            "indiatoday_optin"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_india",
+          "source_name": "BBC News India",
+          "language": "en",
+          "article_title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-23T01:18:57Z",
+          "focus_summary": "Reports on simmering tensions as Hasina signals a bid to return following her exile.",
+          "unique_detail": "Notes she has promised to return in days.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Sheikh Hasina to return to Bangladesh on December 28, says party",
+          "canonical_url": "https://scroll.in/latest/1097995/sheikh-hasina-to-return-to-bangladesh-on-december-28-says-party?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-25T13:46:35Z",
+          "focus_summary": "Details the Awami League's announcement that Hasina will cross the Petrapole-Benapole border on December 28.",
+          "unique_detail": "Mentions the party urged supporters in Sharsha sub-district to ensure her safe return.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+          "canonical_url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-25T13:34:00Z",
+          "focus_summary": "Covers the public reaction and unrest in Bangladesh regarding the return.",
+          "unique_detail": "Visited Gopalganj, her political stronghold, to talk to supporters.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
+          "canonical_url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+          "published_at": "2026-12-25T09:42:12Z",
+          "focus_summary": "Outlines Hasina's plans to return by land despite legal threats.",
+          "unique_detail": "Highlights that she is defying a death sentence.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-25T00:22:28Z",
+          "focus_summary": "Examines public fear of violence surrounding her insistence on returning.",
+          "unique_detail": "Explicitly notes she was found guilty of crimes against humanity and sentenced to death.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "Sheikh Hasina's New Homecoming Plan Despite Death Sentence, Awami League Preps Big Welcome",
+          "canonical_url": "https://www.ndtv.com/world-news/sheikh-hasinas-new-homecoming-plan-bangladesh-despite-death-sentence-awami-league-plans-mass-welcome-12512619#publisher=newsstand",
+          "published_at": "2026-12-25T14:50:38Z",
+          "focus_summary": "Reports on the Awami League's nationwide lockdown call.",
+          "unique_detail": "The party called a two-day nationwide lockdown on December 26 and 27.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
+          "language": "en",
+          "article_title": "Sheikh Hasina's Bangladesh return delayed again, may cross by land on December 28",
+          "canonical_url": "https://www.indiatoday.in/world/story/sheikh-hasinas-return-to-bangladesh-pushed-to-december-28-expected-to-cross-by-land-says-awami-league-3068839-2026-12-25?utm_source=rss",
+          "published_at": "2026-12-25T12:59:34Z",
+          "focus_summary": "Reports on the recurring delays to her homecoming plan.",
+          "unique_detail": "Confirms she may cross by land on December 28.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:46:46.790144Z"
+    },
+    {
+      "event_id": "evt_d889e50d41",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "Positano wins the Chief Minister’s Trophy",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Positano",
+        "Chief Minister",
+        "Trophy"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Positano wins the Chief Minister’s Trophy",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Positano wins the Chief Minister’s Trophy.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "Positano wins the Chief Minister’s Trophy",
+          "canonical_url": "https://www.thehindu.com/sport/races/horse-racing/article71856600.ece",
+          "published_at": "2026-12-25T13:27:36Z",
+          "focus_summary": "Positano wins the Chief Minister’s Trophy",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:37:00.096225Z"
+    },
+    {
+      "event_id": "evt_a0d38ff1a4",
+      "language": "en",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "Indian-origin man arrested in U.S. for murdering wife",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The couple’s 13-year-old daughter discovered her mother’s body before leaving for school, police said",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Indian-origin man arrested in U.S. for murdering wife. The couple’s 13-year-old daughter discovered her mother’s body before leaving for school, police said",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "Indian-origin man arrested in U.S. for murdering wife",
+          "canonical_url": "https://www.thehindu.com/news/national/indian-origin-man-arrested-in-us-for-murdering-wife/article71857063.ece",
+          "published_at": "2026-12-25T15:27:57Z",
+          "focus_summary": "The couple’s 13-year-old daughter discovered her mother’s body before leaving for school, police said",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-25T15:37:00.094900Z"
     },
     {
       "event_id": "evt_ed15fb3a17",
