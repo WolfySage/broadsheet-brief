@@ -1,61 +1,235 @@
 {
   "language": "en",
   "direction": "ltr",
-  "generated_at": "2026-12-27T05:05:03.672063Z",
+  "generated_at": "2026-12-27T06:47:49.202891Z",
   "story_count": 149,
   "stories": [
     {
-      "event_id": "evt_c2afa1c783",
+      "event_id": "evt_669d8fc8e2",
       "language": "en",
       "section": "international",
       "sport_tag": null,
-      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "headline": "Pro-Netanyahu Protesters Clash With Israeli Police in Tel Aviv Amid Regional Strikes",
       "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
         "Israel",
-        "Iran",
-        "Geopolitics",
-        "Hezbollah",
-        "Beirut"
+        "Tel Aviv",
+        "Israeli Police",
+        "Pro-Netanyahu Protesters"
       ],
       "consensus_brief": [
         {
-          "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "text": "Pro-Netanyahu demonstrators clashed with police in Tel Aviv, with hundreds breaking through barricades onto the city's main highway during protests that turned violent for the second consecutive week.",
           "supporting_source_ids": [
-            "bbc_world"
+            "bbc_world",
+            "ndtv_optin"
           ],
           "quotes": [
             {
               "source_id": "bbc_world",
-              "verbatim_quote": "Hezbollah's top military commander targeted in air strike, Israel says. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+              "verbatim_quote": "Scores injured as Pro-Netanyahu protesters clash with Israeli police.",
+              "verified": true
+            },
+            {
+              "source_id": "ndtv_optin",
+              "verbatim_quote": "Pro-Netanyahu Protesters Take To Streets Against New Israeli PM, Clash With Cops.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Concurrent regional military actions",
+          "description": "ABC News reports that Israel struck Lebanon alongside the domestic protests in Tel Aviv, a detail not mentioned in the BBC or NDTV reports.",
+          "outlets_involved": [
+            "abc_au_world",
+            "bbc_world",
+            "ndtv_optin"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T00:40:13Z",
+          "focus_summary": "Focuses on the violent clashes in Tel Aviv where protesters broke through barricades onto the main highway.",
+          "unique_detail": "Mentioned that riot police used stun grenades against the demonstrators.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "abc_au_world",
+          "source_name": "ABC News (Australia)",
+          "language": "en",
+          "article_title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+          "canonical_url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+          "published_at": "2026-12-27T00:38:00Z",
+          "focus_summary": "Connects the domestic unrest in Tel Aviv with military strikes conducted by Israel in Lebanon.",
+          "unique_detail": "Noted that emergency personnel combed the scene following the strike in Lebanon.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "ndtv_optin",
+          "source_name": "NDTV (Opt-In)",
+          "language": "en",
+          "article_title": "Pro-Netanyahu Protesters Take To Streets Against New Israeli PM, Clash With Cops",
+          "canonical_url": "https://www.ndtv.com/world-news/pro-benjamin-netanyahu-protesters-take-to-streets-against-new-israeli-pm-gadi-eisenkot-clash-with-cops-12516879#publisher=newsstand",
+          "published_at": "2026-12-27T05:03:52Z",
+          "focus_summary": "Reports on the protests against the new Israeli Prime Minister and the resulting casualties and arrests.",
+          "unique_detail": "Provided specific figures stating that 31 officers were wounded and 29 protesters were arrested.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:06.320625Z"
+    },
+    {
+      "event_id": "evt_185b1030ec",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Deadly Christmas Crushes Leave Dozens Dead During Food Distributions in Nigeria",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Nigeria",
+        "Bauchi State",
+        "Christmas stampede",
+        "food distribution"
+      ],
+      "consensus_brief": [
+        {
+          "text": "At least 20 women were killed in a stampede during a Christmas food distribution event in Nigeria's Bauchi State.",
+          "supporting_source_ids": [
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State.",
               "verified": true
             }
           ]
         },
         {
-          "text": "Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+          "text": "The incident in Bauchi State marks the second deadly crowd crush in Nigeria within two days, following a previous tragedy in southern Nigeria.",
           "supporting_source_ids": [
-            "aljazeera_en"
+            "dw_en"
           ],
           "quotes": [
             {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut. Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+              "source_id": "dw_en",
+              "verbatim_quote": "This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Total Death Toll and Casualty Breakdown",
+          "description": "Sources report slightly differing figures for the casualties: DW specifies at least 20 women killed in Bauchi alongside 19 in Calabar; BBC reports 21 people killed in the food and Christmas gift crowd crush; Sky News totals the overall deaths from the crushes at almost 40 people.",
+          "outlets_involved": [
+            "DW (Deutsche Welle)",
+            "BBC News World",
+            "Sky News World (Opt-In)"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Nigeria: At least 20 women killed in second Christmas stampede",
+          "canonical_url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-26T19:00:00Z",
+          "focus_summary": "Reports on the deaths of at least 20 women in a Christmas food distribution stampede in Bauchi State, noting it is the second deadly incident in two days after Calabar.",
+          "unique_detail": "Specifies that the victims in Bauchi State were all women and names Bauchi State and Calabar as the locations.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T20:45:16Z",
+          "focus_summary": "Covers a crowd crush that killed 21 people waiting for food and Christmas gifts in Nigeria, occurring a day after a similar incident in the south.",
+          "unique_detail": "Mentions that the victims were waiting for both food and Christmas gifts.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "Almost 40 people killed in crushes in Nigeria",
+          "canonical_url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+          "published_at": "2026-12-26T16:32:00Z",
+          "focus_summary": "Provides an overarching summary stating that almost 40 people have been killed in recent crushes in Nigeria.",
+          "unique_detail": "Provides a cumulative death toll of almost 40 people across the incidents and references emergency responder imagery.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:38.848976Z"
+    },
+    {
+      "event_id": "evt_449df6ffef",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "PSL spending 'not sustainable' says ECB chief Richard Gould",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "PSL",
+        "ECB",
+        "Richard Gould",
+        "IPL",
+        "NOC"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ECB remains strict in not giving no-objection certificates for some England contracted players to play in the PSL",
+          "supporting_source_ids": [
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "PSL spending 'not sustainable' says ECB chief Richard Gould. ECB remains strict in not giving no-objection certificates for some England contracted players to play in the PSL",
               "verified": true
             }
           ]
         },
         {
-          "text": "Workers were seen inspecting a building in Dohet al Hoss area, southeast of Beirut. Pic: AP",
+          "text": "PSL spending not sustainable ECB chief defends IPL exception in NOC policy",
           "supporting_source_ids": [
-            "skynews_optin"
+            "indiatoday_optin"
           ],
           "quotes": [
             {
-              "source_id": "skynews_optin",
-              "verbatim_quote": "Hezbollah chief killed in Israeli strike south of Lebanon capital. Workers were seen inspecting a building in Dohet al Hoss area, southeast of Beirut. Pic: AP",
+              "source_id": "indiatoday_optin",
+              "verbatim_quote": "PSL spending not sustainable: ECB chief defends IPL exception in NOC policy. PSL spending not sustainable ECB chief defends IPL exception in NOC policy",
               "verified": true
             }
           ]
@@ -65,37 +239,25 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
           "language": "en",
-          "article_title": "Hezbollah's top military commander targeted in air strike, Israel says",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T00:38:41Z",
-          "focus_summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "article_title": "PSL spending 'not sustainable' says ECB chief Richard Gould",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1568395.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-26T15:58:56Z",
+          "focus_summary": "ECB remains strict in not giving no-objection certificates for some England contracted players to play in the PSL",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         },
         {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
+          "source_id": "indiatoday_optin",
+          "source_name": "India Today (Opt-In)",
           "language": "en",
-          "article_title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
-          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-          "published_at": "2026-12-27T00:00:00Z",
-          "focus_summary": "Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "Hezbollah chief killed in Israeli strike south of Lebanon capital",
-          "canonical_url": "https://news.sky.com/story/israel-says-it-struck-hezbollah-chief-at-hideout-near-beirut-in-lebanon-13627768",
-          "published_at": "2026-12-27T01:13:00Z",
-          "focus_summary": "Workers were seen inspecting a building in Dohet al Hoss area, southeast of Beirut. Pic: AP",
+          "article_title": "PSL spending not sustainable: ECB chief defends IPL exception in NOC policy",
+          "canonical_url": "https://www.indiatoday.in/sports/cricket/story/psl-vs-ipl-spending-unsustainable-ecb-chief-richard-gould-noc-exception-3069316-2026-12-27?utm_source=rss",
+          "published_at": "2026-12-27T04:30:23Z",
+          "focus_summary": "PSL spending not sustainable ECB chief defends IPL exception in NOC policy",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": false
@@ -103,96 +265,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:08.943422Z"
-    },
-    {
-      "event_id": "evt_3eef192930",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "El Niño Triggers Deadly Landslides and Record Flooding Across South America",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "El Niño",
-        "Ecuador landslides",
-        "Peru mudslide",
-        "South America weather"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Torrential rains and mudslides linked to the El Niño weather phenomenon have resulted in at least 17 deaths in Ecuador and more than 70 deaths in Peru.",
-          "supporting_source_ids": [
-            "guardian_world",
-            "france24_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "guardian_world",
-              "verbatim_quote": "At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73.",
-              "verified": true
-            },
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [
-        {
-          "topic": "Additional Regional Impacts",
-          "description": "France 24 and Sky News report on severe impacts in Paraguay, specifically noting that the Paraguay River reached record levels in Asunción, which was not mentioned in the Guardian report.",
-          "outlets_involved": [
-            "france24_en",
-            "skynews_optin"
-          ]
-        }
-      ],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "guardian_world",
-          "source_name": "The Guardian",
-          "language": "en",
-          "article_title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
-          "canonical_url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
-          "published_at": "2026-12-26T07:27:33Z",
-          "focus_summary": "Reports on the death toll of 17 in Ecuador and 73 in Peru due to El Niño-driven landslides and mudslides.",
-          "unique_detail": "Notes that the current El Niño is at its strongest in decades and possibly centuries.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "South America is grappling with El Niño weather phenomenon",
-          "canonical_url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
-          "published_at": "2026-12-26T14:17:16Z",
-          "focus_summary": "Covers the South American weather crisis driven by El Niño, highlighting casualties in Ecuador and Peru.",
-          "unique_detail": "Mentions that the Paraguay River has reached record levels in the capital, Asunción.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "Landslides in South America kill dozens",
-          "canonical_url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
-          "published_at": "2026-12-26T07:45:00Z",
-          "focus_summary": "Provides visual coverage of flooded streets in Asunción, Paraguay, amid the El Niño phenomenon.",
-          "unique_detail": "Includes a drone view image showing flooded streets in Paraguay on December 25.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:40.423066Z"
+      "updated_at": "2026-12-27T05:04:25.317644Z"
     },
     {
       "event_id": "evt_2d299d6d67",
@@ -294,162 +367,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-27T05:04:18.790981Z"
-    },
-    {
-      "event_id": "evt_c4aaf32b91",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "Severe US Winter Storms Threaten Post-Christmas Holiday Travel Chaos Across East and West Coasts",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Nor'easter storm",
-        "holiday travel",
-        "United States weather",
-        "East Coast"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Major winter storms are causing widespread disruption to post-Christmas holiday travel across the United States.",
-          "supporting_source_ids": [
-            "livemint_nat",
-            "npr_news"
-          ],
-          "quotes": [
-            {
-              "source_id": "livemint_nat",
-              "verbatim_quote": "Two major weather systems threaten to disrupt post-Christmas travel across the US",
-              "verified": true
-            },
-            {
-              "source_id": "npr_news",
-              "verbatim_quote": "Nor'easter could disrupt travel as millions head home after Christmas.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "livemint_nat",
-          "source_name": "LiveMint",
-          "language": "en",
-          "article_title": "Nor’easter on the East Coast, series of Pacific storms on the West force Americans to gear up for holiday travel chaos",
-          "canonical_url": "https://www.livemint.com/news/us-news/noreaster-on-the-east-coast-series-of-pacific-storms-on-the-west-force-americans-to-gear-up-for-holiday-travel-chaos-11798334531918.html",
-          "published_at": "2026-12-27T01:36:59Z",
-          "focus_summary": "Details the dual threat of a nor'easter on the East Coast and Pacific storms on the West Coast.",
-          "unique_detail": "Highlights potential flooding and wind concerns along the East Coast alongside mountain snow in the West.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "npr_news",
-          "source_name": "NPR",
-          "language": "en",
-          "article_title": "Nor'easter could disrupt travel as millions head home after Christmas",
-          "canonical_url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-          "published_at": "2026-12-26T23:30:51Z",
-          "focus_summary": "Reports on the nor'easter approaching as millions attempt to head home after Christmas.",
-          "unique_detail": "Notes the storm arrives nearly three days after prior heavy rain and blizzard-like conditions.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_sci_env",
-          "source_name": "BBC Science & Environment",
-          "language": "en",
-          "article_title": "US storm continues to disrupt holiday travel",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T15:12:08Z",
-          "focus_summary": "Focuses on the ongoing impact on flights following the hardest hit areas in the US northeast on Christmas.",
-          "unique_detail": "Specifies that flight delays and cancellations continued into Saturday morning.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:35.200596Z"
-    },
-    {
-      "event_id": "evt_449df6ffef",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "PSL spending 'not sustainable' says ECB chief Richard Gould",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "PSL",
-        "ECB",
-        "Richard Gould",
-        "IPL",
-        "NOC"
-      ],
-      "consensus_brief": [
-        {
-          "text": "ECB remains strict in not giving no-objection certificates for some England contracted players to play in the PSL",
-          "supporting_source_ids": [
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "PSL spending 'not sustainable' says ECB chief Richard Gould. ECB remains strict in not giving no-objection certificates for some England contracted players to play in the PSL",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "PSL spending not sustainable ECB chief defends IPL exception in NOC policy",
-          "supporting_source_ids": [
-            "indiatoday_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "indiatoday_optin",
-              "verbatim_quote": "PSL spending not sustainable: ECB chief defends IPL exception in NOC policy. PSL spending not sustainable ECB chief defends IPL exception in NOC policy",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "PSL spending 'not sustainable' says ECB chief Richard Gould",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1568395.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-26T15:58:56Z",
-          "focus_summary": "ECB remains strict in not giving no-objection certificates for some England contracted players to play in the PSL",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "indiatoday_optin",
-          "source_name": "India Today (Opt-In)",
-          "language": "en",
-          "article_title": "PSL spending not sustainable: ECB chief defends IPL exception in NOC policy",
-          "canonical_url": "https://www.indiatoday.in/sports/cricket/story/psl-vs-ipl-spending-unsustainable-ecb-chief-richard-gould-noc-exception-3069316-2026-12-27?utm_source=rss",
-          "published_at": "2026-12-27T04:30:23Z",
-          "focus_summary": "PSL spending not sustainable ECB chief defends IPL exception in NOC policy",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:25.317644Z"
     },
     {
       "event_id": "evt_31a71f1592",
@@ -564,6 +481,107 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-27T03:46:49.963536Z"
+    },
+    {
+      "event_id": "evt_c2afa1c783",
+      "language": "en",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Israel",
+        "Iran",
+        "Geopolitics",
+        "Hezbollah",
+        "Beirut"
+      ],
+      "consensus_brief": [
+        {
+          "text": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "supporting_source_ids": [
+            "bbc_world"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_world",
+              "verbatim_quote": "Hezbollah's top military commander targeted in air strike, Israel says. It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut. Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Workers were seen inspecting a building in Dohet al Hoss area, southeast of Beirut. Pic: AP",
+          "supporting_source_ids": [
+            "skynews_optin"
+          ],
+          "quotes": [
+            {
+              "source_id": "skynews_optin",
+              "verbatim_quote": "Hezbollah chief killed in Israeli strike south of Lebanon capital. Workers were seen inspecting a building in Dohet al Hoss area, southeast of Beirut. Pic: AP",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T00:38:41Z",
+          "focus_summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+          "canonical_url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+          "published_at": "2026-12-27T00:00:00Z",
+          "focus_summary": "Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "Hezbollah chief killed in Israeli strike south of Lebanon capital",
+          "canonical_url": "https://news.sky.com/story/israel-says-it-struck-hezbollah-chief-at-hideout-near-beirut-in-lebanon-13627768",
+          "published_at": "2026-12-27T01:13:00Z",
+          "focus_summary": "Workers were seen inspecting a building in Dohet al Hoss area, southeast of Beirut. Pic: AP",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T05:04:08.943422Z"
     },
     {
       "event_id": "evt_c30be15d7f",
@@ -3623,111 +3641,6 @@
       "updated_at": "2026-12-26T09:47:17.781572Z"
     },
     {
-      "event_id": "evt_2917c3f63c",
-      "language": "en",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "Deadly Floods and Landslides Strike Ecuador and DR Congo Leaving Dozens Dead",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Ecuador floods",
-        "DR Congo floods",
-        "Kinshasa",
-        "El Nino"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Torrential rains have triggered severe floods and landslides in Ecuador, resulting in the deaths of at least 17 people amidst a national emergency.",
-          "supporting_source_ids": [
-            "dw_en",
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Ecuador floods and landslides kill at least 17.",
-              "verified": true
-            },
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "In the Democratic Republic of the Congo, flooding in Kinshasa has killed at least 115 people due to drowning, electrocution, and building collapses.",
-          "supporting_source_ids": [
-            "bbc_world"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_world",
-              "verbatim_quote": "DR Congo floods kill at least 115 in Kinshasa.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Ecuador floods and landslides kill at least 17",
-          "canonical_url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-26T03:09:00Z",
-          "focus_summary": "Reports on the heavy floods and landslides in Ecuador causing at least 17 deaths and widespread destruction.",
-          "unique_detail": "Mentioned that homes were destroyed, roads blocked, and people buried.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
-          "language": "en",
-          "article_title": "DR Congo floods kill at least 115 in Kinshasa",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T23:14:26Z",
-          "focus_summary": "Details the catastrophic flooding in Kinshasa, DR Congo, with a death toll of at least 115.",
-          "unique_detail": "Specified that victims died from drowning, electrocution, and building collapses.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "17 people killed in landslides and floods in Ecuador",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-          "published_at": "2026-12-26T06:13:54Z",
-          "focus_summary": "Covers the 17 deaths from landslides and floods in northern Ecuador.",
-          "unique_detail": "Highlighted that the event occurs amid a national emergency over El Nino.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
-          "language": "en",
-          "article_title": "Ecuador landslides triggered by heavy rain leave 17 dead",
-          "canonical_url": "https://news.sky.com/story/ecuador-landslides-triggered-by-heavy-rain-leave-17-dead-13627434",
-          "published_at": "2026-12-26T04:55:00Z",
-          "focus_summary": "Reports on the 17 deaths in Ecuador from landslides and ongoing rescue operations.",
-          "unique_detail": "Noted that rescuers are actively searching for survivors.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-26T06:46:58.573403Z"
-    },
-    {
       "event_id": "evt_f0e126905a",
       "language": "en",
       "section": "war_peace",
@@ -4852,117 +4765,6 @@
       "updated_at": "2026-12-25T12:47:22.789047Z"
     },
     {
-      "event_id": "evt_4b93472858",
-      "language": "en",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "Heavy Snowfall Disrupts Flight Operations at Srinagar Airport, Leading to Total Cancellation of Scheduled Services",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Srinagar Airport",
-        "Fresh Snowfall",
-        "Flight Cancellations",
-        "IndiGo"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Heavy snowfall and adverse weather conditions led to the suspension and cancellation of all scheduled flight operations at Srinagar airport.",
-          "supporting_source_ids": [
-            "the_hindu_nat",
-            "ndtv_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_nat",
-              "verbatim_quote": "Due to heavy snowfall and the adverse weather conditions, most of the scheduled flight operations to and from the Srinagar airport for the day have been cancelled, the officials said",
-              "verified": true
-            },
-            {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "All Flights Cancelled At Srinagar Airport Amid Heavy Snowfall.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Authorities and airlines advised passengers to reach out for rescheduling and refund assistance due to the weather disruptions.",
-          "supporting_source_ids": [
-            "ndtv_optin",
-            "ht_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "Passengers are requested to contact their respective airlines for rescheduling and refund-related assistance.",
-              "verified": true
-            },
-            {
-              "source_id": "ht_optin",
-              "verbatim_quote": "IndiGo issued a travel advisory, warning passengers that “unfavourable weather conditions” in Srinagar had affected flight schedules.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_nat",
-          "source_name": "The Hindu",
-          "language": "en",
-          "article_title": "Fresh snowfall in Kashmir hits Srinagar airport operations",
-          "canonical_url": "https://www.thehindu.com/news/national/jammu-and-kashmir/fresh-snowfall-in-kashmir-hits-srinagar-airport-operations/article71855733.ece",
-          "published_at": "2026-12-25T06:03:53Z",
-          "focus_summary": "Reports that fresh snowfall and adverse weather caused the cancellation of most scheduled flights at Srinagar airport.",
-          "unique_detail": "Notes that officials stated the cancellations affected flights for the day.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "Video: All Flights Cancelled At Srinagar Airport Amid Heavy Snowfall",
-          "canonical_url": "https://www.ndtv.com/india-news/video-all-flights-cancelled-at-srinagar-airport-amid-heavy-snowfall-12511144#publisher=newsstand",
-          "published_at": "2026-12-25T06:07:52Z",
-          "focus_summary": "Highlights the total cancellation of all flights at Srinagar airport due to heavy snowfall alongside a video report.",
-          "unique_detail": "Includes the official advisory asking passengers to contact airlines for rescheduling and refunds.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "toi_optin",
-          "source_name": "Times of India (Opt-In)",
-          "language": "en",
-          "article_title": "All flights at Srinagar airport cancelled due to heavy snowfall",
-          "canonical_url": "https://timesofindia.indiatimes.com/india/all-flights-at-srinagar-airport-cancelled-due-to-heavy-snowfall/articleshow/137033300.cms",
-          "published_at": "2026-12-25T05:30:39Z",
-          "focus_summary": "Briefly confirms the complete cancellation of all flights at Srinagar airport resulting from heavy snowfall.",
-          "unique_detail": "States definitively that all flights were cancelled.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        },
-        {
-          "source_id": "ht_optin",
-          "source_name": "Hindustan Times (Opt-In)",
-          "language": "en",
-          "article_title": "Video: Srinagar airport operations suspended after heavy snowfall",
-          "canonical_url": "https://www.hindustantimes.com/india-news/srinagar-airport-operations-suspended-after-heavy-snowfall-akasa-air-flight-diverted-to-mumbai-101798171264622.html",
-          "published_at": "2026-12-25T04:42:04Z",
-          "focus_summary": "Covers the suspension of airport operations and mentions specific airline travel advisories.",
-          "unique_detail": "Specifies that IndiGo issued a travel advisory warning passengers about unfavorable weather conditions.",
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-25T06:47:01.289534Z"
-    },
-    {
       "event_id": "evt_293f3e20e0",
       "language": "en",
       "section": "entertainment",
@@ -5203,232 +5005,59 @@
       "updated_at": "2026-12-24T18:32:39.562361Z"
     },
     {
-      "event_id": "evt_4335160dc8",
+      "event_id": "evt_c4aaf32b91",
       "language": "en",
-      "section": "war_peace",
+      "section": "national",
       "sport_tag": null,
-      "headline": "2 women killed in Riyadh as Yemen fighting escalates",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Saudi Arabia",
-        "War & Peace",
-        "Riyadh",
-        "Yemen",
-        "Women Killed",
-        "Indians Among"
-      ],
-      "consensus_brief": [
-        {
-          "text": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "2 women killed in Riyadh as Yemen fighting escalates. In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has a",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "The Saudi Civil Defense said the dead were an Egyptian and a Syrian national. It said civilian facilities in Riyadh were damaged and 24 other people were hurt, including eight Saudis and the rest from Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia.",
-          "supporting_source_ids": [
-            "ndtv_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "ndtv_optin",
-              "verbatim_quote": "2 Women Killed, Indians Among 24 Injured In Houthi Missile Attack On Saudi Arabia. The Saudi Civil Defense said the dead were an Egyptian and a Syrian national. It said civilian facilities in Riyadh were damaged and 24 o",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "2 women killed in Riyadh as Yemen fighting escalates",
-          "canonical_url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-26T17:20:00Z",
-          "focus_summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "ndtv_optin",
-          "source_name": "NDTV (Opt-In)",
-          "language": "en",
-          "article_title": "2 Women Killed, Indians Among 24 Injured In Houthi Missile Attack On Saudi Arabia",
-          "canonical_url": "https://www.ndtv.com/world-news/2-women-killed-by-missile-debris-in-saudi-arabia-amid-houthi-attacks-12516279#publisher=newsstand",
-          "published_at": "2026-12-27T01:53:27Z",
-          "focus_summary": "The Saudi Civil Defense said the dead were an Egyptian and a Syrian national. It said civilian facilities in Riyadh were damaged and 24 other people were hurt, including eight Saudis and the rest from Yemen, Syria, Egypt, Bangladesh, the Philippines, India...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": false
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.235267Z"
-    },
-    {
-      "event_id": "evt_7a0a62862c",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Russians snap up new homes built on Ukraine 'graveyard'",
+      "headline": "Severe US Weather Systems Threaten Post-Christmas Holiday Travel Chaos Across East and West Coasts",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Ukraine",
-        "Russia"
+        "United States",
+        "Holiday Travel",
+        "Nor'easter",
+        "Pacific Storms"
       ],
       "consensus_brief": [
         {
-          "text": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
+          "text": "Major weather systems, including a nor'easter on the East Coast and successive Pacific storms on the West Coast, are threatening post-Christmas holiday travel across the United States with disruptions, heavy rain, and snow.",
           "supporting_source_ids": [
-            "dw_en"
+            "livemint_nat",
+            "npr_news",
+            "bbc_sci_env"
           ],
           "quotes": [
             {
-              "source_id": "dw_en",
-              "verbatim_quote": "Russians snap up new homes built on Ukraine 'graveyard'. Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? An",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
-          "language": "en",
-          "article_title": "Russians snap up new homes built on Ukraine 'graveyard'",
-          "canonical_url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-26T16:03:00Z",
-          "focus_summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.242454Z"
-    },
-    {
-      "event_id": "evt_d44f75291e",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Ukraine Warns of Massive Russian Strikes Following End of Christmas Ceasefire",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Volodymyr Zelenskyy",
-        "Kyiv",
-        "Christmas ceasefire",
-        "Russian strikes",
-        "Ukraine"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Following the conclusion of the Christmas ceasefire, Russia launched fresh missile strikes on Kyiv, resulting in casualties and disruptions to heating and water supplies.",
-          "supporting_source_ids": [
-            "dw_en",
-            "france24_en",
-            "npr_news"
-          ],
-          "quotes": [
-            {
-              "source_id": "dw_en",
-              "verbatim_quote": "Overnight missile strikes have cut off the heating supply to more than 3,000 apartment buildings in Kyiv.",
-              "verified": true
-            },
-            {
-              "source_id": "france24_en",
-              "verbatim_quote": "Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital.",
+              "source_id": "livemint_nat",
+              "verbatim_quote": "Two major weather systems threaten to disrupt post-Christmas travel across the US, with a potential nor’easter raising flooding and wind concerns along the East Coast, while successive Pacific storms bring heavy rain and mountain snow to the West.",
               "verified": true
             },
             {
               "source_id": "npr_news",
-              "verbatim_quote": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+              "verbatim_quote": "Nor'easter could disrupt travel as millions head home after Christmas.",
               "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Ukrainian President Volodymyr Zelenskyy has warned that further massive Russian attacks could occur before New Year's Eve.",
-          "supporting_source_ids": [
-            "dw_en"
-          ],
-          "quotes": [
+            },
             {
-              "source_id": "dw_en",
-              "verbatim_quote": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve.",
+              "source_id": "bbc_sci_env",
+              "verbatim_quote": "US storm continues to disrupt holiday travel.",
               "verified": true
             }
           ]
         }
       ],
-      "divergences": [
-        {
-          "topic": "Additional strike locations",
-          "description": "BBC News highlights that attacks were also reported in Zaporizhzhia and Odesa alongside Kyiv, whereas other reports focus primarily on the capital.",
-          "outlets_involved": [
-            "bbc_world",
-            "france24_en",
-            "dw_en"
-          ]
-        }
-      ],
+      "divergences": [],
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "dw_en",
-          "source_name": "DW (Deutsche Welle)",
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
           "language": "en",
-          "article_title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-          "canonical_url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
-          "published_at": "2026-12-26T17:10:00Z",
-          "focus_summary": "Focuses on President Zelenskyy's warning regarding potential massive Russian strikes before New Year's and heating outages in Kyiv.",
-          "unique_detail": "Mentioned that heating supplies were cut off to more than 3,000 apartment buildings in Kyiv.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "france24_en",
-          "source_name": "France 24",
-          "language": "en",
-          "article_title": "Russia restarts strikes across Ukraine",
-          "canonical_url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
-          "published_at": "2026-12-26T14:18:37Z",
-          "focus_summary": "Covers the end of the Christmas ceasefire, fresh attacks on Kyiv, casualties, and Zelenskyy's prior call to extend the truce.",
-          "unique_detail": "Reported specific casualty figures of at least one person killed and 13 wounded in the capital.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_world",
-          "source_name": "BBC News World",
-          "language": "en",
-          "article_title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T13:05:14Z",
-          "focus_summary": "Reports on Zelenskyy's warning of potential massive strikes following casualties in Kyiv and additional attacks in other regions.",
-          "unique_detail": "Noted that attacks were also reported in Zaporizhzhia and Odesa.",
+          "article_title": "Nor’easter on the East Coast, series of Pacific storms on the West force Americans to gear up for holiday travel chaos",
+          "canonical_url": "https://www.livemint.com/news/us-news/noreaster-on-the-east-coast-series-of-pacific-storms-on-the-west-force-americans-to-gear-up-for-holiday-travel-chaos-11798334531918.html",
+          "published_at": "2026-12-27T01:36:59Z",
+          "focus_summary": "Details the dual threat of a nor'easter on the East Coast and Pacific storms on the West Coast causing holiday travel chaos.",
+          "unique_detail": "Highlights specific concerns such as potential flooding and wind along the East Coast, alongside heavy rain and mountain snow in the West.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -5436,44 +5065,81 @@
           "source_id": "npr_news",
           "source_name": "NPR",
           "language": "en",
-          "article_title": "Russia hits Kyiv with missiles after Christmas truce ends",
-          "canonical_url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-          "published_at": "2026-12-26T09:09:57Z",
-          "focus_summary": "Reports on the resumption of missile strikes against Kyiv immediately after the Christmas ceasefire concluded.",
-          "unique_detail": "Highlighted that the strikes took out the water supply in large parts of the city.",
+          "article_title": "Nor'easter could disrupt travel as millions head home after Christmas",
+          "canonical_url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+          "published_at": "2026-12-26T23:30:51Z",
+          "focus_summary": "Focuses on the timing of the nor'easter as millions attempt to head home following Christmas.",
+          "unique_detail": "Notes that the storm is set to arrive nearly three days after previous storms brought heavy rain and blizzard-like conditions.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_sci_env",
+          "source_name": "BBC Science & Environment",
+          "language": "en",
+          "article_title": "US storm continues to disrupt holiday travel",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T15:12:08Z",
+          "focus_summary": "Reports on the ongoing impact of the US storm on holiday transportation.",
+          "unique_detail": "Mentions that the US northeast was hardest hit on Christmas, with flight delays and cancellations extending into Saturday morning.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:27.447175Z"
+      "updated_at": "2026-12-27T06:47:41.476428Z"
     },
     {
-      "event_id": "evt_4970975752",
+      "event_id": "evt_53e4309be4",
       "language": "en",
-      "section": "war_peace",
+      "section": "national",
       "sport_tag": null,
-      "headline": "Israel releases footage of deadly airstrike in southern Syria",
+      "headline": "Coimbatore Techie Murder: Suspect Brought Back From Goa Following Recovery Of Severed Head",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Israel",
-        "Syria",
-        "Geopolitics",
-        "War & Peace"
+        "Coimbatore",
+        "R Sanjay",
+        "S Swathi",
+        "Goa Police"
       ],
       "consensus_brief": [
         {
-          "text": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+          "text": "The accused, R Sanjay, was arrested in Goa and brought back by a special team of the Coimbatore police following the murder and beheading of techie S Swathi after she sought to end their relationship.",
           "supporting_source_ids": [
-            "aljazeera_en"
+            "ht_optin",
+            "toi_optin"
           ],
           "quotes": [
             {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Israel releases footage of deadly airstrike in southern Syria. Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+              "source_id": "ht_optin",
+              "verbatim_quote": "The murder accused, 26-year-old R Sanjay, who was arrested in Goa on Friday, was handed over to a special team from the Coimbatore police department on Saturday",
+              "verified": true
+            },
+            {
+              "source_id": "toi_optin",
+              "verbatim_quote": "R Sanjay allegedly murdered and beheaded S Swathi in Coimbatore after she sought to end their relationship.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Authorities recovered the victim's severed head from Valankulam lake following an extensive search, with the postmortem and body handover scheduled soon.",
+          "supporting_source_ids": [
+            "ht_optin",
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "ht_optin",
+              "verbatim_quote": "Coimbatore murder case: Victim’s head recovered from Valankulam Lake after 10-hour search.",
+              "verified": true
+            },
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "The postmortem of the victim’s severed head is expected to be completed before noon today, and the body will be handed over to the family members thereafter, police sources said",
               "verified": true
             }
           ]
@@ -5483,684 +5149,45 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
           "language": "en",
-          "article_title": "Israel releases footage of deadly airstrike in southern Syria",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-          "published_at": "2026-12-27T04:11:01Z",
-          "focus_summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
-          "unique_detail": null,
+          "article_title": "Coimbatore techie murder: Police bring back suspect arrested in Goa; interrogation likely today",
+          "canonical_url": "https://www.thehindu.com/news/cities/Coimbatore/coimbatore-techie-murder-police-bring-back-suspect-arrested-in-goa-updates/article71861295.ece",
+          "published_at": "2026-12-27T06:37:23Z",
+          "focus_summary": "Focuses on the return of the suspect from Goa, the upcoming interrogation, and the status of the postmortem and body handover to the family.",
+          "unique_detail": "Details that the postmortem of the victim's severed head is expected to be completed before noon.",
           "is_translated_fallback": false,
           "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.242539Z"
-    },
-    {
-      "event_id": "evt_3a0477e767",
-      "language": "en",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Russia",
-        "Ukraine",
-        "Geopolitics",
-        "War & Peace"
-      ],
-      "consensus_brief": [
+        },
         {
-          "text": "People attend a Christmas Day celebration outside St. Michael's Golden-Domed in Kyiv, Ukraine. Pic: Reuters",
-          "supporting_source_ids": [
-            "skynews_optin"
-          ],
-          "quotes": [
-            {
-              "source_id": "skynews_optin",
-              "verbatim_quote": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations. People attend a Christmas Day celebration outside St. Michael's Golden-Domed in Kyiv, Ukraine. Pic: Reuters",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "skynews_optin",
-          "source_name": "Sky News World (Opt-In)",
+          "source_id": "toi_optin",
+          "source_name": "Times of India (Opt-In)",
           "language": "en",
-          "article_title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
-          "canonical_url": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
-          "published_at": "2026-12-24T18:25:00Z",
-          "focus_summary": "People attend a Christmas Day celebration outside St. Michael's Golden-Domed in Kyiv, Ukraine. Pic: Reuters",
-          "unique_detail": null,
+          "article_title": "Break-up, birthday cake and a severed head: How Coimbatore techie's murder unfolded",
+          "canonical_url": "https://timesofindia.indiatimes.com/city/coimbatore/comedy-piece-last-meeting-severed-head-in-lake-how-coimbatore-techies-murder-unfolded/articleshow/137074875.cms",
+          "published_at": "2026-12-27T04:37:59Z",
+          "focus_summary": "Details the sequence of events leading to the murder, including the birthday meeting, the relationship break-up, and the suspect's flight through Bengaluru to Goa.",
+          "unique_detail": "Notes that the suspect left his belongings and phone in Coimbatore before traveling through Bengaluru to Goa.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        },
+        {
+          "source_id": "ht_optin",
+          "source_name": "Hindustan Times (Opt-In)",
+          "language": "en",
+          "article_title": "Coimbatore murder case: Victim’s head recovered from Valankulam Lake after 10-hour search",
+          "canonical_url": "https://www.hindustantimes.com/india-news/coimbatore-murder-case-victim-s-head-recovered-from-valankulam-lake-after-10-hour-search-101798312563752.html",
+          "published_at": "2026-12-27T02:15:30Z",
+          "focus_summary": "Highlights the recovery of the victim's head from Valankulam Lake after a 10-hour search and the handover of the accused to the Coimbatore police team.",
+          "unique_detail": "Specifies that the suspect is 26-year-old R Sanjay and was arrested on Friday.",
           "is_translated_fallback": false,
           "is_curated_default": false
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.242604Z"
-    },
-    {
-      "event_id": "evt_f986f6b51d",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "‘Harry Potter and the Philosopher’s Stone’ premiere review: A charming but somewhat needless adaptation",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Harry Potter",
-        "Philosopher",
-        "Stone"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The leads are delightful, the supporting cast features the bright lights of showbiz, there are magic and Muggles, but the niggling question of whether another adaptation is strictly necessary remains",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "‘Harry Potter and the Philosopher’s Stone’ premiere review: A charming but somewhat needless adaptation. The leads are delightful, the supporting cast features the bright lights of showbiz, there are magic and Muggles, b",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "‘Harry Potter and the Philosopher’s Stone’ premiere review: A charming but somewhat needless adaptation",
-          "canonical_url": "https://www.thehindu.com/entertainment/movies/harry-potterand-the-philosophers-stonepremiere-review-a-charming-but-somewhat-needless-adaptation/article71858668.ece",
-          "published_at": "2026-12-26T09:05:22Z",
-          "focus_summary": "The leads are delightful, the supporting cast features the bright lights of showbiz, there are magic and Muggles, but the niggling question of whether another adaptation is strictly necessary remains",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.241923Z"
-    },
-    {
-      "event_id": "evt_4483d669a6",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "The Year of Naseer",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Naseer"
-      ],
-      "consensus_brief": [
-        {
-          "text": "In 2026, a prolific Naseeruddin Shah reminded the establishment that an artist is not defined by his most famous villainous part or expected to cheer for consensus. His duty is to tell the truth as he sees it.",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "The Year of Naseer. In 2026, a prolific Naseeruddin Shah reminded the establishment that an artist is not defined by his most famous villainous part or expected to cheer for consensus. His duty is to tell the truth as he",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "The Year of Naseer",
-          "canonical_url": "https://www.thehindu.com/entertainment/movies/naseeruddin-shah-main-vaapas-aaunga-rehmat-dhurandhar-aditya-dhar/article71858466.ece",
-          "published_at": "2026-12-26T10:14:58Z",
-          "focus_summary": "In 2026, a prolific Naseeruddin Shah reminded the establishment that an artist is not defined by his most famous villainous part or expected to cheer for consensus. His duty is to tell the truth as he sees it.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.241770Z"
-    },
-    {
-      "event_id": "evt_7e7807a641",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "2026 is the year reality lost its credibility, says filmmaker Bahaish Kapoor",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Bahaish Kapoor"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Digital creator Bahaish Kapoor takes on the absurdities of our times, illustrating how reality has outdone satire this year",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "2026 is the year reality lost its credibility, says filmmaker Bahaish Kapoor. Digital creator Bahaish Kapoor takes on the absurdities of our times, illustrating how reality has outdone satire this year",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "2026 is the year reality lost its credibility, says filmmaker Bahaish Kapoor",
-          "canonical_url": "https://www.thehindu.com/entertainment/art/bahaish-kapoor-2026-reality-lost-credibility-absurdism-memes/article71844827.ece",
-          "published_at": "2026-12-26T09:49:54Z",
-          "focus_summary": "Digital creator Bahaish Kapoor takes on the absurdities of our times, illustrating how reality has outdone satire this year",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.241846Z"
-    },
-    {
-      "event_id": "evt_0bc2824489",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Young Carnatic",
-        "Bhavya Hari"
-      ],
-      "consensus_brief": [
-        {
-          "text": "With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival.",
-          "supporting_source_ids": [
-            "the_hindu_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_ent",
-              "verbatim_quote": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety. With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety",
-          "canonical_url": "https://www.thehindu.com/entertainment/music/bhavya-hari-music-academy-carnatic-concert-review/article71848510.ece",
-          "published_at": "2026-12-26T07:59:16Z",
-          "focus_summary": "With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.242001Z"
-    },
-    {
-      "event_id": "evt_e8664ede52",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "UK",
-        "Harry Potter",
-        "HBO",
-        "TV",
-        "Christmas Day",
-        "Divides Critics"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
-          "supporting_source_ids": [
-            "bbc_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_ent",
-              "verbatim_quote": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels. The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across sever",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. The highly anticipated first two episodes of HBO’s new “Harry Potter” adaptation have finally landed, with fans now able to see...",
-          "supporting_source_ids": [
-            "variety_ent"
-          ],
-          "quotes": [
-            {
-              "source_id": "variety_ent",
-              "verbatim_quote": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb. SPOILER ALERT: This story contains plot details from the first two episodes of",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_ent",
-          "source_name": "BBC Entertainment & Arts",
-          "language": "en",
-          "article_title": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T16:34:51Z",
-          "focus_summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "variety_ent",
-          "source_name": "Variety",
-          "language": "en",
-          "article_title": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
-          "canonical_url": "https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/",
-          "published_at": "2026-12-26T17:00:00Z",
-          "focus_summary": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. The highly anticipated first two episodes of HBO’s new “Harry Potter” adaptation have finally landed, with f...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.233861Z"
-    },
-    {
-      "event_id": "evt_4df83b98c4",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "Shah Rukh Khan and Director Siddharth Anand Remove Controversial Durga Pandal Action Scene From Film King",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Shah Rukh Khan",
-        "King",
-        "Siddharth Anand",
-        "Durga Pandal",
-        "Amita Sachdeva"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Shah Rukh Khan and director Siddharth Anand have removed a controversial action scene set in a Durga pandal from their new film 'King' following public backlash and a legal notice.",
-          "supporting_source_ids": [
-            "scroll_in",
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "We have removed the sequence that caused concern.",
-              "verified": true
-            },
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Supreme Court advocate Amita Sachdeva sent a legal notice demanding the removal of the scene, prompting apologies from the film's star and director.",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "In statements posted on their social media accounts on Saturday, Khan and Anand apologised for the action sequence after being sent a legal notice by a Supreme Court lawyer.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "Shah Rukh Khan-starrer ‘King’ drops action scene set in a Durga pandal",
-          "canonical_url": "https://scroll.in/latest/1098008/shah-rukh-khan-starrer-king-drops-action-scene-set-in-a-durga-pandal?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-26T18:13:29Z",
-          "focus_summary": "Covers the removal of the Durga pandal action scene from the film King and the apologies issued by Shah Rukh Khan and Siddharth Anand.",
-          "unique_detail": "Details the legal notice sent by Supreme Court advocate Amita Sachdeva demanding the scene be excised.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
-          "published_at": "2026-12-27T03:44:05Z",
-          "focus_summary": "Reports on the protests surrounding the controversial fight scene in Shah Rukh Khan's film.",
-          "unique_detail": "Notes that protesters tore down posters for the film.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "the_hindu_ent",
-          "source_name": "The Hindu Entertainment",
-          "language": "en",
-          "article_title": "Shah Rukh Khan’s King review - A drinking game?",
-          "canonical_url": "https://www.thehindu.com/videos/shah-rukh-khans-king-review-a-drinking-game/article71856247.ece",
-          "published_at": "2026-12-25T11:16:01Z",
-          "focus_summary": "Provides a critical review and discussion of the film King.",
-          "unique_detail": "Critiques the movie's plot holes, fan service elements, and writing quality.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:13.428451Z"
-    },
-    {
-      "event_id": "evt_a5afa7a3c3",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "India bans foreigners from joining anti-government protests",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "India",
-        "Israel",
-        "Geopolitics",
-        "Foreigners",
-        "Now",
-        "Clashes"
-      ],
-      "consensus_brief": [
-        {
-          "text": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-          "supporting_source_ids": [
-            "bbc_india"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_india",
-              "verbatim_quote": "India bans foreigners from joining anti-government protests. The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Foreigners in India were already self-censoring. Now there’s an order",
-          "supporting_source_ids": [
-            "newslaundry"
-          ],
-          "quotes": [
-            {
-              "source_id": "newslaundry",
-              "verbatim_quote": "Foreigners in India were already self-censoring. Now there’s an order.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
-          "supporting_source_ids": [
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Clashes erupt at anti-government protests in Israel. Thousands joined anti-government protests in Tel Aviv on Saturday.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_india",
-          "source_name": "BBC News India",
-          "language": "en",
-          "article_title": "India bans foreigners from joining anti-government protests",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T07:46:08Z",
-          "focus_summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "newslaundry",
-          "source_name": "Newslaundry",
-          "language": "en",
-          "article_title": "Foreigners in India were already self-censoring. Now there’s an order",
-          "canonical_url": "https://www.newslaundry.com/2026/12/26/foreigners-in-india-were-already-self-censoring-now-theres-an-order",
-          "published_at": "2026-12-26T13:11:51Z",
-          "focus_summary": "Foreigners in India were already self-censoring. Now there’s an order",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Clashes erupt at anti-government protests in Israel",
-          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
-          "published_at": "2026-12-27T01:37:04Z",
-          "focus_summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:44.440985Z"
-    },
-    {
-      "event_id": "evt_bcccba1bca",
-      "language": "en",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "2026 yearender: The Bollywood film releases that stood their ground",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Entertainment",
-        "Bollywood"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Bollywood’s release calendar in 2026 started on such an optimistic note that we were momentarily distracted from the unremittingly negative news cycle. On the very first day of the year, Sriram Raghavan’s Ikkis bravely held up a torch of defiance in the creeping darkness. Ragh...",
-          "supporting_source_ids": [
-            "scroll_in"
-          ],
-          "quotes": [
-            {
-              "source_id": "scroll_in",
-              "verbatim_quote": "2026 yearender: The Bollywood film releases that stood their ground. Bollywood’s release calendar in 2026 started on such an optimistic note that we were momentarily distracted from the unremittingly negative news cycle.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "scroll_in",
-          "source_name": "Scroll.in",
-          "language": "en",
-          "article_title": "2026 yearender: The Bollywood film releases that stood their ground",
-          "canonical_url": "https://scroll.in/reel/1097979/2026-yearender-the-bollywood-film-releases-that-stood-their-ground?utm_source=rss&utm_medium=public",
-          "published_at": "2026-12-27T02:30:03Z",
-          "focus_summary": "Bollywood’s release calendar in 2026 started on such an optimistic note that we were momentarily distracted from the unremittingly negative news cycle. On the very first day of the year, Sriram Raghavan’s Ikkis bravely held up a torch of defiance in the cre...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.241662Z"
-    },
-    {
-      "event_id": "evt_0935a4604f",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "Bavuma hits 84 but England bowlers on top in second Test",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "England",
-        "Bavuma",
-        "Test",
-        "Temba Bavuma",
-        "South Africa"
-      ],
-      "consensus_brief": [
-        {
-          "text": "England were eight for no wicket at the close",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "Bavuma hits 84 but England bowlers on top in second Test. England were eight for no wicket at the close",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Ollie Robinson sets tone with ball as South Africa stumble to 247 all out after choosing to bat",
-          "supporting_source_ids": [
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "England make start strong despite Temba Bavuma 84. Ollie Robinson sets tone with ball as South Africa stumble to 247 all out after choosing to bat",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-          "supporting_source_ids": [
-            "bbc_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_sport",
-              "verbatim_quote": "Bavuma battles before England dismiss South Africa for 247. England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "Bavuma hits 84 but England bowlers on top in second Test",
-          "canonical_url": "https://www.thehindu.com/sport/cricket/bavuma-hits-84-but-england-bowlers-on-top-in-second-test/article71860163.ece",
-          "published_at": "2026-12-26T18:06:28Z",
-          "focus_summary": "England were eight for no wicket at the close",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "espncricinfo",
-          "source_name": "ESPNcricinfo",
-          "language": "en",
-          "article_title": "England make start strong despite Temba Bavuma 84",
-          "canonical_url": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-26T16:18:39Z",
-          "focus_summary": "Ollie Robinson sets tone with ball as South Africa stumble to 247 all out after choosing to bat",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_sport",
-          "source_name": "BBC Sport",
-          "language": "en",
-          "article_title": "Bavuma battles before England dismiss South Africa for 247",
-          "canonical_url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T16:04:16Z",
-          "focus_summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:44.534237Z"
+      "updated_at": "2026-12-27T06:47:09.006186Z"
     },
     {
       "event_id": "evt_0c7311ab20",
@@ -6237,56 +5264,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.234981Z"
-    },
-    {
-      "event_id": "evt_a27b0273e8",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "TN Strikers optimistic of a good show in HIL",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "TN",
-        "Strikers",
-        "HIL"
-      ],
-      "consensus_brief": [
-        {
-          "text": "TN Strikers optimistic of a good show in HIL",
-          "supporting_source_ids": [
-            "the_hindu_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "TN Strikers optimistic of a good show in HIL.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "the_hindu_sport",
-          "source_name": "The Hindu Sport",
-          "language": "en",
-          "article_title": "TN Strikers optimistic of a good show in HIL",
-          "canonical_url": "https://www.thehindu.com/sport/tn-strikers-optimistic-of-a-good-show-in-hil/article71859796.ece",
-          "published_at": "2026-12-26T17:36:13Z",
-          "focus_summary": "TN Strikers optimistic of a good show in HIL",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.242384Z"
+      "updated_at": "2026-12-27T06:47:44.387056Z"
     },
     {
       "event_id": "evt_10eff8b946",
@@ -6363,7 +5341,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.234838Z"
+      "updated_at": "2026-12-27T06:47:44.386930Z"
     },
     {
       "event_id": "evt_4be473b204",
@@ -6411,7 +5389,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.242332Z"
+      "updated_at": "2026-12-27T06:47:44.395297Z"
     },
     {
       "event_id": "evt_7948d6126d",
@@ -6430,7 +5408,7 @@
       ],
       "consensus_brief": [
         {
-          "text": "Tamil Nadu captain Sai Sudharsan has been ruled out of the last two league games in the Vijay Hazare Trophy due to a back injury sustained during the previous round.",
+          "text": "Tamil Nadu captain Sai Sudharsan has been ruled out of the last two league matches in the Vijay Hazare Trophy due to a back injury sustained during the previous round.",
           "supporting_source_ids": [
             "the_hindu_sport",
             "espncricinfo"
@@ -6438,31 +5416,12 @@
           "quotes": [
             {
               "source_id": "the_hindu_sport",
-              "verbatim_quote": "Hazare Trophy: Sai Sudharsan ruled out of last two league games.",
+              "verbatim_quote": "Sai Sudharsan ruled out of last two league games.",
               "verified": true
             },
             {
               "source_id": "espncricinfo",
-              "verbatim_quote": "Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "He will head to the BCCI's Centre of Excellence in Bengaluru for rehabilitation and to recover ahead of upcoming commitments.",
-          "supporting_source_ids": [
-            "the_hindu_sport",
-            "espncricinfo"
-          ],
-          "quotes": [
-            {
-              "source_id": "the_hindu_sport",
-              "verbatim_quote": "It is learnt that the Tamil Nadu skipper will head back to BCCI’s Centre of Excellence in Bengaluru for rehab",
-              "verified": true
-            },
-            {
-              "source_id": "espncricinfo",
-              "verbatim_quote": "he will now aim to recover in time for the conditioning camp ahead of the BGT series",
+              "verbatim_quote": "Injured Sai Sudharsan to miss last two league games for Tamil Nadu.",
               "verified": true
             }
           ]
@@ -6478,8 +5437,8 @@
           "article_title": "Hazare Trophy: Sai Sudharsan ruled out of last two league games",
           "canonical_url": "https://www.thehindu.com/sport/cricket/hazare-trophy-sai-sudharsan-ruled-out-of-last-two-league-games/article71859829.ece",
           "published_at": "2026-12-26T15:26:30Z",
-          "focus_summary": "Reports that Tamil Nadu skipper Sai Sudharsan is out for the final two league fixtures and returning to Bengaluru.",
-          "unique_detail": "Notes that he will head specifically to the BCCI's Centre of Excellence in Bengaluru for rehab.",
+          "focus_summary": "Reports that Sai Sudharsan is heading to the BCCI Centre of Excellence in Bengaluru for rehabilitation.",
+          "unique_detail": "Mentions that he will head back to BCCI’s Centre of Excellence in Bengaluru for rehab.",
           "is_translated_fallback": false,
           "is_curated_default": true
         },
@@ -6489,16 +5448,16 @@
           "language": "en",
           "article_title": "Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu",
           "canonical_url": "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
-          "published_at": "2026-12-27T04:36:22Z",
-          "focus_summary": "Details Sai Sudharsan's back injury sustained during the last round of the Vijay Hazare Trophy.",
-          "unique_detail": "Mentions his goal to recover in time for the conditioning camp ahead of the BGT series.",
+          "published_at": "2026-12-27T05:10:06Z",
+          "focus_summary": "Details the leadership change for Tamil Nadu following the injury.",
+          "unique_detail": "States that C Andre Siddarth will lead Tamil Nadu in the absence of B Sai Sudharsan.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:23.421105Z"
+      "updated_at": "2026-12-27T06:47:25.654643Z"
     },
     {
       "event_id": "evt_fc952feeb0",
@@ -6549,59 +5508,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.238858Z"
-    },
-    {
-      "event_id": "evt_711a5f34dc",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "football",
-      "headline": "Contentious Hull equaliser earns draw with Liverpool",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Liverpool",
-        "Hull",
-        "Contentious Hull",
-        "Referee",
-        "Ngumoha",
-        "Isak"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-          "supporting_source_ids": [
-            "bbc_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_sport",
-              "verbatim_quote": "Contentious Hull equaliser earns draw with Liverpool. Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play bein",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_sport",
-          "source_name": "BBC Sport",
-          "language": "en",
-          "article_title": "Contentious Hull equaliser earns draw with Liverpool",
-          "canonical_url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T22:37:30Z",
-          "focus_summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.238956Z"
+      "updated_at": "2026-12-27T06:47:44.390722Z"
     },
     {
       "event_id": "evt_a3d51e7e22",
@@ -6648,7 +5555,1062 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.242234Z"
+      "updated_at": "2026-12-27T06:47:44.395135Z"
+    },
+    {
+      "event_id": "evt_104a660c4f",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "Bavuma hits 84 but England bowlers on top in second Test",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "England",
+        "Bavuma",
+        "Test",
+        "Temba Bavuma"
+      ],
+      "consensus_brief": [
+        {
+          "text": "England were eight for no wicket at the close",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "Bavuma hits 84 but England bowlers on top in second Test. England were eight for no wicket at the close",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Ollie Robinson sets tone with ball as South Africa stumble to 247 all out after choosing to bat",
+          "supporting_source_ids": [
+            "espncricinfo"
+          ],
+          "quotes": [
+            {
+              "source_id": "espncricinfo",
+              "verbatim_quote": "England make start strong despite Temba Bavuma 84. Ollie Robinson sets tone with ball as South Africa stumble to 247 all out after choosing to bat",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "Bavuma hits 84 but England bowlers on top in second Test",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/bavuma-hits-84-but-england-bowlers-on-top-in-second-test/article71860163.ece",
+          "published_at": "2026-12-26T18:06:28Z",
+          "focus_summary": "England were eight for no wicket at the close",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "espncricinfo",
+          "source_name": "ESPNcricinfo",
+          "language": "en",
+          "article_title": "England make start strong despite Temba Bavuma 84",
+          "canonical_url": "https://www.cricinfo.com/ci/content/story/1568362.html?ex_cid=OTC-RSS",
+          "published_at": "2026-12-26T16:18:39Z",
+          "focus_summary": "Ollie Robinson sets tone with ball as South Africa stumble to 247 all out after choosing to bat",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.389619Z"
+    },
+    {
+      "event_id": "evt_d23500efec",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "India vs. Sri Lanka third T20I: Men in Blue look to end the year in style",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "Sri Lanka",
+        "Geopolitics",
+        "Men",
+        "Blue",
+        "Shreyas Iyer"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The home side is targeting a clean sweep while Sri Lanka hopes to salvage pride; skipper Shreyas will be desperate to come good and silence the critics",
+          "supporting_source_ids": [
+            "the_hindu_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_sport",
+              "verbatim_quote": "India vs. Sri Lanka third T20I: Men in Blue look to end the year in style. The home side is targeting a clean sweep while Sri Lanka hopes to salvage pride; skipper Shreyas will be desperate to come good and silence the c",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_sport",
+          "source_name": "The Hindu Sport",
+          "language": "en",
+          "article_title": "India vs. Sri Lanka third T20I: Men in Blue look to end the year in style",
+          "canonical_url": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-third-t20i-men-in-blue-look-to-end-the-year-in-style/article71859754.ece",
+          "published_at": "2026-12-26T15:58:00Z",
+          "focus_summary": "The home side is targeting a clean sweep while Sri Lanka hopes to salvage pride; skipper Shreyas will be desperate to come good and silence the critics",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.392832Z"
+    },
+    {
+      "event_id": "evt_2a916a485f",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "football",
+      "headline": "Contentious Hull equaliser earns draw with Liverpool",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Liverpool",
+        "Contentious Hull",
+        "Referee",
+        "Hull"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+          "supporting_source_ids": [
+            "bbc_sport"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_sport",
+              "verbatim_quote": "Contentious Hull equaliser earns draw with Liverpool. Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play bein",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_sport",
+          "source_name": "BBC Sport",
+          "language": "en",
+          "article_title": "Contentious Hull equaliser earns draw with Liverpool",
+          "canonical_url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T22:37:30Z",
+          "focus_summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.392913Z"
+    },
+    {
+      "event_id": "evt_ab72f91f36",
+      "language": "en",
+      "section": "sports",
+      "sport_tag": "combat",
+      "headline": "Panic inside New Jersey shopping mall amid reports of active shooter",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Panic",
+        "Jersey"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Panic inside New Jersey shopping mall amid reports of active shooter. Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+          "published_at": "2026-12-27T06:03:04Z",
+          "focus_summary": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.395236Z"
+    },
+    {
+      "event_id": "evt_7a0a62862c",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Russians snap up new homes built on Ukraine 'graveyard'",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Ukraine",
+        "Russia"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
+          "supporting_source_ids": [
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Russians snap up new homes built on Ukraine 'graveyard'. Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? An",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Russians snap up new homes built on Ukraine 'graveyard'",
+          "canonical_url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-26T16:03:00Z",
+          "focus_summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.393053Z"
+    },
+    {
+      "event_id": "evt_d44f75291e",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Ukraine President Zelenskyy Warns of Massive Russian Strikes After Christmas Ceasefire Ends",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Volodymyr Zelenskyy",
+        "Kyiv",
+        "Russian strikes",
+        "Christmas ceasefire"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Following the conclusion of the Christmas ceasefire, renewed Russian missile strikes have hit Kyiv and other regions, resulting in casualties and infrastructure damage.",
+          "supporting_source_ids": [
+            "dw_en",
+            "france24_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "The Ukrainian president warned that \"massive\" Russian strikes are possible before New Year's Eve.",
+              "verified": true
+            },
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "Ukrainian authorities say at least one person has been killed and 13 wounded in overnight strikes on the capital.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+          "canonical_url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-26T17:10:00Z",
+          "focus_summary": "Focuses on Zelenskyy's warning regarding potential massive strikes before New Year and missile strikes cutting off heating in Kyiv.",
+          "unique_detail": "Overnight missile strikes cut off the heating supply to more than 3,000 apartment buildings in Kyiv.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Russia restarts strikes across Ukraine",
+          "canonical_url": "https://www.france24.com/en/russia-restarts-strikes-across-ukraine",
+          "published_at": "2026-12-26T14:18:37Z",
+          "focus_summary": "Covers the end of the Christmas ceasefire, fresh attacks on Kyiv, and casualties reported.",
+          "unique_detail": "Details that the truce was a 48-hour ceasefire which President Volodymyr Zelensky had called to be extended.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T13:05:14Z",
+          "focus_summary": "Reports on Zelenskyy's warning after casualties in Kyiv and notes attacks in additional regions.",
+          "unique_detail": "Mentions that attacks were also reported in Zaporizhzhia and Odesa.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "npr_news",
+          "source_name": "NPR",
+          "language": "en",
+          "article_title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "canonical_url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "published_at": "2026-12-26T09:09:57Z",
+          "focus_summary": "Highlights the missile strikes on Kyiv immediately following the end of the Christmas truce.",
+          "unique_detail": "Notes that the strikes took out the water supply in large parts of the city.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:31.219282Z"
+    },
+    {
+      "event_id": "evt_4970975752",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Israel releases footage of deadly airstrike in southern Syria",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Israel",
+        "Syria",
+        "Geopolitics",
+        "War & Peace"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+          "supporting_source_ids": [
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Israel releases footage of deadly airstrike in southern Syria. Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Israel releases footage of deadly airstrike in southern Syria",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+          "published_at": "2026-12-27T04:11:01Z",
+          "focus_summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.393120Z"
+    },
+    {
+      "event_id": "evt_f5897d066f",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "Israel Kills Hezbollah Military Commander in Airstrike Near Beirut",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Hezbollah",
+        "Israel",
+        "Gadi Eisenkot",
+        "Beirut",
+        "Mohammad Ali Sharaf"
+      ],
+      "consensus_brief": [
+        {
+          "text": "An Israeli airstrike south of Beirut has killed a senior Hezbollah military commander, identified as Mohammad Ali Sharaf or Abu Issa, marking a significant escalation under Prime Minister Gadi Eisenkot.",
+          "supporting_source_ids": [
+            "france24_en",
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "france24_en",
+              "verbatim_quote": "A senior Hezbollah military commander, Mohammad Ali Sharaf also known as 'Hajj Abu Issa', was killed in an Israeli strike south of Beirut, the group confirmed on Sunday.",
+              "verified": true
+            },
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "Hezbollah confirmed his death early Sunday.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [
+        {
+          "topic": "Commander Name Discrepancy",
+          "description": "Different outlets refer to the targeted Hezbollah commander by varying names or aliases, such as Abu Issa, Mohammad Ali Sharaf, or Bilal Abu Issa.",
+          "outlets_involved": [
+            "dw_en",
+            "france24_en",
+            "aljazeera_en"
+          ]
+        }
+      ],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+          "canonical_url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-27T06:17:00Z",
+          "focus_summary": "Reports on the Israeli strike killing Hezbollah's Abu Issa south of Beirut under Prime Minister Gadi Eisenkot.",
+          "unique_detail": "Notes that this is the first such strike under Prime Minister Gadi Eisenkot.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "france24_en",
+          "source_name": "France 24",
+          "language": "en",
+          "article_title": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+          "canonical_url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+          "published_at": "2026-12-27T06:03:18Z",
+          "focus_summary": "Confirms the death of senior Hezbollah military commander Mohammad Ali Sharaf, also known as Hajj Abu Issa.",
+          "unique_detail": "Mentions the strike occurred in the Mount Lebanon area and was the closest to the capital since the June US-brokered ceasefire.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_world",
+          "source_name": "BBC News World",
+          "language": "en",
+          "article_title": "Hezbollah's top military commander killed in Israeli air strike",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T05:17:18Z",
+          "focus_summary": "Covers the killing of Hezbollah's top military commander in an Israeli air strike.",
+          "unique_detail": "Highlights that it marks the most significant Israeli attack since Gadi Eisenkot became prime minister earlier this month.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+          "published_at": "2026-12-27T03:21:40Z",
+          "focus_summary": "Analyzes how the Israeli strike targeting a Hezbollah commander threatens the fragile truce.",
+          "unique_detail": "Refers to the targeted commander as Bilal Abu Issa.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "skynews_optin",
+          "source_name": "Sky News World (Opt-In)",
+          "language": "en",
+          "article_title": "Hezbollah military commander killed in Israeli airstrike near Beirut",
+          "canonical_url": "https://news.sky.com/story/israel-says-it-struck-hezbollah-chief-at-hideout-near-beirut-in-lebanon-13627768",
+          "published_at": "2026-12-27T01:13:00Z",
+          "focus_summary": "Reports on the Hezbollah military commander killed in an airstrike near Beirut.",
+          "unique_detail": "Notes workers inspecting a building in Dohet al Hoss, southeast of Beirut.",
+          "is_translated_fallback": false,
+          "is_curated_default": false
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:00.684106Z"
+    },
+    {
+      "event_id": "evt_33b157eeab",
+      "language": "en",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "2 women killed in Riyadh as Yemen fighting escalates",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Riyadh",
+        "Yemen"
+      ],
+      "consensus_brief": [
+        {
+          "text": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.",
+          "supporting_source_ids": [
+            "dw_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "dw_en",
+              "verbatim_quote": "2 women killed in Riyadh as Yemen fighting escalates. In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has a",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "dw_en",
+          "source_name": "DW (Deutsche Welle)",
+          "language": "en",
+          "article_title": "2 women killed in Riyadh as Yemen fighting escalates",
+          "canonical_url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+          "published_at": "2026-12-26T17:20:00Z",
+          "focus_summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.392983Z"
+    },
+    {
+      "event_id": "evt_f986f6b51d",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "‘Harry Potter and the Philosopher’s Stone’ premiere review: A charming but somewhat needless adaptation",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Harry Potter",
+        "Philosopher",
+        "Stone"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The leads are delightful, the supporting cast features the bright lights of showbiz, there are magic and Muggles, but the niggling question of whether another adaptation is strictly necessary remains",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "‘Harry Potter and the Philosopher’s Stone’ premiere review: A charming but somewhat needless adaptation. The leads are delightful, the supporting cast features the bright lights of showbiz, there are magic and Muggles, b",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "‘Harry Potter and the Philosopher’s Stone’ premiere review: A charming but somewhat needless adaptation",
+          "canonical_url": "https://www.thehindu.com/entertainment/movies/harry-potterand-the-philosophers-stonepremiere-review-a-charming-but-somewhat-needless-adaptation/article71858668.ece",
+          "published_at": "2026-12-26T09:05:22Z",
+          "focus_summary": "The leads are delightful, the supporting cast features the bright lights of showbiz, there are magic and Muggles, but the niggling question of whether another adaptation is strictly necessary remains",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.395750Z"
+    },
+    {
+      "event_id": "evt_4483d669a6",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "The Year of Naseer",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Naseer"
+      ],
+      "consensus_brief": [
+        {
+          "text": "In 2026, a prolific Naseeruddin Shah reminded the establishment that an artist is not defined by his most famous villainous part or expected to cheer for consensus. His duty is to tell the truth as he sees it.",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "The Year of Naseer. In 2026, a prolific Naseeruddin Shah reminded the establishment that an artist is not defined by his most famous villainous part or expected to cheer for consensus. His duty is to tell the truth as he",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "The Year of Naseer",
+          "canonical_url": "https://www.thehindu.com/entertainment/movies/naseeruddin-shah-main-vaapas-aaunga-rehmat-dhurandhar-aditya-dhar/article71858466.ece",
+          "published_at": "2026-12-26T10:14:58Z",
+          "focus_summary": "In 2026, a prolific Naseeruddin Shah reminded the establishment that an artist is not defined by his most famous villainous part or expected to cheer for consensus. His duty is to tell the truth as he sees it.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.395597Z"
+    },
+    {
+      "event_id": "evt_7e7807a641",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "2026 is the year reality lost its credibility, says filmmaker Bahaish Kapoor",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Bahaish Kapoor"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Digital creator Bahaish Kapoor takes on the absurdities of our times, illustrating how reality has outdone satire this year",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "2026 is the year reality lost its credibility, says filmmaker Bahaish Kapoor. Digital creator Bahaish Kapoor takes on the absurdities of our times, illustrating how reality has outdone satire this year",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "2026 is the year reality lost its credibility, says filmmaker Bahaish Kapoor",
+          "canonical_url": "https://www.thehindu.com/entertainment/art/bahaish-kapoor-2026-reality-lost-credibility-absurdism-memes/article71844827.ece",
+          "published_at": "2026-12-26T09:49:54Z",
+          "focus_summary": "Digital creator Bahaish Kapoor takes on the absurdities of our times, illustrating how reality has outdone satire this year",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.395660Z"
+    },
+    {
+      "event_id": "evt_0bc2824489",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Young Carnatic",
+        "Bhavya Hari"
+      ],
+      "consensus_brief": [
+        {
+          "text": "With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival.",
+          "supporting_source_ids": [
+            "the_hindu_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ent",
+              "verbatim_quote": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety. With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "Young Carnatic vocalist Bhavya Hari displays her flair for tradition and variety",
+          "canonical_url": "https://www.thehindu.com/entertainment/music/bhavya-hari-music-academy-carnatic-concert-review/article71848510.ece",
+          "published_at": "2026-12-26T07:59:16Z",
+          "focus_summary": "With a strong musical lineage and rigorous training, Bhavya Hari presented a rich repertoire at The Music Academy’s December 2026 festival.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.395824Z"
+    },
+    {
+      "event_id": "evt_e8664ede52",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "UK",
+        "Harry Potter",
+        "HBO",
+        "TV",
+        "Christmas Day",
+        "Divides Critics"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+          "supporting_source_ids": [
+            "bbc_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_ent",
+              "verbatim_quote": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels. The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across sever",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. The highly anticipated first two episodes of HBO’s new “Harry Potter” adaptation have finally landed, with fans now able to see...",
+          "supporting_source_ids": [
+            "variety_ent"
+          ],
+          "quotes": [
+            {
+              "source_id": "variety_ent",
+              "verbatim_quote": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb. SPOILER ALERT: This story contains plot details from the first two episodes of",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_ent",
+          "source_name": "BBC Entertainment & Arts",
+          "language": "en",
+          "article_title": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T16:34:51Z",
+          "focus_summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "variety_ent",
+          "source_name": "Variety",
+          "language": "en",
+          "article_title": "‘Harry Potter’ Star Bel Powley on Aunt Petunia’s Relationship With Lily, Wearing Emma Corrin’s Princess Diana Wig and That Episode 1 F-Bomb",
+          "canonical_url": "https://variety.com/2026/tv/global/harry-potter-bel-powley-aunt-petunia-lily-1236982749/",
+          "published_at": "2026-12-26T17:00:00Z",
+          "focus_summary": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. The highly anticipated first two episodes of HBO’s new “Harry Potter” adaptation have finally landed, with f...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.385692Z"
+    },
+    {
+      "event_id": "evt_4df83b98c4",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "Shah Rukh Khan and Director Siddharth Anand Apologize and Remove Controversial Action Scene from Film King",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Shah Rukh Khan",
+        "King",
+        "Siddharth Anand",
+        "Durga Pandal",
+        "Supreme Court"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Shah Rukh Khan and director Siddharth Anand apologized and removed a controversial action scene from the film King following a legal notice.",
+          "supporting_source_ids": [
+            "scroll_in",
+            "aljazeera_en"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "We have removed the sequence that caused concern.",
+              "verified": true
+            },
+            {
+              "source_id": "aljazeera_en",
+              "verbatim_quote": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "Shah Rukh Khan-starrer ‘King’ drops action scene set in a Durga pandal",
+          "canonical_url": "https://scroll.in/latest/1098008/shah-rukh-khan-starrer-king-drops-action-scene-set-in-a-durga-pandal?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-26T18:13:29Z",
+          "focus_summary": "Details the removal of a disputed action scene set in a Durga pandal from the film King after a legal notice was issued by a Supreme Court lawyer.",
+          "unique_detail": "Advocate Amita Sachdeva sent the legal notice demanding the scene be excised.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+          "published_at": "2026-12-27T03:44:05Z",
+          "focus_summary": "Reports on public backlash including protesters tearing down film posters over the controversial fight scene.",
+          "unique_detail": "Protesters physically tore down promotional posters.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "the_hindu_ent",
+          "source_name": "The Hindu Entertainment",
+          "language": "en",
+          "article_title": "Shah Rukh Khan’s King review - A drinking game?",
+          "canonical_url": "https://www.thehindu.com/videos/shah-rukh-khans-king-review-a-drinking-game/article71856247.ece",
+          "published_at": "2026-12-25T11:16:01Z",
+          "focus_summary": "Provides a critical review of the film King, discussing fan service, plot holes, and visual effects.",
+          "unique_detail": "Questions whether the movie is a royal entertainer or bogged down by bad writing.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:36.016553Z"
+    },
+    {
+      "event_id": "evt_a5afa7a3c3",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "India Bans Foreign Nationals From Participating in Anti-Government Protests Following Recent Deportation",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "Imran Khan",
+        "Anti-Government Protests",
+        "Foreign Nationals"
+      ],
+      "consensus_brief": [
+        {
+          "text": "India has implemented a ban preventing foreigners from joining anti-government protests, following the recent departure of a Bollywood actor.",
+          "supporting_source_ids": [
+            "bbc_india",
+            "newslaundry"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_india",
+              "verbatim_quote": "India bans foreigners from joining anti-government protests.",
+              "verified": true
+            },
+            {
+              "source_id": "newslaundry",
+              "verbatim_quote": "Foreigners in India were already self-censoring. Now there’s an order.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_india",
+          "source_name": "BBC News India",
+          "language": "en",
+          "article_title": "India bans foreigners from joining anti-government protests",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T07:46:08Z",
+          "focus_summary": "Reports on the new Indian government order banning foreigners from protests, referencing the recent case of Bollywood actor Imran Khan.",
+          "unique_detail": "Mentions Bollywood actor Imran Khan was ordered to leave India after participating in a protest weeks prior.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "newslaundry",
+          "source_name": "Newslaundry",
+          "language": "en",
+          "article_title": "Foreigners in India were already self-censoring. Now there’s an order",
+          "canonical_url": "https://www.newslaundry.com/2026/12/26/foreigners-in-india-were-already-self-censoring-now-theres-an-order",
+          "published_at": "2026-12-26T13:11:51Z",
+          "focus_summary": "Discusses the atmosphere among foreign nationals in India regarding the new restrictive order.",
+          "unique_detail": "Notes that foreigners were already self-censoring prior to the official order.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "aljazeera_en",
+          "source_name": "Al Jazeera English",
+          "language": "en",
+          "article_title": "Clashes erupt at anti-government protests in Israel",
+          "canonical_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+          "published_at": "2026-12-27T01:37:04Z",
+          "focus_summary": "Covers separate anti-government protests and clashes in Tel Aviv, Israel.",
+          "unique_detail": "Reports that thousands of people joined protests in Tel Aviv on Saturday.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:43.507559Z"
+    },
+    {
+      "event_id": "evt_bcccba1bca",
+      "language": "en",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "2026 yearender: The Bollywood film releases that stood their ground",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Entertainment",
+        "Bollywood"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Bollywood’s release calendar in 2026 started on such an optimistic note that we were momentarily distracted from the unremittingly negative news cycle. On the very first day of the year, Sriram Raghavan’s Ikkis bravely held up a torch of defiance in the creeping darkness. Ragh...",
+          "supporting_source_ids": [
+            "scroll_in"
+          ],
+          "quotes": [
+            {
+              "source_id": "scroll_in",
+              "verbatim_quote": "2026 yearender: The Bollywood film releases that stood their ground. Bollywood’s release calendar in 2026 started on such an optimistic note that we were momentarily distracted from the unremittingly negative news cycle.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "scroll_in",
+          "source_name": "Scroll.in",
+          "language": "en",
+          "article_title": "2026 yearender: The Bollywood film releases that stood their ground",
+          "canonical_url": "https://scroll.in/reel/1097979/2026-yearender-the-bollywood-film-releases-that-stood-their-ground?utm_source=rss&utm_medium=public",
+          "published_at": "2026-12-27T02:30:03Z",
+          "focus_summary": "Bollywood’s release calendar in 2026 started on such an optimistic note that we were momentarily distracted from the unremittingly negative news cycle. On the very first day of the year, Sriram Raghavan’s Ikkis bravely held up a torch of defiance in the cre...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.395499Z"
     },
     {
       "event_id": "evt_7792b00202",
@@ -6698,7 +6660,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.243124Z"
+      "updated_at": "2026-12-27T06:47:44.396010Z"
     },
     {
       "event_id": "evt_2452491a1a",
@@ -6747,7 +6709,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.243071Z"
+      "updated_at": "2026-12-27T06:47:44.395958Z"
     },
     {
       "event_id": "evt_2bea747aed",
@@ -6819,7 +6781,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.237833Z"
+      "updated_at": "2026-12-27T06:47:44.389775Z"
     },
     {
       "event_id": "evt_a9cbb0d509",
@@ -6894,151 +6856,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.237966Z"
-    },
-    {
-      "event_id": "evt_05c62a9d27",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Q&A: Meet Onyekachi Ogbu, Igbo language activist",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://globalvoices.org/wp-content/uploads/2026/12/Portrait-of-a-Beaded-Traditional-Attire-Man-400x300.webp",
-      "keywords": [
-        "Meet Onyekachi Ogbu",
-        "Igbo"
-      ],
-      "consensus_brief": [
-        {
-          "text": "African Languages Digital Activism: Onyekachi Ogbu on Making Igbo More Visible in the Digital World Originally published on Global Voices Photo of Onyekachi Ogbu. Used with permission. This interview is part of the African Languages Digital Activism series by Rising Voices, hi...",
-          "supporting_source_ids": [
-            "global_voices"
-          ],
-          "quotes": [
-            {
-              "source_id": "global_voices",
-              "verbatim_quote": "Q&A: Meet Onyekachi Ogbu, Igbo language activist. African Languages Digital Activism: Onyekachi Ogbu on Making Igbo More Visible in the Digital World Originally published on Global Voices Photo of Onyekachi Ogbu. Used wi",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "global_voices",
-          "source_name": "Global Voices",
-          "language": "en",
-          "article_title": "Q&A: Meet Onyekachi Ogbu, Igbo language activist",
-          "canonical_url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/",
-          "published_at": "2026-12-26T08:23:49Z",
-          "focus_summary": "African Languages Digital Activism: Onyekachi Ogbu on Making Igbo More Visible in the Digital World Originally published on Global Voices Photo of Onyekachi Ogbu. Used with permission. This interview is part of the African Languages Digital Activism series...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.243763Z"
-    },
-    {
-      "event_id": "evt_b38d25701b",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://pt.globalvoices.org/wp-content/uploads/2026/12/mg_6608-400x300.webp",
-      "keywords": [
-        "Brazil",
-        "Indigenous"
-      ],
-      "consensus_brief": [
-        {
-          "text": "One of the greatest Indigenous leaders in the country died of a cancer at 94 Originally published on Global Voices Cacique Raoni during an interview at the People's Summit at COP30, in 2025. Photo by Tânia Rêgo/Agência Brasil . Used with permission. This article, written by An...",
-          "supporting_source_ids": [
-            "global_voices"
-          ],
-          "quotes": [
-            {
-              "source_id": "global_voices",
-              "verbatim_quote": "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world. One of the greatest Indigenous leaders in the country died of a cancer at 94 Originally published on Global Voices Cacique Raoni du",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "global_voices",
-          "source_name": "Global Voices",
-          "language": "en",
-          "article_title": "Brazil bids farewell to the leader who showed Indigenous peoples’ struggle to the world",
-          "canonical_url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/",
-          "published_at": "2026-12-23T20:51:26Z",
-          "focus_summary": "One of the greatest Indigenous leaders in the country died of a cancer at 94 Originally published on Global Voices Cacique Raoni during an interview at the People's Summit at COP30, in 2025. Photo by Tânia Rêgo/Agência Brasil . Used with permission. This ar...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.245476Z"
-    },
-    {
-      "event_id": "evt_a416820ede",
-      "language": "en",
-      "section": "weekly_editorial",
-      "sport_tag": null,
-      "headline": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": "https://globalvoices.org/wp-content/uploads/2026/12/header-rdc-1-400x300.webp",
-      "keywords": [
-        "Ultra",
-        "Brazil"
-      ],
-      "consensus_brief": [
-        {
-          "text": "An investigation found that companies do not need to win their cases to achieve favorable outcomes Originally published on Global Voices Image courtesy of O Joio e Joio and Lighthouse Reports. Used with permission. This article was published on October 8, 2026, in O Joio e O T...",
-          "supporting_source_ids": [
-            "global_voices"
-          ],
-          "quotes": [
-            {
-              "source_id": "global_voices",
-              "verbatim_quote": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil. An investigation found that companies do not need to win their cases to achieve favorable outcomes Originally published on Glob",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "global_voices",
-          "source_name": "Global Voices",
-          "language": "en",
-          "article_title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
-          "canonical_url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/",
-          "published_at": "2026-12-21T08:45:32Z",
-          "focus_summary": "An investigation found that companies do not need to win their cases to achieve favorable outcomes Originally published on Global Voices Image courtesy of O Joio e Joio and Lighthouse Reports. Used with permission. This article was published on October 8, 2...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.247232Z"
+      "updated_at": "2026-12-27T06:47:44.389896Z"
     },
     {
       "event_id": "evt_2ca4487e06",
@@ -7086,7 +6904,155 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.247619Z"
+      "updated_at": "2026-12-27T06:47:44.396070Z"
+    },
+    {
+      "event_id": "evt_5ac1211762",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "‘One voter, multiple elections’: Congress slams ‘BJP-ECI collusion’, says Bihar voters listed in U.P. as well",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Congress",
+        "BJP",
+        "ECI",
+        "Bihar"
+      ],
+      "consensus_brief": [
+        {
+          "text": "The Opposition party reiterated its ‘vote chori’ allegation and demanded an impartial investigation into the matter",
+          "supporting_source_ids": [
+            "the_hindu_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "‘One voter, multiple elections’: Congress slams ‘BJP-ECI collusion’, says Bihar voters listed in U.P. as well. The Opposition party reiterated its ‘vote chori’ allegation and demanded an impartial investigation into the",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
+          "language": "en",
+          "article_title": "‘One voter, multiple elections’: Congress slams ‘BJP-ECI collusion’, says Bihar voters listed in U.P. as well",
+          "canonical_url": "https://www.thehindu.com/news/national/one-voter-multiple-elections-congress-slams-bjp-ec-collusion-says-bihar-voters-listed-in-up-as-well/article71861371.ece",
+          "published_at": "2026-12-27T06:09:19Z",
+          "focus_summary": "The Opposition party reiterated its ‘vote chori’ allegation and demanded an impartial investigation into the matter",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.395897Z"
+    },
+    {
+      "event_id": "evt_7e87623604",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Ties in turmoil: on India-Bangladesh ties",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "India",
+        "Bangladesh",
+        "Geopolitics",
+        "Ties"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Bangladesh missed an opportunity to rebuild its democracy",
+          "supporting_source_ids": [
+            "the_hindu_ed"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ed",
+              "verbatim_quote": "Ties in turmoil: on India-Bangladesh ties. Bangladesh missed an opportunity to rebuild its democracy",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ed",
+          "source_name": "The Hindu Editorial",
+          "language": "en",
+          "article_title": "Ties in turmoil: on India-Bangladesh ties",
+          "canonical_url": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece",
+          "published_at": "2026-12-26T07:26:48Z",
+          "focus_summary": "Bangladesh missed an opportunity to rebuild its democracy",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.396124Z"
+    },
+    {
+      "event_id": "evt_1ccba3e44b",
+      "language": "en",
+      "section": "weekly_editorial",
+      "sport_tag": null,
+      "headline": "Silent killer: On the Odisha asphyxiation deaths",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "Silent",
+        "Odisha"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Odisha asphyxiation deaths are a reminder that ignorance can be fatal",
+          "supporting_source_ids": [
+            "the_hindu_ed"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_ed",
+              "verbatim_quote": "Silent killer: On the Odisha asphyxiation deaths. Odisha asphyxiation deaths are a reminder that ignorance can be fatal",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "the_hindu_ed",
+          "source_name": "The Hindu Editorial",
+          "language": "en",
+          "article_title": "Silent killer: On the Odisha asphyxiation deaths",
+          "canonical_url": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
+          "published_at": "2026-12-25T03:41:09Z",
+          "focus_summary": "Odisha asphyxiation deaths are a reminder that ignorance can be fatal",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:44.396175Z"
     },
     {
       "event_id": "evt_d78a96b892",
@@ -7163,82 +7129,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.237372Z"
-    },
-    {
-      "event_id": "evt_8309637e7f",
-      "language": "en",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "NASA Astronomy Picture Highlights Missing Corpse in Supernova Remnant SNR G156.2+5.7 Alongside Christmas Tree Star Cluster",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&#038;h=1542&#038;fit=clip",
-      "keywords": [
-        "NASA",
-        "Supernova Remnant",
-        "Chandra Observatory",
-        "Christmas Tree Star Cluster"
-      ],
-      "consensus_brief": [
-        {
-          "text": "NASA's Astronomy Picture of the Day featured the supernova remnant SNR G156.2+5.7, highlighting its unusual faint radio signature and the mystery of its missing central neutron star or black hole.",
-          "supporting_source_ids": [
-            "nasa_breaking"
-          ],
-          "quotes": [
-            {
-              "source_id": "nasa_breaking",
-              "verbatim_quote": "The Missing Corpse in SNR G156.2+5.7",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "In a separate holiday release, NASA shared an image of the 'Christmas Tree' star cluster detected by the Chandra Observatory.",
-          "supporting_source_ids": [
-            "bbc_sci_env"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_sci_env",
-              "verbatim_quote": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "nasa_breaking",
-          "source_name": "NASA",
-          "language": "en",
-          "article_title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-          "canonical_url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-          "published_at": "2026-12-23T05:05:00Z",
-          "focus_summary": "Discusses the visible-light and X-ray imaging of supernova remnant SNR G156.2+5.7 and the puzzle surrounding its missing compact central object.",
-          "unique_detail": "The visible-light image required over 100 hours of exposure, showcasing red glowing hydrogen and blue ionized oxygen.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_sci_env",
-          "source_name": "BBC Science & Environment",
-          "language": "en",
-          "article_title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T14:22:48Z",
-          "focus_summary": "Reports on NASA sharing an image of the 'Christmas Tree' star cluster detected by the Chandra Observatory.",
-          "unique_detail": "The stars resemble colored, twinkling ornaments shining through a gas and dust cloud.",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:45.929647Z"
+      "updated_at": "2026-12-27T06:47:44.389225Z"
     },
     {
       "event_id": "evt_659280e666",
@@ -7314,7 +7205,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.235496Z"
+      "updated_at": "2026-12-27T06:47:44.387420Z"
     },
     {
       "event_id": "evt_5301dfd196",
@@ -7363,7 +7254,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.242857Z"
+      "updated_at": "2026-12-27T06:47:44.393581Z"
     },
     {
       "event_id": "evt_2e0146ffa6",
@@ -7411,7 +7302,82 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.243011Z"
+      "updated_at": "2026-12-27T06:47:44.393745Z"
+    },
+    {
+      "event_id": "evt_db05f3c75d",
+      "language": "en",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "NASA Astronomy Picture Highlights Missing Central Object in Supernova Remnant SNR G156.2+5.7",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&#038;h=3840&#038;fit=clip",
+      "keywords": [
+        "NASA",
+        "Supernova Remnant",
+        "Chandra Observatory",
+        "Astronomy"
+      ],
+      "consensus_brief": [
+        {
+          "text": "NASA's Astronomy Picture of the Day featured the supernova remnant SNR G156.2+5.7, capturing its glowing hydrogen red bubble and ionized oxygen wisps.",
+          "supporting_source_ids": [
+            "nasa_breaking"
+          ],
+          "quotes": [
+            {
+              "source_id": "nasa_breaking",
+              "verbatim_quote": "Today’s visible-light image of SNR G156.2+5.7 required over 100 hours of exposure.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The Chandra Observatory detected the 'Christmas Tree' star cluster shining through a gas and dust cloud on the holiday eve.",
+          "supporting_source_ids": [
+            "bbc_sci_env"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_sci_env",
+              "verbatim_quote": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "nasa_breaking",
+          "source_name": "NASA",
+          "language": "en",
+          "article_title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+          "canonical_url": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+          "published_at": "2026-12-23T05:05:00Z",
+          "focus_summary": "Exploration of the supernova remnant SNR G156.2+5.7, its faint radio signature, and the mystery of the missing neutron star or black hole at its center.",
+          "unique_detail": "The image required over 100 hours of exposure and was credited to Kalecgos He, Moqi Wang, and Venturing into the Stars.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "bbc_sci_env",
+          "source_name": "BBC Science & Environment",
+          "language": "en",
+          "article_title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+          "canonical_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T14:22:48Z",
+          "focus_summary": "NASA's release of an image showing a 'Christmas Tree' star cluster detected by the Chandra Observatory.",
+          "unique_detail": "The stars resemble colored, twinkling ornaments shining through a gas and dust cloud.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T06:47:13.673071Z"
     },
     {
       "event_id": "evt_c15ced0076",
@@ -7484,7 +7450,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.235721Z"
+      "updated_at": "2026-12-27T06:47:44.387647Z"
     },
     {
       "event_id": "evt_157e6fd6ad",
@@ -7533,7 +7499,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.239040Z"
+      "updated_at": "2026-12-27T06:47:44.390807Z"
     },
     {
       "event_id": "evt_4ad2a865de",
@@ -7585,7 +7551,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.240623Z"
+      "updated_at": "2026-12-27T06:47:44.392324Z"
     },
     {
       "event_id": "evt_0a3d64bda1",
@@ -7632,7 +7598,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.249055Z"
+      "updated_at": "2026-12-27T06:47:44.394684Z"
     },
     {
       "event_id": "evt_57cbe2cf6d",
@@ -7679,7 +7645,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.249253Z"
+      "updated_at": "2026-12-27T06:47:44.394889Z"
     },
     {
       "event_id": "evt_ff13da812d",
@@ -7726,7 +7692,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.248400Z"
+      "updated_at": "2026-12-27T06:47:44.394057Z"
     },
     {
       "event_id": "evt_7358792f2c",
@@ -7774,7 +7740,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.248739Z"
+      "updated_at": "2026-12-27T06:47:44.394374Z"
     },
     {
       "event_id": "evt_4c391e3983",
@@ -7822,7 +7788,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.240904Z"
+      "updated_at": "2026-12-27T06:47:44.392591Z"
     },
     {
       "event_id": "evt_cee931e13a",
@@ -7870,7 +7836,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.240982Z"
+      "updated_at": "2026-12-27T06:47:44.392665Z"
     },
     {
       "event_id": "evt_0e25660836",
@@ -7918,31 +7884,58 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.241064Z"
+      "updated_at": "2026-12-27T06:47:44.392753Z"
     },
     {
-      "event_id": "evt_9bdeb03b56",
+      "event_id": "evt_ecf6e721d2",
       "language": "en",
       "section": "environment_climate",
       "sport_tag": null,
-      "headline": "Final and biggest supermoon of 2026 brightens night sky around the world",
+      "headline": "Dense Fog Disrupts Delhi Transport Services as Air Quality Remains Very Poor and Rain Forecasted",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "Final",
-        "Scotland"
+        "Delhi",
+        "Air Quality Index",
+        "Indira Gandhi International Airport",
+        "India Meteorological Department"
       ],
       "consensus_brief": [
         {
-          "text": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+          "text": "Delhi experienced severe weather disruptions on Sunday due to dense fog, which brought visibility down to 400-500 metres at the Indira Gandhi International Airport and affected both flight and train operations.",
           "supporting_source_ids": [
-            "bbc_sci_env"
+            "the_hindu_nat",
+            "livemint_nat"
           ],
           "quotes": [
             {
-              "source_id": "bbc_sci_env",
-              "verbatim_quote": "Final and biggest supermoon of 2026 brightens night sky around the world. December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Moderate fog with visibility of 400-500 metres was reported at Indira Gandhi International Airport, Delhi and Safdarjung, Delhi",
+              "verified": true
+            },
+            {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "Dense fog disrupted flight and train services in Delhi on Sunday, with visibility at IGI Airport falling to 400-500 metres.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "The city's air quality remained in the 'very poor' category with an AQI reading of 312, while meteorological authorities forecast potential rainfall in the region.",
+          "supporting_source_ids": [
+            "the_hindu_nat",
+            "livemint_nat"
+          ],
+          "quotes": [
+            {
+              "source_id": "the_hindu_nat",
+              "verbatim_quote": "Delhi records ‘very poor’ quality with 312 AQI.",
+              "verified": true
+            },
+            {
+              "source_id": "livemint_nat",
+              "verbatim_quote": "The capital's AQI stood at 312, while IMD forecast rain over Delhi and adjoining regions.",
               "verified": true
             }
           ]
@@ -7952,21 +7945,33 @@
       "timeline_updates": [],
       "sources": [
         {
-          "source_id": "bbc_sci_env",
-          "source_name": "BBC Science & Environment",
+          "source_id": "the_hindu_nat",
+          "source_name": "The Hindu",
           "language": "en",
-          "article_title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-          "canonical_url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T02:24:17Z",
-          "focus_summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-          "unique_detail": null,
+          "article_title": "Delhi records ‘very poor’ quality with 312 AQI",
+          "canonical_url": "https://www.thehindu.com/news/cities/Delhi/delhi-records-very-poor-quality-with-312-aqi/article71861379.ece",
+          "published_at": "2026-12-27T05:51:20Z",
+          "focus_summary": "Reported Delhi's AQI at 312 ('very poor') along with moderate fog affecting visibility at Safdarjung and the international airport.",
+          "unique_detail": "Specifically mentioned Safdarjung alongside the Indira Gandhi International Airport for recording 400-500 metres visibility.",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "livemint_nat",
+          "source_name": "LiveMint",
+          "language": "en",
+          "article_title": "Dense fog disrupts flights, train services in Delhi; visibility drops, AQI remains 'very poor' as IMD forecasts rain",
+          "canonical_url": "https://www.livemint.com/news/india/dense-fog-disrupts-flights-train-services-in-delhi-visibility-drops-aqi-remains-very-poor-as-imd-forecasts-rain-11798349937412.html",
+          "published_at": "2026-12-27T05:47:52Z",
+          "focus_summary": "Highlighted the disruption of flight and train services due to dense fog on Sunday and noted the IMD's forecast for upcoming rain.",
+          "unique_detail": "Explicitly reported the disruption of train services and the IMD rain forecast for Delhi and adjoining regions.",
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.241139Z"
+      "updated_at": "2026-12-27T06:47:18.232340Z"
     },
     {
       "event_id": "evt_37ae757853",
@@ -8014,7 +8019,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.247823Z"
+      "updated_at": "2026-12-27T06:47:44.396360Z"
     },
     {
       "event_id": "evt_e0333c19ad",
@@ -8062,7 +8067,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.247989Z"
+      "updated_at": "2026-12-27T06:47:44.396519Z"
     },
     {
       "event_id": "evt_e970e90750",
@@ -8107,7 +8112,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.248136Z"
+      "updated_at": "2026-12-27T06:47:44.396657Z"
     },
     {
       "event_id": "evt_97ca62a30c",
@@ -8155,7 +8160,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.247912Z"
+      "updated_at": "2026-12-27T06:47:44.396444Z"
     },
     {
       "event_id": "evt_2b4e1abe11",
@@ -8205,7 +8210,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.248057Z"
+      "updated_at": "2026-12-27T06:47:44.396581Z"
     },
     {
       "event_id": "evt_1e5070d8b3",
@@ -8280,7 +8285,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.238368Z"
+      "updated_at": "2026-12-27T06:47:44.390270Z"
     },
     {
       "event_id": "evt_8fa451b9d6",
@@ -8357,7 +8362,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.238707Z"
+      "updated_at": "2026-12-27T06:47:44.390562Z"
     },
     {
       "event_id": "evt_dd2e9f322c",
@@ -8404,7 +8409,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.247740Z"
+      "updated_at": "2026-12-27T06:47:44.396280Z"
     },
     {
       "event_id": "evt_ae2ead4d76",
@@ -8452,7 +8457,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.249350Z"
+      "updated_at": "2026-12-27T06:47:44.396752Z"
     },
     {
       "event_id": "evt_416c45f61a",
@@ -8499,7 +8504,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.249439Z"
+      "updated_at": "2026-12-27T06:47:44.396841Z"
     },
     {
       "event_id": "evt_2e882446d9",
@@ -8544,7 +8549,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.249533Z"
+      "updated_at": "2026-12-27T06:47:44.396918Z"
     },
     {
       "event_id": "evt_a29e16f099",
@@ -8591,7 +8596,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.249623Z"
+      "updated_at": "2026-12-27T06:47:44.397003Z"
     },
     {
       "event_id": "evt_78760fa9c9",
@@ -8638,7 +8643,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T05:04:47.249720Z"
+      "updated_at": "2026-12-27T06:47:44.397099Z"
     },
     {
       "event_id": "evt_f76e895932",
@@ -8747,82 +8752,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-27T03:47:10.757482Z"
-    },
-    {
-      "event_id": "evt_016d67565d",
-      "language": "en",
-      "section": "sports",
-      "sport_tag": "football",
-      "headline": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "Man City",
-        "Newcastle",
-        "Donnarumma",
-        "Brighton",
-        "Doku"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
-          "supporting_source_ids": [
-            "aljazeera_en"
-          ],
-          "quotes": [
-            {
-              "source_id": "aljazeera_en",
-              "verbatim_quote": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again. Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-          "supporting_source_ids": [
-            "bbc_sport"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_sport",
-              "verbatim_quote": "Doku spares Donnarumma's blushes as Man City beat Newcastle. Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back game",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "aljazeera_en",
-          "source_name": "Al Jazeera English",
-          "language": "en",
-          "article_title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-          "canonical_url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
-          "published_at": "2026-12-26T23:25:44Z",
-          "focus_summary": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "bbc_sport",
-          "source_name": "BBC Sport",
-          "language": "en",
-          "article_title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-          "canonical_url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T22:37:47Z",
-          "focus_summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T03:47:27.238769Z"
     },
     {
       "event_id": "evt_eaecac18de",
