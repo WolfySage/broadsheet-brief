@@ -1,12 +1,15 @@
 {
   "month": "2026-12",
   "language": "hi",
-  "generated_at": "2026-12-27T17:49:33.469403Z",
+  "generated_at": "2026-12-27T20:31:45.084436Z",
   "top_keywords": [
     {
       "keyword": "भारत",
-      "mention_count": 204,
+      "mention_count": 207,
       "event_ids": [
+        "evt_eaefb480bb",
+        "evt_b4e22da9cc",
+        "evt_1e4c6d7ab6",
         "evt_31697d98e4",
         "evt_f595767028",
         "evt_c92edecfc5",
@@ -215,8 +218,10 @@
     },
     {
       "keyword": "अमेरिका",
-      "mention_count": 98,
+      "mention_count": 100,
       "event_ids": [
+        "evt_ab7c7b5299",
+        "evt_b4e22da9cc",
         "evt_df499d1c8e",
         "evt_f595767028",
         "evt_4706a077dc",
@@ -321,7 +326,7 @@
       "keyword": "भू-राजनीति",
       "mention_count": 96,
       "event_ids": [
-        "evt_bc0694367e",
+        "evt_b4e22da9cc",
         "evt_31697d98e4",
         "evt_f595767028",
         "evt_809f7737ed",
@@ -421,8 +426,9 @@
     },
     {
       "keyword": "बांग्लादेश",
-      "mention_count": 77,
+      "mention_count": 78,
       "event_ids": [
+        "evt_eaefb480bb",
         "evt_b4e22da9cc",
         "evt_209f65a97b",
         "evt_31697d98e4",
@@ -612,8 +618,9 @@
     },
     {
       "keyword": "नीति और चुनाव",
-      "mention_count": 42,
+      "mention_count": 43,
       "event_ids": [
+        "evt_8eb81d9cf3",
         "evt_32895efea0",
         "evt_3f8ec3c07e",
         "evt_c4cb313957",
@@ -659,10 +666,56 @@
       ]
     },
     {
-      "keyword": "रूस",
-      "mention_count": 42,
+      "keyword": "पीएम",
+      "mention_count": 41,
       "event_ids": [
-        "evt_bc0694367e",
+        "evt_8eb81d9cf3",
+        "evt_1e4c6d7ab6",
+        "evt_bfc26aab8e",
+        "evt_f1ada597fd",
+        "evt_3f1ae43e0f",
+        "evt_40dd96a080",
+        "evt_675e3eca33",
+        "evt_e03dc6762d",
+        "evt_7807fe07f6",
+        "evt_2824ad922b",
+        "evt_0b4f35cbfc",
+        "evt_0c9fd77268",
+        "evt_ebf1dfc5ee",
+        "evt_d143258ff4",
+        "evt_ae2391e27a",
+        "evt_fbc65299fd",
+        "evt_9bd7f90f6a",
+        "evt_7616894bc6",
+        "evt_64a184056d",
+        "evt_f015c30c56",
+        "evt_3adb962e4f",
+        "evt_4ed34f03c9",
+        "evt_df398e1a01",
+        "evt_904251910b",
+        "evt_5d0c8f2e55",
+        "evt_940f1a1786",
+        "evt_9b6838847e",
+        "evt_221589b139",
+        "evt_51d9e76e48",
+        "evt_7e70dba305",
+        "evt_1458d0aab2",
+        "evt_faeee48691",
+        "evt_66c5fa8b77",
+        "evt_11665f564a",
+        "evt_1f35d61fad",
+        "evt_3a26d61d45",
+        "evt_8c9d1752e8",
+        "evt_82734268a7",
+        "evt_298b13c340",
+        "evt_3fa1dff493",
+        "evt_2785615370"
+      ]
+    },
+    {
+      "keyword": "रूस",
+      "mention_count": 41,
+      "event_ids": [
         "evt_f0c77d6f3c",
         "evt_a027baf099",
         "evt_114e48460f",
@@ -707,51 +760,6 @@
       ]
     },
     {
-      "keyword": "पीएम",
-      "mention_count": 39,
-      "event_ids": [
-        "evt_bfc26aab8e",
-        "evt_f1ada597fd",
-        "evt_3f1ae43e0f",
-        "evt_40dd96a080",
-        "evt_675e3eca33",
-        "evt_e03dc6762d",
-        "evt_7807fe07f6",
-        "evt_2824ad922b",
-        "evt_0b4f35cbfc",
-        "evt_0c9fd77268",
-        "evt_ebf1dfc5ee",
-        "evt_d143258ff4",
-        "evt_ae2391e27a",
-        "evt_fbc65299fd",
-        "evt_9bd7f90f6a",
-        "evt_7616894bc6",
-        "evt_64a184056d",
-        "evt_f015c30c56",
-        "evt_3adb962e4f",
-        "evt_4ed34f03c9",
-        "evt_df398e1a01",
-        "evt_904251910b",
-        "evt_5d0c8f2e55",
-        "evt_940f1a1786",
-        "evt_9b6838847e",
-        "evt_221589b139",
-        "evt_51d9e76e48",
-        "evt_7e70dba305",
-        "evt_1458d0aab2",
-        "evt_faeee48691",
-        "evt_66c5fa8b77",
-        "evt_11665f564a",
-        "evt_1f35d61fad",
-        "evt_3a26d61d45",
-        "evt_8c9d1752e8",
-        "evt_82734268a7",
-        "evt_298b13c340",
-        "evt_3fa1dff493",
-        "evt_2785615370"
-      ]
-    },
-    {
       "keyword": "किंग",
       "mention_count": 38,
       "event_ids": [
@@ -793,6 +801,50 @@
         "evt_ea9e3246a5",
         "evt_a4b39b26cb",
         "evt_5ddf69e913"
+      ]
+    },
+    {
+      "keyword": "मोदी",
+      "mention_count": 38,
+      "event_ids": [
+        "evt_8eb81d9cf3",
+        "evt_1e4c6d7ab6",
+        "evt_bfc26aab8e",
+        "evt_40dd96a080",
+        "evt_d57ccac1a9",
+        "evt_0dea57a082",
+        "evt_7807fe07f6",
+        "evt_2824ad922b",
+        "evt_0b4f35cbfc",
+        "evt_0c9fd77268",
+        "evt_9939c4fbb0",
+        "evt_ebf1dfc5ee",
+        "evt_ae2391e27a",
+        "evt_fbc65299fd",
+        "evt_f3703eeef1",
+        "evt_9bd7f90f6a",
+        "evt_51f766d493",
+        "evt_64a184056d",
+        "evt_6aeb491e37",
+        "evt_3adb962e4f",
+        "evt_4ed34f03c9",
+        "evt_904251910b",
+        "evt_5d0c8f2e55",
+        "evt_691ecca153",
+        "evt_940f1a1786",
+        "evt_9b6838847e",
+        "evt_221589b139",
+        "evt_51d9e76e48",
+        "evt_1458d0aab2",
+        "evt_faeee48691",
+        "evt_66c5fa8b77",
+        "evt_11665f564a",
+        "evt_3a26d61d45",
+        "evt_8c9d1752e8",
+        "evt_82734268a7",
+        "evt_298b13c340",
+        "evt_3fa1dff493",
+        "evt_2785615370"
       ]
     },
     {
@@ -923,51 +975,10 @@
       ]
     },
     {
-      "keyword": "मोदी",
-      "mention_count": 36,
-      "event_ids": [
-        "evt_bfc26aab8e",
-        "evt_40dd96a080",
-        "evt_d57ccac1a9",
-        "evt_0dea57a082",
-        "evt_7807fe07f6",
-        "evt_2824ad922b",
-        "evt_0b4f35cbfc",
-        "evt_0c9fd77268",
-        "evt_9939c4fbb0",
-        "evt_ebf1dfc5ee",
-        "evt_ae2391e27a",
-        "evt_fbc65299fd",
-        "evt_f3703eeef1",
-        "evt_9bd7f90f6a",
-        "evt_51f766d493",
-        "evt_64a184056d",
-        "evt_6aeb491e37",
-        "evt_3adb962e4f",
-        "evt_4ed34f03c9",
-        "evt_904251910b",
-        "evt_5d0c8f2e55",
-        "evt_691ecca153",
-        "evt_940f1a1786",
-        "evt_9b6838847e",
-        "evt_221589b139",
-        "evt_51d9e76e48",
-        "evt_1458d0aab2",
-        "evt_faeee48691",
-        "evt_66c5fa8b77",
-        "evt_11665f564a",
-        "evt_3a26d61d45",
-        "evt_8c9d1752e8",
-        "evt_82734268a7",
-        "evt_298b13c340",
-        "evt_3fa1dff493",
-        "evt_2785615370"
-      ]
-    },
-    {
       "keyword": "ऑफिस",
-      "mention_count": 34,
+      "mention_count": 35,
       "event_ids": [
+        "evt_cfdb0f2c6d",
         "evt_0c49bcbbaa",
         "evt_803cc6c95d",
         "evt_592e228297",
@@ -1006,8 +1017,9 @@
     },
     {
       "keyword": "हसीना",
-      "mention_count": 34,
+      "mention_count": 35,
       "event_ids": [
+        "evt_b4e22da9cc",
         "evt_209f65a97b",
         "evt_31697d98e4",
         "evt_f595767028",
@@ -1046,9 +1058,8 @@
     },
     {
       "keyword": "यूक्रेन",
-      "mention_count": 30,
+      "mention_count": 29,
       "event_ids": [
-        "evt_bc0694367e",
         "evt_2566ce58ec",
         "evt_f0c77d6f3c",
         "evt_a027baf099",
@@ -1081,10 +1092,43 @@
       ]
     },
     {
-      "keyword": "अमर उजाला",
+      "keyword": "बॉक्स",
       "mention_count": 28,
       "event_ids": [
-        "evt_5cab68825b",
+        "evt_cfdb0f2c6d",
+        "evt_0c49bcbbaa",
+        "evt_803cc6c95d",
+        "evt_592e228297",
+        "evt_95b1b5b654",
+        "evt_baafd4e32c",
+        "evt_c5cb3e39b4",
+        "evt_aaf4487db3",
+        "evt_a9f038d05c",
+        "evt_588ab32032",
+        "evt_496dc0a5f1",
+        "evt_0114e12a00",
+        "evt_e91fecb71c",
+        "evt_720913e832",
+        "evt_f7d1faf263",
+        "evt_d56728e45b",
+        "evt_eb05f79c8b",
+        "evt_a615ef0b89",
+        "evt_db733c9d75",
+        "evt_40c25fa207",
+        "evt_de72a67f5d",
+        "evt_c48197b749",
+        "evt_1efd761fb4",
+        "evt_f6e459d5b7",
+        "evt_f83d67a09e",
+        "evt_ffcba71062",
+        "evt_774cc27d35",
+        "evt_0a371d7254"
+      ]
+    },
+    {
+      "keyword": "अमर उजाला",
+      "mention_count": 27,
+      "event_ids": [
         "evt_0f7242a40c",
         "evt_136338d7e4",
         "evt_fdff9d6fdb",
@@ -1149,9 +1193,8 @@
     },
     {
       "keyword": "एआई",
-      "mention_count": 27,
+      "mention_count": 26,
       "event_ids": [
-        "evt_397adb8c18",
         "evt_23da07e494",
         "evt_079329193b",
         "evt_f1de80a7fd",
@@ -1178,72 +1221,6 @@
         "evt_018d5e2a11",
         "evt_8a63bb666e",
         "evt_e48717567d"
-      ]
-    },
-    {
-      "keyword": "बॉक्स",
-      "mention_count": 27,
-      "event_ids": [
-        "evt_0c49bcbbaa",
-        "evt_803cc6c95d",
-        "evt_592e228297",
-        "evt_95b1b5b654",
-        "evt_baafd4e32c",
-        "evt_c5cb3e39b4",
-        "evt_aaf4487db3",
-        "evt_a9f038d05c",
-        "evt_588ab32032",
-        "evt_496dc0a5f1",
-        "evt_0114e12a00",
-        "evt_e91fecb71c",
-        "evt_720913e832",
-        "evt_f7d1faf263",
-        "evt_d56728e45b",
-        "evt_eb05f79c8b",
-        "evt_a615ef0b89",
-        "evt_db733c9d75",
-        "evt_40c25fa207",
-        "evt_de72a67f5d",
-        "evt_c48197b749",
-        "evt_1efd761fb4",
-        "evt_f6e459d5b7",
-        "evt_f83d67a09e",
-        "evt_ffcba71062",
-        "evt_774cc27d35",
-        "evt_0a371d7254"
-      ]
-    },
-    {
-      "keyword": "शाहरुख खान",
-      "mention_count": 27,
-      "event_ids": [
-        "evt_cfdb0f2c6d",
-        "evt_4386a9bbf3",
-        "evt_0f7242a40c",
-        "evt_c967edc461",
-        "evt_136338d7e4",
-        "evt_8801a3c747",
-        "evt_7e6adeb4ad",
-        "evt_7adc74fbe3",
-        "evt_cf3a864825",
-        "evt_342ea70e38",
-        "evt_3a95c34125",
-        "evt_bce2008e69",
-        "evt_a6115e8fda",
-        "evt_a77bdc70f9",
-        "evt_64ed70de0d",
-        "evt_b6bff09cc9",
-        "evt_5361010178",
-        "evt_040fe7dec3",
-        "evt_18818c2ddf",
-        "evt_0c9a7c2fd5",
-        "evt_9d7602a6c0",
-        "evt_7c17890fe0",
-        "evt_9da5f5a5f8",
-        "evt_ef9236ea08",
-        "evt_d8a8df09cc",
-        "evt_06531fad76",
-        "evt_f29ad8e322"
       ]
     },
     {
@@ -1343,35 +1320,35 @@
       ]
     },
     {
-      "keyword": "युद्ध और शांति",
+      "keyword": "शाहरुख खान",
       "mention_count": 26,
       "event_ids": [
-        "evt_bc0694367e",
-        "evt_de8eee6e18",
-        "evt_2566ce58ec",
-        "evt_10803eed48",
-        "evt_b6c3720e11",
-        "evt_6b81602f13",
-        "evt_38c7bb3f22",
-        "evt_e379554946",
-        "evt_bcc52d69e0",
-        "evt_9f7ea1d7ea",
-        "evt_68a726fbb5",
-        "evt_0ef760d268",
-        "evt_2837471478",
-        "evt_599d66a59c",
-        "evt_961748c121",
-        "evt_250bf78bb8",
-        "evt_c9e7e98ae9",
-        "evt_c3e68a8d94",
-        "evt_351e5bd480",
-        "evt_7a0525e8d5",
-        "evt_3a32f4bcee",
-        "evt_184015336a",
-        "evt_400044ca54",
-        "evt_fd2e0c2436",
-        "evt_008a45347f",
-        "evt_8e7aa04b85"
+        "evt_4386a9bbf3",
+        "evt_0f7242a40c",
+        "evt_c967edc461",
+        "evt_136338d7e4",
+        "evt_8801a3c747",
+        "evt_7e6adeb4ad",
+        "evt_7adc74fbe3",
+        "evt_cf3a864825",
+        "evt_342ea70e38",
+        "evt_3a95c34125",
+        "evt_bce2008e69",
+        "evt_a6115e8fda",
+        "evt_a77bdc70f9",
+        "evt_64ed70de0d",
+        "evt_b6bff09cc9",
+        "evt_5361010178",
+        "evt_040fe7dec3",
+        "evt_18818c2ddf",
+        "evt_0c9a7c2fd5",
+        "evt_9d7602a6c0",
+        "evt_7c17890fe0",
+        "evt_9da5f5a5f8",
+        "evt_ef9236ea08",
+        "evt_d8a8df09cc",
+        "evt_06531fad76",
+        "evt_f29ad8e322"
       ]
     },
     {
@@ -1406,6 +1383,37 @@
       ]
     },
     {
+      "keyword": "युद्ध और शांति",
+      "mention_count": 25,
+      "event_ids": [
+        "evt_de8eee6e18",
+        "evt_2566ce58ec",
+        "evt_10803eed48",
+        "evt_b6c3720e11",
+        "evt_6b81602f13",
+        "evt_38c7bb3f22",
+        "evt_e379554946",
+        "evt_bcc52d69e0",
+        "evt_9f7ea1d7ea",
+        "evt_68a726fbb5",
+        "evt_0ef760d268",
+        "evt_2837471478",
+        "evt_599d66a59c",
+        "evt_961748c121",
+        "evt_250bf78bb8",
+        "evt_c9e7e98ae9",
+        "evt_c3e68a8d94",
+        "evt_351e5bd480",
+        "evt_7a0525e8d5",
+        "evt_3a32f4bcee",
+        "evt_184015336a",
+        "evt_400044ca54",
+        "evt_fd2e0c2436",
+        "evt_008a45347f",
+        "evt_8e7aa04b85"
+      ]
+    },
+    {
       "keyword": "बोले",
       "mention_count": 24,
       "event_ids": [
@@ -1433,6 +1441,36 @@
         "evt_221589b139",
         "evt_c45a42dcb0",
         "evt_35c3f0f25d"
+      ]
+    },
+    {
+      "keyword": "विवाद",
+      "mention_count": 24,
+      "event_ids": [
+        "evt_6e692081d1",
+        "evt_cfdb0f2c6d",
+        "evt_29b9e835ca",
+        "evt_9dbefe23a4",
+        "evt_85e6c6a895",
+        "evt_6e8bcfe72a",
+        "evt_0c72c26fac",
+        "evt_7979bd5c03",
+        "evt_c71cfa9955",
+        "evt_36b2df7249",
+        "evt_e9131933d3",
+        "evt_061b2625d2",
+        "evt_3e010c07ec",
+        "evt_e0b47de9fa",
+        "evt_24e1d50f8d",
+        "evt_329ec9362e",
+        "evt_b1e877ddc3",
+        "evt_ee596e0d89",
+        "evt_7d22881380",
+        "evt_170b7dc331",
+        "evt_404e0287db",
+        "evt_986c636226",
+        "evt_b3142d9e15",
+        "evt_1ac83c9a2c"
       ]
     },
     {
@@ -1551,89 +1589,6 @@
       ]
     },
     {
-      "keyword": "राहुल गांधी",
-      "mention_count": 22,
-      "event_ids": [
-        "evt_7526ae65f0",
-        "evt_8850b68f25",
-        "evt_4d2a024e15",
-        "evt_086afc36cc",
-        "evt_c9407f3576",
-        "evt_d3bfa5477c",
-        "evt_ddc6b0d8a0",
-        "evt_90eee444b4",
-        "evt_893d02e793",
-        "evt_0dc6b95048",
-        "evt_510d966710",
-        "evt_1ee12ac231",
-        "evt_a42d70b038",
-        "evt_49c93707f1",
-        "evt_868c2d9832",
-        "evt_f43003aade",
-        "evt_edf667508b",
-        "evt_44db7e3c52",
-        "evt_1d44798992",
-        "evt_691246a427",
-        "evt_e1b6c6e4b4",
-        "evt_dd52dc3c1f"
-      ]
-    },
-    {
-      "keyword": "विवाद",
-      "mention_count": 22,
-      "event_ids": [
-        "evt_29b9e835ca",
-        "evt_9dbefe23a4",
-        "evt_85e6c6a895",
-        "evt_6e8bcfe72a",
-        "evt_0c72c26fac",
-        "evt_7979bd5c03",
-        "evt_c71cfa9955",
-        "evt_36b2df7249",
-        "evt_e9131933d3",
-        "evt_061b2625d2",
-        "evt_3e010c07ec",
-        "evt_e0b47de9fa",
-        "evt_24e1d50f8d",
-        "evt_329ec9362e",
-        "evt_b1e877ddc3",
-        "evt_ee596e0d89",
-        "evt_7d22881380",
-        "evt_170b7dc331",
-        "evt_404e0287db",
-        "evt_986c636226",
-        "evt_b3142d9e15",
-        "evt_1ac83c9a2c"
-      ]
-    },
-    {
-      "keyword": "करोड़",
-      "mention_count": 21,
-      "event_ids": [
-        "evt_c40bcd9eb7",
-        "evt_0c49bcbbaa",
-        "evt_3a0f04f76b",
-        "evt_0b74a47d48",
-        "evt_aaf4487db3",
-        "evt_a9f038d05c",
-        "evt_588ab32032",
-        "evt_c47b1b267f",
-        "evt_d57ccac1a9",
-        "evt_a768a3867b",
-        "evt_40d85cbc51",
-        "evt_496dc0a5f1",
-        "evt_a74ad693d1",
-        "evt_a3a4c069c4",
-        "evt_7807fe07f6",
-        "evt_65661f7be8",
-        "evt_b1e877ddc3",
-        "evt_db733c9d75",
-        "evt_40c25fa207",
-        "evt_917bea5571",
-        "evt_a342c2fec9"
-      ]
-    },
-    {
       "keyword": "क्रिसमस",
       "mention_count": 21,
       "event_ids": [
@@ -1688,6 +1643,33 @@
       ]
     },
     {
+      "keyword": "राहुल गांधी",
+      "mention_count": 21,
+      "event_ids": [
+        "evt_8850b68f25",
+        "evt_4d2a024e15",
+        "evt_086afc36cc",
+        "evt_c9407f3576",
+        "evt_d3bfa5477c",
+        "evt_ddc6b0d8a0",
+        "evt_90eee444b4",
+        "evt_893d02e793",
+        "evt_0dc6b95048",
+        "evt_510d966710",
+        "evt_1ee12ac231",
+        "evt_a42d70b038",
+        "evt_49c93707f1",
+        "evt_868c2d9832",
+        "evt_f43003aade",
+        "evt_edf667508b",
+        "evt_44db7e3c52",
+        "evt_1d44798992",
+        "evt_691246a427",
+        "evt_e1b6c6e4b4",
+        "evt_dd52dc3c1f"
+      ]
+    },
+    {
       "keyword": "हुआ",
       "mention_count": 21,
       "event_ids": [
@@ -1712,6 +1694,32 @@
         "evt_0d568396f7",
         "evt_cb4a3dbf19",
         "evt_f9a933691f"
+      ]
+    },
+    {
+      "keyword": "करोड़",
+      "mention_count": 20,
+      "event_ids": [
+        "evt_0c49bcbbaa",
+        "evt_3a0f04f76b",
+        "evt_0b74a47d48",
+        "evt_aaf4487db3",
+        "evt_a9f038d05c",
+        "evt_588ab32032",
+        "evt_c47b1b267f",
+        "evt_d57ccac1a9",
+        "evt_a768a3867b",
+        "evt_40d85cbc51",
+        "evt_496dc0a5f1",
+        "evt_a74ad693d1",
+        "evt_a3a4c069c4",
+        "evt_7807fe07f6",
+        "evt_65661f7be8",
+        "evt_b1e877ddc3",
+        "evt_db733c9d75",
+        "evt_40c25fa207",
+        "evt_917bea5571",
+        "evt_a342c2fec9"
       ]
     },
     {
@@ -1741,6 +1749,32 @@
       ]
     },
     {
+      "keyword": "बीच",
+      "mention_count": 20,
+      "event_ids": [
+        "evt_cfdb0f2c6d",
+        "evt_0c72c26fac",
+        "evt_fba56fd088",
+        "evt_6ca9636992",
+        "evt_765abe58a3",
+        "evt_814c6615c1",
+        "evt_890cc9a905",
+        "evt_d77457d2f5",
+        "evt_26f0ce8bbc",
+        "evt_8a256f5a49",
+        "evt_45730be5a9",
+        "evt_ab708e3512",
+        "evt_08b48065bc",
+        "evt_6fa7ce0a1c",
+        "evt_72013345f1",
+        "evt_a5da733378",
+        "evt_b80b434afe",
+        "evt_981a3d3a80",
+        "evt_7357302af3",
+        "evt_de24762284"
+      ]
+    },
+    {
       "keyword": "सरकार",
       "mention_count": 20,
       "event_ids": [
@@ -1767,31 +1801,6 @@
       ]
     },
     {
-      "keyword": "बीच",
-      "mention_count": 19,
-      "event_ids": [
-        "evt_0c72c26fac",
-        "evt_fba56fd088",
-        "evt_6ca9636992",
-        "evt_765abe58a3",
-        "evt_814c6615c1",
-        "evt_890cc9a905",
-        "evt_d77457d2f5",
-        "evt_26f0ce8bbc",
-        "evt_8a256f5a49",
-        "evt_45730be5a9",
-        "evt_ab708e3512",
-        "evt_08b48065bc",
-        "evt_6fa7ce0a1c",
-        "evt_72013345f1",
-        "evt_a5da733378",
-        "evt_b80b434afe",
-        "evt_981a3d3a80",
-        "evt_7357302af3",
-        "evt_de24762284"
-      ]
-    },
-    {
       "keyword": "भारतीय जनता पार्टी",
       "mention_count": 19,
       "event_ids": [
@@ -1814,54 +1823,6 @@
         "evt_0536d24da4",
         "evt_d3ed99924f",
         "evt_bde502e54e"
-      ]
-    },
-    {
-      "keyword": "गूगल",
-      "mention_count": 18,
-      "event_ids": [
-        "evt_93e37a396f",
-        "evt_3e3e036fd2",
-        "evt_a354f3be7e",
-        "evt_ffb2921d0b",
-        "evt_c7355541bb",
-        "evt_bc815b08b5",
-        "evt_2d5d8443c8",
-        "evt_c0b2515157",
-        "evt_6165254dc4",
-        "evt_a91e3c8d75",
-        "evt_28480c7520",
-        "evt_91f724ffb8",
-        "evt_2837471478",
-        "evt_45730be5a9",
-        "evt_a92072f216",
-        "evt_665696dbf0",
-        "evt_018d5e2a11",
-        "evt_dfdadcad30"
-      ]
-    },
-    {
-      "keyword": "बॉक्स ऑफिस",
-      "mention_count": 18,
-      "event_ids": [
-        "evt_cfdb0f2c6d",
-        "evt_c967edc461",
-        "evt_8801a3c747",
-        "evt_7e6adeb4ad",
-        "evt_7adc74fbe3",
-        "evt_0a29aecc62",
-        "evt_015d3b5120",
-        "evt_e1d291ce7b",
-        "evt_eb68d109b1",
-        "evt_8a30b24a45",
-        "evt_f0d9cf162c",
-        "evt_c1a6c96098",
-        "evt_620c4be81a",
-        "evt_22a4c94af6",
-        "evt_322b14d712",
-        "evt_58ebd0162c",
-        "evt_da15fed02d",
-        "evt_b011effc6c"
       ]
     },
     {
@@ -1913,6 +1874,54 @@
       ]
     },
     {
+      "keyword": "शेख",
+      "mention_count": 18,
+      "event_ids": [
+        "evt_b4e22da9cc",
+        "evt_209f65a97b",
+        "evt_a84687aa04",
+        "evt_6389d1fda2",
+        "evt_c313b01be6",
+        "evt_741aa03499",
+        "evt_7655055b8a",
+        "evt_cb897f3f07",
+        "evt_342c00e6f7",
+        "evt_5622fe285a",
+        "evt_24c4a5b21c",
+        "evt_3f1ae43e0f",
+        "evt_8c49fd849d",
+        "evt_aa990c1901",
+        "evt_baceebda08",
+        "evt_29f8a8aa5a",
+        "evt_d2b127a914",
+        "evt_7a333cec61"
+      ]
+    },
+    {
+      "keyword": "स्मार्टफोन",
+      "mention_count": 18,
+      "event_ids": [
+        "evt_6718efa5d1",
+        "evt_05e2bc224e",
+        "evt_c6e85ce780",
+        "evt_a3aafbdfc5",
+        "evt_913da57745",
+        "evt_2a56faf5cb",
+        "evt_a354f3be7e",
+        "evt_c7355541bb",
+        "evt_07a7a28d0e",
+        "evt_717f6c0193",
+        "evt_9b72c6869f",
+        "evt_923258c093",
+        "evt_47595615df",
+        "evt_b691943316",
+        "evt_cf4933cb10",
+        "evt_59406d9524",
+        "evt_7c33496bf6",
+        "evt_34aa20c62d"
+      ]
+    },
+    {
       "keyword": "हुई",
       "mention_count": 18,
       "event_ids": [
@@ -1937,26 +1946,49 @@
       ]
     },
     {
-      "keyword": "शेख",
+      "keyword": "गूगल",
       "mention_count": 17,
       "event_ids": [
-        "evt_209f65a97b",
-        "evt_a84687aa04",
-        "evt_6389d1fda2",
-        "evt_c313b01be6",
-        "evt_741aa03499",
-        "evt_7655055b8a",
-        "evt_cb897f3f07",
-        "evt_342c00e6f7",
-        "evt_5622fe285a",
-        "evt_24c4a5b21c",
-        "evt_3f1ae43e0f",
-        "evt_8c49fd849d",
-        "evt_aa990c1901",
-        "evt_baceebda08",
-        "evt_29f8a8aa5a",
-        "evt_d2b127a914",
-        "evt_7a333cec61"
+        "evt_3e3e036fd2",
+        "evt_a354f3be7e",
+        "evt_ffb2921d0b",
+        "evt_c7355541bb",
+        "evt_bc815b08b5",
+        "evt_2d5d8443c8",
+        "evt_c0b2515157",
+        "evt_6165254dc4",
+        "evt_a91e3c8d75",
+        "evt_28480c7520",
+        "evt_91f724ffb8",
+        "evt_2837471478",
+        "evt_45730be5a9",
+        "evt_a92072f216",
+        "evt_665696dbf0",
+        "evt_018d5e2a11",
+        "evt_dfdadcad30"
+      ]
+    },
+    {
+      "keyword": "बॉक्स ऑफिस",
+      "mention_count": 17,
+      "event_ids": [
+        "evt_c967edc461",
+        "evt_8801a3c747",
+        "evt_7e6adeb4ad",
+        "evt_7adc74fbe3",
+        "evt_0a29aecc62",
+        "evt_015d3b5120",
+        "evt_e1d291ce7b",
+        "evt_eb68d109b1",
+        "evt_8a30b24a45",
+        "evt_f0d9cf162c",
+        "evt_c1a6c96098",
+        "evt_620c4be81a",
+        "evt_22a4c94af6",
+        "evt_322b14d712",
+        "evt_58ebd0162c",
+        "evt_da15fed02d",
+        "evt_b011effc6c"
       ]
     },
     {
@@ -1980,29 +2012,6 @@
         "evt_8f0d92db22",
         "evt_e2601723a1",
         "evt_0a371d7254"
-      ]
-    },
-    {
-      "keyword": "स्मार्टफोन",
-      "mention_count": 17,
-      "event_ids": [
-        "evt_05e2bc224e",
-        "evt_c6e85ce780",
-        "evt_a3aafbdfc5",
-        "evt_913da57745",
-        "evt_2a56faf5cb",
-        "evt_a354f3be7e",
-        "evt_c7355541bb",
-        "evt_07a7a28d0e",
-        "evt_717f6c0193",
-        "evt_9b72c6869f",
-        "evt_923258c093",
-        "evt_47595615df",
-        "evt_b691943316",
-        "evt_cf4933cb10",
-        "evt_59406d9524",
-        "evt_7c33496bf6",
-        "evt_34aa20c62d"
       ]
     },
     {
@@ -2050,6 +2059,28 @@
       ]
     },
     {
+      "keyword": "न्यायपालिका",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_6e692081d1",
+        "evt_a8102d1c24",
+        "evt_5ff720948d",
+        "evt_8e5c6c5147",
+        "evt_9bad5ff20b",
+        "evt_0a691de870",
+        "evt_7d22881380",
+        "evt_c93522030a",
+        "evt_842b229d4d",
+        "evt_b3b50d936a",
+        "evt_d31056a49a",
+        "evt_1d55abe51b",
+        "evt_d46332f54f",
+        "evt_ca8fbdfc87",
+        "evt_d521df8905",
+        "evt_0cb8bf537b"
+      ]
+    },
+    {
       "keyword": "प्रधानमंत्री मोदी",
       "mention_count": 16,
       "event_ids": [
@@ -2072,32 +2103,10 @@
       ]
     },
     {
-      "keyword": "शेख हसीना",
-      "mention_count": 16,
-      "event_ids": [
-        "evt_b4e22da9cc",
-        "evt_a20c7d065d",
-        "evt_12b0182f5a",
-        "evt_ddc6b0d8a0",
-        "evt_0e13f73fdb",
-        "evt_f1dec966cb",
-        "evt_b84e8b85e9",
-        "evt_62bf6b0611",
-        "evt_422a9718d1",
-        "evt_81b80df9a8",
-        "evt_db47e209dc",
-        "evt_910fc2ee88",
-        "evt_3c2ee2deee",
-        "evt_1834001ff8",
-        "evt_c49bd93ca5",
-        "evt_73121e755c"
-      ]
-    },
-    {
       "keyword": "साइबर",
       "mention_count": 16,
       "event_ids": [
-        "evt_c40bcd9eb7",
+        "evt_79ce126659",
         "evt_b57bfa548d",
         "evt_0134212dfc",
         "evt_651c0f7b71",
@@ -2134,48 +2143,6 @@
         "evt_685f02975c",
         "evt_34aa20c62d",
         "evt_36e873898d"
-      ]
-    },
-    {
-      "keyword": "खान",
-      "mention_count": 15,
-      "event_ids": [
-        "evt_9358a9896b",
-        "evt_0fa3cdf849",
-        "evt_aae2d1cb19",
-        "evt_a2b4d36810",
-        "evt_f881eab682",
-        "evt_ba4a1a4bea",
-        "evt_fb98d40e3a",
-        "evt_c3bddf8b25",
-        "evt_5477c3283d",
-        "evt_e827662bf6",
-        "evt_8fccf81a88",
-        "evt_86260de825",
-        "evt_05cccf1397",
-        "evt_96cf3ce52c",
-        "evt_5ddf69e913"
-      ]
-    },
-    {
-      "keyword": "न्यायपालिका",
-      "mention_count": 15,
-      "event_ids": [
-        "evt_a8102d1c24",
-        "evt_5ff720948d",
-        "evt_8e5c6c5147",
-        "evt_9bad5ff20b",
-        "evt_0a691de870",
-        "evt_7d22881380",
-        "evt_c93522030a",
-        "evt_842b229d4d",
-        "evt_b3b50d936a",
-        "evt_d31056a49a",
-        "evt_1d55abe51b",
-        "evt_d46332f54f",
-        "evt_ca8fbdfc87",
-        "evt_d521df8905",
-        "evt_0cb8bf537b"
       ]
     },
     {
@@ -2221,6 +2188,27 @@
       ]
     },
     {
+      "keyword": "राहुल",
+      "mention_count": 15,
+      "event_ids": [
+        "evt_7526ae65f0",
+        "evt_6c0863383f",
+        "evt_097b367903",
+        "evt_8e7553a312",
+        "evt_87e22d3592",
+        "evt_2b31b4ba37",
+        "evt_6d87b6da71",
+        "evt_24e1d50f8d",
+        "evt_71fc4fa660",
+        "evt_d143258ff4",
+        "evt_831bda48a1",
+        "evt_5dc8898235",
+        "evt_913c8d061d",
+        "evt_5f3454e4e7",
+        "evt_35c3f0f25d"
+      ]
+    },
+    {
       "keyword": "वर्ल्ड",
       "mention_count": 15,
       "event_ids": [
@@ -2260,6 +2248,27 @@
         "evt_84f329596d",
         "evt_d955175b45",
         "evt_e48717567d"
+      ]
+    },
+    {
+      "keyword": "शेख हसीना",
+      "mention_count": 15,
+      "event_ids": [
+        "evt_a20c7d065d",
+        "evt_12b0182f5a",
+        "evt_ddc6b0d8a0",
+        "evt_0e13f73fdb",
+        "evt_f1dec966cb",
+        "evt_b84e8b85e9",
+        "evt_62bf6b0611",
+        "evt_422a9718d1",
+        "evt_81b80df9a8",
+        "evt_db47e209dc",
+        "evt_910fc2ee88",
+        "evt_3c2ee2deee",
+        "evt_1834001ff8",
+        "evt_c49bd93ca5",
+        "evt_73121e755c"
       ]
     },
     {
@@ -2406,6 +2415,46 @@
       ]
     },
     {
+      "keyword": "खान",
+      "mention_count": 14,
+      "event_ids": [
+        "evt_0fa3cdf849",
+        "evt_aae2d1cb19",
+        "evt_a2b4d36810",
+        "evt_f881eab682",
+        "evt_ba4a1a4bea",
+        "evt_fb98d40e3a",
+        "evt_c3bddf8b25",
+        "evt_5477c3283d",
+        "evt_e827662bf6",
+        "evt_8fccf81a88",
+        "evt_86260de825",
+        "evt_05cccf1397",
+        "evt_96cf3ce52c",
+        "evt_5ddf69e913"
+      ]
+    },
+    {
+      "keyword": "पश्चिम बंगाल",
+      "mention_count": 14,
+      "event_ids": [
+        "evt_76a7340b29",
+        "evt_4386a9bbf3",
+        "evt_3e747404fc",
+        "evt_bcbacee1f2",
+        "evt_10d9234d22",
+        "evt_a28de8d36a",
+        "evt_b42734fb19",
+        "evt_34f0baa695",
+        "evt_60d370ff01",
+        "evt_cde7592bac",
+        "evt_63bee22b0e",
+        "evt_20888b9c7a",
+        "evt_e59a15a085",
+        "evt_7829af4609"
+      ]
+    },
+    {
       "keyword": "बिग बॉस",
       "mention_count": 14,
       "event_ids": [
@@ -2443,26 +2492,6 @@
         "evt_60761d0332",
         "evt_59c3c4bf95",
         "evt_6d3cd7ff96"
-      ]
-    },
-    {
-      "keyword": "राहुल",
-      "mention_count": 14,
-      "event_ids": [
-        "evt_6c0863383f",
-        "evt_097b367903",
-        "evt_8e7553a312",
-        "evt_87e22d3592",
-        "evt_2b31b4ba37",
-        "evt_6d87b6da71",
-        "evt_24e1d50f8d",
-        "evt_71fc4fa660",
-        "evt_d143258ff4",
-        "evt_831bda48a1",
-        "evt_5dc8898235",
-        "evt_913c8d061d",
-        "evt_5f3454e4e7",
-        "evt_35c3f0f25d"
       ]
     },
     {
@@ -2505,6 +2534,25 @@
       ]
     },
     {
+      "keyword": "कश्मीर",
+      "mention_count": 13,
+      "event_ids": [
+        "evt_c45ab4a63f",
+        "evt_8f20118a5b",
+        "evt_163426694d",
+        "evt_c7b84e9910",
+        "evt_b64cf1908c",
+        "evt_dd6a652e52",
+        "evt_9f7ea1d7ea",
+        "evt_0ef760d268",
+        "evt_2b5664aeb4",
+        "evt_b10f474103",
+        "evt_05319643f3",
+        "evt_3edbd3ddef",
+        "evt_2228ca54b7"
+      ]
+    },
+    {
       "keyword": "ट्रेड",
       "mention_count": 13,
       "event_ids": [
@@ -2543,25 +2591,6 @@
       ]
     },
     {
-      "keyword": "पश्चिम बंगाल",
-      "mention_count": 13,
-      "event_ids": [
-        "evt_4386a9bbf3",
-        "evt_3e747404fc",
-        "evt_bcbacee1f2",
-        "evt_10d9234d22",
-        "evt_a28de8d36a",
-        "evt_b42734fb19",
-        "evt_34f0baa695",
-        "evt_60d370ff01",
-        "evt_cde7592bac",
-        "evt_63bee22b0e",
-        "evt_20888b9c7a",
-        "evt_e59a15a085",
-        "evt_7829af4609"
-      ]
-    },
-    {
       "keyword": "फैंस",
       "mention_count": 13,
       "event_ids": [
@@ -2581,22 +2610,22 @@
       ]
     },
     {
-      "keyword": "फोन",
+      "keyword": "ब्रिटेन",
       "mention_count": 13,
       "event_ids": [
-        "evt_6718efa5d1",
-        "evt_b9d70c5b08",
-        "evt_b0ca33f410",
-        "evt_e07c4e31ba",
-        "evt_a91951e988",
-        "evt_e3c0646688",
-        "evt_35d7c21a8d",
-        "evt_4cb2e050c9",
-        "evt_e8ad1ad1cc",
-        "evt_7aa9e2a0a3",
-        "evt_e2601723a1",
-        "evt_e48717567d",
-        "evt_1324c5fc1b"
+        "evt_79ce126659",
+        "evt_e46fefde65",
+        "evt_7e142bd599",
+        "evt_ad80b7a242",
+        "evt_9dd5eb5c3b",
+        "evt_2941c3b7bd",
+        "evt_5df9a20915",
+        "evt_834622d90e",
+        "evt_e4d7a1e16c",
+        "evt_c35ad58bf1",
+        "evt_69536ba1c3",
+        "evt_c67de10ccb",
+        "evt_4ed34f03c9"
       ]
     },
     {
@@ -2695,42 +2724,6 @@
       ]
     },
     {
-      "keyword": "कश्मीर",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_8f20118a5b",
-        "evt_163426694d",
-        "evt_c7b84e9910",
-        "evt_b64cf1908c",
-        "evt_dd6a652e52",
-        "evt_9f7ea1d7ea",
-        "evt_0ef760d268",
-        "evt_2b5664aeb4",
-        "evt_b10f474103",
-        "evt_05319643f3",
-        "evt_3edbd3ddef",
-        "evt_2228ca54b7"
-      ]
-    },
-    {
-      "keyword": "कांग्रेस",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_7526ae65f0",
-        "evt_097b367903",
-        "evt_946a3e53c9",
-        "evt_d3bfa5477c",
-        "evt_90eee444b4",
-        "evt_c4abf352ae",
-        "evt_f00f40420e",
-        "evt_e2f83ddae5",
-        "evt_712203c349",
-        "evt_1a99ec29e2",
-        "evt_dd52dc3c1f",
-        "evt_5f3454e4e7"
-      ]
-    },
-    {
       "keyword": "किंग फिल्म",
       "mention_count": 12,
       "event_ids": [
@@ -2749,24 +2742,6 @@
       ]
     },
     {
-      "keyword": "कृत्रिम बुद्धिमत्ता",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_9b535d6961",
-        "evt_ba56ae462a",
-        "evt_a7f4d237c0",
-        "evt_9f6a805b8b",
-        "evt_d39b77e559",
-        "evt_a534250008",
-        "evt_6dbb1aa2b2",
-        "evt_744f0a9344",
-        "evt_e4d7a1e16c",
-        "evt_90c68b4614",
-        "evt_4ba938b794",
-        "evt_45564660bc"
-      ]
-    },
-    {
       "keyword": "खदान",
       "mention_count": 12,
       "event_ids": [
@@ -2782,6 +2757,24 @@
         "evt_6e22530a91",
         "evt_1da2c4bfdc",
         "evt_8cad831cd3"
+      ]
+    },
+    {
+      "keyword": "फोन",
+      "mention_count": 12,
+      "event_ids": [
+        "evt_b9d70c5b08",
+        "evt_b0ca33f410",
+        "evt_e07c4e31ba",
+        "evt_a91951e988",
+        "evt_e3c0646688",
+        "evt_35d7c21a8d",
+        "evt_4cb2e050c9",
+        "evt_e8ad1ad1cc",
+        "evt_7aa9e2a0a3",
+        "evt_e2601723a1",
+        "evt_e48717567d",
+        "evt_1324c5fc1b"
       ]
     },
     {
@@ -2818,95 +2811,6 @@
         "evt_4fb94eb47e",
         "evt_69db1334b3",
         "evt_1458d0aab2"
-      ]
-    },
-    {
-      "keyword": "ब्रिटेन",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_e46fefde65",
-        "evt_7e142bd599",
-        "evt_ad80b7a242",
-        "evt_9dd5eb5c3b",
-        "evt_2941c3b7bd",
-        "evt_5df9a20915",
-        "evt_834622d90e",
-        "evt_e4d7a1e16c",
-        "evt_c35ad58bf1",
-        "evt_69536ba1c3",
-        "evt_c67de10ccb",
-        "evt_4ed34f03c9"
-      ]
-    },
-    {
-      "keyword": "रुपये",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_c40bcd9eb7",
-        "evt_ecdc5a6193",
-        "evt_4f0f17d3f2",
-        "evt_a3aafbdfc5",
-        "evt_cf6856b611",
-        "evt_17a6bca76b",
-        "evt_f0e28b91a6",
-        "evt_6b58dda34a",
-        "evt_a374ab1e56",
-        "evt_014894ed45",
-        "evt_a342c2fec9",
-        "evt_f9a933691f"
-      ]
-    },
-    {
-      "keyword": "लेकर",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_4cc82d6bea",
-        "evt_93e37a396f",
-        "evt_a84687aa04",
-        "evt_39b116e44a",
-        "evt_3e010c07ec",
-        "evt_87fe043edc",
-        "evt_07a7a28d0e",
-        "evt_f3069765f6",
-        "evt_0f8c8c3970",
-        "evt_7f25e99c54",
-        "evt_976c379baf",
-        "evt_7bd67a62b4"
-      ]
-    },
-    {
-      "keyword": "सोशल मीडिया",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_05396b0365",
-        "evt_3de9b9071b",
-        "evt_bc0def0117",
-        "evt_130a57280f",
-        "evt_fc414d33b4",
-        "evt_80ec9096dc",
-        "evt_7bdcae4200",
-        "evt_f43003aade",
-        "evt_c859295efc",
-        "evt_c5ff042af0",
-        "evt_48bc95f333",
-        "evt_32dedf493c"
-      ]
-    },
-    {
-      "keyword": "अभिनेता",
-      "mention_count": 11,
-      "event_ids": [
-        "evt_9358a9896b",
-        "evt_7eed25d487",
-        "evt_3dc61d744e",
-        "evt_26dc749ff2",
-        "evt_1a9fde523f",
-        "evt_3b603730cc",
-        "evt_9a4227e844",
-        "evt_ed106ed540",
-        "evt_a8a67514ed",
-        "evt_c38fb266b6",
-        "evt_e18b74fb29"
       ]
     },
     {
@@ -2961,20 +2865,122 @@
       ]
     },
     {
-      "keyword": "ईयर",
+      "keyword": "एक्सप्लेनर",
       "mention_count": 11,
       "event_ids": [
-        "evt_93e37a396f",
-        "evt_f26108473f",
-        "evt_ea84fcf47b",
-        "evt_6a3847e5bd",
-        "evt_4553461d33",
-        "evt_1737290b02",
-        "evt_3dbd1c616c",
-        "evt_7d2dc1ee6f",
-        "evt_8dfc2fd7e3",
-        "evt_6b30ae831c",
-        "evt_cf4933cb10"
+        "evt_0134212dfc",
+        "evt_b7d9d90f86",
+        "evt_24c4a5b21c",
+        "evt_5df9a20915",
+        "evt_27c6450ad9",
+        "evt_6b195c9500",
+        "evt_022ad4bdfd",
+        "evt_cc0e4da409",
+        "evt_5698e63a87",
+        "evt_f2d3c42772",
+        "evt_b18dd8e146"
+      ]
+    },
+    {
+      "keyword": "ओपनएआई",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_87d16d84af",
+        "evt_28271ca230",
+        "evt_db421bb92a",
+        "evt_231ba3cde1",
+        "evt_34f0b20ef4",
+        "evt_ac566ab8c1",
+        "evt_dc015d0881",
+        "evt_4ba938b794",
+        "evt_60761d0332",
+        "evt_f5c6b14b0d",
+        "evt_2bde254ba9"
+      ]
+    },
+    {
+      "keyword": "कांग्रेस",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_097b367903",
+        "evt_946a3e53c9",
+        "evt_d3bfa5477c",
+        "evt_90eee444b4",
+        "evt_c4abf352ae",
+        "evt_f00f40420e",
+        "evt_e2f83ddae5",
+        "evt_712203c349",
+        "evt_1a99ec29e2",
+        "evt_dd52dc3c1f",
+        "evt_5f3454e4e7"
+      ]
+    },
+    {
+      "keyword": "कृत्रिम बुद्धिमत्ता",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_ba56ae462a",
+        "evt_a7f4d237c0",
+        "evt_9f6a805b8b",
+        "evt_d39b77e559",
+        "evt_a534250008",
+        "evt_6dbb1aa2b2",
+        "evt_744f0a9344",
+        "evt_e4d7a1e16c",
+        "evt_90c68b4614",
+        "evt_4ba938b794",
+        "evt_45564660bc"
+      ]
+    },
+    {
+      "keyword": "गांधी",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_097b367903",
+        "evt_8e7553a312",
+        "evt_87e22d3592",
+        "evt_2b31b4ba37",
+        "evt_24e1d50f8d",
+        "evt_5ff720948d",
+        "evt_584883d3b9",
+        "evt_831bda48a1",
+        "evt_5dc8898235",
+        "evt_5f3454e4e7",
+        "evt_35c3f0f25d"
+      ]
+    },
+    {
+      "keyword": "चुनाव",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_32895efea0",
+        "evt_33f831afb1",
+        "evt_1d5aeb9006",
+        "evt_09c98d5e63",
+        "evt_c4abf352ae",
+        "evt_eb8a048958",
+        "evt_f0a3baa785",
+        "evt_802f6efcbe",
+        "evt_ec8c0a8d99",
+        "evt_64a184056d",
+        "evt_f015c30c56"
+      ]
+    },
+    {
+      "keyword": "जापान",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_878101b245",
+        "evt_de8eee6e18",
+        "evt_4ca8d0d2cc",
+        "evt_e0d5aab403",
+        "evt_8f1bdec36a",
+        "evt_4b41aa4d74",
+        "evt_5bd160d4a0",
+        "evt_5be0a38ee5",
+        "evt_65e62989f4",
+        "evt_0c80c907e7",
+        "evt_91a74b1760"
       ]
     }
   ],
@@ -2984,28 +2990,25 @@
       "language": "hi",
       "section": "war_peace",
       "sport_tag": null,
-      "headline": "रूस-यूक्रेन युद्ध: संघर्षविराम के बीच पोलैंड में ड्रोन दुर्घटनाग्रस्त, क्या नाटो देश की सुरक्षा पर बढ़ा खतरा?",
-      "status_flag": "DEVELOPING",
+      "headline": "रूस-यूक्रेन युद्ध के बीच पोलैंड में ड्रोन दुर्घटनाग्रस्त होने से नाटो देशों की सुरक्षा को लेकर चिंता बढ़ी",
+      "status_flag": "BREAKING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "रूस",
-        "यूक्रेन",
-        "भू-राजनीति",
-        "युद्ध और शांति",
-        "युद्ध",
-        "संघर्षविराम"
+        "रूस-यूक्रेन युद्ध",
+        "पोलैंड",
+        "नाटो"
       ],
       "consensus_brief": [
         {
-          "text": "Russia-Ukraine War: Drone Crashes in Poland Amid Ceasefire Efforts, Is NATO Security Facing a Growing Threat",
+          "text": "रूस-यूक्रेन युद्ध और संघर्षविराम के प्रयासों के बीच पोलैंड में एक ड्रोन दुर्घटनाग्रस्त हो गया है, जिससे नाटो देश की सुरक्षा को लेकर चिंताएं बढ़ गई हैं।",
           "supporting_source_ids": [
             "amar_ujala_world_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "रूस-यूक्रेन युद्ध: संघर्षविराम के बीच पोलैंड में ड्रोन दुर्घटनाग्रस्त, क्या नाटो देश की सुरक्षा पर बढ़ा खतरा?. Russia-Ukraine War: Drone Crashes in Poland Amid Ceasefire Efforts, Is NATO Security Facing a Growing Threat",
+              "verbatim_quote": "रूस-यूक्रेन युद्ध: संघर्षविराम के बीच पोलैंड में ड्रोन दुर्घटनाग्रस्त, क्या नाटो देश की सुरक्षा पर बढ़ा खतरा?.",
               "verified": true
             }
           ]
@@ -3021,7 +3024,308 @@
           "article_title": "रूस-यूक्रेन युद्ध: संघर्षविराम के बीच पोलैंड में ड्रोन दुर्घटनाग्रस्त, क्या नाटो देश की सुरक्षा पर बढ़ा खतरा?",
           "canonical_url": "https://www.amarujala.com/world/russia-ukraine-war-drone-crashes-in-poland-amid-ceasefire-efforts-is-nato-security-facing-a-growing-threat-2026-12-27",
           "published_at": "2026-12-26T23:16:58Z",
-          "focus_summary": "Russia-Ukraine War: Drone Crashes in Poland Amid Ceasefire Efforts, Is NATO Security Facing a Growing Threat",
+          "focus_summary": "पोलैंड में संघर्षविराम के माहौल के दौरान ड्रोन के दुर्घटनाग्रस्त होने की घटना और नाटो की सुरक्षा पर इसके संभावित खतरे का जिक्र।",
+          "unique_detail": "घटना का सीधा संबंध रूस-यूक्रेन युद्ध और नाटो देश की सुरक्षा चिंताओं से जोड़ा गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:40.066102Z"
+    },
+    {
+      "event_id": "evt_6718efa5d1",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "नथिंग फोन 4सी जल्द होगा लॉन्च, मीडियाटेक चिपसेट और 120Hz एमोलेड डिस्प्ले से लैस होगा नया स्मार्टफोन",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नथिंग फोन 4सी",
+        "मीडियाटेक चिपसेट",
+        "एमोलेड डिस्प्ले",
+        "स्मार्टफोन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नथिंग अपना नया स्मार्टफोन नथिंग फोन 4सी लॉन्च करने की तैयारी में है, जो मीडियाटेक चिपसेट और 120Hz एमोलेड डिस्प्ले के साथ आएगा।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "नथिंग फोन 4सी: मीडियाटेक चिपसेट और 120Hz एमोलेड डिस्प्ले के साथ आएगा नथिंग का नया फोन, देखें डिटेल.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "नथिंग फोन 4सी: मीडियाटेक चिपसेट और 120Hz एमोलेड डिस्प्ले के साथ आएगा नथिंग का नया फोन, देखें डिटेल",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/nothing-phone-4c-launch-india-december-28-price-features-specifications-2026-12-27",
+          "published_at": "2026-12-27T05:48:19Z",
+          "focus_summary": "नथिंग फोन 4सी के संभावित फीचर्स और स्पेसिफिकेशन्स की जानकारी दी गई है।",
+          "unique_detail": "फोन में मीडियाटेक चिपसेट और 120Hz एमोलेड डिस्प्ले मिलने की पुष्टि की गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:37.425786Z"
+    },
+    {
+      "event_id": "evt_93e37a396f",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "ईयर एंड सेल 2026 में आईफोन और गूगल पिक्सल स्मार्टफोन पर मिल रही है बंपर छूट",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ईयर एंड सेल",
+        "गूगल पिक्सल",
+        "आईफोन",
+        "बैंक ऑफर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ईयर एंड सेल 2026 के दौरान आईफोन और गूगल पिक्सल समेत कई स्मार्टफोन पर भारी छूट और बैंक ऑफर्स दिए जा रहे हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "ईयर एंड सेल 2026: आईफोन से लेकर गूगल पिक्सल तक पर मिल रही बंपर छूट, 13,500 रुपये तक की बचत का मौका, जानें ऑफर.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "ईयर एंड सेल 2026: आईफोन से लेकर गूगल पिक्सल तक पर मिल रही बंपर छूट, 13,500 रुपये तक की बचत का मौका, जानें ऑफर",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/year-end-sale-2026-apple-iphone-google-pixel-smartphones-coupon-discounts-bank-offers-prices-2026-12-27",
+          "published_at": "2026-12-26T20:32:54Z",
+          "focus_summary": "ईयर एंड सेल 2026 में स्मार्टफोन्स पर मिलने वाली छूट और ऑफर्स की जानकारी।",
+          "unique_detail": "13,500 रुपये तक की बचत करने का मौका मिल रहा है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:35.625856Z"
+    },
+    {
+      "event_id": "evt_9b535d6961",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "कंपनियां एआई का इस्तेमाल तो बढ़ा रही हैं लेकिन कर्मचारियों को ट्रेनिंग देने में पीछे हैं",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कंपनियां",
+        "कर्मचारी",
+        "ट्रेनिंग",
+        "कौशल अंतराल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कंपनियां बड़े पैमाने पर कृत्रिम बुद्धिमत्ता (एआई) का उपयोग बढ़ा रही हैं, हालांकि वे अपने कर्मचारियों को इसके लिए आवश्यक प्रशिक्षण देने में पीछे चल रही हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "रिपोर्ट: एआई का इस्तेमाल बढ़ा रहीं कंपनियां, लेकिन कर्मचारियों को ट्रेनिंग देने में पीछे, क्या है रुकावट?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "रिपोर्ट: एआई का इस्तेमाल बढ़ा रहीं कंपनियां, लेकिन कर्मचारियों को ट्रेनिंग देने में पीछे, क्या है रुकावट?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/workforce-report-2026-ai-adoption-companies-employee-upskilling-training-skills-gap-jobs-future-2026-12-27",
+          "published_at": "2026-12-26T21:16:59Z",
+          "focus_summary": "कंपनियों द्वारा एआई अपनाने और कर्मचारियों को प्रशिक्षित करने के बीच की कमी पर रिपोर्ट।",
+          "unique_detail": "कर्मचारियों को ट्रेनिंग देने में पीछे रहने की मुख्य वजहों और रुकावटों पर चर्चा की गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:32.349573Z"
+    },
+    {
+      "event_id": "evt_397adb8c18",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "वर्ष 2027 तक इंसानों से आगे निकल सकता है एआई, वैज्ञानिक मैक्स टेगमार्क ने तकनीक के नियंत्रण को लेकर दी चेतावनी",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "आर्टिफिशियल इंटेलिजेंस",
+        "मैक्स टेगमार्क",
+        "एलन मस्क"
+      ],
+      "consensus_brief": [
+        {
+          "text": "वैज्ञानिक ने चेतावनी दी है कि वर्ष 2027 तक एआई इंसानों से आगे निकल सकता है और तकनीक पर से इंसानों का नियंत्रण खत्म होने का जोखिम पैदा हो सकता है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "2027 में इंसानों से आगे निकल सकता है एआई: क्या तकनीक पर से खत्म हो जाएगा हमारा कंट्रोल? वैज्ञानिक ने चेताया.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "2027 में इंसानों से आगे निकल सकता है एआई: क्या तकनीक पर से खत्म हो जाएगा हमारा कंट्रोल? वैज्ञानिक ने चेताया",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/elon-musk-s-warning-ai-could-surpass-humans-in-2027-will-it-slip-out-of-our-control-2026-12-27",
+          "published_at": "2026-12-26T21:47:17Z",
+          "focus_summary": "वैज्ञानिक मैक्स टेगमार्क और एलन मस्क के हवाले से 2027 तक एआई के इंसानों से आगे निकलने और तकनीक पर नियंत्रण खोने की आशंका पर चर्चा।",
+          "unique_detail": "2027 तक डिजिटल सुपरइंटेलिजेंस के आने और नियंत्रण समाप्त होने की संभावना जताई गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:27.590197Z"
+    },
+    {
+      "event_id": "evt_c40bcd9eb7",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "साइबर ठगी और डिजिटल अरेस्ट के मामलों में देश को 55,000 करोड़ रुपये का भारी नुकसान हुआ है",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "डिजिटल अरेस्ट",
+        "साइबर ठगी",
+        "साइबर क्राइम हेल्पलाइन",
+        "ऑनलाइन सुरक्षा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "साइबर ठगी और डिजिटल अरेस्ट के मामलों में 55,000 करोड़ रुपये का कुल नुकसान हुआ है तथा देश भर में 66 लाख से अधिक शिकायतें दर्ज की गई हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "डिजिटल अरेस्ट, साइबर ठगी में 55,000 करोड़ रुपये का नुकसान: 66 लाख शिकायतें दर्ज; बुजुर्ग हुए सबसे ज्यादा शिकार.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "डिजिटल अरेस्ट, साइबर ठगी में 55,000 करोड़ रुपये का नुकसान: 66 लाख शिकायतें दर्ज; बुजुर्ग हुए सबसे ज्यादा शिकार",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/digital-arrest-cyber-fraud-deepfake-online-safety-66-lakh-complaints-55000-crore-loss-cyber-crime-helpline-193-2026-12-27",
+          "published_at": "2026-12-26T22:40:39Z",
+          "focus_summary": "साइबर ठगी, डिजिटल अरेस्ट और ऑनलाइन सुरक्षा से जुड़े आंकड़ों की जानकारी दी गई है।",
+          "unique_detail": "इस ठगी के मामलों में बुजुर्ग सबसे ज्यादा शिकार हुए हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:25.733073Z"
+    },
+    {
+      "event_id": "evt_5cab68825b",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "BSNL का धमाका, 97 वाला शानदार प्लान, इन ग्राहकों को मिलेगा फायदा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "धमाका",
+        "शानदार",
+        "प्लान",
+        "ग्राहकों",
+        "मिलेगा",
+        "फायदा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "BSNL का धमाका, 97 वाला शानदार प्लान, इन ग्राहकों को मिलेगा फायदा",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "BSNL का धमाका, 97 वाला शानदार प्लान, इन ग्राहकों को मिलेगा फायदा. BSNL का धमाका, 97 वाला शानदार प्लान, इन ग्राहकों को मिलेगा फायदा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "BSNL का धमाका, 97 वाला शानदार प्लान, इन ग्राहकों को मिलेगा फायदा",
+          "canonical_url": "https://www.amarujala.com/video/technology/bsnl-s-big-move-an-excellent-97-plan-here-s-who-stands-to-benefit-2026-12-27",
+          "published_at": "2026-12-26T23:27:18Z",
+          "focus_summary": "BSNL का धमाका, 97 वाला शानदार प्लान, इन ग्राहकों को मिलेगा फायदा",
           "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
@@ -3029,7 +3333,1328 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:32.808830Z"
+      "updated_at": "2026-12-27T20:31:23.998572Z"
+    },
+    {
+      "event_id": "evt_79ce126659",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "वोडाफोन: ब्रिटेन की सबसे बड़ी टेलीकॉम कंपनी पर साइबर हमला, ग्राहकों के डेटा में सेंध; कॉलिंग सेवाएं सुरक्षित",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ब्रिटेन",
+        "वोडाफोन",
+        "बड़ी",
+        "टेलीकॉम",
+        "कंपनी",
+        "साइबर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "वोडाफोन के मुताबिक, 22 दिसंबर को डिजिटल सिस्टम में अनधिकृत पहुंच का पता लगाया गया। इसके तुरंत बाद प्रभावित सेवाओं को ऑफलाइन किया गया और ग्राहकों को ईमेल के जरिए सूचना पहुंचाई गई।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "वोडाफोन: ब्रिटेन की सबसे बड़ी टेलीकॉम कंपनी पर साइबर हमला, ग्राहकों के डेटा में सेंध; कॉलिंग सेवाएं सुरक्षित. वोडाफोन के मुताबिक, 22 दिसंबर को डिजिटल सिस्टम में अनधिकृत पहुंच का पता लगाया गया। इसके तुरंत बाद प्रभावित सेव",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "वोडाफोन: ब्रिटेन की सबसे बड़ी टेलीकॉम कंपनी पर साइबर हमला, ग्राहकों के डेटा में सेंध; कॉलिंग सेवाएं सुरक्षित",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/vodafone-says-it-faced-cyberattacks-in-uk-biggest-telecom-company-business-hit-customer-info-affected-news-2026-12-27",
+          "published_at": "2026-12-27T04:15:30Z",
+          "focus_summary": "वोडाफोन के मुताबिक, 22 दिसंबर को डिजिटल सिस्टम में अनधिकृत पहुंच का पता लगाया गया। इसके तुरंत बाद प्रभावित सेवाओं को ऑफलाइन किया गया और ग्राहकों को ईमेल के जरिए सूचना पहुंचाई गई।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:23.942005Z"
+    },
+    {
+      "event_id": "evt_8eb81d9cf3",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "पीएम मोदी ने याद किया संसद में योगी का रोना, बोले- 'उनके आंसू रुक नहीं रहे थे'",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नीति और चुनाव",
+        "पीएम",
+        "मोदी",
+        "याद",
+        "संसद",
+        "योगी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "वाराणसी में प्रधानमंत्री नरेंद्र मोदी ने योगी आदित्यनाथ के पुराने संसदीय भाषण का ज़िक्र किया. मोदी ने योगी सरकार की तारीफ़ की और समाजवादी पार्टी के शासन पर भी निशाना साधा. दूसरी ओर, सपा ने महिलाओं के लिए शुरू की गई सीएम कमल योजना को चुनावी घोषणा बताया है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "पीएम मोदी ने याद किया संसद में योगी का रोना, बोले- 'उनके आंसू रुक नहीं रहे थे'. वाराणसी में प्रधानमंत्री नरेंद्र मोदी ने योगी आदित्यनाथ के पुराने संसदीय भाषण का ज़िक्र किया. मोदी ने योगी सरकार की तारीफ़ की और समाजवादी पा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "पीएम मोदी ने याद किया संसद में योगी का रोना, बोले- 'उनके आंसू रुक नहीं रहे थे'",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmrll8j8en5lo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-22T13:38:16Z",
+          "focus_summary": "वाराणसी में प्रधानमंत्री नरेंद्र मोदी ने योगी आदित्यनाथ के पुराने संसदीय भाषण का ज़िक्र किया. मोदी ने योगी सरकार की तारीफ़ की और समाजवादी पार्टी के शासन पर भी निशाना साधा. दूसरी ओर, सपा ने महिलाओं के लिए शुरू की गई सीएम कमल योजना को चुनावी घोषणा बताया है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:23.877907Z"
+    },
+    {
+      "event_id": "evt_7526ae65f0",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अखिलेश",
+        "ऐतराज़",
+        "बावजूद",
+        "गद्दार",
+        "अड़े",
+        "राहुल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी की सीट शेयरिंग पर बातचीत चल रही है. अखिलेश यादव की कथित आपत्ति के बावजूद राहुल गांधी ने अपने 'गद्दार' वाले बयान को दोहराया है. सवाल ये है कि राहुल को अखिलेश की आपत्ति की परवाह क्यों नहीं है?",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?. उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी की सीट शेयरिंग पर बातचीत चल रही है. अखिलेश यादव की कथि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmn00126kj17o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T12:58:28Z",
+          "focus_summary": "उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी की सीट शेयरिंग पर बातचीत चल रही है. अखिलेश यादव की कथित आपत्ति के बावजूद राहुल गांधी ने अपने 'गद्दार' वाले बयान को दोहराया है. सवाल ये है कि राहुल को अखिलेश की आपत्ति की परवाह क्यों नहीं है?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:23.804625Z"
+    },
+    {
+      "event_id": "evt_b57bfa548d",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "एक और बैंक ने रोकी ऑनलाइन सर्विस,बैंकों पर साइबर हमलों के बढ़ते ख़तरों के बीच कैसे बचाव करें ग्राहक",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बैंक",
+        "रोकी",
+        "ऑनलाइन",
+        "सर्विस",
+        "बैंकों",
+        "साइबर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत के कई बैंकों पर हाल के दिनों में साइबर हमलों की ख़बरें सामने आई हैं. कुछ दिन पहले ही बैंक ऑफ़ इंडिया ने अपनी इंटरनेट बैंकिंग सेवाओं को अस्थायी तौर पर निलंबित कर दिया था. इससे पहले बैंक ऑफ़ महाराष्ट्र से 92 करोड़ रुपये कुछ ख़ातों में ट्रांसफ़र हो गए थे. इस मामले में एक दंप...",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "एक और बैंक ने रोकी ऑनलाइन सर्विस,बैंकों पर साइबर हमलों के बढ़ते ख़तरों के बीच कैसे बचाव करें ग्राहक. भारत के कई बैंकों पर हाल के दिनों में साइबर हमलों की ख़बरें सामने आई हैं. कुछ दिन पहले ही बैंक ऑफ़ इंडिया ने अपनी इंटरन",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "एक और बैंक ने रोकी ऑनलाइन सर्विस,बैंकों पर साइबर हमलों के बढ़ते ख़तरों के बीच कैसे बचाव करें ग्राहक",
+          "canonical_url": "https://www.bbc.com/hindi/articles/crjwwl63wx9yo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T07:42:47Z",
+          "focus_summary": "भारत के कई बैंकों पर हाल के दिनों में साइबर हमलों की ख़बरें सामने आई हैं. कुछ दिन पहले ही बैंक ऑफ़ इंडिया ने अपनी इंटरनेट बैंकिंग सेवाओं को अस्थायी तौर पर निलंबित कर दिया था. इससे पहले बैंक ऑफ़ महाराष्ट्र से 92 करोड़ रुपये कुछ ख़ातों में ट्रांसफ़र हो गए थे....",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:20.665040Z"
+    },
+    {
+      "event_id": "evt_e0c6dd44aa",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "कर्नाटक में विराट कोहली की कार रोकने और बच्चों के डरने की घटना पर मुख्यमंत्री ने दिया बयान",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "विराट कोहली",
+        "अनुष्का शर्मा",
+        "कर्नाटक",
+        "मुख्यमंत्री"
+      ],
+      "consensus_brief": [
+        {
+          "text": "विराट कोहली ने सोशल मीडिया पर बताया कि कर्नाटक में एयरपोर्ट आने-जाने के दौरान कुछ लोगों ने उनकी कार रोक ली और खिड़कियों पर हाथ मारे, जिससे उनके बच्चे डर गए।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "विराट कोहली ने सोशल मीडिया पर पोस्ट कर बताया कि कर्नाटक में एयरपोर्ट से जाते समय और वापसी के दौरान कुछ लोगों ने उनकी कार रोक ली, उस पर लटक गए और खिड़कियों पर हाथ मारने लगे.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "विराट कोहली बोले, 'लोगों ने कार पर हाथ मारे, मेरे बच्चे डर गए', सुरक्षा को लेकर उठे सवाल पर क्या बोले मुख्यमंत्री",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c68005v4jv0xo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T09:59:25Z",
+          "focus_summary": "विराट कोहली और उनके परिवार के साथ कर्नाटक एयरपोर्ट पर सुरक्षा से जुड़ी घटना का विवरण।",
+          "unique_detail": "गाड़ी पर हाथ मारने और लटकने की वजह से विराट कोहली के बच्चे डर गए थे।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:19.789807Z"
+    },
+    {
+      "event_id": "evt_9219364838",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "'अब और कुछ बोले तो रो पड़ेंगे', यूपी में टीचर्स भर्ती का इंतज़ार कर रहे कैंडिडेट्स का छलका दर्द",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कुछ",
+        "बोले",
+        "पड़ेंगे",
+        "यूपी",
+        "टीचर्स",
+        "भर्ती"
+      ],
+      "consensus_brief": [
+        {
+          "text": "प्राथमिक स्कूलों में शिक्षक भर्ती का विज्ञापन जारी करने की मांग को लेकर अभ्यर्थी लखनऊ में धरने पर बैठे हैं. ख़ाली पदों पर सरकार ने क्या कहा है और नई भर्ती के इंतज़ार का छात्राओं पर क्या असर पड़ रहा है?",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "'अब और कुछ बोले तो रो पड़ेंगे', यूपी में टीचर्स भर्ती का इंतज़ार कर रहे कैंडिडेट्स का छलका दर्द. प्राथमिक स्कूलों में शिक्षक भर्ती का विज्ञापन जारी करने की मांग को लेकर अभ्यर्थी लखनऊ में धरने पर बैठे हैं. ख़ाली पदों पर स",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "'अब और कुछ बोले तो रो पड़ेंगे', यूपी में टीचर्स भर्ती का इंतज़ार कर रहे कैंडिडेट्स का छलका दर्द",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cve88nw17d3ro?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T14:02:30Z",
+          "focus_summary": "प्राथमिक स्कूलों में शिक्षक भर्ती का विज्ञापन जारी करने की मांग को लेकर अभ्यर्थी लखनऊ में धरने पर बैठे हैं. ख़ाली पदों पर सरकार ने क्या कहा है और नई भर्ती के इंतज़ार का छात्राओं पर क्या असर पड़ रहा है?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:17.211528Z"
+    },
+    {
+      "event_id": "evt_6e692081d1",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "क्लैट 2027 विवाद: लॉ यूनिवर्सिटी में दाख़िले की इस परीक्षा पर हर साल क्यों उठते हैं सवाल, अदालतों तक पहुंचता है मामला",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "न्यायपालिका",
+        "क्लैट",
+        "विवाद",
+        "यूनिवर्सिटी",
+        "दाख़िले",
+        "परीक्षा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "क्लैट 2027 की फ़ाइनल आंसर-की में जवाब बदले जाने के बाद अभ्यर्थियों ने अदालतों का रुख़ किया और काउंसलिंग रोकनी पड़ी. देश की इस बड़ी लॉ एंट्रेंस एग्जाम को लेकर बार-बार विवाद क्यों होते हैं और विशेषज्ञों ने इन्हें रोकने के लिए क्या सुझाव दिए हैं?",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "क्लैट 2027 विवाद: लॉ यूनिवर्सिटी में दाख़िले की इस परीक्षा पर हर साल क्यों उठते हैं सवाल, अदालतों तक पहुंचता है मामला. क्लैट 2027 की फ़ाइनल आंसर-की में जवाब बदले जाने के बाद अभ्यर्थियों ने अदालतों का रुख़ किया और काउंसलि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "क्लैट 2027 विवाद: लॉ यूनिवर्सिटी में दाख़िले की इस परीक्षा पर हर साल क्यों उठते हैं सवाल, अदालतों तक पहुंचता है मामला",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cq5yydz52ll6o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T15:50:25Z",
+          "focus_summary": "क्लैट 2027 की फ़ाइनल आंसर-की में जवाब बदले जाने के बाद अभ्यर्थियों ने अदालतों का रुख़ किया और काउंसलिंग रोकनी पड़ी. देश की इस बड़ी लॉ एंट्रेंस एग्जाम को लेकर बार-बार विवाद क्यों होते हैं और विशेषज्ञों ने इन्हें रोकने के लिए क्या सुझाव दिए हैं?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:17.160299Z"
+    },
+    {
+      "event_id": "evt_f4f7cc381a",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "सोना महापात्रा: अभिनेत्री ने साधा नसीरुद्दीन शाह पर निशाना? बोलीं- शोहरत समझदारी का सबूत नहीं",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सोना",
+        "महापात्रा",
+        "अभिनेत्री",
+        "साधा",
+        "नसीरुद्दीन",
+        "शाह"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नसीरुद्दीन शाह के 'धुरंधर' बयान पर सोना महापात्रा ने प्रतिक्रिया दी है। हालांकि, उन्होंने अपने पोस्ट में सीधे तौर पर अभिनेता का नाम नहीं लिया है। सोना महापात्रा ने लिखा कि आखिर कब से सेलिब्रिटी होना बुद्धिमानी की पहचान बन गया?",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "सोना महापात्रा: अभिनेत्री ने साधा नसीरुद्दीन शाह पर निशाना? बोलीं- शोहरत समझदारी का सबूत नहीं. नसीरुद्दीन शाह के 'धुरंधर' बयान पर सोना महापात्रा ने प्रतिक्रिया दी है। हालांकि, उन्होंने अपने पोस्ट में सीधे तौर पर अभिनेता",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "सोना महापात्रा: अभिनेत्री ने साधा नसीरुद्दीन शाह पर निशाना? बोलीं- शोहरत समझदारी का सबूत नहीं",
+          "canonical_url": "https://www.amarujala.com/entertainment/sona-mohapatra-naseeruddin-shah-dhurandhar-statement-says-when-did-celebrity-become-qualification-for-wisdom-2026-12-27",
+          "published_at": "2026-12-26T22:17:24Z",
+          "focus_summary": "नसीरुद्दीन शाह के 'धुरंधर' बयान पर सोना महापात्रा ने प्रतिक्रिया दी है। हालांकि, उन्होंने अपने पोस्ट में सीधे तौर पर अभिनेता का नाम नहीं लिया है। सोना महापात्रा ने लिखा कि आखिर कब से सेलिब्रिटी होना बुद्धिमानी की पहचान बन गया?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:17.101113Z"
+    },
+    {
+      "event_id": "evt_9358a9896b",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "अभिनेता अरबाज खान ने क्यों ठुकराई थी अक्षय कुमार की फिल्म खिलाड़ी और सड़क पर साइन की थी डेब्यू फिल्म दरार",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अरबाज खान",
+        "अक्षय कुमार",
+        "दरार फिल्म",
+        "जूही चावला"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अभिनेता अरबाज खान की डेब्यू फिल्म 'दरार' साल 1996 में रिलीज हुई थी, जिसमें उन्होंने एक जुनूनी पति विक्रम का किरदार निभाया था और उनके साथ जूही चावला नजर आई थीं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "अभिनेता अरबाज खान की डेब्यू फिल्म 'दरार' 1996 में रिलीज हुई थी। इस उन्होंने विक्रम का किरदार निभाया था, जो बेहद ही जुनूनी पति था। फिल्म में अभिनेता के साथ जूही चावला नजर आई थीं।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "अरबाज खान: अभिनेता ने क्यों ठुकराई थी अक्षय कुमार की 'खिलाड़ी'? सड़क पर साइन की थी डेब्यू फिल्म 'दरार'",
+          "canonical_url": "https://www.amarujala.com/entertainment/arbaaz-khan-rejected-akshay-kumar-movie-khiladi-as-his-debut-signed-daraar-on-road-2026-12-27",
+          "published_at": "2026-12-26T23:04:33Z",
+          "focus_summary": "अरबाज खान के फिल्मी सफर, उनकी डेब्यू फिल्म दरार और अक्षय कुमार की खिलाड़ी फिल्म को ठुकराने से जुड़े संस्मरण की चर्चा।",
+          "unique_detail": "फिल्म 'दरार' में अरबाज खान ने विक्रम नाम के एक जुनूनी पति का किरदार निभाया था।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:16.233031Z"
+    },
+    {
+      "event_id": "evt_cfdb0f2c6d",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "'किंग' का कलेक्शन: विवाद के बीच बॉक्स ऑफिस पर शाहरुख खान की फिल्म का कैसा हाल? रविवार की छुट्टी में इतने कमाए",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "किंग",
+        "कलेक्शन",
+        "विवाद",
+        "बीच",
+        "बॉक्स",
+        "ऑफिस"
+      ],
+      "consensus_brief": [
+        {
+          "text": "King Box Office: फिल्म 'किंग' की रिलीज को आज रविवार को चार दिन पूरे हो चुके हैं। यह फिल्म 100 करोड़ क्लब में एंट्री ले चुकी ही। वहीं, वर्ल्डवाइड कलेक्शन 250 करोड़ पार हो गया है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "'किंग' का कलेक्शन: विवाद के बीच बॉक्स ऑफिस पर शाहरुख खान की फिल्म का कैसा हाल? रविवार की छुट्टी में इतने कमाए. King Box Office: फिल्म 'किंग' की रिलीज को आज रविवार को चार दिन पूरे हो चुके हैं। यह फिल्म 100 करोड़ क्लब में",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "'किंग' का कलेक्शन: विवाद के बीच बॉक्स ऑफिस पर शाहरुख खान की फिल्म का कैसा हाल? रविवार की छुट्टी में इतने कमाए",
+          "canonical_url": "https://www.amarujala.com/entertainment/king-day-4-box-office-collection-shah-rukh-khan-suhana-deepika-padukone-abhishek-bachchan-starrer-on-sunday-2026-12-27",
+          "published_at": "2026-12-27T05:32:29Z",
+          "focus_summary": "King Box Office: फिल्म 'किंग' की रिलीज को आज रविवार को चार दिन पूरे हो चुके हैं। यह फिल्म 100 करोड़ क्लब में एंट्री ले चुकी ही। वहीं, वर्ल्डवाइड कलेक्शन 250 करोड़ पार हो गया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:07.933808Z"
+    },
+    {
+      "event_id": "evt_7127faee09",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "कैमरून में फ्रांसीसी रैपर टियाकोला के संगीत कार्यक्रम के दौरान मची भगदड़, स्टेडियम में कुचलने से नौ महिलाओं की मौत",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कैमरून",
+        "टियाकोला",
+        "संगीत कार्यक्रम",
+        "भगदड़"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कैमरून में रैपर टियाकोला के कॉन्सर्ट से पहले मची भगदड़ में स्टेडियम में कुचलकर नौ महिलाओं की मौत हो गई।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "कैमरून: रैपर टियाकोला के कॉन्सर्ट में भगदड़, स्टेडियम में कुचलने से नौ महिलाओं की मौत; कैसे हुआ हादसा?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "कैमरून: रैपर टियाकोला के कॉन्सर्ट में भगदड़, स्टेडियम में कुचलने से नौ महिलाओं की मौत; कैसे हुआ हादसा?",
+          "canonical_url": "https://www.amarujala.com/world/yaounde-cameroon-stampede-before-french-rapper-tiakola-s-concert-women-killed-in-stadium-accident-2026-12-27",
+          "published_at": "2026-12-27T00:42:00Z",
+          "focus_summary": "कैमरून में रैपर टियाकोला के कॉन्सर्ट के दौरान भगदड़ मचने से नौ महिलाओं की मौत की खबर।",
+          "unique_detail": "स्टेडियम में कुचलने से नौ महिलाओं की मौत हुई।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:03.048439Z"
+    },
+    {
+      "event_id": "evt_810fde1e08",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "ऑस्ट्रेलिया के समुद्र में डूबे पंजाब के दो युवक, परिजनों ने पार्थिव शरीर भारत लाने के लिए लगाई मदद की गुहार",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ऑस्ट्रेलिया",
+        "पंजाब",
+        "समुद्र"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ऑस्ट्रेलिया के समुद्र में पंजाब के दो युवकों की डूबने से मौत हो गई है, जो अपने माता-पिता के इकलौते बेटे थे।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "ऑस्ट्रेलिया: समुद्र में डूबे पंजाब के दो युवक, दोनों थे मां-बाप के इकलौते बेटे; शव लाने के लिए मांगी मदद",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "ऑस्ट्रेलिया: समुद्र में डूबे पंजाब के दो युवक, दोनों थे मां-बाप के इकलौते बेटे; शव लाने के लिए मांगी मदद",
+          "canonical_url": "https://www.amarujala.com/world/two-punjab-youth-drown-australia-beaches-friends-launch-fundraising-2026-12-27",
+          "published_at": "2026-12-27T03:15:59Z",
+          "focus_summary": "ऑस्ट्रेलिया में समुद्र में डूबने से पंजाब के दो युवकों की मौत और उनके शव भारत लाने के लिए मदद मांगे जाने की खबर।",
+          "unique_detail": "दोनों युवक अपने माता-पिता के इकलौते बेटे थे।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:31:01.255023Z"
+    },
+    {
+      "event_id": "evt_76a7340b29",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "पश्चिम बंगाल में भारत और पाकिस्तान के राष्ट्रीय ध्वज एक साथ लहराने पर कलाकार गिरफ्तार",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "पश्चिम बंगाल",
+        "राष्ट्रीय ध्वज",
+        "भारतीय कलाकार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पश्चिम बंगाल में एक कार्यक्रम के दौरान भारत और पाकिस्तान के राष्ट्रीय ध्वज एक साथ लहराए जाने के मामले में एक कलाकार को गिरफ्तार किया गया है।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "पश्चिम बंगाल: भारत-पाकिस्तान के राष्ट्रीय ध्वज कार्यक्रम में एक साथ लहराने पर कलाकार गिरफ्तार, क्या थी मंशा?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "पश्चिम बंगाल: भारत-पाकिस्तान के राष्ट्रीय ध्वज कार्यक्रम में एक साथ लहराने पर कलाकार गिरफ्तार, क्या थी मंशा?",
+          "canonical_url": "https://www.amarujala.com/india-news/artist-arrested-for-dancing-with-indian-pakistani-flags-at-school-event-in-bengal-s-malda-2026-12-27",
+          "published_at": "2026-12-27T06:15:40Z",
+          "focus_summary": "पश्चिम बंगाल में भारत और पाकिस्तान के झंडे एक साथ फहराए जाने के बाद कलाकार की गिरफ्तारी की घटना।",
+          "unique_detail": "कलाकार द्वारा कार्यक्रम में दोनों देशों के राष्ट्रीय ध्वज एक साथ लहराए गए थे।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:59.514947Z"
+    },
+    {
+      "event_id": "evt_ab7c7b5299",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका और क्यूबा के बीच बढ़ते तनाव को कम करने के लिए कैरेबियाई देशों के संगठन कैरिकॉम ने मध्यस्थता की पेशकश की है।",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "क्यूबा",
+        "कैरिकॉम",
+        "कैरेबियाई देश"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका और क्यूबा के बीच बढ़ते तनाव के बीच कैरेबियाई देशों का संगठन कैरिकॉम मध्यस्थता करने के लिए आगे आया है।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "अमेरिका-क्यूबा तनाव: मध्यस्थता को आगे आए कैरेबियाई देश, जानें क्या है कैरिकॉम और संगठन ने क्या रखी पेशकश.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "अमेरिका-क्यूबा तनाव: मध्यस्थता को आगे आए कैरेबियाई देश, जानें क्या है कैरिकॉम और संगठन ने क्या रखी पेशकश",
+          "canonical_url": "https://www.amarujala.com/world/a-group-of-caribbean-nations-offers-to-mediate-as-tensions-between-us-cuba-escalate-news-in-hindi-2026-12-28",
+          "published_at": "2026-12-28T06:30:51Z",
+          "focus_summary": "अमेरिका और क्यूबा के बीच बढ़ते तनाव के संदर्भ में कैरिकॉम संगठन द्वारा मध्यस्थता की पेशकश।",
+          "unique_detail": "कैरिकॉम संगठन ने तनाव को कम करने के लिए मध्यस्थता करने का प्रस्ताव रखा है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:57.454508Z"
+    },
+    {
+      "event_id": "evt_05396b0365",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "वर्ष 2026 में सोशल मीडिया और इंटरनेट पर वायरल हुए प्रमुख मीम, जुमले और नारे",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कॉकरोच जनता पार्टी",
+        "सलमान ख़ान",
+        "पाकिस्तानी ड्रामा",
+        "वैभव सूर्यवंशी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "वर्ष 2026 में भारत में कॉकरोच जनता पार्टी के प्रदर्शन, सलमान ख़ान के जुमले, पाकिस्तानी ड्रामे और वैभव सूर्यवंशी की बल्लेबाज़ी इंटरनेट पर चर्चा का विषय रहे।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "'कॉकरोच' से लेकर 'इट्स डन ब्रो' तक, 2026 में भारत की ज़बान पर चढ़े ये मीम, जुमले और नारे.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "'कॉकरोच' से लेकर 'इट्स डन ब्रो' तक, 2026 में भारत की ज़बान पर चढ़े ये मीम, जुमले और नारे",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cv1jj0e9yxzko?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T10:42:11Z",
+          "focus_summary": "वर्ष 2026 के दौरान भारत में वायरल हुए मीम, जुमले, नारे और इंटरनेट पर चर्चित विषयों का सिंहावलोकन।",
+          "unique_detail": "कॉकरोच जनता पार्टी के प्रदर्शन और सलमान ख़ान के 'इट्स डन, ब्रो' जैसे जुमले इस साल खास तौर पर वायरल हुए।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:54.792440Z"
+    },
+    {
+      "event_id": "evt_96bdc5b148",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "tennis",
+      "headline": "पेरिस ओलंपिक स्वर्ण पदक विजेता टेनिस खिलाड़ी जॉन पीयर्स ऑस्ट्रेलियाई ओपन के बाद लेंगे संन्यास",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "जॉन पीयर्स",
+        "ऑस्ट्रेलियाई ओपन",
+        "पेरिस ओलंपिक",
+        "ग्रैंड स्लैम"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पेरिस ओलंपिक के युगल स्वर्ण पदक विजेता और 38 वर्षीय टेनिस खिलाड़ी जॉन पीयर्स साल के पहले ग्रैंडस्लैम यानी ऑस्ट्रेलियाई ओपन के बाद संन्यास की घोषणा करेंगे।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "पेरिस ओलंपिक के युगल स्वर्ण पदक विजेता जॉन पीयर्स ऑस्ट्रेलियाई ओपन के बाद संन्यास लेंगे।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ऑस्ट्रेलियाई ओपन: साल के पहले ग्रैंडस्लैम के बाद टेनिस को अलविदा कहेगा यह स्टार, ओलंपिक में जीत चुके हैं गोल्ड",
+          "canonical_url": "https://www.amarujala.com/sports/tennis/olympic-gold-medalist-john-peers-to-retire-after-australian-open-2026-12-24",
+          "published_at": "2026-12-23T20:05:06Z",
+          "focus_summary": "टेनिस खिलाड़ी जॉन पीयर्स के ऑस्ट्रेलियाई ओपन के बाद संन्यास लेने की घोषणा",
+          "unique_detail": "उन्होंने अपने करियर में चार ग्रैंड स्लैम युगल खिताब जीते हैं और वह लगातार तीसरी बार ऑस्ट्रेलियाई ओपन मिश्रित युगल का खिताब जीतकर विदाई लेना चाहते हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:49.734835Z"
+    },
+    {
+      "event_id": "evt_b9bec15995",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "जियो vs एयरटेल vs वीआई: 2जीबी डेली डेटा और अनलिमिटेड 5जी में किसका प्लान सबसे बेस्ट, पढ़ें पूरी तुलना",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "वीआई",
+        "अनलिमिटेड",
+        "प्लान",
+        "जियो",
+        "एयरटेल",
+        "जीबी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "jio airtel vi 2gb daily data unlimited 5g prepaid plans comparison benefits",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "जियो vs एयरटेल vs वीआई: 2जीबी डेली डेटा और अनलिमिटेड 5जी में किसका प्लान सबसे बेस्ट, पढ़ें पूरी तुलना. jio airtel vi 2gb daily data unlimited 5g prepaid plans comparison benefits",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "जियो vs एयरटेल vs वीआई: 2जीबी डेली डेटा और अनलिमिटेड 5जी में किसका प्लान सबसे बेस्ट, पढ़ें पूरी तुलना",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/jio-airtel-vi-2gb-daily-data-unlimited-5g-prepaid-plans-comparison-benefits-2026-12-27",
+          "published_at": "2026-12-27T03:57:17Z",
+          "focus_summary": "jio airtel vi 2gb daily data unlimited 5g prepaid plans comparison benefits",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:45.744969Z"
+    },
+    {
+      "event_id": "evt_c45ab4a63f",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "कश्मीर में भारी बर्फबारी के बीच रेलवे ने यात्रियों की सुविधा के लिए चलाई पांच स्पेशल ट्रेनें",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कश्मीर",
+        "उत्तर रेलवे",
+        "जम्मू-श्रीनगर राष्ट्रीय राजमार्ग",
+        "भारी बर्फबारी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कश्मीर में भारी बर्फबारी, हाईवे बंद होने और उड़ानें रद्द होने के बाद उत्तर रेलवे ने यात्रियों की राहत के लिए पांच स्पेशल ट्रेनें चलाई हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "कश्मीर: हाईवे बंद, उड़ानें रद्द, भारी बर्फबारी के बीच लोगों के लिए रेलवे का बड़ा कदम; चलाई पांच स्पेशल ट्रेन.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "कश्मीर: हाईवे बंद, उड़ानें रद्द, भारी बर्फबारी के बीच लोगों के लिए रेलवे का बड़ा कदम; चलाई पांच स्पेशल ट्रेन",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/delhi-ncr/kashmir-snowfall-railways-five-special-trains-srinagar-katra-delhi-2026-12-27",
+          "published_at": "2026-12-27T03:34:05Z",
+          "focus_summary": "खराब मौसम और बर्फबारी के कारण यातायात बाधित होने पर उत्तर रेलवे द्वारा स्पेशल ट्रेनें चलाने की जानकारी।",
+          "unique_detail": "उत्तर रेलवे ने यात्रियों को राहत देने के लिए पांच स्पेशल ट्रेनें चलाई हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:41.953287Z"
+    },
+    {
+      "event_id": "evt_19528e45ba",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "सलमान खान के जन्मदिन पर गैलेक्सी अपार्टमेंट के बाहर उमड़े प्रशंसक, भाईजान ने बालकनी से किया अभिवादन",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सलमान खान",
+        "गैलेक्सी अपार्टमेंट",
+        "मुंबई",
+        "जन्मदिन उत्सव"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अभिनेता सलमान खान के जन्मदिन के अवसर पर उनके मुंबई स्थित घर गैलेक्सी अपार्टमेंट के बाहर प्रशंसकों की भारी भीड़ जमा हुई और अभिनेता ने बालकनी से सभी का अभिवादन किया।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "सलमान खान का जन्मदिन: भाईजान ने गैलेक्सी अपार्टमेंट की बालकनी से किया फैंस का अभिवादन, वीडियो वायरल.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "सलमान खान का जन्मदिन: भाईजान ने गैलेक्सी अपार्टमेंट की बालकनी से किया फैंस का अभिवादन, वीडियो वायरल",
+          "canonical_url": "https://www.amarujala.com/entertainment/salman-khan-61st-birthday-superstar-greets-fans-from-galaxy-apartments-balcony-video-viral-2026-12-27",
+          "published_at": "2026-12-27T02:34:26Z",
+          "focus_summary": "सलमान खान के जन्मदिन पर उनके घर के बाहर फैंस की भीड़ जुटने और उनके बालकनी से अभिवादन करने की खबर।",
+          "unique_detail": "यह घटना उनके मुंबई स्थित गैलेक्सी अपार्टमेंट के बाहर 27 दिसंबर को घटी।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:38.271680Z"
+    },
+    {
+      "event_id": "evt_eaefb480bb",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "बांग्लादेश में शेख हसीना की वापसी को लेकर बढ़ी बयानबाजी, नाहिद इस्लाम ने दी चुनौती",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "शेख़ हसीना",
+        "नाहिद इस्लाम",
+        "बांग्लादेश",
+        "भारत"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बांग्लादेश के छात्र नेता नाहिद इस्लाम ने शेख़ हसीना को चुनौती देते हुए कहा है कि अगर उनमें हिम्मत है तो वे बांग्लादेश लौटकर दिखाएं।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "'हिम्मत है तो बांग्लादेश लौटकर दिखाएं'",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "शेख़ हसीना को नाहिद इस्लाम की चुनौती, 'हिम्मत है तो बांग्लादेश लौटकर दिखाएं', भारत को दी ये धमकी",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cwp8822endjlo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-27T12:39:19Z",
+          "focus_summary": "शेख़ हसीना की बांग्लादेश वापसी को लेकर नाहिद इस्लाम की चुनौती और भारत को दी गई धमकी।",
+          "unique_detail": "बांग्लादेश ने भारत से मांग की है कि शेख़ हसीना को वहां खुलकर आने-जाने की अनुमति न दी जाए।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:33.883200Z"
+    },
+    {
+      "event_id": "evt_59f0ac66b6",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "भारतीय खेलों के प्रशासन में बड़े बदलाव: गगन नारंग, आरपी सिंह और प्रफुल्ल पटेल बने नए अध्यक्ष",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारतीय खेल",
+        "गगन नारंग",
+        "भारतीय ओलंपिक संघ",
+        "हॉकी इंडिया",
+        "प्रफुल्ल पटेल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "वर्ष 2026 में भारतीय खेलों के प्रशासन में बड़े बदलाव देखने को मिले हैं, जिसके तहत कई प्रमुख खेल निकायों को नए अध्यक्ष मिले हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "भारतीय खेलों के प्रशासन में 2026 में बड़े बदलाव हुए।",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "गगन नारंग को भारतीय ओलंपिक संघ का, आरपी सिंह को हॉकी इंडिया का और प्रफुल्ल पटेल को एआईएफएफ का नया अध्यक्ष चुना गया है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "गगन नारंग भारतीय ओलंपिक संघ, आरपी सिंह हॉकी इंडिया और प्रफुल्ल पटेल एआईएफएफ के नए अध्यक्ष बने।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ईयर एंडर 2026: गगन नारंग, आरपी सिंह और प्रफुल्ल पटेल के हाथों में भारतीय खेलों की कमान, क्या बदलेगी तस्वीर?",
+          "canonical_url": "https://www.amarujala.com/sports/year-ender-2026-gagan-narang-rp-singh-and-praful-patel-take-charge-of-india-s-top-sporting-bodies-2026-12-24",
+          "published_at": "2026-12-23T22:18:12Z",
+          "focus_summary": "वर्ष 2026 में भारतीय खेल प्रशासन में हुए प्रमुख बदलावों और नए अध्यक्षों की नियुक्ति की जानकारी।",
+          "unique_detail": "गगन नारंग भारतीय ओलंपिक संघ, आरपी सिंह हॉकी इंडिया और प्रफुल्ल पटेल एआईएफएफ के नए अध्यक्ष बने हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:31.006157Z"
+    },
+    {
+      "event_id": "evt_8de5ff119e",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "भारतीय कुश्ती के लिए ऐतिहासिक रहा वर्ष 2026, मनीषा और विनेश फोगाट सहित कई पहलवान रहे सुर्खियों में",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारतीय कुश्ती",
+        "विनेश फोगाट",
+        "मनीषा",
+        "सुजीत"
+      ],
+      "consensus_brief": [
+        {
+          "text": "वर्ष 2026 भारतीय कुश्ती के लिए ऐतिहासिक रहा, जिसमें मनीषा और सुजीत से लेकर विनेश तक के पहलवान सुर्खियों में रहे।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "भारतीय कुश्ती के लिए ऐतिहासिक रहा यह साल, मनीषा-सुजीत से विनेश तक क्या-क्या रहा सुर्खियों में?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ईयर एंडर 2026: भारतीय कुश्ती के लिए ऐतिहासिक रहा यह साल, मनीषा-सुजीत से विनेश तक क्या-क्या रहा सुर्खियों में?",
+          "canonical_url": "https://www.amarujala.com/sports/indian-wrestling-2026-year-ender-manisha-bhanwala-sujeet-kalkal-vinesh-phogat-wfi-2026-12-25",
+          "published_at": "2026-12-24T23:43:18Z",
+          "focus_summary": "वर्ष 2026 में भारतीय कुश्ती के ऐतिहासिक सफर और प्रमुख पहलवानों की सफलताओं का सारांश।",
+          "unique_detail": "मनीषा, सुजीत और विनेश का विशेष तौर पर सुर्खियों में रहना।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:26.628399Z"
+    },
+    {
+      "event_id": "evt_b4e22da9cc",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "बांग्लादेश: शेख हसीना की वापसी से पहले बढ़ा तनाव, पुलिस अफसर की गोली मारकर हत्या; निकाले गए जुलूस; जानें हालात",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "अमेरिका",
+        "बांग्लादेश",
+        "भू-राजनीति",
+        "शेख",
+        "हसीना"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बांग्लादेश: शेख हसीना की वापसी से पहले बढ़ा तनाव, पुलिस अफसर की गोली मारकर हत्या; निकाले गए जुलूस; जानें हालात",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "बांग्लादेश: शेख हसीना की वापसी से पहले बढ़ा तनाव, पुलिस अफसर की गोली मारकर हत्या; निकाले गए जुलूस; जानें हालात. बांग्लादेश: शेख हसीना की वापसी से पहले बढ़ा तनाव, पुलिस अफसर की गोली मारकर हत्या; निकाले गए जुलूस; जानें हाल",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "बांग्लादेश: शेख हसीना की वापसी से पहले बढ़ा तनाव, पुलिस अफसर की गोली मारकर हत्या; निकाले गए जुलूस; जानें हालात",
+          "canonical_url": "https://www.amarujala.com/world/bangladesh-tensions-rise-ahead-of-sheikh-hasina-return-police-officer-shot-dead-protests-held-know-situation-2026-12-27",
+          "published_at": "2026-12-27T03:54:18Z",
+          "focus_summary": "बांग्लादेश: शेख हसीना की वापसी से पहले बढ़ा तनाव, पुलिस अफसर की गोली मारकर हत्या; निकाले गए जुलूस; जानें हालात",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:23.339610Z"
+    },
+    {
+      "event_id": "evt_1e4c6d7ab6",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "मन की बात: टी20 विश्वकप में जीत से 100 ग्रैंडमास्टर्स तक, साल 2026 की खेल उपलब्धियों पर क्या बोले पीएम मोदी?",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "खेल",
+        "पीएम",
+        "मोदी",
+        "विश्वकप",
+        "जीत"
+      ],
+      "consensus_brief": [
+        {
+          "text": "'मन की बात' के 141वें एपिसोड में प्रधानमंत्री नरेंद्र मोदी ने साल 2026 में भारतीय खेलों की ऐतिहासिक छलांग को याद किया।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "मन की बात: टी20 विश्वकप में जीत से 100 ग्रैंडमास्टर्स तक, साल 2026 की खेल उपलब्धियों पर क्या बोले पीएम मोदी?. 'मन की बात' के 141वें एपिसोड में प्रधानमंत्री नरेंद्र मोदी ने साल 2026 में भारतीय खेलों की ऐतिहासिक छलांग को य",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "BharatVerse App PM Modi Mann Ki Baat Features Quiz Games Download India Culture History",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "मन की बात: भारतवर्ष एप क्या है, जिसका पीएम मोदी ने किया जिक्र? खेल-खेल में जान सकते हैं देश के बारे में सबकुछ. BharatVerse App PM Modi Mann Ki Baat Features Quiz Games Download India Culture History",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "मन की बात: टी20 विश्वकप में जीत से 100 ग्रैंडमास्टर्स तक, साल 2026 की खेल उपलब्धियों पर क्या बोले पीएम मोदी?",
+          "canonical_url": "https://www.amarujala.com/sports/mann-ki-baat-141st-episode-pm-modi-hails-india-2026-sports-milestones-from-world-cup-win-to-100-grandmasters-2026-12-27",
+          "published_at": "2026-12-27T06:09:22Z",
+          "focus_summary": "'मन की बात' के 141वें एपिसोड में प्रधानमंत्री नरेंद्र मोदी ने साल 2026 में भारतीय खेलों की ऐतिहासिक छलांग को याद किया।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "मन की बात: भारतवर्ष एप क्या है, जिसका पीएम मोदी ने किया जिक्र? खेल-खेल में जान सकते हैं देश के बारे में सबकुछ",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/bharatverse-app-pm-modi-mann-ki-baat-features-quiz-games-download-india-culture-history-2026-12-27",
+          "published_at": "2026-12-27T07:16:18Z",
+          "focus_summary": "BharatVerse App PM Modi Mann Ki Baat Features Quiz Games Download India Culture History",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:23.269433Z"
+    },
+    {
+      "event_id": "evt_52bf317bdc",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "cricket",
+      "headline": "भारतीय क्रिकेटर मोहम्मद शमी ने राष्ट्रीय लोक दल पार्टी की सदस्यता ग्रहण की और राष्ट्रीय महासचिव बनाए गए",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मोहम्मद शमी",
+        "राष्ट्रीय लोक दल",
+        "जयंत चौधरी",
+        "अमरोहा विधानसभा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "क्रिकेटर मोहम्मद शमी ने राष्ट्रीय लोक दल (रालोद) पार्टी जॉइन कर ली है और पार्टी ने उन्हें राष्ट्रीय महासचिव नियुक्त किया है।",
+          "supporting_source_ids": [
+            "dainik_bhaskar_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "dainik_bhaskar_hi",
+              "verbatim_quote": "क्रिकेटर मोहम्मद शमी ने रविवार को रालोद जॉइन कर ली है। जॉइनिंग के 4 घंटे बाद ही उन्हें पार्टी का राष्ट्रीय महासचिव बना दिया गया।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "पीएम मोदी के साथ मंच पर क्यों नज़र आए मोहम्मद शमी?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cv5yy52jw3lzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T08:18:10Z",
+          "focus_summary": "पीएम मोदी और मोहम्मद शमी की मुलाकात के बाद शमी के आरएलडी में शामिल होने की अटकलों और राजनीतिक बयानबाजी का जिक्र किया गया है।",
+          "unique_detail": "उत्तर प्रदेश विधानसभा चुनावों से पहले पीएम मोदी के साथ मंच पर शमी के नजर आने और राजनीतिक अटकलों पर आधारित है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "dainik_bhaskar_hi",
+          "source_name": "Dainik Bhaskar",
+          "language": "hi",
+          "article_title": "क्रिकेटर शमी RLD में शामिल,4 घंटे बाद राष्ट्रीय महासचिव बने:जयंत ने पार्टी के सिंबल वाली गेंद सौंपी; अमरोहा विधानसभा से लड़ सकते हैं चुनाव",
+          "canonical_url": "https://www.bhaskar.com/local/uttar-pradesh/amroha/news/jayant-chaudhary-visit-amroha-mohammad-shami-rld-join-update-140112904.html",
+          "published_at": "2026-12-27T04:41:43Z",
+          "focus_summary": "मोहम्मद शमी के औपचारिक रूप से रालोद जॉइन करने, चार घंटे के भीतर राष्ट्रीय महासचिव बनने और जयंत चौधरी के साथ उनके गांव में जन्मदिन मनाने की पूरी खबर दी गई है।",
+          "unique_detail": "जयंत चौधरी द्वारा शमी को पार्टी सिंबल वाली गेंद भेंट करने, अमरोहा से चुनाव लड़ने की संभावना और पार्टी में कुल राष्ट्रीय महासचिवों के पदों का विवरण।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-27T20:30:22.402225Z"
     },
     {
       "event_id": "evt_4cc82d6bea",
@@ -3084,416 +4709,6 @@
       "updated_at": "2026-12-27T17:49:32.648188Z"
     },
     {
-      "event_id": "evt_6718efa5d1",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "नथिंग फोन 4सी: मीडियाटेक चिपसेट और 120Hz एमोलेड डिस्प्ले के साथ आएगा नथिंग का नया फोन, देखें डिटेल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "नथिंग",
-        "फोन",
-        "मीडियाटेक",
-        "चिपसेट",
-        "एमोलेड",
-        "डिस्प्ले"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Nothing Phone 4c Launch India December 28 Price Features Specifications",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "नथिंग फोन 4सी: मीडियाटेक चिपसेट और 120Hz एमोलेड डिस्प्ले के साथ आएगा नथिंग का नया फोन, देखें डिटेल. Nothing Phone 4c Launch India December 28 Price Features Specifications",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "नथिंग फोन 4सी: मीडियाटेक चिपसेट और 120Hz एमोलेड डिस्प्ले के साथ आएगा नथिंग का नया फोन, देखें डिटेल",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/nothing-phone-4c-launch-india-december-28-price-features-specifications-2026-12-27",
-          "published_at": "2026-12-27T05:48:19Z",
-          "focus_summary": "Nothing Phone 4c Launch India December 28 Price Features Specifications",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:32.561439Z"
-    },
-    {
-      "event_id": "evt_93e37a396f",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "ईयर एंड सेल 2026: आईफोन से लेकर गूगल पिक्सल तक पर मिल रही बंपर छूट, 13,500 रुपये तक की बचत का मौका, जानें ऑफर",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ईयर",
-        "सेल",
-        "आईफोन",
-        "लेकर",
-        "गूगल",
-        "पिक्सल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Year End Sale 2026 Apple iPhone Google Pixel Smartphones coupon Discounts Bank Offers Prices",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "ईयर एंड सेल 2026: आईफोन से लेकर गूगल पिक्सल तक पर मिल रही बंपर छूट, 13,500 रुपये तक की बचत का मौका, जानें ऑफर. Year End Sale 2026 Apple iPhone Google Pixel Smartphones coupon Discounts Bank Offers Prices",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "ईयर एंड सेल 2026: आईफोन से लेकर गूगल पिक्सल तक पर मिल रही बंपर छूट, 13,500 रुपये तक की बचत का मौका, जानें ऑफर",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/year-end-sale-2026-apple-iphone-google-pixel-smartphones-coupon-discounts-bank-offers-prices-2026-12-27",
-          "published_at": "2026-12-26T20:32:54Z",
-          "focus_summary": "Year End Sale 2026 Apple iPhone Google Pixel Smartphones coupon Discounts Bank Offers Prices",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:32.486165Z"
-    },
-    {
-      "event_id": "evt_9b535d6961",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "कंपनियां एआई का इस्तेमाल तो बढ़ा रही हैं लेकिन कर्मचारियों को ट्रेनिंग देने में पीछे हैं",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कृत्रिम बुद्धिमत्ता",
-        "कर्मचारी प्रशिक्षण",
-        "वर्कफोर्स रिपोर्ट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "रिपोर्ट के अनुसार कंपनियां एआई का इस्तेमाल बढ़ा रही हैं परंतु कर्मचारियों को ट्रेनिंग देने में पीछे चल रही हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "रिपोर्ट: एआई का इस्तेमाल बढ़ा रहीं कंपनियां, लेकिन कर्मचारियों को ट्रेनिंग देने में पीछे, क्या है रुकावट?.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "रिपोर्ट: एआई का इस्तेमाल बढ़ा रहीं कंपनियां, लेकिन कर्मचारियों को ट्रेनिंग देने में पीछे, क्या है रुकावट?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/workforce-report-2026-ai-adoption-companies-employee-upskilling-training-skills-gap-jobs-future-2026-12-27",
-          "published_at": "2026-12-26T21:16:59Z",
-          "focus_summary": "कंपनियों द्वारा एआई अपनाने और कर्मचारियों की ट्रेनिंग में आ रही रुकावटों का विश्लेषण।",
-          "unique_detail": "वर्कफोर्स रिपोर्ट 2026 के हवाले से एआई एडॉप्शन और स्किल्स गैप पर प्रकाश डाला गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:31.600276Z"
-    },
-    {
-      "event_id": "evt_397adb8c18",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "2027 में इंसानों से आगे निकल सकता है एआई: क्या तकनीक पर से खत्म हो जाएगा हमारा कंट्रोल? वैज्ञानिक ने चेताया",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "विज्ञान और तकनीक",
-        "इंसानों",
-        "आगे",
-        "निकल",
-        "एआई",
-        "तकनीक"
-      ],
-      "consensus_brief": [
-        {
-          "text": "elon musk ai warning 2027 digital superintelligence max tegmark control risk",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "2027 में इंसानों से आगे निकल सकता है एआई: क्या तकनीक पर से खत्म हो जाएगा हमारा कंट्रोल? वैज्ञानिक ने चेताया. elon musk ai warning 2027 digital superintelligence max tegmark control risk",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "2027 में इंसानों से आगे निकल सकता है एआई: क्या तकनीक पर से खत्म हो जाएगा हमारा कंट्रोल? वैज्ञानिक ने चेताया",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/elon-musk-s-warning-ai-could-surpass-humans-in-2027-will-it-slip-out-of-our-control-2026-12-27",
-          "published_at": "2026-12-26T21:47:17Z",
-          "focus_summary": "elon musk ai warning 2027 digital superintelligence max tegmark control risk",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:29.434586Z"
-    },
-    {
-      "event_id": "evt_c40bcd9eb7",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "डिजिटल अरेस्ट, साइबर ठगी में 55,000 करोड़ रुपये का नुकसान: 66 लाख शिकायतें दर्ज; बुजुर्ग हुए सबसे ज्यादा शिकार",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "डिजिटल",
-        "अरेस्ट",
-        "साइबर",
-        "ठगी",
-        "करोड़",
-        "रुपये"
-      ],
-      "consensus_brief": [
-        {
-          "text": "Digital Arrest Cyber Fraud Deepfake Online Safety 66 Lakh Complaints 55000 Crore Loss Cyber Crime Helpline 1930",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "डिजिटल अरेस्ट, साइबर ठगी में 55,000 करोड़ रुपये का नुकसान: 66 लाख शिकायतें दर्ज; बुजुर्ग हुए सबसे ज्यादा शिकार. Digital Arrest Cyber Fraud Deepfake Online Safety 66 Lakh Complaints 55000 Crore Loss Cyber Crime Helpline 1",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "डिजिटल अरेस्ट, साइबर ठगी में 55,000 करोड़ रुपये का नुकसान: 66 लाख शिकायतें दर्ज; बुजुर्ग हुए सबसे ज्यादा शिकार",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/digital-arrest-cyber-fraud-deepfake-online-safety-66-lakh-complaints-55000-crore-loss-cyber-crime-helpline-193-2026-12-27",
-          "published_at": "2026-12-26T22:40:39Z",
-          "focus_summary": "Digital Arrest Cyber Fraud Deepfake Online Safety 66 Lakh Complaints 55000 Crore Loss Cyber Crime Helpline 1930",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:29.346998Z"
-    },
-    {
-      "event_id": "evt_5cab68825b",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "बीएसएनएल ने पेश किया संतानवे रुपये वाला शानदार रिचार्ज प्लान, इन ग्राहकों को मिलेगा सीधा फायदा",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बीएसएनएल",
-        "रिचार्ज प्लान",
-        "अमर उजाला"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बीएसएनएल की ओर से 97 रुपये का एक शानदार प्लान पेश किया गया है, जिसका फायदा चुनिंदा ग्राहकों को मिलेगा।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "BSNL का धमाका, 97 वाला शानदार प्लान, इन ग्राहकों को मिलेगा फायदा",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "BSNL का धमाका, 97 वाला शानदार प्लान, इन ग्राहकों को मिलेगा फायदा",
-          "canonical_url": "https://www.amarujala.com/video/technology/bsnl-s-big-move-an-excellent-97-plan-here-s-who-stands-to-benefit-2026-12-27",
-          "published_at": "2026-12-26T23:27:18Z",
-          "focus_summary": "बीएसएनएल द्वारा 97 रुपये के नए प्लान की घोषणा की गई है जो ग्राहकों के लिए फायदेमंद है।",
-          "unique_detail": "प्लान की कीमत 97 रुपये बताई गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:28.463162Z"
-    },
-    {
-      "event_id": "evt_f4f7cc381a",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "सोना महापात्रा: अभिनेत्री ने साधा नसीरुद्दीन शाह पर निशाना? बोलीं- शोहरत समझदारी का सबूत नहीं",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "सोना",
-        "महापात्रा",
-        "अभिनेत्री",
-        "साधा",
-        "नसीरुद्दीन",
-        "शाह"
-      ],
-      "consensus_brief": [
-        {
-          "text": "नसीरुद्दीन शाह के 'धुरंधर' बयान पर सोना महापात्रा ने प्रतिक्रिया दी है। हालांकि, उन्होंने अपने पोस्ट में सीधे तौर पर अभिनेता का नाम नहीं लिया है। सोना महापात्रा ने लिखा कि आखिर कब से सेलिब्रिटी होना बुद्धिमानी की पहचान बन गया?",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "सोना महापात्रा: अभिनेत्री ने साधा नसीरुद्दीन शाह पर निशाना? बोलीं- शोहरत समझदारी का सबूत नहीं. नसीरुद्दीन शाह के 'धुरंधर' बयान पर सोना महापात्रा ने प्रतिक्रिया दी है। हालांकि, उन्होंने अपने पोस्ट में सीधे तौर पर अभिनेता",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "सोना महापात्रा: अभिनेत्री ने साधा नसीरुद्दीन शाह पर निशाना? बोलीं- शोहरत समझदारी का सबूत नहीं",
-          "canonical_url": "https://www.amarujala.com/entertainment/sona-mohapatra-naseeruddin-shah-dhurandhar-statement-says-when-did-celebrity-become-qualification-for-wisdom-2026-12-27",
-          "published_at": "2026-12-26T22:17:24Z",
-          "focus_summary": "नसीरुद्दीन शाह के 'धुरंधर' बयान पर सोना महापात्रा ने प्रतिक्रिया दी है। हालांकि, उन्होंने अपने पोस्ट में सीधे तौर पर अभिनेता का नाम नहीं लिया है। सोना महापात्रा ने लिखा कि आखिर कब से सेलिब्रिटी होना बुद्धिमानी की पहचान बन गया?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:27.587606Z"
-    },
-    {
-      "event_id": "evt_9358a9896b",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "अरबाज खान: अभिनेता ने क्यों ठुकराई थी अक्षय कुमार की 'खिलाड़ी'? सड़क पर साइन की थी डेब्यू फिल्म 'दरार'",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अरबाज",
-        "खान",
-        "अभिनेता",
-        "ठुकराई",
-        "अक्षय",
-        "कुमार"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अभिनेता अरबाज खान की डेब्यू फिल्म 'दरार' 1996 में रिलीज हुई थी। इस उन्होंने विक्रम का किरदार निभाया था, जो बेहद ही जुनूनी पति था। फिल्म में अभिनेता के साथ जूही चावला नजर आई थीं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "अरबाज खान: अभिनेता ने क्यों ठुकराई थी अक्षय कुमार की 'खिलाड़ी'? सड़क पर साइन की थी डेब्यू फिल्म 'दरार'. अभिनेता अरबाज खान की डेब्यू फिल्म 'दरार' 1996 में रिलीज हुई थी। इस उन्होंने विक्रम का किरदार निभाया था, जो बेहद ही ज",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "अरबाज खान: अभिनेता ने क्यों ठुकराई थी अक्षय कुमार की 'खिलाड़ी'? सड़क पर साइन की थी डेब्यू फिल्म 'दरार'",
-          "canonical_url": "https://www.amarujala.com/entertainment/arbaaz-khan-rejected-akshay-kumar-movie-khiladi-as-his-debut-signed-daraar-on-road-2026-12-27",
-          "published_at": "2026-12-26T23:04:33Z",
-          "focus_summary": "अभिनेता अरबाज खान की डेब्यू फिल्म 'दरार' 1996 में रिलीज हुई थी। इस उन्होंने विक्रम का किरदार निभाया था, जो बेहद ही जुनूनी पति था। फिल्म में अभिनेता के साथ जूही चावला नजर आई थीं।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:27.506652Z"
-    },
-    {
       "event_id": "evt_3c30c578be",
       "language": "hi",
       "section": "entertainment",
@@ -3544,69 +4759,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-27T17:49:27.417577Z"
-    },
-    {
-      "event_id": "evt_cfdb0f2c6d",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "शाहरुख खान की फिल्म 'किंग' ने बॉक्स ऑफिस पर चार दिनों में 100 करोड़ का आंकड़ा पार किया",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "शाहरुख खान",
-        "किंग",
-        "बॉक्स ऑफिस",
-        "वर्ल्डवाइड कलेक्शन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "शाहरुख खान की फिल्म 'किंग' की रिलीज को रविवार को चार दिन पूरे हो चुके हैं और यह फिल्म 100 करोड़ क्लब में शामिल हो गई है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "फिल्म 'किंग' की रिलीज को आज रविवार को चार दिन पूरे हो चुके हैं। यह फिल्म 100 करोड़ क्लब में एंट्री ले चुकी ही।",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "फिल्म का वर्ल्डवाइड कलेक्शन 250 करोड़ रुपये के पार पहुंच गया है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "वर्ल्डवाइड कलेक्शन 250 करोड़ पार हो गया है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "'किंग' का कलेक्शन: विवाद के बीच बॉक्स ऑफिस पर शाहरुख खान की फिल्म का कैसा हाल? रविवार की छुट्टी में इतने कमाए",
-          "canonical_url": "https://www.amarujala.com/entertainment/king-day-4-box-office-collection-shah-rukh-khan-suhana-deepika-padukone-abhishek-bachchan-starrer-on-sunday-2026-12-27",
-          "published_at": "2026-12-27T05:32:29Z",
-          "focus_summary": "शाहरुख खान की फिल्म 'किंग' के चार दिनों के बॉक्स ऑफिस और वर्ल्डवाइड कलेक्शन की जानकारी दी गई है।",
-          "unique_detail": "फिल्म ने रविवार की छुट्टी तक चार दिनों में 100 करोड़ क्लब में एंट्री ली और वर्ल्डवाइड कलेक्शन 250 करोड़ पार कर लिया।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:24.663820Z"
     },
     {
       "event_id": "evt_c3e2f33533",
@@ -3762,185 +4914,6 @@
       "updated_at": "2026-12-27T17:49:22.490282Z"
     },
     {
-      "event_id": "evt_7127faee09",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "कैमरून: रैपर टियाकोला के कॉन्सर्ट में भगदड़, स्टेडियम में कुचलने से नौ महिलाओं की मौत; कैसे हुआ हादसा?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कैमरून",
-        "रैपर",
-        "टियाकोला",
-        "कॉन्सर्ट",
-        "भगदड़",
-        "स्टेडियम"
-      ],
-      "consensus_brief": [
-        {
-          "text": "कैमरून: रैपर टियाकोला के कॉन्सर्ट में भगदड़, स्टेडियम में कुचलकर नौ महिलाओं की मौत; कैसे हुआ हादसा? Yaounde Cameroon Stampede Before French rapper Tiakola's Concert Women Killed in Stadium Accident",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "कैमरून: रैपर टियाकोला के कॉन्सर्ट में भगदड़, स्टेडियम में कुचलने से नौ महिलाओं की मौत; कैसे हुआ हादसा?. कैमरून: रैपर टियाकोला के कॉन्सर्ट में भगदड़, स्टेडियम में कुचलकर नौ महिलाओं की मौत; कैसे हुआ हादसा? Yaounde Cameroon",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "कैमरून: रैपर टियाकोला के कॉन्सर्ट में भगदड़, स्टेडियम में कुचलने से नौ महिलाओं की मौत; कैसे हुआ हादसा?",
-          "canonical_url": "https://www.amarujala.com/world/yaounde-cameroon-stampede-before-french-rapper-tiakola-s-concert-women-killed-in-stadium-accident-2026-12-27",
-          "published_at": "2026-12-27T00:42:00Z",
-          "focus_summary": "कैमरून: रैपर टियाकोला के कॉन्सर्ट में भगदड़, स्टेडियम में कुचलकर नौ महिलाओं की मौत; कैसे हुआ हादसा? Yaounde Cameroon Stampede Before French rapper Tiakola's Concert Women Killed in Stadium Accident",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:21.534150Z"
-    },
-    {
-      "event_id": "evt_810fde1e08",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "ऑस्ट्रेलिया के समुद्र में डूबे पंजाब के दो युवक, परिजनों ने पार्थिव शरीर भारत लाने के लिए लगाई गुहार",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ऑस्ट्रेलिया",
-        "पंजाब",
-        "समुद्र हादसा",
-        "भारतीय युवक"
-      ],
-      "consensus_brief": [
-        {
-          "text": "ऑस्ट्रेलिया के समुद्र में पंजाब के दो युवकों के डूबने से मौत हो गई है, जो अपने माता-पिता के इकलौते बेटे थे।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "ऑस्ट्रेलिया: समुद्र में डूबे पंजाब के दो युवक, दोनों थे मां-बाप के इकलौते बेटे; शव लाने के लिए मांगी मदद",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "मृतकों के शवों को भारत वापस लाने के लिए मदद और फंड जुटाने की गुहार लगाई गई है।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "शव लाने के लिए मांगी मदद",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "ऑस्ट्रेलिया: समुद्र में डूबे पंजाब के दो युवक, दोनों थे मां-बाप के इकलौते बेटे; शव लाने के लिए मांगी मदद",
-          "canonical_url": "https://www.amarujala.com/world/two-punjab-youth-drown-australia-beaches-friends-launch-fundraising-2026-12-27",
-          "published_at": "2026-12-27T03:15:59Z",
-          "focus_summary": "ऑस्ट्रेलिया के समुद्र तट पर पंजाब के दो युवकों की डूबने से मौत की घटना और उनके शव भारत लाने के लिए मदद मांगे जाने की खबर।",
-          "unique_detail": "दोनों मृतक युवक अपने माता-पिता के इकलौते बेटे थे।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:20.655999Z"
-    },
-    {
-      "event_id": "evt_05396b0365",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "वर्ष 2026 में सोशल मीडिया पर वायरल हुए प्रमुख मीम, जुमले और इंटरनेट ट्रेंड्स",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारतीय इंटरनेट",
-        "सोशल मीडिया",
-        "पाकिस्तानी ड्रामा",
-        "वैभव सूर्यवंशी",
-        "सलमान ख़ान"
-      ],
-      "consensus_brief": [
-        {
-          "text": "वर्ष 2026 के दौरान भारत में कई मीम, नारे और जुमले इंटरनेट पर अत्यधिक वायरल रहे, जिनमें कॉकरोच जनता पार्टी के प्रदर्शन से लेकर सलमान ख़ान का कथन शामिल है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "'कॉकरोच' से लेकर 'इट्स डन ब्रो' तक, 2026 में भारत की ज़बान पर चढ़े ये मीम, जुमले और नारे.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "इंटरनेट पर पाकिस्तानी ड्रामों और वैभव सूर्यवंशी की बल्लेबाज़ी ने भी इस वर्ष काफी चर्चा बटोरी है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "पाकिस्तानी ड्रामों और वैभव सूर्यवंशी की बल्लेबाज़ी ने इस साल इंटरनेट पर इतनी चर्चा क्यों बटोरी?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "'कॉकरोच' से लेकर 'इट्स डन ब्रो' तक, 2026 में भारत की ज़बान पर चढ़े ये मीम, जुमले और नारे",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cv1jj0e9yxzko?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T10:42:11Z",
-          "focus_summary": "वर्ष 2026 में भारत में वायरल हुए मीम, जुमले, पाकिस्तानी ड्रामों और वैभव सूर्यवंशी की बल्लेबाज़ी की इंटरनेट पर चर्चा का विवरण।",
-          "unique_detail": "कॉकरोच जनता पार्टी के प्रदर्शनों और सलमान ख़ान के 'इट्स डन, ब्रो' को वर्ष 2026 के प्रमुख वायरल ट्रेंड्स में शामिल किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:18.700962Z"
-    },
-    {
       "event_id": "evt_5a1cb11489",
       "language": "hi",
       "section": "international",
@@ -4008,205 +4981,6 @@
       "updated_at": "2026-12-27T17:49:16.397681Z"
     },
     {
-      "event_id": "evt_8eb81d9cf3",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "वाराणसी में प्रधानमंत्री नरेंद्र मोदी ने संसद में योगी आदित्यनाथ के पुराने भाषण को किया याद",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "प्रधानमंत्री नरेंद्र मोदी",
-        "योगी आदित्यनाथ",
-        "समाजवादी पार्टी",
-        "वाराणसी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "प्रधानमंत्री नरेंद्र मोदी ने वाराणसी में योगी आदित्यनाथ के पुराने संसदीय भाषण का जिक्र किया और उनके रोने की बात को याद किया।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "पीएम मोदी ने याद किया संसद में योगी का रोना, बोले- 'उनके आंसू रुक नहीं रहे थे'.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "पीएम मोदी ने याद किया संसद में योगी का रोना, बोले- 'उनके आंसू रुक नहीं रहे थे'",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmrll8j8en5lo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-22T13:38:16Z",
-          "focus_summary": "प्रधानमंत्री मोदी ने वाराणसी में योगी आदित्यनाथ के पुराने संसद भाषण का जिक्र किया, योगी सरकार की तारीफ की और सपा पर निशाना साधा।",
-          "unique_detail": "समाजवादी पार्टी ने महिलाओं के लिए शुरू की गई सीएम कमल योजना को चुनावी घोषणा बताया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:14.175712Z"
-    },
-    {
-      "event_id": "evt_7526ae65f0",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "अखिलेश यादव के ऐतराज़ के बावजूद राहुल गांधी ने दोहराया गद्दार वाला बयान",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "राहुल गांधी",
-        "अखिलेश यादव",
-        "कांग्रेस",
-        "समाजवादी पार्टी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "उत्तर प्रदेश में सीट शेयरिंग पर बातचीत के बीच राहुल गांधी ने अखिलेश यादव की आपत्ति के बावजूद अपने 'गद्दार' वाले बयान को फिर से दोहराया है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmn00126kj17o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T12:58:28Z",
-          "focus_summary": "उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी के बीच सीट शेयरिंग को लेकर बातचीत चल रही है, इसी दौरान राहुल गांधी ने अपने बयान पर कायम रहने की बात कही है।",
-          "unique_detail": "अखिलेश यादव की कथित आपत्ति के बाद भी राहुल गांधी ने 'मुझे किसी की परवाह नहीं' कहते हुए अपने बयान को दोहराया।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:12.168930Z"
-    },
-    {
-      "event_id": "evt_e0c6dd44aa",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "कर्नाटक में एयरपोर्ट के पास विराट कोहली की कार को रोकने और सुरक्षा को लेकर उठे सवाल",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "विराट कोहली",
-        "कर्नाटक",
-        "अनुष्का शर्मा"
-      ],
-      "consensus_brief": [
-        {
-          "text": "विराट कोहली ने सोशल मीडिया पर पोस्ट के जरिए बताया कि कर्नाटक में एयरपोर्ट से आते और जाते वक्त कुछ लोगों ने उनकी कार रोक ली और खिड़कियों पर हाथ मारे, जिससे उनके बच्चे डर गए।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "लोगों ने कार पर हाथ मारे, मेरे बच्चे डर गए",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "विराट कोहली बोले, 'लोगों ने कार पर हाथ मारे, मेरे बच्चे डर गए', सुरक्षा को लेकर उठे सवाल पर क्या बोले मुख्यमंत्री",
-          "canonical_url": "https://www.bbc.com/hindi/articles/c68005v4jv0xo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T09:59:25Z",
-          "focus_summary": "विराट कोहली ने सुरक्षा को लेकर चिंता जताई क्योंकि कर्नाटक में एयरपोर्ट के पास कुछ लोगों ने उनकी कार रोक ली थी और खिड़कियों पर हाथ मारे थे।",
-          "unique_detail": "घटना के वक्त विराट कोहली के साथ उनकी पत्नी अनुष्का शर्मा और दोनों बच्चे भी मौजूद थे।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:49:05.907304Z"
-    },
-    {
-      "event_id": "evt_96bdc5b148",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "tennis",
-      "headline": "पेरिस ओलंपिक स्वर्ण पदक विजेता टेनिस खिलाड़ी जॉन पीयर्स ऑस्ट्रेलियाई ओपन के बाद लेंगे संन्यास",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "जॉन पीयर्स",
-        "ऑस्ट्रेलियाई ओपन",
-        "पेरिस ओलंपिक",
-        "ग्रैंड स्लैम"
-      ],
-      "consensus_brief": [
-        {
-          "text": "पेरिस ओलंपिक के युगल स्वर्ण पदक विजेता और अनुभवी टेनिस खिलाड़ी जॉन पीयर्स साल के पहले ग्रैंडस्लैम यानी ऑस्ट्रेलियाई ओपन के बाद अपने पेशेवर टेनिस करियर को अलविदा कह देंगे।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "पेरिस ओलंपिक के युगल स्वर्ण पदक विजेता जॉन पीयर्स ऑस्ट्रेलियाई ओपन के बाद संन्यास लेंगे।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "ऑस्ट्रेलियाई ओपन: साल के पहले ग्रैंडस्लैम के बाद टेनिस को अलविदा कहेगा यह स्टार, ओलंपिक में जीत चुके हैं गोल्ड",
-          "canonical_url": "https://www.amarujala.com/sports/tennis/olympic-gold-medalist-john-peers-to-retire-after-australian-open-2026-12-24",
-          "published_at": "2026-12-23T20:05:06Z",
-          "focus_summary": "टेनिस खिलाड़ी जॉन पीयर्स के आगामी ऑस्ट्रेलियाई ओपन के बाद संन्यास लेने की घोषणा।",
-          "unique_detail": "38 वर्षीय जॉन पीयर्स अपने करियर में चार ग्रैंड स्लैम युगल खिताब जीत चुके हैं और लगातार तीसरी बार ऑस्ट्रेलियाई ओपन मिश्रित युगल का खिताब जीतकर विदाई लेना चाहते हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:48:58.897929Z"
-    },
-    {
       "event_id": "evt_8626c53cd4",
       "language": "hi",
       "section": "sports",
@@ -4254,206 +5028,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-27T17:48:56.605136Z"
-    },
-    {
-      "event_id": "evt_b9bec15995",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "जियो, एयरटेल और वीआई के दो जीबी डेली डेटा वाले प्रीपेड प्लान्स की तुलना",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "रिलायंस जियो",
-        "भारती एयरटेल",
-        "वोडाफोन आइडिया",
-        "प्रीपेड प्लान"
-      ],
-      "consensus_brief": [
-        {
-          "text": "जियो, एयरटेल और वीआई के दो जीबी डेली डेटा और अनलिमिटेड 5जी डेटा वाले प्रीपेड प्लान्स की तुलना की गई है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "जियो vs एयरटेल vs वीआई: 2जीबी डेली डेटा और अनलिमिटेड 5जी में किसका प्लान सबसे बेस्ट, पढ़ें पूरी तुलना.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "जियो vs एयरटेल vs वीआई: 2जीबी डेली डेटा और अनलिमिटेड 5जी में किसका प्लान सबसे बेस्ट, पढ़ें पूरी तुलना",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/jio-airtel-vi-2gb-daily-data-unlimited-5g-prepaid-plans-comparison-benefits-2026-12-27",
-          "published_at": "2026-12-27T03:57:17Z",
-          "focus_summary": "टेलीकॉम कंपनियों जियो, एयरटेल और वीआई के 2 जीबी प्रतिदिन डेटा और अनलिमिटेड 5जी प्लान्स की तुलना।",
-          "unique_detail": "उपयोगकर्ताओं के लिए सबसे अच्छे प्रीपेड प्लान की विस्तृत तुलना प्रस्तुत की गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:48:54.304773Z"
-    },
-    {
-      "event_id": "evt_19528e45ba",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "सलमान खान के जन्मदिन पर गैलेक्सी अपार्टमेंट के बाहर उमड़े प्रशंसक, भाईजान ने बालकनी से किया अभिवादन",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "सलमान खान",
-        "गैलेक्सी अपार्टमेंट",
-        "जन्मदिन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अभिनेता सलमान खान ने अपने जन्मदिन के अवसर पर मुंबई में अपने घर गैलेक्सी अपार्टमेंट की बालकनी से फैंस का अभिवादन किया।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "सलमान खान का जन्मदिन: भाईजान ने गैलेक्सी अपार्टमेंट की बालकनी से किया फैंस का अभिवादन, वीडियो वायरल.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "सलमान खान का जन्मदिन: भाईजान ने गैलेक्सी अपार्टमेंट की बालकनी से किया फैंस का अभिवादन, वीडियो वायरल",
-          "canonical_url": "https://www.amarujala.com/entertainment/salman-khan-61st-birthday-superstar-greets-fans-from-galaxy-apartments-balcony-video-viral-2026-12-27",
-          "published_at": "2026-12-27T02:34:26Z",
-          "focus_summary": "सलमान खान के जन्मदिन पर प्रशंसकों की भीड़ द्वारा गैलेक्सी अपार्टमेंट के बाहर एकत्र होने और अभिनेता द्वारा उनका अभिवादन करने की खबर।",
-          "unique_detail": "यह घटना 27 दिसंबर को सलमान खान के जन्मदिन के मौके पर उनके मुंबई स्थित घर के बाहर हुई।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:48:51.733915Z"
-    },
-    {
-      "event_id": "evt_59f0ac66b6",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "भारतीय खेलों के प्रशासन में बड़े बदलाव, गगन नारंग, आरपी सिंह और प्रफुल्ल पटेल बने नए अध्यक्ष",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारतीय खेल",
-        "गगन नारंग",
-        "आरपी सिंह",
-        "प्रफुल्ल पटेल",
-        "भारतीय ओलंपिक संघ"
-      ],
-      "consensus_brief": [
-        {
-          "text": "वर्ष 2026 में भारतीय खेलों के प्रशासन में बड़े बदलाव हुए हैं, जिसके तहत गगन नारंग भारतीय ओलंपिक संघ के, आरपी सिंह हॉकी इंडिया के और प्रफुल्ल पटेल अखिल भारतीय फुटबॉल महासंघ (एआईएफएफ) के नए अध्यक्ष चुने गए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "गगन नारंग भारतीय ओलंपिक संघ, आरपी सिंह हॉकी इंडिया और प्रफुल्ल पटेल एआईएफएफ के नए अध्यक्ष बने।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "ईयर एंडर 2026: गगन नारंग, आरपी सिंह और प्रफुल्ल पटेल के हाथों में भारतीय खेलों की कमान, क्या बदलेगी तस्वीर?",
-          "canonical_url": "https://www.amarujala.com/sports/year-ender-2026-gagan-narang-rp-singh-and-praful-patel-take-charge-of-india-s-top-sporting-bodies-2026-12-24",
-          "published_at": "2026-12-23T22:18:12Z",
-          "focus_summary": "भारतीय खेलों के प्रशासन में 2026 में बड़े बदलाव हुए। गगन नारंग भारतीय ओलंपिक संघ, आरपी सिंह हॉकी इंडिया और प्रफुल्ल पटेल एआईएफएफ के नए अध्यक्ष बने।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:48:46.372431Z"
-    },
-    {
-      "event_id": "evt_8de5ff119e",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "भारतीय कुश्ती के लिए ऐतिहासिक रहा वर्ष 2026, मनीषा और विनेश फोगाट सहित कई पहलवान रहे सुर्खियों में",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारतीय कुश्ती",
-        "विनेश फोगाट",
-        "मनीषा",
-        "सुजीत"
-      ],
-      "consensus_brief": [
-        {
-          "text": "वर्ष 2026 भारतीय कुश्ती के लिए बेहद ऐतिहासिक और सुर्खियों से भरा रहा, जिसमें मनीषा, सुजीत और विनेश जैसे प्रमुख पहलवान चर्चा का केंद्र रहे।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "ईयर एंडर 2026: भारतीय कुश्ती के लिए ऐतिहासिक रहा यह साल, मनीषा-सुजीत से विनेश तक क्या-क्या रहा सुर्खियों में?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "ईयर एंडर 2026: भारतीय कुश्ती के लिए ऐतिहासिक रहा यह साल, मनीषा-सुजीत से विनेश तक क्या-क्या रहा सुर्खियों में?",
-          "canonical_url": "https://www.amarujala.com/sports/indian-wrestling-2026-year-ender-manisha-bhanwala-sujeet-kalkal-vinesh-phogat-wfi-2026-12-25",
-          "published_at": "2026-12-24T23:43:18Z",
-          "focus_summary": "भारतीय कुश्ती के वर्ष 2026 के सफर और प्रमुख पहलवानों की उपलब्धियों का सिंहावलोकन।",
-          "unique_detail": "मनीषा, सुजीत और विनेश का विशेष रूप से सुर्खियों में रहना।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:48:42.761563Z"
     },
     {
       "event_id": "evt_4386a9bbf3",
@@ -4518,55 +5092,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-27T17:48:40.766095Z"
-    },
-    {
-      "event_id": "evt_b4e22da9cc",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "बांग्लादेश में शेख हसीना की वापसी की सुगबुगाहट के बीच बढ़ा तनाव, एक पुलिस अधिकारी की गोली मारकर हत्या",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बांग्लादेश",
-        "शेख हसीना",
-        "पुलिस अफसर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बांग्लादेश में पूर्व प्रधानमंत्री शेख हसीना की वापसी की चर्चाओं के बीच तनाव काफी बढ़ गया है, जहां एक पुलिस अधिकारी की गोली मारकर हत्या कर दी गई और इसके विरोध में जुलूस निकाले गए।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "बांग्लादेश: शेख हसीना की वापसी से पहले बढ़ा तनाव, पुलिस अफसर की गोली मारकर हत्या; निकाले गए जुलूस; जानें हालात.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "बांग्लादेश: शेख हसीना की वापसी से पहले बढ़ा तनाव, पुलिस अफसर की गोली मारकर हत्या; निकाले गए जुलूस; जानें हालात",
-          "canonical_url": "https://www.amarujala.com/world/bangladesh-tensions-rise-ahead-of-sheikh-hasina-return-police-officer-shot-dead-protests-held-know-situation-2026-12-27",
-          "published_at": "2026-12-27T03:54:18Z",
-          "focus_summary": "बांग्लादेश में शेख हसीना की वापसी से पहले उत्पन्न तनाव और एक पुलिस अफसर की हत्या की घटना की जानकारी दी गई है।",
-          "unique_detail": "पुलिस अफसर की गोली मारकर हत्या किए जाने के बाद इलाके में जुलूस निकाले गए हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:48:34.243315Z"
     },
     {
       "event_id": "evt_9bf0453efc",
@@ -4657,150 +5182,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-27T17:48:27.508255Z"
-    },
-    {
-      "event_id": "evt_1e4c6d7ab6",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "प्रधानमंत्री नरेंद्र मोदी ने मन की बात के 141वें एपिसोड में वर्ष 2026 की खेल उपलब्धियों और भारतवर्ष एप का किया जिक्र",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "मन की बात",
-        "प्रधानमंत्री नरेंद्र मोदी",
-        "टी20 विश्वकप",
-        "भारतवर्ष एप"
-      ],
-      "consensus_brief": [
-        {
-          "text": "प्रधानमंत्री नरेंद्र मोदी ने मन की बात के 141वें एपिसोड में वर्ष 2026 की खेल उपलब्धियों का उल्लेख किया और भारतवर्ष एप का जिक्र किया।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi",
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "'मन की बात' के 141वें एपिसोड में प्रधानमंत्री नरेंद्र मोदी ने साल 2026 में भारतीय खेलों की ऐतिहासिक छलांग को याद किया।",
-              "verified": true
-            },
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "मन की बात: भारतवर्ष एप क्या है, जिसका पीएम मोदी ने किया जिक्र? खेल-खेल में जान सकते हैं देश के बारे में सबकुछ.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "मन की बात: टी20 विश्वकप में जीत से 100 ग्रैंडमास्टर्स तक, साल 2026 की खेल उपलब्धियों पर क्या बोले पीएम मोदी?",
-          "canonical_url": "https://www.amarujala.com/sports/mann-ki-baat-141st-episode-pm-modi-hails-india-2026-sports-milestones-from-world-cup-win-to-100-grandmasters-2026-12-27",
-          "published_at": "2026-12-27T06:09:22Z",
-          "focus_summary": "पीएम मोदी ने मन की बात में टी20 विश्वकप जीत से लेकर 100 ग्रैंडमास्टर्स तक की खेल उपलब्धियों पर चर्चा की।",
-          "unique_detail": "टी20 विश्वकप में जीत से 100 ग्रैंडमास्टर्स तक की खेल उपलब्धियों का जिक्र।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "मन की बात: भारतवर्ष एप क्या है, जिसका पीएम मोदी ने किया जिक्र? खेल-खेल में जान सकते हैं देश के बारे में सबकुछ",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/bharatverse-app-pm-modi-mann-ki-baat-features-quiz-games-download-india-culture-history-2026-12-27",
-          "published_at": "2026-12-27T07:16:18Z",
-          "focus_summary": "पीएम मोदी द्वारा उल्लेखित भारतवर्ष एप के जरिए खेल-खेल में देश के बारे में जानने की विशेषताओं पर प्रकाश डाला गया।",
-          "unique_detail": "भारतवर्ष एप के माध्यम से देश के बारे में खेल-खेल में सब कुछ जानने की सुविधा।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:48:24.826740Z"
-    },
-    {
-      "event_id": "evt_52bf317bdc",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "cricket",
-      "headline": "क्रिकेटर मोहम्मद शमी ने राष्ट्रीय लोक दल की सदस्यता ग्रहण की, पार्टी ने बनाया राष्ट्रीय महासचिव",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "मोहम्मद शमी",
-        "राष्ट्रीय लोक दल",
-        "जयंत चौधरी",
-        "उत्तर प्रदेश विधानसभा चुनाव",
-        "अमरोहा"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारतीय क्रिकेटर मोहम्मद शमी ने राष्ट्रीय लोक दल पार्टी की सदस्यता ले ली है और पार्टी ने उन्हें राष्ट्रीय महासचिव नियुक्त किया है।",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "क्रिकेटर मोहम्मद शमी ने रविवार को रालोद जॉइन कर ली है। जॉइनिंग के 4 घंटे बाद ही उन्हें पार्टी का राष्ट्रीय महासचिव बना दिया गया।",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "रालोद प्रमुख जयंत चौधरी ने शमी के गांव पहुंचकर उन्हें पार्टी के सिंबल वाली गेंद भेंट की और उनके पार्टी में शामिल होने का स्वागत किया।",
-          "supporting_source_ids": [
-            "dainik_bhaskar_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "dainik_bhaskar_hi",
-              "verbatim_quote": "जयंत ने शमी को पार्टी सिंबल वाली गेंद दी। बोले कि शमी के पार्टी जॉइन करने का इससे अच्छा तरीका नहीं हो सकता।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "पीएम मोदी के साथ मंच पर क्यों नज़र आए मोहम्मद शमी?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cv5yy52jw3lzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T08:18:10Z",
-          "focus_summary": "पीएम मोदी और मोहम्मद शमी की मुलाकात पर सियासी अटकलें और उनके आरएलडी में शामिल होने की चर्चा।",
-          "unique_detail": "उत्तर प्रदेश विधानसभा चुनावों से पहले पीएम मोदी और शमी की मुलाकात को लेकर सियासी बयानबाज़ी तेज़ होने का उल्लेख किया गया।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "dainik_bhaskar_hi",
-          "source_name": "Dainik Bhaskar",
-          "language": "hi",
-          "article_title": "क्रिकेटर शमी RLD में शामिल,4 घंटे बाद राष्ट्रीय महासचिव बने:जयंत ने पार्टी के सिंबल वाली गेंद सौंपी; अमरोहा विधानसभा से लड़ सकते हैं चुनाव",
-          "canonical_url": "https://www.bhaskar.com/local/uttar-pradesh/amroha/news/jayant-chaudhary-visit-amroha-mohammad-shami-rld-join-update-140112904.html",
-          "published_at": "2026-12-27T04:41:43Z",
-          "focus_summary": "मोहम्मद शमी के रालोद में शामिल होने और चार घंटे के भीतर राष्ट्रीय महासचिव बनाए जाने की विस्तृत जानकारी।",
-          "unique_detail": "जयंत चौधरी द्वारा जन्मदिन पर शमी के गांव जाकर उन्हें पार्टी सिंबल वाली गेंद देने और अमरोहा विधानसभा से चुनाव लड़ने की अटकलें।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T17:48:22.374066Z"
     },
     {
       "event_id": "evt_a4ea1a43cd",
@@ -5166,58 +5547,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-27T15:47:55.879104Z"
-    },
-    {
-      "event_id": "evt_9219364838",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "'अब और कुछ बोले तो रो पड़ेंगे', यूपी में टीचर्स भर्ती का इंतज़ार कर रहे कैंडिडेट्स का छलका दर्द",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कुछ",
-        "बोले",
-        "पड़ेंगे",
-        "यूपी",
-        "टीचर्स",
-        "भर्ती"
-      ],
-      "consensus_brief": [
-        {
-          "text": "प्राथमिक स्कूलों में शिक्षक भर्ती का विज्ञापन जारी करने की मांग को लेकर अभ्यर्थी लखनऊ में धरने पर बैठे हैं. ख़ाली पदों पर सरकार ने क्या कहा है और नई भर्ती के इंतज़ार का छात्राओं पर क्या असर पड़ रहा है?",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "'अब और कुछ बोले तो रो पड़ेंगे', यूपी में टीचर्स भर्ती का इंतज़ार कर रहे कैंडिडेट्स का छलका दर्द. प्राथमिक स्कूलों में शिक्षक भर्ती का विज्ञापन जारी करने की मांग को लेकर अभ्यर्थी लखनऊ में धरने पर बैठे हैं. ख़ाली पदों पर स",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "'अब और कुछ बोले तो रो पड़ेंगे', यूपी में टीचर्स भर्ती का इंतज़ार कर रहे कैंडिडेट्स का छलका दर्द",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cve88nw17d3ro?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T14:02:30Z",
-          "focus_summary": "प्राथमिक स्कूलों में शिक्षक भर्ती का विज्ञापन जारी करने की मांग को लेकर अभ्यर्थी लखनऊ में धरने पर बैठे हैं. ख़ाली पदों पर सरकार ने क्या कहा है और नई भर्ती के इंतज़ार का छात्राओं पर क्या असर पड़ रहा है?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T15:47:55.794989Z"
     },
     {
       "event_id": "evt_34adc7fc9d",
@@ -5604,58 +5933,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-27T15:14:26.825734Z"
-    },
-    {
-      "event_id": "evt_b57bfa548d",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "एक और बैंक ने रोकी ऑनलाइन सर्विस,बैंकों पर साइबर हमलों के बढ़ते ख़तरों के बीच कैसे बचाव करें ग्राहक",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बैंक",
-        "रोकी",
-        "ऑनलाइन",
-        "सर्विस",
-        "बैंकों",
-        "साइबर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारत के कई बैंकों पर हाल के दिनों में साइबर हमलों की ख़बरें सामने आई हैं. कुछ दिन पहले ही बैंक ऑफ़ इंडिया ने अपनी इंटरनेट बैंकिंग सेवाओं को अस्थायी तौर पर निलंबित कर दिया था. इससे पहले बैंक ऑफ़ महाराष्ट्र से 92 करोड़ रुपये कुछ ख़ातों में ट्रांसफ़र हो गए थे. इस मामले में एक दंप...",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "एक और बैंक ने रोकी ऑनलाइन सर्विस,बैंकों पर साइबर हमलों के बढ़ते ख़तरों के बीच कैसे बचाव करें ग्राहक. भारत के कई बैंकों पर हाल के दिनों में साइबर हमलों की ख़बरें सामने आई हैं. कुछ दिन पहले ही बैंक ऑफ़ इंडिया ने अपनी इंटरन",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "एक और बैंक ने रोकी ऑनलाइन सर्विस,बैंकों पर साइबर हमलों के बढ़ते ख़तरों के बीच कैसे बचाव करें ग्राहक",
-          "canonical_url": "https://www.bbc.com/hindi/articles/crjwwl63wx9yo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-27T07:42:47Z",
-          "focus_summary": "भारत के कई बैंकों पर हाल के दिनों में साइबर हमलों की ख़बरें सामने आई हैं. कुछ दिन पहले ही बैंक ऑफ़ इंडिया ने अपनी इंटरनेट बैंकिंग सेवाओं को अस्थायी तौर पर निलंबित कर दिया था. इससे पहले बैंक ऑफ़ महाराष्ट्र से 92 करोड़ रुपये कुछ ख़ातों में ट्रांसफ़र हो गए थे....",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-27T15:14:25.454982Z"
     },
     {
       "event_id": "evt_4706a077dc",
