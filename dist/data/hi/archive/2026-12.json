@@ -1,15 +1,22 @@
 {
   "month": "2026-12",
   "language": "hi",
-  "generated_at": "2026-12-29T00:49:32.620788Z",
+  "generated_at": "2026-12-29T02:52:54.723032Z",
   "top_keywords": [
     {
       "keyword": "भारत",
-      "mention_count": 216,
+      "mention_count": 223,
       "event_ids": [
         "evt_ab7ef801b8",
+        "evt_8626c53cd4",
+        "evt_5cb36212ca",
+        "evt_4628767ccc",
+        "evt_bff6edfdf5",
         "evt_d83676c9ce",
+        "evt_0a39a61412",
         "evt_9428bca448",
+        "evt_8ec882750b",
+        "evt_5c06890d7b",
         "evt_5dbd4b49d3",
         "evt_9a2b4ba44e",
         "evt_8de5ff119e",
@@ -227,8 +234,10 @@
     },
     {
       "keyword": "अमेरिका",
-      "mention_count": 117,
+      "mention_count": 118,
       "event_ids": [
+        "evt_ffcaad9e8c",
+        "evt_88d74197a3",
         "evt_a83c05e1a0",
         "evt_454e4315f8",
         "evt_5b705ea212",
@@ -240,7 +249,6 @@
         "evt_d4687397d1",
         "evt_e6dfc874e9",
         "evt_1c4a1acbf5",
-        "evt_ffcaad9e8c",
         "evt_9fd536d3fc",
         "evt_a7eae6e0fa",
         "evt_08d9f903f1",
@@ -350,8 +358,10 @@
     },
     {
       "keyword": "भू-राजनीति",
-      "mention_count": 101,
+      "mention_count": 103,
       "event_ids": [
+        "evt_499ba7a407",
+        "evt_88d74197a3",
         "evt_5dbd4b49d3",
         "evt_70accb3a6f",
         "evt_0ff04e7da2",
@@ -457,9 +467,10 @@
     },
     {
       "keyword": "बांग्लादेश",
-      "mention_count": 97,
+      "mention_count": 98,
       "event_ids": [
         "evt_634434daba",
+        "evt_5a01ff785e",
         "evt_344eaa0186",
         "evt_8553eb435a",
         "evt_2ad84eff42",
@@ -617,8 +628,9 @@
     },
     {
       "keyword": "चीन",
-      "mention_count": 49,
+      "mention_count": 50,
       "event_ids": [
+        "evt_4bf26a7f76",
         "evt_f69ef63f54",
         "evt_dbba4c50c8",
         "evt_809f7737ed",
@@ -726,9 +738,10 @@
     },
     {
       "keyword": "रूस",
-      "mention_count": 45,
+      "mention_count": 46,
       "event_ids": [
         "evt_0331830019",
+        "evt_499ba7a407",
         "evt_70accb3a6f",
         "evt_bc0694367e",
         "evt_ca072d5cb8",
@@ -777,9 +790,10 @@
     },
     {
       "keyword": "हसीना",
-      "mention_count": 44,
+      "mention_count": 45,
       "event_ids": [
-        "evt_634434daba",
+        "evt_5a01ff785e",
+        "evt_8ec882750b",
         "evt_956abdfde8",
         "evt_6162726338",
         "evt_eff56a1119",
@@ -1013,8 +1027,9 @@
     },
     {
       "keyword": "बिग",
-      "mention_count": 36,
+      "mention_count": 37,
       "event_ids": [
+        "evt_ccb346d027",
         "evt_4c0cde7315",
         "evt_e9131933d3",
         "evt_06d8f5cd0a",
@@ -1055,8 +1070,9 @@
     },
     {
       "keyword": "बॉस",
-      "mention_count": 36,
+      "mention_count": 37,
       "event_ids": [
+        "evt_ccb346d027",
         "evt_ff3b404405",
         "evt_4c0cde7315",
         "evt_e9131933d3",
@@ -1137,6 +1153,79 @@
       ]
     },
     {
+      "keyword": "यूक्रेन",
+      "mention_count": 31,
+      "event_ids": [
+        "evt_499ba7a407",
+        "evt_bc0694367e",
+        "evt_2566ce58ec",
+        "evt_f0c77d6f3c",
+        "evt_a027baf099",
+        "evt_114e48460f",
+        "evt_0b8a2a57d5",
+        "evt_10803eed48",
+        "evt_c2120c5a12",
+        "evt_3e4b35b4e4",
+        "evt_b6c3720e11",
+        "evt_b74483410f",
+        "evt_0ca61a9b9b",
+        "evt_a8e45d53c0",
+        "evt_439abad76f",
+        "evt_a6d00b1122",
+        "evt_d32033e4c8",
+        "evt_362fc19f6d",
+        "evt_d485d98cce",
+        "evt_e2fe052522",
+        "evt_0da1fb6f68",
+        "evt_961748c121",
+        "evt_c9e7e98ae9",
+        "evt_93fca84a3f",
+        "evt_c3e68a8d94",
+        "evt_351e5bd480",
+        "evt_7a0525e8d5",
+        "evt_3a32f4bcee",
+        "evt_184015336a",
+        "evt_2cca404d90",
+        "evt_db6884ebab"
+      ]
+    },
+    {
+      "keyword": "ईरान",
+      "mention_count": 30,
+      "event_ids": [
+        "evt_15e7a12c5f",
+        "evt_88d74197a3",
+        "evt_bf128cae23",
+        "evt_3e4b35b4e4",
+        "evt_6b81602f13",
+        "evt_bcab8ad184",
+        "evt_48f03683bc",
+        "evt_f56ff26753",
+        "evt_da18a185fb",
+        "evt_efb9cd096c",
+        "evt_308049b0d3",
+        "evt_3d911a78d7",
+        "evt_68a726fbb5",
+        "evt_6b229f7531",
+        "evt_a90a883384",
+        "evt_26e3236b5a",
+        "evt_d90ef5d6f8",
+        "evt_e0e77a620a",
+        "evt_7c47adecaa",
+        "evt_a5c7648308",
+        "evt_f9dea923e0",
+        "evt_351e5bd480",
+        "evt_7a0525e8d5",
+        "evt_184015336a",
+        "evt_661c40a122",
+        "evt_595b15be25",
+        "evt_1f35d61fad",
+        "evt_a55f880264",
+        "evt_0aff8cbf4a",
+        "evt_4a7e301d61"
+      ]
+    },
+    {
       "keyword": "एआई",
       "mention_count": 30,
       "event_ids": [
@@ -1170,6 +1259,42 @@
         "evt_018d5e2a11",
         "evt_8a63bb666e",
         "evt_e48717567d"
+      ]
+    },
+    {
+      "keyword": "ट्रंप",
+      "mention_count": 30,
+      "event_ids": [
+        "evt_15e7a12c5f",
+        "evt_88d74197a3",
+        "evt_e6dfc874e9",
+        "evt_dbba4c50c8",
+        "evt_f949356e94",
+        "evt_3e4b35b4e4",
+        "evt_eccb0fdae0",
+        "evt_cee14b755d",
+        "evt_a8fe57f2f3",
+        "evt_48f03683bc",
+        "evt_68a726fbb5",
+        "evt_2e59e5fb0a",
+        "evt_d52bda90c9",
+        "evt_69695c25da",
+        "evt_9591a9b239",
+        "evt_291b833fc6",
+        "evt_4d45766733",
+        "evt_571c80c050",
+        "evt_3d875be216",
+        "evt_51b9f7f2f2",
+        "evt_c4e24b23b0",
+        "evt_4346cf44ac",
+        "evt_e2406aac75",
+        "evt_7616894bc6",
+        "evt_64a184056d",
+        "evt_4db4f0a04b",
+        "evt_f015c30c56",
+        "evt_66b38abdc9",
+        "evt_36e873898d",
+        "evt_0aff8cbf4a"
       ]
     },
     {
@@ -1245,75 +1370,39 @@
       ]
     },
     {
-      "keyword": "यूक्रेन",
+      "keyword": "मौत",
       "mention_count": 30,
       "event_ids": [
-        "evt_bc0694367e",
-        "evt_2566ce58ec",
-        "evt_f0c77d6f3c",
-        "evt_a027baf099",
+        "evt_d9d1550bf3",
+        "evt_78aa375276",
+        "evt_a554c625d7",
+        "evt_94bb901db4",
+        "evt_b36e5ed66d",
+        "evt_8f20118a5b",
         "evt_114e48460f",
-        "evt_0b8a2a57d5",
-        "evt_10803eed48",
-        "evt_c2120c5a12",
-        "evt_3e4b35b4e4",
-        "evt_b6c3720e11",
-        "evt_b74483410f",
-        "evt_0ca61a9b9b",
-        "evt_a8e45d53c0",
-        "evt_439abad76f",
-        "evt_a6d00b1122",
-        "evt_d32033e4c8",
-        "evt_362fc19f6d",
-        "evt_d485d98cce",
-        "evt_e2fe052522",
-        "evt_0da1fb6f68",
-        "evt_961748c121",
-        "evt_c9e7e98ae9",
-        "evt_93fca84a3f",
-        "evt_c3e68a8d94",
-        "evt_351e5bd480",
-        "evt_7a0525e8d5",
-        "evt_3a32f4bcee",
-        "evt_184015336a",
-        "evt_2cca404d90",
-        "evt_db6884ebab"
-      ]
-    },
-    {
-      "keyword": "शाहरुख खान",
-      "mention_count": 30,
-      "event_ids": [
-        "evt_99ee432d31",
-        "evt_804fa0fe7a",
-        "evt_c3e2f33533",
-        "evt_4386a9bbf3",
-        "evt_cfdb0f2c6d",
-        "evt_0f7242a40c",
-        "evt_c967edc461",
-        "evt_136338d7e4",
-        "evt_8801a3c747",
-        "evt_7e6adeb4ad",
-        "evt_7adc74fbe3",
-        "evt_cf3a864825",
-        "evt_342ea70e38",
-        "evt_3a95c34125",
-        "evt_bce2008e69",
-        "evt_a6115e8fda",
-        "evt_a77bdc70f9",
-        "evt_64ed70de0d",
-        "evt_b6bff09cc9",
-        "evt_5361010178",
-        "evt_040fe7dec3",
-        "evt_18818c2ddf",
-        "evt_0c9a7c2fd5",
-        "evt_9d7602a6c0",
-        "evt_7c17890fe0",
-        "evt_9da5f5a5f8",
-        "evt_ef9236ea08",
-        "evt_d8a8df09cc",
-        "evt_06531fad76",
-        "evt_f29ad8e322"
+        "evt_163426694d",
+        "evt_c7b84e9910",
+        "evt_b64cf1908c",
+        "evt_dd6a652e52",
+        "evt_adc9665931",
+        "evt_5d633892e2",
+        "evt_7d5c622b59",
+        "evt_fee213da51",
+        "evt_ee3e804996",
+        "evt_b77b9bcff4",
+        "evt_cad62fa08b",
+        "evt_19f63f85ce",
+        "evt_ec7add6da2",
+        "evt_2280c32b95",
+        "evt_e6b9c48b7c",
+        "evt_fb3444c502",
+        "evt_cf909accc4",
+        "evt_92091859cd",
+        "evt_f0a3baa785",
+        "evt_b8a63b3a55",
+        "evt_217b3c5aa3",
+        "evt_adc68925a2",
+        "evt_06d77b10ba"
       ]
     },
     {
@@ -1352,105 +1441,38 @@
       ]
     },
     {
-      "keyword": "अमर उजाला",
-      "mention_count": 28,
+      "keyword": "शाहरुख खान",
+      "mention_count": 29,
       "event_ids": [
-        "evt_ccb346d027",
+        "evt_804fa0fe7a",
+        "evt_c3e2f33533",
+        "evt_4386a9bbf3",
+        "evt_cfdb0f2c6d",
         "evt_0f7242a40c",
+        "evt_c967edc461",
         "evt_136338d7e4",
-        "evt_fdff9d6fdb",
-        "evt_3d5e091480",
-        "evt_8f51a07500",
-        "evt_c2a4e85835",
+        "evt_8801a3c747",
+        "evt_7e6adeb4ad",
+        "evt_7adc74fbe3",
+        "evt_cf3a864825",
+        "evt_342ea70e38",
+        "evt_3a95c34125",
+        "evt_bce2008e69",
+        "evt_a6115e8fda",
         "evt_a77bdc70f9",
-        "evt_1a667b7d4b",
-        "evt_b844045bb7",
-        "evt_dc737f463d",
-        "evt_9b04826c78",
-        "evt_ee8b2e719b",
-        "evt_771627da0c",
-        "evt_9a567acaa6",
-        "evt_35728251e7",
-        "evt_86a688eb02",
-        "evt_862dbada93",
-        "evt_c1e22e28be",
-        "evt_cd418bf182",
-        "evt_a524c41c4d",
-        "evt_134baf5e06",
-        "evt_7c33496bf6",
-        "evt_0bd492c989",
-        "evt_9398300358",
-        "evt_fc38e29822",
-        "evt_630d574842",
-        "evt_5543f03dee"
-      ]
-    },
-    {
-      "keyword": "ईरान",
-      "mention_count": 28,
-      "event_ids": [
-        "evt_bf128cae23",
-        "evt_3e4b35b4e4",
-        "evt_6b81602f13",
-        "evt_bcab8ad184",
-        "evt_48f03683bc",
-        "evt_f56ff26753",
-        "evt_da18a185fb",
-        "evt_efb9cd096c",
-        "evt_308049b0d3",
-        "evt_3d911a78d7",
-        "evt_68a726fbb5",
-        "evt_6b229f7531",
-        "evt_a90a883384",
-        "evt_26e3236b5a",
-        "evt_d90ef5d6f8",
-        "evt_e0e77a620a",
-        "evt_7c47adecaa",
-        "evt_a5c7648308",
-        "evt_f9dea923e0",
-        "evt_351e5bd480",
-        "evt_7a0525e8d5",
-        "evt_184015336a",
-        "evt_661c40a122",
-        "evt_595b15be25",
-        "evt_1f35d61fad",
-        "evt_a55f880264",
-        "evt_0aff8cbf4a",
-        "evt_4a7e301d61"
-      ]
-    },
-    {
-      "keyword": "ट्रंप",
-      "mention_count": 28,
-      "event_ids": [
-        "evt_e6dfc874e9",
-        "evt_dbba4c50c8",
-        "evt_f949356e94",
-        "evt_3e4b35b4e4",
-        "evt_eccb0fdae0",
-        "evt_cee14b755d",
-        "evt_a8fe57f2f3",
-        "evt_48f03683bc",
-        "evt_68a726fbb5",
-        "evt_2e59e5fb0a",
-        "evt_d52bda90c9",
-        "evt_69695c25da",
-        "evt_9591a9b239",
-        "evt_291b833fc6",
-        "evt_4d45766733",
-        "evt_571c80c050",
-        "evt_3d875be216",
-        "evt_51b9f7f2f2",
-        "evt_c4e24b23b0",
-        "evt_4346cf44ac",
-        "evt_e2406aac75",
-        "evt_7616894bc6",
-        "evt_64a184056d",
-        "evt_4db4f0a04b",
-        "evt_f015c30c56",
-        "evt_66b38abdc9",
-        "evt_36e873898d",
-        "evt_0aff8cbf4a"
+        "evt_64ed70de0d",
+        "evt_b6bff09cc9",
+        "evt_5361010178",
+        "evt_040fe7dec3",
+        "evt_18818c2ddf",
+        "evt_0c9a7c2fd5",
+        "evt_9d7602a6c0",
+        "evt_7c17890fe0",
+        "evt_9da5f5a5f8",
+        "evt_ef9236ea08",
+        "evt_d8a8df09cc",
+        "evt_06531fad76",
+        "evt_f29ad8e322"
       ]
     },
     {
@@ -1488,37 +1510,36 @@
       ]
     },
     {
-      "keyword": "मौत",
-      "mention_count": 28,
+      "keyword": "अमर उजाला",
+      "mention_count": 27,
       "event_ids": [
-        "evt_a554c625d7",
-        "evt_94bb901db4",
-        "evt_b36e5ed66d",
-        "evt_8f20118a5b",
-        "evt_114e48460f",
-        "evt_163426694d",
-        "evt_c7b84e9910",
-        "evt_b64cf1908c",
-        "evt_dd6a652e52",
-        "evt_adc9665931",
-        "evt_5d633892e2",
-        "evt_7d5c622b59",
-        "evt_fee213da51",
-        "evt_ee3e804996",
-        "evt_b77b9bcff4",
-        "evt_cad62fa08b",
-        "evt_19f63f85ce",
-        "evt_ec7add6da2",
-        "evt_2280c32b95",
-        "evt_e6b9c48b7c",
-        "evt_fb3444c502",
-        "evt_cf909accc4",
-        "evt_92091859cd",
-        "evt_f0a3baa785",
-        "evt_b8a63b3a55",
-        "evt_217b3c5aa3",
-        "evt_adc68925a2",
-        "evt_06d77b10ba"
+        "evt_0f7242a40c",
+        "evt_136338d7e4",
+        "evt_fdff9d6fdb",
+        "evt_3d5e091480",
+        "evt_8f51a07500",
+        "evt_c2a4e85835",
+        "evt_a77bdc70f9",
+        "evt_1a667b7d4b",
+        "evt_b844045bb7",
+        "evt_dc737f463d",
+        "evt_9b04826c78",
+        "evt_ee8b2e719b",
+        "evt_771627da0c",
+        "evt_9a567acaa6",
+        "evt_35728251e7",
+        "evt_86a688eb02",
+        "evt_862dbada93",
+        "evt_c1e22e28be",
+        "evt_cd418bf182",
+        "evt_a524c41c4d",
+        "evt_134baf5e06",
+        "evt_7c33496bf6",
+        "evt_0bd492c989",
+        "evt_9398300358",
+        "evt_fc38e29822",
+        "evt_630d574842",
+        "evt_5543f03dee"
       ]
     },
     {
@@ -1588,8 +1609,9 @@
     },
     {
       "keyword": "वापसी",
-      "mention_count": 25,
+      "mention_count": 26,
       "event_ids": [
+        "evt_5a01ff785e",
         "evt_956abdfde8",
         "evt_6162726338",
         "evt_eff56a1119",
@@ -1615,6 +1637,66 @@
         "evt_d2b127a914",
         "evt_b3b50d936a",
         "evt_dc8acbe400"
+      ]
+    },
+    {
+      "keyword": "बीच",
+      "mention_count": 24,
+      "event_ids": [
+        "evt_a48e71db3d",
+        "evt_ffcaad9e8c",
+        "evt_956abdfde8",
+        "evt_e6dfc874e9",
+        "evt_ce2191ed2e",
+        "evt_0c72c26fac",
+        "evt_fba56fd088",
+        "evt_6ca9636992",
+        "evt_765abe58a3",
+        "evt_814c6615c1",
+        "evt_890cc9a905",
+        "evt_d77457d2f5",
+        "evt_26f0ce8bbc",
+        "evt_8a256f5a49",
+        "evt_45730be5a9",
+        "evt_ab708e3512",
+        "evt_08b48065bc",
+        "evt_6fa7ce0a1c",
+        "evt_72013345f1",
+        "evt_a5da733378",
+        "evt_b80b434afe",
+        "evt_981a3d3a80",
+        "evt_7357302af3",
+        "evt_de24762284"
+      ]
+    },
+    {
+      "keyword": "मनोरंजन",
+      "mention_count": 24,
+      "event_ids": [
+        "evt_b0661f897b",
+        "evt_c43c42452d",
+        "evt_bdd27c17d7",
+        "evt_92e9768e04",
+        "evt_51ee8e9813",
+        "evt_93bf95e320",
+        "evt_7d2dc1ee6f",
+        "evt_8ba4bbe285",
+        "evt_8f8ec952a3",
+        "evt_cba5f8ae26",
+        "evt_292766cc07",
+        "evt_666d0e5fe7",
+        "evt_8fccf81a88",
+        "evt_b97c3042e1",
+        "evt_f128ab3683",
+        "evt_75bff19985",
+        "evt_3aebe581f4",
+        "evt_cef386a324",
+        "evt_6afa0b0510",
+        "evt_31451f0d68",
+        "evt_ea9e3246a5",
+        "evt_a4b39b26cb",
+        "evt_09828f976a",
+        "evt_dfdadcad30"
       ]
     },
     {
@@ -1645,6 +1727,36 @@
         "evt_986c636226",
         "evt_b3142d9e15",
         "evt_1ac83c9a2c"
+      ]
+    },
+    {
+      "keyword": "शेख",
+      "mention_count": 24,
+      "event_ids": [
+        "evt_5a01ff785e",
+        "evt_6162726338",
+        "evt_ff0f75566f",
+        "evt_38bb36c6c3",
+        "evt_47032745dd",
+        "evt_30e0a83b9c",
+        "evt_b4e22da9cc",
+        "evt_209f65a97b",
+        "evt_a84687aa04",
+        "evt_6389d1fda2",
+        "evt_c313b01be6",
+        "evt_741aa03499",
+        "evt_7655055b8a",
+        "evt_cb897f3f07",
+        "evt_342c00e6f7",
+        "evt_5622fe285a",
+        "evt_24c4a5b21c",
+        "evt_3f1ae43e0f",
+        "evt_8c49fd849d",
+        "evt_aa990c1901",
+        "evt_baceebda08",
+        "evt_29f8a8aa5a",
+        "evt_d2b127a914",
+        "evt_7a333cec61"
       ]
     },
     {
@@ -1706,93 +1818,6 @@
       ]
     },
     {
-      "keyword": "बीच",
-      "mention_count": 23,
-      "event_ids": [
-        "evt_956abdfde8",
-        "evt_e6dfc874e9",
-        "evt_ffcaad9e8c",
-        "evt_ce2191ed2e",
-        "evt_0c72c26fac",
-        "evt_fba56fd088",
-        "evt_6ca9636992",
-        "evt_765abe58a3",
-        "evt_814c6615c1",
-        "evt_890cc9a905",
-        "evt_d77457d2f5",
-        "evt_26f0ce8bbc",
-        "evt_8a256f5a49",
-        "evt_45730be5a9",
-        "evt_ab708e3512",
-        "evt_08b48065bc",
-        "evt_6fa7ce0a1c",
-        "evt_72013345f1",
-        "evt_a5da733378",
-        "evt_b80b434afe",
-        "evt_981a3d3a80",
-        "evt_7357302af3",
-        "evt_de24762284"
-      ]
-    },
-    {
-      "keyword": "मनोरंजन",
-      "mention_count": 23,
-      "event_ids": [
-        "evt_c43c42452d",
-        "evt_bdd27c17d7",
-        "evt_92e9768e04",
-        "evt_51ee8e9813",
-        "evt_93bf95e320",
-        "evt_7d2dc1ee6f",
-        "evt_8ba4bbe285",
-        "evt_8f8ec952a3",
-        "evt_cba5f8ae26",
-        "evt_292766cc07",
-        "evt_666d0e5fe7",
-        "evt_8fccf81a88",
-        "evt_b97c3042e1",
-        "evt_f128ab3683",
-        "evt_75bff19985",
-        "evt_3aebe581f4",
-        "evt_cef386a324",
-        "evt_6afa0b0510",
-        "evt_31451f0d68",
-        "evt_ea9e3246a5",
-        "evt_a4b39b26cb",
-        "evt_09828f976a",
-        "evt_dfdadcad30"
-      ]
-    },
-    {
-      "keyword": "शेख",
-      "mention_count": 23,
-      "event_ids": [
-        "evt_6162726338",
-        "evt_ff0f75566f",
-        "evt_38bb36c6c3",
-        "evt_47032745dd",
-        "evt_30e0a83b9c",
-        "evt_b4e22da9cc",
-        "evt_209f65a97b",
-        "evt_a84687aa04",
-        "evt_6389d1fda2",
-        "evt_c313b01be6",
-        "evt_741aa03499",
-        "evt_7655055b8a",
-        "evt_cb897f3f07",
-        "evt_342c00e6f7",
-        "evt_5622fe285a",
-        "evt_24c4a5b21c",
-        "evt_3f1ae43e0f",
-        "evt_8c49fd849d",
-        "evt_aa990c1901",
-        "evt_baceebda08",
-        "evt_29f8a8aa5a",
-        "evt_d2b127a914",
-        "evt_7a333cec61"
-      ]
-    },
-    {
       "keyword": "शेख हसीना",
       "mention_count": 23,
       "event_ids": [
@@ -1851,6 +1876,34 @@
       ]
     },
     {
+      "keyword": "क्यूबा",
+      "mention_count": 22,
+      "event_ids": [
+        "evt_ffcaad9e8c",
+        "evt_78aa375276",
+        "evt_88d74197a3",
+        "evt_a83c05e1a0",
+        "evt_454e4315f8",
+        "evt_8553eb435a",
+        "evt_aa5b420fad",
+        "evt_178c979537",
+        "evt_12189e17af",
+        "evt_9e8e8ac33c",
+        "evt_153e45e7ea",
+        "evt_068775179d",
+        "evt_d4687397d1",
+        "evt_e6dfc874e9",
+        "evt_616e446a19",
+        "evt_af75fccc6d",
+        "evt_9fd536d3fc",
+        "evt_ab7c7b5299",
+        "evt_4706a077dc",
+        "evt_ef4a78052e",
+        "evt_6b68a47dff",
+        "evt_51b9f7f2f2"
+      ]
+    },
+    {
       "keyword": "दुनिया",
       "mention_count": 22,
       "event_ids": [
@@ -1876,6 +1929,34 @@
         "evt_509f9bbe7e",
         "evt_51d9e76e48",
         "evt_4bf3275c87"
+      ]
+    },
+    {
+      "keyword": "हमला",
+      "mention_count": 22,
+      "event_ids": [
+        "evt_244b4e7add",
+        "evt_a4d20b47f4",
+        "evt_ffcaad9e8c",
+        "evt_d9d1550bf3",
+        "evt_d4687397d1",
+        "evt_e6dfc874e9",
+        "evt_af75fccc6d",
+        "evt_7726f47845",
+        "evt_022efd64c7",
+        "evt_78ddd6d228",
+        "evt_b74483410f",
+        "evt_10b24b510c",
+        "evt_da18a185fb",
+        "evt_e379554946",
+        "evt_d1f815ace2",
+        "evt_1fffd79b2e",
+        "evt_51b9f7f2f2",
+        "evt_e16ac42b01",
+        "evt_167da7c057",
+        "evt_3077824715",
+        "evt_adc68925a2",
+        "evt_f9aa15a896"
       ]
     },
     {
@@ -2041,58 +2122,6 @@
       ]
     },
     {
-      "keyword": "क्यूबा",
-      "mention_count": 20,
-      "event_ids": [
-        "evt_a83c05e1a0",
-        "evt_454e4315f8",
-        "evt_8553eb435a",
-        "evt_aa5b420fad",
-        "evt_178c979537",
-        "evt_12189e17af",
-        "evt_9e8e8ac33c",
-        "evt_153e45e7ea",
-        "evt_068775179d",
-        "evt_d4687397d1",
-        "evt_e6dfc874e9",
-        "evt_616e446a19",
-        "evt_ffcaad9e8c",
-        "evt_af75fccc6d",
-        "evt_9fd536d3fc",
-        "evt_ab7c7b5299",
-        "evt_4706a077dc",
-        "evt_ef4a78052e",
-        "evt_6b68a47dff",
-        "evt_51b9f7f2f2"
-      ]
-    },
-    {
-      "keyword": "बॉक्स ऑफिस",
-      "mention_count": 20,
-      "event_ids": [
-        "evt_99ee432d31",
-        "evt_804fa0fe7a",
-        "evt_cfdb0f2c6d",
-        "evt_c967edc461",
-        "evt_8801a3c747",
-        "evt_7e6adeb4ad",
-        "evt_7adc74fbe3",
-        "evt_0a29aecc62",
-        "evt_015d3b5120",
-        "evt_e1d291ce7b",
-        "evt_eb68d109b1",
-        "evt_8a30b24a45",
-        "evt_f0d9cf162c",
-        "evt_c1a6c96098",
-        "evt_620c4be81a",
-        "evt_22a4c94af6",
-        "evt_322b14d712",
-        "evt_58ebd0162c",
-        "evt_da15fed02d",
-        "evt_b011effc6c"
-      ]
-    },
-    {
       "keyword": "साइबर",
       "mention_count": 20,
       "event_ids": [
@@ -2119,54 +2148,28 @@
       ]
     },
     {
-      "keyword": "हमला",
-      "mention_count": 20,
-      "event_ids": [
-        "evt_244b4e7add",
-        "evt_d4687397d1",
-        "evt_e6dfc874e9",
-        "evt_ffcaad9e8c",
-        "evt_af75fccc6d",
-        "evt_7726f47845",
-        "evt_022efd64c7",
-        "evt_78ddd6d228",
-        "evt_b74483410f",
-        "evt_10b24b510c",
-        "evt_da18a185fb",
-        "evt_e379554946",
-        "evt_d1f815ace2",
-        "evt_1fffd79b2e",
-        "evt_51b9f7f2f2",
-        "evt_e16ac42b01",
-        "evt_167da7c057",
-        "evt_3077824715",
-        "evt_adc68925a2",
-        "evt_f9aa15a896"
-      ]
-    },
-    {
-      "keyword": "गूगल",
+      "keyword": "बॉक्स ऑफिस",
       "mention_count": 19,
       "event_ids": [
-        "evt_379545daed",
-        "evt_93e37a396f",
-        "evt_3e3e036fd2",
-        "evt_a354f3be7e",
-        "evt_ffb2921d0b",
-        "evt_c7355541bb",
-        "evt_bc815b08b5",
-        "evt_2d5d8443c8",
-        "evt_c0b2515157",
-        "evt_6165254dc4",
-        "evt_a91e3c8d75",
-        "evt_28480c7520",
-        "evt_91f724ffb8",
-        "evt_2837471478",
-        "evt_45730be5a9",
-        "evt_a92072f216",
-        "evt_665696dbf0",
-        "evt_018d5e2a11",
-        "evt_dfdadcad30"
+        "evt_804fa0fe7a",
+        "evt_cfdb0f2c6d",
+        "evt_c967edc461",
+        "evt_8801a3c747",
+        "evt_7e6adeb4ad",
+        "evt_7adc74fbe3",
+        "evt_0a29aecc62",
+        "evt_015d3b5120",
+        "evt_e1d291ce7b",
+        "evt_eb68d109b1",
+        "evt_8a30b24a45",
+        "evt_f0d9cf162c",
+        "evt_c1a6c96098",
+        "evt_620c4be81a",
+        "evt_22a4c94af6",
+        "evt_322b14d712",
+        "evt_58ebd0162c",
+        "evt_da15fed02d",
+        "evt_b011effc6c"
       ]
     },
     {
@@ -2220,6 +2223,78 @@
       ]
     },
     {
+      "keyword": "कौन",
+      "mention_count": 18,
+      "event_ids": [
+        "evt_ab7ef801b8",
+        "evt_eb9d74df3f",
+        "evt_70accb3a6f",
+        "evt_239c626e8e",
+        "evt_45641782b5",
+        "evt_8c49fd849d",
+        "evt_79a22496a5",
+        "evt_c31a559833",
+        "evt_41206753d5",
+        "evt_48bd3abce4",
+        "evt_ff56b765c6",
+        "evt_f83ca7ced9",
+        "evt_caf1b00f98",
+        "evt_9bd7f90f6a",
+        "evt_c4b0559f59",
+        "evt_685f02975c",
+        "evt_34aa20c62d",
+        "evt_36e873898d"
+      ]
+    },
+    {
+      "keyword": "गूगल",
+      "mention_count": 18,
+      "event_ids": [
+        "evt_93e37a396f",
+        "evt_3e3e036fd2",
+        "evt_a354f3be7e",
+        "evt_ffb2921d0b",
+        "evt_c7355541bb",
+        "evt_bc815b08b5",
+        "evt_2d5d8443c8",
+        "evt_c0b2515157",
+        "evt_6165254dc4",
+        "evt_a91e3c8d75",
+        "evt_28480c7520",
+        "evt_91f724ffb8",
+        "evt_2837471478",
+        "evt_45730be5a9",
+        "evt_a92072f216",
+        "evt_665696dbf0",
+        "evt_018d5e2a11",
+        "evt_dfdadcad30"
+      ]
+    },
+    {
+      "keyword": "दिल्ली",
+      "mention_count": 18,
+      "event_ids": [
+        "evt_c3c1f8e9a0",
+        "evt_f6753e039d",
+        "evt_c52a97e32d",
+        "evt_143b478b59",
+        "evt_0499c9b84c",
+        "evt_cad62fa08b",
+        "evt_ec7add6da2",
+        "evt_2280c32b95",
+        "evt_584883d3b9",
+        "evt_796d84984c",
+        "evt_cd418bf182",
+        "evt_02e5f32aba",
+        "evt_907f8dd85d",
+        "evt_b3b50d936a",
+        "evt_cdcc0df52e",
+        "evt_1d55abe51b",
+        "evt_d5e090c04a",
+        "evt_6512ff53d8"
+      ]
+    },
+    {
       "keyword": "स्मार्टफोन",
       "mention_count": 18,
       "event_ids": [
@@ -2241,52 +2316,6 @@
         "evt_59406d9524",
         "evt_7c33496bf6",
         "evt_34aa20c62d"
-      ]
-    },
-    {
-      "keyword": "कौन",
-      "mention_count": 17,
-      "event_ids": [
-        "evt_ab7ef801b8",
-        "evt_70accb3a6f",
-        "evt_239c626e8e",
-        "evt_45641782b5",
-        "evt_8c49fd849d",
-        "evt_79a22496a5",
-        "evt_c31a559833",
-        "evt_41206753d5",
-        "evt_48bd3abce4",
-        "evt_ff56b765c6",
-        "evt_f83ca7ced9",
-        "evt_caf1b00f98",
-        "evt_9bd7f90f6a",
-        "evt_c4b0559f59",
-        "evt_685f02975c",
-        "evt_34aa20c62d",
-        "evt_36e873898d"
-      ]
-    },
-    {
-      "keyword": "दिल्ली",
-      "mention_count": 17,
-      "event_ids": [
-        "evt_f6753e039d",
-        "evt_c52a97e32d",
-        "evt_143b478b59",
-        "evt_0499c9b84c",
-        "evt_cad62fa08b",
-        "evt_ec7add6da2",
-        "evt_2280c32b95",
-        "evt_584883d3b9",
-        "evt_796d84984c",
-        "evt_cd418bf182",
-        "evt_02e5f32aba",
-        "evt_907f8dd85d",
-        "evt_b3b50d936a",
-        "evt_cdcc0df52e",
-        "evt_1d55abe51b",
-        "evt_d5e090c04a",
-        "evt_6512ff53d8"
       ]
     },
     {
@@ -2382,6 +2411,50 @@
       ]
     },
     {
+      "keyword": "अपडेट",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_f9f9b73caf",
+        "evt_499ba7a407",
+        "evt_c5d66fe104",
+        "evt_53f8346a38",
+        "evt_b946b3f548",
+        "evt_faaf5bc24f",
+        "evt_362fc19f6d",
+        "evt_3ac91647cb",
+        "evt_1e996c10ec",
+        "evt_599d66a59c",
+        "evt_453ac02b88",
+        "evt_b38bf315cc",
+        "evt_1d9d257ee5",
+        "evt_46483b8734",
+        "evt_de25052f97",
+        "evt_1324c5fc1b"
+      ]
+    },
+    {
+      "keyword": "ईयर",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_c0600f4421",
+        "evt_5cb36212ca",
+        "evt_4628767ccc",
+        "evt_5c06890d7b",
+        "evt_8de5ff119e",
+        "evt_93e37a396f",
+        "evt_f26108473f",
+        "evt_ea84fcf47b",
+        "evt_6a3847e5bd",
+        "evt_4553461d33",
+        "evt_1737290b02",
+        "evt_3dbd1c616c",
+        "evt_7d2dc1ee6f",
+        "evt_8dfc2fd7e3",
+        "evt_6b30ae831c",
+        "evt_cf4933cb10"
+      ]
+    },
+    {
       "keyword": "एवेंजर्स",
       "mention_count": 16,
       "event_ids": [
@@ -2401,6 +2474,28 @@
         "evt_e12af63c95",
         "evt_917bea5571",
         "evt_4782381d98"
+      ]
+    },
+    {
+      "keyword": "खान",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_99ee432d31",
+        "evt_e8036bf481",
+        "evt_0fa3cdf849",
+        "evt_aae2d1cb19",
+        "evt_a2b4d36810",
+        "evt_f881eab682",
+        "evt_ba4a1a4bea",
+        "evt_fb98d40e3a",
+        "evt_c3bddf8b25",
+        "evt_5477c3283d",
+        "evt_e827662bf6",
+        "evt_8fccf81a88",
+        "evt_86260de825",
+        "evt_05cccf1397",
+        "evt_96cf3ce52c",
+        "evt_5ddf69e913"
       ]
     },
     {
@@ -2426,46 +2521,47 @@
       ]
     },
     {
-      "keyword": "फिर",
+      "keyword": "भारतीय",
       "mention_count": 16,
       "event_ids": [
-        "evt_634434daba",
-        "evt_c313b01be6",
-        "evt_16c8912428",
-        "evt_cba5f8ae26",
-        "evt_8b6411ab0b",
-        "evt_c6b9afb148",
-        "evt_217ddab9d8",
-        "evt_8e1df943e2",
-        "evt_f3703eeef1",
-        "evt_31451f0d68",
-        "evt_d4db4b05fe",
-        "evt_661c40a122",
-        "evt_f182218587",
-        "evt_3077824715",
-        "evt_7311ca54b1",
-        "evt_7ca81df8a0"
+        "evt_8626c53cd4",
+        "evt_5cb36212ca",
+        "evt_4628767ccc",
+        "evt_bff6edfdf5",
+        "evt_5c06890d7b",
+        "evt_8de5ff119e",
+        "evt_7b584b3743",
+        "evt_95efe878ac",
+        "evt_ea84fcf47b",
+        "evt_a74ad693d1",
+        "evt_b2b7288f37",
+        "evt_ecfae48d12",
+        "evt_0471138a7b",
+        "evt_340b47bf7b",
+        "evt_30b3b5dc78",
+        "evt_566d14aad4"
       ]
     },
     {
-      "keyword": "अपडेट",
-      "mention_count": 15,
+      "keyword": "वर्ल्ड",
+      "mention_count": 16,
       "event_ids": [
-        "evt_f9f9b73caf",
+        "evt_499ba7a407",
         "evt_c5d66fe104",
         "evt_53f8346a38",
-        "evt_b946b3f548",
+        "evt_86475bec2c",
         "evt_faaf5bc24f",
         "evt_362fc19f6d",
-        "evt_3ac91647cb",
+        "evt_ecfae48d12",
+        "evt_e2f83ddae5",
         "evt_1e996c10ec",
+        "evt_4a2bb7e83f",
         "evt_599d66a59c",
-        "evt_453ac02b88",
-        "evt_b38bf315cc",
         "evt_1d9d257ee5",
-        "evt_46483b8734",
+        "evt_d4b0405b7b",
         "evt_de25052f97",
-        "evt_1324c5fc1b"
+        "evt_057dd5eea1",
+        "evt_4a1ccc41e2"
       ]
     },
     {
@@ -2490,24 +2586,24 @@
       ]
     },
     {
-      "keyword": "खान",
+      "keyword": "काजी",
       "mention_count": 15,
       "event_ids": [
-        "evt_e8036bf481",
-        "evt_0fa3cdf849",
-        "evt_aae2d1cb19",
-        "evt_a2b4d36810",
-        "evt_f881eab682",
-        "evt_ba4a1a4bea",
-        "evt_fb98d40e3a",
-        "evt_c3bddf8b25",
-        "evt_5477c3283d",
+        "evt_ccb346d027",
+        "evt_4c0cde7315",
+        "evt_5d141b76b9",
+        "evt_880cff3757",
         "evt_e827662bf6",
-        "evt_8fccf81a88",
-        "evt_86260de825",
-        "evt_05cccf1397",
-        "evt_96cf3ce52c",
-        "evt_5ddf69e913"
+        "evt_267e9b113f",
+        "evt_893245313e",
+        "evt_5d5027a4ba",
+        "evt_d7932edaea",
+        "evt_ba1d2c779e",
+        "evt_5af905ba84",
+        "evt_d326b42302",
+        "evt_92382bef7e",
+        "evt_2b9ffe943a",
+        "evt_7f8df29bf8"
       ]
     },
     {
@@ -2532,24 +2628,45 @@
       ]
     },
     {
-      "keyword": "बिग बॉस",
+      "keyword": "फिर",
       "mention_count": 15,
       "event_ids": [
-        "evt_ccb346d027",
-        "evt_b3ec73a565",
-        "evt_58eb1782da",
-        "evt_e00cd25886",
-        "evt_456af8de74",
-        "evt_90399dddc3",
-        "evt_bb407a0ffb",
-        "evt_61979f9cda",
-        "evt_c1462a83d4",
-        "evt_251743cb45",
-        "evt_d92573585d",
-        "evt_9aa601c2f4",
-        "evt_c61e72811b",
-        "evt_cf58f129e4",
-        "evt_42eab3ae39"
+        "evt_c313b01be6",
+        "evt_16c8912428",
+        "evt_cba5f8ae26",
+        "evt_8b6411ab0b",
+        "evt_c6b9afb148",
+        "evt_217ddab9d8",
+        "evt_8e1df943e2",
+        "evt_f3703eeef1",
+        "evt_31451f0d68",
+        "evt_d4db4b05fe",
+        "evt_661c40a122",
+        "evt_f182218587",
+        "evt_3077824715",
+        "evt_7311ca54b1",
+        "evt_7ca81df8a0"
+      ]
+    },
+    {
+      "keyword": "बिना",
+      "mention_count": 15,
+      "event_ids": [
+        "evt_15e7a12c5f",
+        "evt_796b1e7333",
+        "evt_ee5cf3fcbe",
+        "evt_7fce40a43d",
+        "evt_bc815b08b5",
+        "evt_933b43187f",
+        "evt_bf458b19ad",
+        "evt_938770905d",
+        "evt_28480c7520",
+        "evt_92e479a307",
+        "evt_0b2197c52f",
+        "evt_c4e24b23b0",
+        "evt_60761d0332",
+        "evt_59c3c4bf95",
+        "evt_6d3cd7ff96"
       ]
     },
     {
@@ -2592,27 +2709,6 @@
         "evt_6afa0b0510",
         "evt_f72a1381d0",
         "evt_4928c9f568"
-      ]
-    },
-    {
-      "keyword": "वर्ल्ड",
-      "mention_count": 15,
-      "event_ids": [
-        "evt_c5d66fe104",
-        "evt_53f8346a38",
-        "evt_86475bec2c",
-        "evt_faaf5bc24f",
-        "evt_362fc19f6d",
-        "evt_ecfae48d12",
-        "evt_e2f83ddae5",
-        "evt_1e996c10ec",
-        "evt_4a2bb7e83f",
-        "evt_599d66a59c",
-        "evt_1d9d257ee5",
-        "evt_d4b0405b7b",
-        "evt_de25052f97",
-        "evt_057dd5eea1",
-        "evt_4a1ccc41e2"
       ]
     },
     {
@@ -2678,6 +2774,26 @@
       ]
     },
     {
+      "keyword": "एंडर",
+      "mention_count": 14,
+      "event_ids": [
+        "evt_c0600f4421",
+        "evt_5cb36212ca",
+        "evt_4628767ccc",
+        "evt_5c06890d7b",
+        "evt_8de5ff119e",
+        "evt_f26108473f",
+        "evt_ea84fcf47b",
+        "evt_6a3847e5bd",
+        "evt_1737290b02",
+        "evt_3dbd1c616c",
+        "evt_7d2dc1ee6f",
+        "evt_8dfc2fd7e3",
+        "evt_6b30ae831c",
+        "evt_cf4933cb10"
+      ]
+    },
+    {
       "keyword": "कश्मीर",
       "mention_count": 14,
       "event_ids": [
@@ -2698,43 +2814,43 @@
       ]
     },
     {
-      "keyword": "काजी",
+      "keyword": "कांग्रेस",
       "mention_count": 14,
       "event_ids": [
-        "evt_4c0cde7315",
-        "evt_5d141b76b9",
-        "evt_880cff3757",
-        "evt_e827662bf6",
-        "evt_267e9b113f",
-        "evt_893245313e",
-        "evt_5d5027a4ba",
-        "evt_d7932edaea",
-        "evt_ba1d2c779e",
-        "evt_5af905ba84",
-        "evt_d326b42302",
-        "evt_92382bef7e",
-        "evt_2b9ffe943a",
-        "evt_7f8df29bf8"
+        "evt_c3c1f8e9a0",
+        "evt_1ac1706cda",
+        "evt_7526ae65f0",
+        "evt_097b367903",
+        "evt_946a3e53c9",
+        "evt_d3bfa5477c",
+        "evt_90eee444b4",
+        "evt_c4abf352ae",
+        "evt_f00f40420e",
+        "evt_e2f83ddae5",
+        "evt_712203c349",
+        "evt_1a99ec29e2",
+        "evt_dd52dc3c1f",
+        "evt_5f3454e4e7"
       ]
     },
     {
-      "keyword": "बिना",
+      "keyword": "बिग बॉस",
       "mention_count": 14,
       "event_ids": [
-        "evt_796b1e7333",
-        "evt_ee5cf3fcbe",
-        "evt_7fce40a43d",
-        "evt_bc815b08b5",
-        "evt_933b43187f",
-        "evt_bf458b19ad",
-        "evt_938770905d",
-        "evt_28480c7520",
-        "evt_92e479a307",
-        "evt_0b2197c52f",
-        "evt_c4e24b23b0",
-        "evt_60761d0332",
-        "evt_59c3c4bf95",
-        "evt_6d3cd7ff96"
+        "evt_b3ec73a565",
+        "evt_58eb1782da",
+        "evt_e00cd25886",
+        "evt_456af8de74",
+        "evt_90399dddc3",
+        "evt_bb407a0ffb",
+        "evt_61979f9cda",
+        "evt_c1462a83d4",
+        "evt_251743cb45",
+        "evt_d92573585d",
+        "evt_9aa601c2f4",
+        "evt_c61e72811b",
+        "evt_cf58f129e4",
+        "evt_42eab3ae39"
       ]
     },
     {
@@ -2758,6 +2874,25 @@
       ]
     },
     {
+      "keyword": "अभिनेता",
+      "mention_count": 13,
+      "event_ids": [
+        "evt_5ccbb92083",
+        "evt_99420802e9",
+        "evt_9f63df55d3",
+        "evt_7eed25d487",
+        "evt_3dc61d744e",
+        "evt_26dc749ff2",
+        "evt_1a9fde523f",
+        "evt_3b603730cc",
+        "evt_9a4227e844",
+        "evt_ed106ed540",
+        "evt_a8a67514ed",
+        "evt_c38fb266b6",
+        "evt_e18b74fb29"
+      ]
+    },
+    {
       "keyword": "एवेंजर्स डूम्सडे",
       "mention_count": 13,
       "event_ids": [
@@ -2774,25 +2909,6 @@
         "evt_c1a6c96098",
         "evt_22a4c94af6",
         "evt_9398300358"
-      ]
-    },
-    {
-      "keyword": "कांग्रेस",
-      "mention_count": 13,
-      "event_ids": [
-        "evt_1ac1706cda",
-        "evt_7526ae65f0",
-        "evt_097b367903",
-        "evt_946a3e53c9",
-        "evt_d3bfa5477c",
-        "evt_90eee444b4",
-        "evt_c4abf352ae",
-        "evt_f00f40420e",
-        "evt_e2f83ddae5",
-        "evt_712203c349",
-        "evt_1a99ec29e2",
-        "evt_dd52dc3c1f",
-        "evt_5f3454e4e7"
       ]
     },
     {
@@ -2891,6 +3007,25 @@
       ]
     },
     {
+      "keyword": "बड़ा",
+      "mention_count": 13,
+      "event_ids": [
+        "evt_8ec882750b",
+        "evt_b74483410f",
+        "evt_c3e53f8707",
+        "evt_732add7ac8",
+        "evt_9f5760f474",
+        "evt_bc815b08b5",
+        "evt_6165254dc4",
+        "evt_e3c0646688",
+        "evt_08b48065bc",
+        "evt_b38bf315cc",
+        "evt_4fb94eb47e",
+        "evt_69db1334b3",
+        "evt_1458d0aab2"
+      ]
+    },
+    {
       "keyword": "ब्रिटेन",
       "mention_count": 13,
       "event_ids": [
@@ -2967,10 +3102,29 @@
       ]
     },
     {
+      "keyword": "शाहरुख",
+      "mention_count": 13,
+      "event_ids": [
+        "evt_99ee432d31",
+        "evt_6e8bcfe72a",
+        "evt_ad55c0c119",
+        "evt_16c8912428",
+        "evt_baafd4e32c",
+        "evt_f16d4ad76e",
+        "evt_8fccf81a88",
+        "evt_bfa72e2c54",
+        "evt_4e295fd5f1",
+        "evt_ea9e3246a5",
+        "evt_cafd9d179f",
+        "evt_a4b39b26cb",
+        "evt_5ddf69e913"
+      ]
+    },
+    {
       "keyword": "शेख़",
       "mention_count": 13,
       "event_ids": [
-        "evt_634434daba",
+        "evt_8ec882750b",
         "evt_eff56a1119",
         "evt_31697d98e4",
         "evt_16192b29f8",
@@ -2983,25 +3137,6 @@
         "evt_ee5cf3fcbe",
         "evt_1f9cd900cd",
         "evt_6f731ffe13"
-      ]
-    },
-    {
-      "keyword": "सोशल मीडिया",
-      "mention_count": 13,
-      "event_ids": [
-        "evt_258aa3d0da",
-        "evt_5ccbb92083",
-        "evt_3de9b9071b",
-        "evt_bc0def0117",
-        "evt_130a57280f",
-        "evt_fc414d33b4",
-        "evt_80ec9096dc",
-        "evt_7bdcae4200",
-        "evt_f43003aade",
-        "evt_c859295efc",
-        "evt_c5ff042af0",
-        "evt_48bc95f333",
-        "evt_32dedf493c"
       ]
     },
     {
@@ -3024,21 +3159,21 @@
       ]
     },
     {
-      "keyword": "अभिनेता",
+      "keyword": "अमेरिकी",
       "mention_count": 12,
       "event_ids": [
-        "evt_99420802e9",
-        "evt_9f63df55d3",
-        "evt_7eed25d487",
-        "evt_3dc61d744e",
-        "evt_26dc749ff2",
-        "evt_1a9fde523f",
-        "evt_3b603730cc",
-        "evt_9a4227e844",
-        "evt_ed106ed540",
-        "evt_a8a67514ed",
-        "evt_c38fb266b6",
-        "evt_e18b74fb29"
+        "evt_78aa375276",
+        "evt_e96f5749f3",
+        "evt_d4687397d1",
+        "evt_af75fccc6d",
+        "evt_cfbfb6a2c9",
+        "evt_814c6615c1",
+        "evt_b1666e4b8d",
+        "evt_702c65c2f0",
+        "evt_2cca404d90",
+        "evt_de25052f97",
+        "evt_ac08578300",
+        "evt_4a7e301d61"
       ]
     },
     {
@@ -3057,24 +3192,6 @@
         "evt_c63ecff8a9",
         "evt_46483b8734",
         "evt_36aadbf64c"
-      ]
-    },
-    {
-      "keyword": "ईयर",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_8de5ff119e",
-        "evt_93e37a396f",
-        "evt_f26108473f",
-        "evt_ea84fcf47b",
-        "evt_6a3847e5bd",
-        "evt_4553461d33",
-        "evt_1737290b02",
-        "evt_3dbd1c616c",
-        "evt_7d2dc1ee6f",
-        "evt_8dfc2fd7e3",
-        "evt_6b30ae831c",
-        "evt_cf4933cb10"
       ]
     },
     {
@@ -3111,78 +3228,6 @@
         "evt_6e22530a91",
         "evt_1da2c4bfdc",
         "evt_8cad831cd3"
-      ]
-    },
-    {
-      "keyword": "गांधी",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_4d2a024e15",
-        "evt_097b367903",
-        "evt_8e7553a312",
-        "evt_87e22d3592",
-        "evt_2b31b4ba37",
-        "evt_24e1d50f8d",
-        "evt_5ff720948d",
-        "evt_584883d3b9",
-        "evt_831bda48a1",
-        "evt_5dc8898235",
-        "evt_5f3454e4e7",
-        "evt_35c3f0f25d"
-      ]
-    },
-    {
-      "keyword": "जापान",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_42d07f0de9",
-        "evt_878101b245",
-        "evt_de8eee6e18",
-        "evt_4ca8d0d2cc",
-        "evt_e0d5aab403",
-        "evt_8f1bdec36a",
-        "evt_4b41aa4d74",
-        "evt_5bd160d4a0",
-        "evt_5be0a38ee5",
-        "evt_65e62989f4",
-        "evt_0c80c907e7",
-        "evt_91a74b1760"
-      ]
-    },
-    {
-      "keyword": "पश्चिम बंगाल",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_76a7340b29",
-        "evt_bcbacee1f2",
-        "evt_10d9234d22",
-        "evt_a28de8d36a",
-        "evt_b42734fb19",
-        "evt_34f0baa695",
-        "evt_60d370ff01",
-        "evt_cde7592bac",
-        "evt_63bee22b0e",
-        "evt_20888b9c7a",
-        "evt_e59a15a085",
-        "evt_7829af4609"
-      ]
-    },
-    {
-      "keyword": "पिता",
-      "mention_count": 12,
-      "event_ids": [
-        "evt_855ec86d2c",
-        "evt_0fa3cdf849",
-        "evt_c3bddf8b25",
-        "evt_f4ee318ab6",
-        "evt_26dc749ff2",
-        "evt_e719392684",
-        "evt_6d00bee0f6",
-        "evt_5dc8898235",
-        "evt_913c8d061d",
-        "evt_07a776d276",
-        "evt_2b10d72332",
-        "evt_1d9d022987"
       ]
     }
   ],
@@ -3237,7 +3282,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:32.168783Z"
+      "updated_at": "2026-12-29T02:52:54.209088Z"
     },
     {
       "event_id": "evt_09d52e0003",
@@ -3289,7 +3334,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:32.100400Z"
+      "updated_at": "2026-12-29T02:52:54.140992Z"
     },
     {
       "event_id": "evt_c98f69167a",
@@ -3341,7 +3386,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:32.023314Z"
+      "updated_at": "2026-12-29T02:52:54.066288Z"
     },
     {
       "event_id": "evt_e99f09ec5a",
@@ -3393,7 +3438,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:31.964772Z"
+      "updated_at": "2026-12-29T02:52:53.990187Z"
     },
     {
       "event_id": "evt_dc20bbe7a1",
@@ -3445,7 +3490,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:31.894308Z"
+      "updated_at": "2026-12-29T02:52:53.933269Z"
     },
     {
       "event_id": "evt_ab7ef801b8",
@@ -3497,7 +3542,7 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:31.830424Z"
+      "updated_at": "2026-12-29T02:52:53.880360Z"
     },
     {
       "event_id": "evt_f9f9b73caf",
@@ -3549,46 +3594,35 @@
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:31.762496Z"
+      "updated_at": "2026-12-29T02:52:53.819684Z"
     },
     {
       "event_id": "evt_379545daed",
       "language": "hi",
       "section": "sci_tech",
       "sport_tag": null,
-      "headline": "गूगल एंड्रॉयड के लिए फास्ट स्विच फीचर पर कर रहा है काम, एक ही नंबर से दो फोन चलाने की होगी सुविधा",
+      "headline": "दो मोबाइल पर चलेगा एक सिम: एंड्रॉयड पर फास्ट स्विच लाने की तैयारी में गूगल, क्या है ये फीचर और कैसे करेगा काम?",
       "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "गूगल",
+        "मोबाइल",
+        "चलेगा",
+        "सिम",
         "एंड्रॉयड",
-        "फास्ट स्विच",
-        "सिम मैनेजर एप"
+        "फास्ट",
+        "स्विच"
       ],
       "consensus_brief": [
         {
-          "text": "गूगल एंड्रॉयड उपयोगकर्ताओं के लिए एक नए 'फास्ट स्विच' फीचर पर काम कर रहा है, जिसकी मदद से एक ही नंबर को दो अलग-अलग फोन पर इस्तेमाल किया जा सकेगा।",
+          "text": "गूगल एंड्रॉयड के लिए फास्ट स्विच फीचर पर काम कर रहा है। इससे एक नंबर दो फोन पर इस्तेमाल किया जा सकेगा। यह फीचर गूगल सिम मैनेजर एप के कोड में देखा गया है, लेकिन अभी आधिकारिक लॉन्च नहीं हुआ है।",
           "supporting_source_ids": [
             "amar_ujala_tech_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "गूगल एंड्रॉयड के लिए फास्ट स्विच फीचर पर काम कर रहा है। इससे एक नंबर दो फोन पर इस्तेमाल किया जा सकेगा।",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "इस नए फीचर को गूगल के सिम मैनेजर ऐप के कोड में देखा गया है, हालांकि कंपनी की ओर से अभी तक इसकी आधिकारिक लॉन्चिंग की घोषणा नहीं की गई है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "यह फीचर गूगल सिम मैनेजर एप के कोड में देखा गया है, लेकिन अभी आधिकारिक लॉन्च नहीं हुआ है।",
+              "verbatim_quote": "दो मोबाइल पर चलेगा एक सिम: एंड्रॉयड पर फास्ट स्विच लाने की तैयारी में गूगल, क्या है ये फीचर और कैसे करेगा काम?. गूगल एंड्रॉयड के लिए फास्ट स्विच फीचर पर काम कर रहा है। इससे एक नंबर दो फोन पर इस्तेमाल किया जा सकेगा। यह फी",
               "verified": true
             }
           ]
@@ -3604,15 +3638,1857 @@
           "article_title": "दो मोबाइल पर चलेगा एक सिम: एंड्रॉयड पर फास्ट स्विच लाने की तैयारी में गूगल, क्या है ये फीचर और कैसे करेगा काम?",
           "canonical_url": "https://www.amarujala.com/technology/tech-diary/google-fast-switch-vs-apple-iphone-handoff-one-number-on-two-phones-2026-12-28",
           "published_at": "2026-12-28T01:38:34Z",
-          "focus_summary": "गूगल द्वारा एंड्रॉयड पर लाए जा रहे नए 'फास्ट स्विच' फीचर की जानकारी, जिससे एक नंबर दो फोन पर चल सकेगा।",
-          "unique_detail": "यह नया फीचर गूगल सिम के सिम मैनेजर ऐप के कोड में देखा गया है।",
+          "focus_summary": "गूगल एंड्रॉयड के लिए फास्ट स्विच फीचर पर काम कर रहा है। इससे एक नंबर दो फोन पर इस्तेमाल किया जा सकेगा। यह फीचर गूगल सिम मैनेजर एप के कोड में देखा गया है, लेकिन अभी आधिकारिक लॉन्च नहीं हुआ है।",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:30.893642Z"
+      "updated_at": "2026-12-29T02:52:53.750396Z"
+    },
+    {
+      "event_id": "evt_0331830019",
+      "language": "hi",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "रूस की मिसाइल फिनलैंड की सीमा में कैसे पहुंची?: पुतिन ने घटना पर जताया अफसोस, वजह बताई और जांच का दिया भरोसा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "रूस",
+        "मिसाइल",
+        "फिनलैंड",
+        "सीमा",
+        "पहुंची",
+        "पुतिन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Vladimir Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident - रूस की मिसाइल फिनलैंड की सीमा में कैसे पहुंची?: पुतिन ने घटना पर जताया अफसोस, वजह बताई और जांच का दिया भरोसा",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "रूस की मिसाइल फिनलैंड की सीमा में कैसे पहुंची?: पुतिन ने घटना पर जताया अफसोस, वजह बताई और जांच का दिया भरोसा. Vladimir Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident - रूस की मि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "रूस की मिसाइल फिनलैंड की सीमा में कैसे पहुंची?: पुतिन ने घटना पर जताया अफसोस, वजह बताई और जांच का दिया भरोसा",
+          "canonical_url": "https://www.amarujala.com/world/vladimir-putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident-2026-12-29",
+          "published_at": "2026-12-29T07:03:18Z",
+          "focus_summary": "Vladimir Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident - रूस की मिसाइल फिनलैंड की सीमा में कैसे पहुंची?: पुतिन ने घटना पर जताया अफसोस, वजह बताई और जांच का दिया भरोसा",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:53.668576Z"
+    },
+    {
+      "event_id": "evt_a4d20b47f4",
+      "language": "hi",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "मणिपुर में घात लगाकर हमला, नगा समुदाय के सात लोगों की मौत",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मणिपुर",
+        "घात",
+        "लगाकर",
+        "हमला",
+        "नगा",
+        "समुदाय"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मणिपुर के कामजोंग ज़िले में सोमवार को हथियारबंद हमलावरों ने घात लगाकर हमला किया, जिसमें नगा समुदाय के सात लोगों की मौत हो गई और दो अन्य घायल हुए हैं.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "मणिपुर में घात लगाकर हमला, नगा समुदाय के सात लोगों की मौत. मणिपुर के कामजोंग ज़िले में सोमवार को हथियारबंद हमलावरों ने घात लगाकर हमला किया, जिसमें नगा समुदाय के सात लोगों की मौत हो गई और दो अन्य घायल हुए हैं.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "मणिपुर में घात लगाकर हमला, नगा समुदाय के सात लोगों की मौत",
+          "canonical_url": "https://www.bbc.co.uk/hindi/live/cmpddev5ggglt?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T02:51:34.412181Z",
+          "focus_summary": "मणिपुर के कामजोंग ज़िले में सोमवार को हथियारबंद हमलावरों ने घात लगाकर हमला किया, जिसमें नगा समुदाय के सात लोगों की मौत हो गई और दो अन्य घायल हुए हैं.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:53.581611Z"
+    },
+    {
+      "event_id": "evt_c0600f4421",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "ईयर एंडर 2026: किसी की शादी टूटी तो किसी का प्यार छूटा; अनन्या से बादशाह तक इन सितारों ने खत्म किए अपने रिश्ते",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ईयर",
+        "एंडर",
+        "शादी",
+        "टूटी",
+        "प्यार",
+        "छूटा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "साल 2026 में जितने रिश्ते बने उससे कई गुना ज्यादा टूटे। किसी का रिश्ता तलाक पर खत्म हुआ। वहीं किसी का प्यार शादी के मुकाम तक पहुंचने के पहले ही टूट गया। पढ़िए इस साल की सबसे चर्चित जोड़ियां और उनके अलगाव के बारे में...",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "ईयर एंडर 2026: किसी की शादी टूटी तो किसी का प्यार छूटा; अनन्या से बादशाह तक इन सितारों ने खत्म किए अपने रिश्ते. साल 2026 में जितने रिश्ते बने उससे कई गुना ज्यादा टूटे। किसी का रिश्ता तलाक पर खत्म हुआ। वहीं किसी का प्यार",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "ईयर एंडर 2026: किसी की शादी टूटी तो किसी का प्यार छूटा; अनन्या से बादशाह तक इन सितारों ने खत्म किए अपने रिश्ते",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/hansika-motwani-to-mouni-roy-and-badshah-to-tara-sutaria-bollywood-celebrities-who-had-breakup-in-2026-2026-12-28",
+          "published_at": "2026-12-29T02:00:03Z",
+          "focus_summary": "साल 2026 में जितने रिश्ते बने उससे कई गुना ज्यादा टूटे। किसी का रिश्ता तलाक पर खत्म हुआ। वहीं किसी का प्यार शादी के मुकाम तक पहुंचने के पहले ही टूट गया। पढ़िए इस साल की सबसे चर्चित जोड़ियां और उनके अलगाव के बारे में...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:53.515934Z"
+    },
+    {
+      "event_id": "evt_63151e414b",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "कॉफी विद करण 9: सेमी-फिनाले एपिसोड का प्रोमो जारी, बेटी के पक्ष में महीप कपूर; रणविजय ने किसकी खींची टांग?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कॉफी",
+        "करण",
+        "सेमी",
+        "फिनाले",
+        "एपिसोड",
+        "प्रोमो"
+      ],
+      "consensus_brief": [
+        {
+          "text": "'कॉफी विद करण 9' के सेमी-फिनाले एपिसोड का प्रोमो जारी हो गया है। इसमें मलाइका, नेहा धूपिया, महीप कपूर, रिया चक्रवर्ती, रणविजय और कुशा कपिला नजर आएंगी।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "कॉफी विद करण 9: सेमी-फिनाले एपिसोड का प्रोमो जारी, बेटी के पक्ष में महीप कपूर; रणविजय ने किसकी खींची टांग?. 'कॉफी विद करण 9' के सेमी-फिनाले एपिसोड का प्रोमो जारी हो गया है। इसमें मलाइका, नेहा धूपिया, महीप कपूर, रिया चक्र",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "कॉफी विद करण 9: सेमी-फिनाले एपिसोड का प्रोमो जारी, बेटी के पक्ष में महीप कपूर; रणविजय ने किसकी खींची टांग?",
+          "canonical_url": "https://www.amarujala.com/entertainment/television/koffee-with-karan-9-new-episode-promo-release-malaika-arora-neha-dhupia-maheep-kapoor-rhea-chakraborty-will-be-2026-12-28",
+          "published_at": "2026-12-28T00:02:26Z",
+          "focus_summary": "'कॉफी विद करण 9' के सेमी-फिनाले एपिसोड का प्रोमो जारी हो गया है। इसमें मलाइका, नेहा धूपिया, महीप कपूर, रिया चक्रवर्ती, रणविजय और कुशा कपिला नजर आएंगी।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:53.431645Z"
+    },
+    {
+      "event_id": "evt_a48e71db3d",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "धुरंधर: ‘एक दो डायलॉग…’ नसीरुद्दीन शाह की बयानबाजी के बीच फिल्म पर क्या बोले जावेद अख्तर? अभिनय पर कही यह बात",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "धुरंधर",
+        "डायलॉग",
+        "नसीरुद्दीन",
+        "शाह",
+        "बयानबाजी",
+        "बीच"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अभिनेता नसीरुद्दीन शाह के ‘धुरंधर’ बयान विवाद काफी सुर्खियां बटोरी थीं। इसके बाद बॉलीवुड की कई हस्तियों ने इस पर अपनी राय दी थी। अब गीतकार जावेद अख्तर ने हाल ही में एक बातचीत के दौरान फिल्म ‘धुरंधर’ का पक्ष लिया है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "धुरंधर: ‘एक दो डायलॉग…’ नसीरुद्दीन शाह की बयानबाजी के बीच फिल्म पर क्या बोले जावेद अख्तर? अभिनय पर कही यह बात. अभिनेता नसीरुद्दीन शाह के ‘धुरंधर’ बयान विवाद काफी सुर्खियां बटोरी थीं। इसके बाद बॉलीवुड की कई हस्तियों ने इस",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "धुरंधर: ‘एक दो डायलॉग…’ नसीरुद्दीन शाह की बयानबाजी के बीच फिल्म पर क्या बोले जावेद अख्तर? अभिनय पर कही यह बात",
+          "canonical_url": "https://www.amarujala.com/entertainment/javed-akhtar-recently-expressed-his-views-on-aditya-dhar-dhurandhar-amid-naseeruddin-shah-controversy-2026-12-28",
+          "published_at": "2026-12-28T00:46:16Z",
+          "focus_summary": "अभिनेता नसीरुद्दीन शाह के ‘धुरंधर’ बयान विवाद काफी सुर्खियां बटोरी थीं। इसके बाद बॉलीवुड की कई हस्तियों ने इस पर अपनी राय दी थी। अब गीतकार जावेद अख्तर ने हाल ही में एक बातचीत के दौरान फिल्म ‘धुरंधर’ का पक्ष लिया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:53.363845Z"
+    },
+    {
+      "event_id": "evt_b0661f897b",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "इंटरव्यू: '2027 में बदल सकती है बॉलीवुड की तस्वीर', मलयालम अभिनेता सैजू कुरुप बोले- कहानी ही अब असली ताकत",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मनोरंजन",
+        "इंटरव्यू",
+        "बदल",
+        "बॉलीवुड",
+        "तस्वीर",
+        "मलयालम"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बॉलीवुड में उतार-चढ़ाव का दौर चलता रहता है। मलयालम अभिनेता सैजू कुरुप को लगता है कि हिंदी सिनेमा का मौजूदा दौर भी जल्द बदलेगा। उन्हें उम्मीद है कि 2027 या 2028 तक बॉलीवुड की तस्वीर बदल सकती है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "इंटरव्यू: '2027 में बदल सकती है बॉलीवुड की तस्वीर', मलयालम अभिनेता सैजू कुरुप बोले- कहानी ही अब असली ताकत. बॉलीवुड में उतार-चढ़ाव का दौर चलता रहता है। मलयालम अभिनेता सैजू कुरुप को लगता है कि हिंदी सिनेमा का मौजूदा दौर भी",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "इंटरव्यू: '2027 में बदल सकती है बॉलीवुड की तस्वीर', मलयालम अभिनेता सैजू कुरुप बोले- कहानी ही अब असली ताकत",
+          "canonical_url": "https://www.amarujala.com/entertainment/celebs-interviews/aaram-fame-malayalam-actor-saiju-kurup-shared-about-future-of-bollywood-and-malayalam-cinema-in-an-interview-2026-12-28",
+          "published_at": "2026-12-28T01:40:11Z",
+          "focus_summary": "बॉलीवुड में उतार-चढ़ाव का दौर चलता रहता है। मलयालम अभिनेता सैजू कुरुप को लगता है कि हिंदी सिनेमा का मौजूदा दौर भी जल्द बदलेगा। उन्हें उम्मीद है कि 2027 या 2028 तक बॉलीवुड की तस्वीर बदल सकती है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:53.303877Z"
+    },
+    {
+      "event_id": "evt_99ee432d31",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "'किंग' का कलेक्शन: वीकएंड के बाद घटी शाहरुख खान की फिल्म की कमाई, पहले सोमवार को कितने नोट छापे?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "किंग",
+        "कलेक्शन",
+        "वीकएंड",
+        "घटी",
+        "शाहरुख",
+        "खान"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बॉक्स ऑफिस पर 'किंग' ने पांच दिन पूरे कर लिए हैं। अब तक इसने 150 करोड़ रुपये का आंकड़ा पार कर लिया था।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "'किंग' का कलेक्शन: वीकएंड के बाद घटी शाहरुख खान की फिल्म की कमाई, पहले सोमवार को कितने नोट छापे?. बॉक्स ऑफिस पर 'किंग' ने पांच दिन पूरे कर लिए हैं। अब तक इसने 150 करोड़ रुपये का आंकड़ा पार कर लिया था।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "'किंग' का कलेक्शन: वीकएंड के बाद घटी शाहरुख खान की फिल्म की कमाई, पहले सोमवार को कितने नोट छापे?",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/king-box-office-collection-day-5-know-total-earning-of-shah-rukh-khan-film-on-monday-2026-12-28",
+          "published_at": "2026-12-28T05:46:16Z",
+          "focus_summary": "बॉक्स ऑफिस पर 'किंग' ने पांच दिन पूरे कर लिए हैं। अब तक इसने 150 करोड़ रुपये का आंकड़ा पार कर लिया था।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:53.228898Z"
+    },
+    {
+      "event_id": "evt_eb9d74df3f",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "कौन थे रोनित कनुगा?: अहान पांडे के कजिन का निधन, बॉबी-आर्यन खान समेत कई सेलेब्स पहुंचे; लारिसा ने जताया दुख",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कौन",
+        "रोनित",
+        "कनुगा",
+        "अहान",
+        "पांडे",
+        "कजिन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अहान पांडे के कजिन रोनित कनुगा का निधन हो गया है। उनके निधन पर बॉलीवुड के कई सेलेब्स पहुंचे हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "कौन थे रोनित कनुगा?: अहान पांडे के कजिन का निधन, बॉबी-आर्यन खान समेत कई सेलेब्स पहुंचे; लारिसा ने जताया दुख. अहान पांडे के कजिन रोनित कनुगा का निधन हो गया है। उनके निधन पर बॉलीवुड के कई सेलेब्स पहुंचे हैं।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "कौन थे रोनित कनुगा?: अहान पांडे के कजिन का निधन, बॉबी-आर्यन खान समेत कई सेलेब्स पहुंचे; लारिसा ने जताया दुख",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/ahaan-panday-cousin-ronit-kanuga-last-rites-in-mumbai-alizeh-agnihotri-aryan-khan-and-larissa-bonesi-attend-2026-12-28",
+          "published_at": "2026-12-28T03:11:26Z",
+          "focus_summary": "अहान पांडे के कजिन रोनित कनुगा का निधन हो गया है। उनके निधन पर बॉलीवुड के कई सेलेब्स पहुंचे हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:53.153590Z"
+    },
+    {
+      "event_id": "evt_ccb346d027",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "बिग बॉस 20: काजी तौकीर को मिला शो का साथी, घर में किया भव्य स्वागत; प्रतिभागी ने क्या खासियत बताई?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बिग",
+        "बॉस",
+        "काजी",
+        "तौकीर",
+        "साथी",
+        "भव्य"
+      ],
+      "consensus_brief": [
+        {
+          "text": "'बिग बॉस 20' से बाहर आने के बाद भी काजी चर्चा में हैं। अब उन्हें वह मिला है जो शो में उनका साथी था।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "बिग बॉस 20: काजी तौकीर को मिला शो का साथी, घर में किया भव्य स्वागत; प्रतिभागी ने क्या खासियत बताई?. 'बिग बॉस 20' से बाहर आने के बाद भी काजी चर्चा में हैं। अब उन्हें वह मिला है जो शो में उनका साथी था।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "बिग बॉस 20: काजी तौकीर को मिला शो का साथी, घर में किया भव्य स्वागत; प्रतिभागी ने क्या खासियत बताई?",
+          "canonical_url": "https://www.amarujala.com/entertainment/television/bigg-boss-20-contestants-qazi-touqeer-welcome-to-taxchar-who-was-his-friend-in-show-2026-12-28",
+          "published_at": "2026-12-28T03:50:32Z",
+          "focus_summary": "'बिग बॉस 20' से बाहर आने के बाद भी काजी चर्चा में हैं। अब उन्हें वह मिला है जो शो में उनका साथी था।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:53.092234Z"
+    },
+    {
+      "event_id": "evt_8626c53cd4",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "chess",
+      "headline": "संभावनाओं का साल 2027: भारतीय शतरंज के सामने होंगी नई चुनौतियां, चेन्नई में जुटेंगे दुनिया के दिग्गज",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "संभावनाओं",
+        "भारतीय",
+        "शतरंज",
+        "सामने",
+        "होंगी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "संभावनाओं का साल 2027: भारतीय शतरंज के सामने होंगी नई चुनौतियां, चेन्नई में जुटेंगे दुनिया के दिग्गज",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "संभावनाओं का साल 2027: भारतीय शतरंज के सामने होंगी नई चुनौतियां, चेन्नई में जुटेंगे दुनिया के दिग्गज. संभावनाओं का साल 2027: भारतीय शतरंज के सामने होंगी नई चुनौतियां, चेन्नई में जुटेंगे दुनिया के दिग्गज",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "संभावनाओं का साल 2027: भारतीय शतरंज के सामने होंगी नई चुनौतियां, चेन्नई में जुटेंगे दुनिया के दिग्गज",
+          "canonical_url": "https://www.amarujala.com/sports/indian-chess-in-2027-new-challenges-and-big-opportunities-for-indian-grandmasters-2026-12-26",
+          "published_at": "2026-12-26T02:46:17Z",
+          "focus_summary": "संभावनाओं का साल 2027: भारतीय शतरंज के सामने होंगी नई चुनौतियां, चेन्नई में जुटेंगे दुनिया के दिग्गज",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:53.024481Z"
+    },
+    {
+      "event_id": "evt_5cb36212ca",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "badminton",
+      "headline": "ईयर एंडर 2026: भारतीय बैडमिंटन में नई पीढ़ी का उदय, पुराने सितारों का दम बरकरार; खिताबों का रिकॉर्ड बना",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "ईयर",
+        "एंडर",
+        "भारतीय",
+        "बैडमिंटन",
+        "पीढ़ी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "साल 2026 भारतीय बैडमिंटन के लिए उपलब्धियों और नई प्रतिभाओं के उभार का साल रहा। भारतीय खिलाड़ियों ने अंतरराष्ट्रीय बीडब्ल्यूएफ टूर पर रिकॉर्ड नौ खिताब जीते और चार बार उपविजेता रहे।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "ईयर एंडर 2026: भारतीय बैडमिंटन में नई पीढ़ी का उदय, पुराने सितारों का दम बरकरार; खिताबों का रिकॉर्ड बना. साल 2026 भारतीय बैडमिंटन के लिए उपलब्धियों और नई प्रतिभाओं के उभार का साल रहा। भारतीय खिलाड़ियों ने अंतरराष्ट्रीय ब",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ईयर एंडर 2026: भारतीय बैडमिंटन में नई पीढ़ी का उदय, पुराने सितारों का दम बरकरार; खिताबों का रिकॉर्ड बना",
+          "canonical_url": "https://www.amarujala.com/sports/indian-badminton-shines-in-2026-as-young-stars-rise-and-veterans-make-strong-comebacks-2026-12-28",
+          "published_at": "2026-12-27T22:32:03Z",
+          "focus_summary": "साल 2026 भारतीय बैडमिंटन के लिए उपलब्धियों और नई प्रतिभाओं के उभार का साल रहा। भारतीय खिलाड़ियों ने अंतरराष्ट्रीय बीडब्ल्यूएफ टूर पर रिकॉर्ड नौ खिताब जीते और चार बार उपविजेता रहे।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.952264Z"
+    },
+    {
+      "event_id": "evt_ee1d2f3602",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "chess",
+      "headline": "शतरंज: फिडे ओलंपियाड 2030 की मेजबानी करेगा कजाखस्तान, अस्ताना को मिली जिम्मेदारी",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "शतरंज",
+        "फिडे",
+        "ओलंपियाड",
+        "मेजबानी",
+        "करेगा",
+        "कजाखस्तान"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कजाखस्तान की राजधानी अस्ताना को 2030 फिडे शतरंज ओलंपियाड की मेजबानी सौंपी गई है। फिडे की एक्स्ट्राऑर्डिनरी जनरल असेंबली में मतदान के दौरान कजाखस्तान की दावेदारी को 113 वोट मिले, जबकि 48 वोट विरोध में पड़े।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "शतरंज: फिडे ओलंपियाड 2030 की मेजबानी करेगा कजाखस्तान, अस्ताना को मिली जिम्मेदारी. कजाखस्तान की राजधानी अस्ताना को 2030 फिडे शतरंज ओलंपियाड की मेजबानी सौंपी गई है। फिडे की एक्स्ट्राऑर्डिनरी जनरल असेंबली में मतदान के दौरान",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "शतरंज: फिडे ओलंपियाड 2030 की मेजबानी करेगा कजाखस्तान, अस्ताना को मिली जिम्मेदारी",
+          "canonical_url": "https://www.amarujala.com/sports/astana-to-host-2030-fide-chess-olympiad-2026-12-28",
+          "published_at": "2026-12-27T23:38:17Z",
+          "focus_summary": "कजाखस्तान की राजधानी अस्ताना को 2030 फिडे शतरंज ओलंपियाड की मेजबानी सौंपी गई है। फिडे की एक्स्ट्राऑर्डिनरी जनरल असेंबली में मतदान के दौरान कजाखस्तान की दावेदारी को 113 वोट मिले, जबकि 48 वोट विरोध में पड़े।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.890079Z"
+    },
+    {
+      "event_id": "evt_4628767ccc",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "ईयर एंडर 2026: भारतीय फुटबॉल के लिए कैसा रहा साल? पहली बार न्यूजीलैंड पहुंची टीम, ब्राजील भी यहां दौरे पर आई",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "ईयर",
+        "एंडर",
+        "भारतीय",
+        "फुटबॉल",
+        "कैसा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ईयर एंडर 2026: भारतीय फुटबॉल के लिए कैसा रहा साल? पहली बार न्यूजीलैंड पहुंची टीम, ब्राजील भी यहां दौरे पर आई",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "ईयर एंडर 2026: भारतीय फुटबॉल के लिए कैसा रहा साल? पहली बार न्यूजीलैंड पहुंची टीम, ब्राजील भी यहां दौरे पर आई. ईयर एंडर 2026: भारतीय फुटबॉल के लिए कैसा रहा साल? पहली बार न्यूजीलैंड पहुंची टीम, ब्राजील भी यहां दौरे पर आई",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ईयर एंडर 2026: भारतीय फुटबॉल के लिए कैसा रहा साल? पहली बार न्यूजीलैंड पहुंची टीम, ब्राजील भी यहां दौरे पर आई",
+          "canonical_url": "https://www.amarujala.com/sports/indian-football-team-visits-new-zealand-for-the-first-time-brazil-makes-historic-india-tour-in-2026-2026-12-28",
+          "published_at": "2026-12-28T00:00:57Z",
+          "focus_summary": "ईयर एंडर 2026: भारतीय फुटबॉल के लिए कैसा रहा साल? पहली बार न्यूजीलैंड पहुंची टीम, ब्राजील भी यहां दौरे पर आई",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.816420Z"
+    },
+    {
+      "event_id": "evt_757b6b8d14",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "hockey",
+      "headline": "हॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "हॉकी",
+        "इंडिया",
+        "दर्शकों",
+        "तोहफा",
+        "एचआईएल",
+        "मिलेगी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हॉकी इंडिया ने हीरो हॉकी इंडिया लीग (एचआईएल) 2027 के लिए दर्शकों को बड़ी सौगात देते हुए मोहाली में होने वाले सभी पुरुष और महिला मैचों में मुफ्त प्रवेश देने का एलान किया है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "हॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?. हॉकी इंडिया ने हीरो हॉकी इंडिया लीग (एचआईएल) 2027 के लिए दर्शकों को बड़ी सौगात देते हुए मोहाली में होने वाले सभी पुरुष और मह",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "हॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?",
+          "canonical_url": "https://www.amarujala.com/sports/hockey-india-league-2027-free-entry-for-all-men-s-and-women-s-matches-in-mohali-2026-12-28",
+          "published_at": "2026-12-28T02:13:23Z",
+          "focus_summary": "हॉकी इंडिया ने हीरो हॉकी इंडिया लीग (एचआईएल) 2027 के लिए दर्शकों को बड़ी सौगात देते हुए मोहाली में होने वाले सभी पुरुष और महिला मैचों में मुफ्त प्रवेश देने का एलान किया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.746992Z"
+    },
+    {
+      "event_id": "evt_bff6edfdf5",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "फुटबॉल: निलंबन पर पूर्व भारतीय कप्तान शब्बीर अली ने उठाए सवाल, बोले- अपना पक्ष रखने का मौका तक नहीं मिला",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "फुटबॉल",
+        "निलंबन",
+        "पूर्व",
+        "भारतीय",
+        "कप्तान"
+      ],
+      "consensus_brief": [
+        {
+          "text": "फुटबॉल: निलंबन पर पूर्व भारतीय कप्तान शब्बीर अली ने उठाए सवाल, बोले- अपना पक्ष रखने का मौका तक नहीं मिला",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "फुटबॉल: निलंबन पर पूर्व भारतीय कप्तान शब्बीर अली ने उठाए सवाल, बोले- अपना पक्ष रखने का मौका तक नहीं मिला. फुटबॉल: निलंबन पर पूर्व भारतीय कप्तान शब्बीर अली ने उठाए सवाल, बोले- अपना पक्ष रखने का मौका तक नहीं मिला",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "फुटबॉल: निलंबन पर पूर्व भारतीय कप्तान शब्बीर अली ने उठाए सवाल, बोले- अपना पक्ष रखने का मौका तक नहीं मिला",
+          "canonical_url": "https://www.amarujala.com/sports/shabbir-ali-questions-one-year-suspension-says-he-was-denied-chance-to-defend-himself-2026-12-28",
+          "published_at": "2026-12-28T03:04:35Z",
+          "focus_summary": "फुटबॉल: निलंबन पर पूर्व भारतीय कप्तान शब्बीर अली ने उठाए सवाल, बोले- अपना पक्ष रखने का मौका तक नहीं मिला",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.693203Z"
+    },
+    {
+      "event_id": "evt_d83676c9ce",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "chess",
+      "headline": "शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "शतरंज",
+        "प्रणव",
+        "वेंकटेश",
+        "बने",
+        "विश्व"
+      ],
+      "consensus_brief": [
+        {
+          "text": "शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय. शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
+          "canonical_url": "https://www.amarujala.com/sports/pranav-venkatesh-becomes-first-indian-since-viswanathan-anand-to-win-world-rapid-championship-2026-12-28",
+          "published_at": "2026-12-28T04:55:35Z",
+          "focus_summary": "शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.637713Z"
+    },
+    {
+      "event_id": "evt_0a39a61412",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "संभावनाओं",
+        "जैवलिन",
+        "भविष्य",
+        "मजबूत",
+        "नीरज"
+      ],
+      "consensus_brief": [
+        {
+          "text": "संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर. संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर",
+          "canonical_url": "https://www.amarujala.com/sports/indian-javelin-throw-in-2027-three-athletes-to-watch-alongside-neeraj-chopra-2026-12-28",
+          "published_at": "2026-12-28T05:38:15Z",
+          "focus_summary": "संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.551414Z"
+    },
+    {
+      "event_id": "evt_c3c1f8e9a0",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "सपा-कांग्रेस गठबंधन: आज दिल्ली की बैठक में अंतिम फैसला सुनाएगी सपा, सीटों की संख्या पर लगेगी मुहर",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सपा",
+        "कांग्रेस",
+        "गठबंधन",
+        "दिल्ली",
+        "बैठक",
+        "अंतिम"
+      ],
+      "consensus_brief": [
+        {
+          "text": "SP-Congress alliance: सपा-कांग्रेस के बीच चल रही सीटों की बातचीत पर आज सपा दिल्ली में अपना अंतिम फैसला सुना सकती है।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "सपा-कांग्रेस गठबंधन: आज दिल्ली की बैठक में अंतिम फैसला सुनाएगी सपा, सीटों की संख्या पर लगेगी मुहर. SP-Congress alliance: सपा-कांग्रेस के बीच चल रही सीटों की बातचीत पर आज सपा दिल्ली में अपना अंतिम फैसला सुना सकती है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "सपा-कांग्रेस गठबंधन: आज दिल्ली की बैठक में अंतिम फैसला सुनाएगी सपा, सीटों की संख्या पर लगेगी मुहर",
+          "canonical_url": "https://www.amarujala.com/lucknow/sp-congress-alliance-sp-to-announce-final-decision-at-today-s-meeting-in-delhi-number-of-seats-to-be-finaliz-2026-12-29",
+          "published_at": "2026-12-29T02:30:24Z",
+          "focus_summary": "SP-Congress alliance: सपा-कांग्रेस के बीच चल रही सीटों की बातचीत पर आज सपा दिल्ली में अपना अंतिम फैसला सुना सकती है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.475135Z"
+    },
+    {
+      "event_id": "evt_9428bca448",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "उदयभान",
+        "करवरिया",
+        "बीजेपी",
+        "नेता",
+        "जिसे"
+      ],
+      "consensus_brief": [
+        {
+          "text": "यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको लेकर कांग्रेस नेता राहुल गांधी, सपा प्रमुख अखिलेश यादव और आज़ाद समाज पार्टी (कांशीराम) के प्रमुख चंद्रशेखर ने बीजेपी पर निशाना साधा.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद. यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको ल",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद",
+          "canonical_url": "https://www.bbc.com/hindi/articles/ckddd6gv88qzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T12:14:54Z",
+          "focus_summary": "यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको लेकर कांग्रेस नेता राहुल गांधी, सपा प्रमुख अखिलेश यादव और आज़ाद समाज पार्टी (कांशीराम) के प्रमुख चंद्रशेखर ने बीजेपी पर निशाना साधा.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.401902Z"
+    },
+    {
+      "event_id": "evt_9de0b6892c",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "कुंभ मेले से चर्चा में आईं मोनालिसा भोसले की शादी को लेकर क्या है विवाद",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कुंभ",
+        "मेले",
+        "चर्चा",
+        "आईं",
+        "मोनालिसा",
+        "भोसले"
+      ],
+      "consensus_brief": [
+        {
+          "text": "प्रयागराज कुंभ में रुद्राक्ष की मालाएं बेचते समय मोनालिसा की तस्वीरें और वीडियो वायरल हुए थे. उन्होंने फ़रमान ख़ान से शादी की, लेकिन मामला पुलिस और कोर्ट तक पहुँच गया. जानिए क्या है पूरा विवाद.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "कुंभ मेले से चर्चा में आईं मोनालिसा भोसले की शादी को लेकर क्या है विवाद. प्रयागराज कुंभ में रुद्राक्ष की मालाएं बेचते समय मोनालिसा की तस्वीरें और वीडियो वायरल हुए थे. उन्होंने फ़रमान ख़ान से शादी की, लेकिन मामला पुलिस और",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "कुंभ मेले से चर्चा में आईं मोनालिसा भोसले की शादी को लेकर क्या है विवाद",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cq1kkmg0zrrgo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T12:13:00Z",
+          "focus_summary": "प्रयागराज कुंभ में रुद्राक्ष की मालाएं बेचते समय मोनालिसा की तस्वीरें और वीडियो वायरल हुए थे. उन्होंने फ़रमान ख़ान से शादी की, लेकिन मामला पुलिस और कोर्ट तक पहुँच गया. जानिए क्या है पूरा विवाद.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.346879Z"
+    },
+    {
+      "event_id": "evt_075f1e54d7",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "पाकिस्तान और अफ़ग़ानिस्तान क्या बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "पाकिस्तान",
+        "अफ़ग़ानिस्तान",
+        "बड़े",
+        "सैन्य",
+        "टकराव",
+        "बढ़"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पाकिस्तान ने अफ़ग़ानिस्तान के बरमल ज़िले में हवाई हमला किया. इसके बाद अफ़ग़ान तालिबान ने उत्तरी वज़ीरिस्तान में जवाबी हवाई कार्रवाई का दावा किया. ऐसे में सवाल है कि क्या दोनों देश बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "पाकिस्तान और अफ़ग़ानिस्तान क्या बड़े सैन्य टकराव की ओर बढ़ रहे हैं?. पाकिस्तान ने अफ़ग़ानिस्तान के बरमल ज़िले में हवाई हमला किया. इसके बाद अफ़ग़ान तालिबान ने उत्तरी वज़ीरिस्तान में जवाबी हवाई कार्रवाई का दावा किया. ऐसे म",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "पाकिस्तान और अफ़ग़ानिस्तान क्या बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c6wyyjd0npz1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T15:50:41Z",
+          "focus_summary": "पाकिस्तान ने अफ़ग़ानिस्तान के बरमल ज़िले में हवाई हमला किया. इसके बाद अफ़ग़ान तालिबान ने उत्तरी वज़ीरिस्तान में जवाबी हवाई कार्रवाई का दावा किया. ऐसे में सवाल है कि क्या दोनों देश बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.265738Z"
+    },
+    {
+      "event_id": "evt_ffcaad9e8c",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "अमेरिका ने क्यूबा पर क्यों किया हमला, दोनों के बीच कितनी पुरानी है दुश्मनी?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "क्यूबा",
+        "हमला",
+        "दोनों",
+        "बीच",
+        "कितनी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "क्यूबा और अमेरिका के बीच दुश्मनी की कहानी नई नहीं है. सत्ता परिवर्तन, सैन्य दख़ल, आर्थिक प्रतिबंध और मिसाइल संकट तक, दोनों देशों में कई बार टकराव हुआ है. आख़िर दोनों देशों की दुश्मनी की जड़ें कितनी पुरानी हैं और नौबत यहां तक कैसे पहुंची?",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "अमेरिका ने क्यूबा पर क्यों किया हमला, दोनों के बीच कितनी पुरानी है दुश्मनी?. क्यूबा और अमेरिका के बीच दुश्मनी की कहानी नई नहीं है. सत्ता परिवर्तन, सैन्य दख़ल, आर्थिक प्रतिबंध और मिसाइल संकट तक, दोनों देशों में कई बार टकर",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अमेरिका ने क्यूबा पर क्यों किया हमला, दोनों के बीच कितनी पुरानी है दुश्मनी?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c6dxxnpw74yqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T10:14:34Z",
+          "focus_summary": "क्यूबा और अमेरिका के बीच दुश्मनी की कहानी नई नहीं है. सत्ता परिवर्तन, सैन्य दख़ल, आर्थिक प्रतिबंध और मिसाइल संकट तक, दोनों देशों में कई बार टकराव हुआ है. आख़िर दोनों देशों की दुश्मनी की जड़ें कितनी पुरानी हैं और नौबत यहां तक कैसे पहुंची?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:52.193646Z"
+    },
+    {
+      "event_id": "evt_634434daba",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "बांग्लादेश में हर किसी पर अत्याचार हो रहा है, शेख हसीना ने पेट्रापोल बॉर्डर पहुंचकर दिया बयान",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "शेख़ हसीना",
+        "बांग्लादेश",
+        "पेट्रापोल बॉर्डर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "सोमवार सुबह पेट्रापोल बॉर्डर पहुंचकर शेख़ हसीना ने कहा कि बांग्लादेश में हर किसी पर अत्याचार हो रहा है और वहां के आम लोग बहुत बुरी हालत में हैं।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "'फिर बांग्लादेश जाने की कोशिश करूंगी'",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "शेख़ हसीना बोलीं, 'फिर बांग्लादेश जाने की कोशिश करूंगी', बेटे ने जताई असहमति",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cq200g8mrz64o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T12:57:10Z",
+          "focus_summary": "शेख़ हसीना ने पेट्रापोल बॉर्डर पर कहा कि बांग्लादेश में आम लोगों पर अत्याचार हो रहा है और वह वापस जाने की कोशिश करेंगी, जबकि उनके बेटे ने इस पर असहमति जताई है।",
+          "unique_detail": "सोमवार सुबह पेट्रापोल बॉर्डर पहुंचकर शेख़ हसीना ने यह बयान दिया।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:51.307169Z"
+    },
+    {
+      "event_id": "evt_2e28505460",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "महिला मित्र की हत्या कर लाश को 3 साल तक फ्रीज़र में रखा, फिर ऐसे पकड़ा गया क़ातिल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "महिला",
+        "मित्र",
+        "हत्या",
+        "लाश",
+        "फ्रीज़र",
+        "रखा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "गॉर्डन और डेलिया मैकइनर्नी एक-दूसरे को क़रीब 20 साल से जानते थे. कैसे अधिकारी डेलिया के हत्यारे गॉर्डन तक पहुंचे.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "महिला मित्र की हत्या कर लाश को 3 साल तक फ्रीज़र में रखा, फिर ऐसे पकड़ा गया क़ातिल. गॉर्डन और डेलिया मैकइनर्नी एक-दूसरे को क़रीब 20 साल से जानते थे. कैसे अधिकारी डेलिया के हत्यारे गॉर्डन तक पहुंचे.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "महिला मित्र की हत्या कर लाश को 3 साल तक फ्रीज़र में रखा, फिर ऐसे पकड़ा गया क़ातिल",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cry88p3vj4e2o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T16:17:01Z",
+          "focus_summary": "गॉर्डन और डेलिया मैकइनर्नी एक-दूसरे को क़रीब 20 साल से जानते थे. कैसे अधिकारी डेलिया के हत्यारे गॉर्डन तक पहुंचे.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:48.457997Z"
+    },
+    {
+      "event_id": "evt_d9d1550bf3",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "नाइजीरिया: दो गांवों पर बंदूकधारियों का हमला, 18 लोगों की मौत; पांच घंटे तक क्यों नहीं पहुंची सेना?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नाइजीरिया",
+        "गांवों",
+        "बंदूकधारियों",
+        "हमला",
+        "लोगों",
+        "मौत"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नाइजीरिया: दो गांवों पर बंदूकधारियों का हमला, 18 लोगों की मौत; पांच घंटे तक क्यों नहीं पहुंची सेना?",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "नाइजीरिया: दो गांवों पर बंदूकधारियों का हमला, 18 लोगों की मौत; पांच घंटे तक क्यों नहीं पहुंची सेना?. नाइजीरिया: दो गांवों पर बंदूकधारियों का हमला, 18 लोगों की मौत; पांच घंटे तक क्यों नहीं पहुंची सेना?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "नाइजीरिया: दो गांवों पर बंदूकधारियों का हमला, 18 लोगों की मौत; पांच घंटे तक क्यों नहीं पहुंची सेना?",
+          "canonical_url": "https://www.amarujala.com/world/gunmen-attack-in-northwestern-nigeria-several-killed-lawmaker-and-residents-say-2026-12-29",
+          "published_at": "2026-12-28T22:02:24Z",
+          "focus_summary": "नाइजीरिया: दो गांवों पर बंदूकधारियों का हमला, 18 लोगों की मौत; पांच घंटे तक क्यों नहीं पहुंची सेना?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:48.382254Z"
+    },
+    {
+      "event_id": "evt_78aa375276",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "मातृभूमि या मौत: क्यूबा ने अमेरिकी हमले के आगे झुकने से किया इनकार; ट्रंप की कार्रवाई की दुनियाभर में निंदा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मातृभूमि",
+        "मौत",
+        "क्यूबा",
+        "अमेरिकी",
+        "हमले",
+        "आगे"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Cuba Refuses to Bow to US Attack; Trump’s Action Condemned Worldwide - मातृभूमि या मौत: क्यूबा ने अमेरिकी हमले के आगे झुकने से किया इनकार; ट्रंप की कार्रवाई की दुनियाभर में निंदा",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "मातृभूमि या मौत: क्यूबा ने अमेरिकी हमले के आगे झुकने से किया इनकार; ट्रंप की कार्रवाई की दुनियाभर में निंदा. Cuba Refuses to Bow to US Attack; Trump’s Action Condemned Worldwide - मातृभूमि या मौत: क्यूबा ने अमेरिकी हमले",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "मातृभूमि या मौत: क्यूबा ने अमेरिकी हमले के आगे झुकने से किया इनकार; ट्रंप की कार्रवाई की दुनियाभर में निंदा",
+          "canonical_url": "https://www.amarujala.com/world/cuba-refuses-to-bow-to-us-attack-trump-s-action-condemned-worldwide-2026-12-29",
+          "published_at": "2026-12-29T01:08:25Z",
+          "focus_summary": "Cuba Refuses to Bow to US Attack; Trump’s Action Condemned Worldwide - मातृभूमि या मौत: क्यूबा ने अमेरिकी हमले के आगे झुकने से किया इनकार; ट्रंप की कार्रवाई की दुनियाभर में निंदा",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:48.291765Z"
+    },
+    {
+      "event_id": "evt_499ba7a407",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "वर्ल्ड अपडेट: यूएस में घायल पूर्व सैनिकों के मुआवजे से जुड़ा कानून लागू; यूक्रेन पर रूसी हमले में चार की मौत",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "रूस",
+        "यूक्रेन",
+        "भू-राजनीति",
+        "वर्ल्ड",
+        "अपडेट",
+        "यूएस"
+      ],
+      "consensus_brief": [
+        {
+          "text": "World Updates Of 29 Dec: World News, US-Iran Crisis, Russia Ukraine War, US, China; World News In Hindi - वर्ल्ड अपडेट: यूएस में घायल पूर्व सैनिकों के मुआवजे से जुड़ा कानून लागू; यूक्रेन पर रूसी हमले में चार की मौत",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "वर्ल्ड अपडेट: यूएस में घायल पूर्व सैनिकों के मुआवजे से जुड़ा कानून लागू; यूक्रेन पर रूसी हमले में चार की मौत. World Updates Of 29 Dec: World News, US-Iran Crisis, Russia Ukraine War, US, China; World News In Hindi - वर्ल",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "वर्ल्ड अपडेट: यूएस में घायल पूर्व सैनिकों के मुआवजे से जुड़ा कानून लागू; यूक्रेन पर रूसी हमले में चार की मौत",
+          "canonical_url": "https://www.amarujala.com/world/world-updates-of-29-dec-world-news-us-iran-crisis-russia-ukraine-war-us-china-world-news-in-hindi-2026-12-29",
+          "published_at": "2026-12-29T01:27:00Z",
+          "focus_summary": "World Updates Of 29 Dec: World News, US-Iran Crisis, Russia Ukraine War, US, China; World News In Hindi - वर्ल्ड अपडेट: यूएस में घायल पूर्व सैनिकों के मुआवजे से जुड़ा कानून लागू; यूक्रेन पर रूसी हमले में चार की मौत",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:48.222811Z"
+    },
+    {
+      "event_id": "evt_15e7a12c5f",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "खुलासा: ईरान में ट्रंप ने की थी जल्दबाजी, बिना तैयारी जंग में कूदने का अमेरिकी वायुसेना को उठाना पड़ा नुकसान",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ईरान",
+        "खुलासा",
+        "ट्रंप",
+        "जल्दबाजी",
+        "बिना",
+        "तैयारी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "खुलासा: ईरान में ट्रंप ने की थी जल्दबाजी, बिना तैयारी जंग में कूदने का अमेरिकी वायुसेना को उठाना पड़ा नुकसान",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "खुलासा: ईरान में ट्रंप ने की थी जल्दबाजी, बिना तैयारी जंग में कूदने का अमेरिकी वायुसेना को उठाना पड़ा नुकसान. खुलासा: ईरान में ट्रंप ने की थी जल्दबाजी, बिना तैयारी जंग में कूदने का अमेरिकी वायुसेना को उठाना पड़ा नुकसान",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "खुलासा: ईरान में ट्रंप ने की थी जल्दबाजी, बिना तैयारी जंग में कूदने का अमेरिकी वायुसेना को उठाना पड़ा नुकसान",
+          "canonical_url": "https://www.amarujala.com/world/trump-rushed-into-iran-war-without-full-preparation-us-air-force-had-to-bear-the-losses-2026-12-29",
+          "published_at": "2026-12-29T01:36:42Z",
+          "focus_summary": "खुलासा: ईरान में ट्रंप ने की थी जल्दबाजी, बिना तैयारी जंग में कूदने का अमेरिकी वायुसेना को उठाना पड़ा नुकसान",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:47.351399Z"
+    },
+    {
+      "event_id": "evt_4bf26a7f76",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "एनवीडिया चिप कांड: मेगास्पीड पर शिकंजा कसने वाला पहला देश बना सिंगापुर; चीन को अवैध आपूर्ति पर दो आरोप तय",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "चीन",
+        "एनवीडिया",
+        "चिप",
+        "कांड",
+        "मेगास्पीड",
+        "शिकंजा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एनवीडिया चिप कांड: मेगास्पीड पर शिकंजा कसने वाला पहला देश बना सिंगापुर; चीन को अवैध आपूर्ति पर दो आरोप तय",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "एनवीडिया चिप कांड: मेगास्पीड पर शिकंजा कसने वाला पहला देश बना सिंगापुर; चीन को अवैध आपूर्ति पर दो आरोप तय. एनवीडिया चिप कांड: मेगास्पीड पर शिकंजा कसने वाला पहला देश बना सिंगापुर; चीन को अवैध आपूर्ति पर दो आरोप तय",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "एनवीडिया चिप कांड: मेगास्पीड पर शिकंजा कसने वाला पहला देश बना सिंगापुर; चीन को अवैध आपूर्ति पर दो आरोप तय",
+          "canonical_url": "https://www.amarujala.com/world/singapore-first-to-file-criminal-charges-against-megaspeed-over-suspected-illegal-nvidia-chip-supply-to-china-2026-12-29",
+          "published_at": "2026-12-29T01:48:57Z",
+          "focus_summary": "एनवीडिया चिप कांड: मेगास्पीड पर शिकंजा कसने वाला पहला देश बना सिंगापुर; चीन को अवैध आपूर्ति पर दो आरोप तय",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:47.286258Z"
+    },
+    {
+      "event_id": "evt_5a01ff785e",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "बांग्लादेश: शेख हसीना की वापसी नाकाम, ढाका में बीएनपी-जमात के समर्थकों ने लगाए नारे, आखिर क्या है सियासी खेल?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बांग्लादेश",
+        "शेख",
+        "हसीना",
+        "वापसी",
+        "नाकाम",
+        "ढाका"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बांग्लादेश: शेख हसीना को बॉर्डर से लौटाए जाने पर ढाका में जश्न, बीएनपी-जमात के समर्थकों ने लगाए नारे--Bangladesh Politics: BNP, Jamaat and NCP Celebrate Sheikh Hasina's Failed Return in Dhaka",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "बांग्लादेश: शेख हसीना की वापसी नाकाम, ढाका में बीएनपी-जमात के समर्थकों ने लगाए नारे, आखिर क्या है सियासी खेल?. बांग्लादेश: शेख हसीना को बॉर्डर से लौटाए जाने पर ढाका में जश्न, बीएनपी-जमात के समर्थकों ने लगाए नारे--Banglad",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "बांग्लादेश: शेख हसीना की वापसी नाकाम, ढाका में बीएनपी-जमात के समर्थकों ने लगाए नारे, आखिर क्या है सियासी खेल?",
+          "canonical_url": "https://www.amarujala.com/world/bangladesh-politics-bnp-jamaat-and-ncp-celebrate-sheikh-hasina-s-failed-return-in-dhaka-2026-12-29",
+          "published_at": "2026-12-29T02:19:34Z",
+          "focus_summary": "बांग्लादेश: शेख हसीना को बॉर्डर से लौटाए जाने पर ढाका में जश्न, बीएनपी-जमात के समर्थकों ने लगाए नारे--Bangladesh Politics: BNP, Jamaat and NCP Celebrate Sheikh Hasina's Failed Return in Dhaka",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:47.192107Z"
+    },
+    {
+      "event_id": "evt_8ec882750b",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "भारत ने शेख़ हसीना पर इतना बड़ा दांव क्यों लगाया? जानिए चार वजहें",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "शेख़",
+        "हसीना",
+        "इतना",
+        "बड़ा",
+        "दांव"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत ने शेख़ हसीना को बांग्लादेश की सीमा तक पहुंचाने और उनकी स्वदेश वापसी की कोशिश में मदद करने का फ़ैसला क्यों किया? इस फ़ैसले के पीछे अवामी लीग और तारिक़ रहमान की सरकार को लेकर भारत का क्या आकलन था?",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "भारत ने शेख़ हसीना पर इतना बड़ा दांव क्यों लगाया? जानिए चार वजहें. भारत ने शेख़ हसीना को बांग्लादेश की सीमा तक पहुंचाने और उनकी स्वदेश वापसी की कोशिश में मदद करने का फ़ैसला क्यों किया? इस फ़ैसले के पीछे अवामी लीग और तारि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "भारत ने शेख़ हसीना पर इतना बड़ा दांव क्यों लगाया? जानिए चार वजहें",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cq0kk507jgvyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T01:09:52Z",
+          "focus_summary": "भारत ने शेख़ हसीना को बांग्लादेश की सीमा तक पहुंचाने और उनकी स्वदेश वापसी की कोशिश में मदद करने का फ़ैसला क्यों किया? इस फ़ैसले के पीछे अवामी लीग और तारिक़ रहमान की सरकार को लेकर भारत का क्या आकलन था?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:47.116454Z"
+    },
+    {
+      "event_id": "evt_5ccbb92083",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "संजय मिश्रा: अभिनेता ने क्यों कराया शुद्धिकरण? वीडियो शेयर कर दी जानकारी; अगली फिल्म से जुड़ा है मामला",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अभिनेता",
+        "वीडियो",
+        "शेयर",
+        "जानकारी",
+        "अल्लू",
+        "अर्जुन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "दिग्गज अभिनेता संजय मिश्रा का एक वीडियो सोशल मीडिया पर वायरल हो रहा है। इसमें कई पंडित उनका शुद्धिकरण करते नजर आ रहे हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "संजय मिश्रा: अभिनेता ने क्यों कराया शुद्धिकरण? वीडियो शेयर कर दी जानकारी; अगली फिल्म से जुड़ा है मामला. दिग्गज अभिनेता संजय मिश्रा का एक वीडियो सोशल मीडिया पर वायरल हो रहा है। इसमें कई पंडित उनका शुद्धिकरण करते नजर आ रहे",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "संजय मिश्रा: अभिनेता ने क्यों कराया शुद्धिकरण? वीडियो शेयर कर दी जानकारी; अगली फिल्म से जुड़ा है मामला",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/bollywood-actor-sanjay-mishra-undergoes-shuddhikaran-before-playing-sai-baba-in-film-tera-sai-2026-12-28",
+          "published_at": "2026-12-28T00:37:03Z",
+          "focus_summary": "दिग्गज अभिनेता संजय मिश्रा का एक वीडियो सोशल मीडिया पर वायरल हो रहा है। इसमें कई पंडित उनका शुद्धिकरण करते नजर आ रहे हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:47.032244Z"
+    },
+    {
+      "event_id": "evt_5c06890d7b",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "hockey",
+      "headline": "ईयर एंडर 2026: भारतीय महिला हॉकी का शानदार साल, एशियन गेम्स में स्वर्ण से विश्वकप में ऐतिहासिक प्रदर्शन तक",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "ईयर",
+        "एंडर",
+        "भारतीय",
+        "महिला",
+        "हॉकी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ईयर एंडर 2026: भारतीय महिला हॉकी का शानदार साल, एशियन गेम्स में स्वर्ण से विश्वकप में ऐतिहासिक प्रदर्शन तक",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "ईयर एंडर 2026: भारतीय महिला हॉकी का शानदार साल, एशियन गेम्स में स्वर्ण से विश्वकप में ऐतिहासिक प्रदर्शन तक. ईयर एंडर 2026: भारतीय महिला हॉकी का शानदार साल, एशियन गेम्स में स्वर्ण से विश्वकप में ऐतिहासिक प्रदर्शन तक",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ईयर एंडर 2026: भारतीय महिला हॉकी का शानदार साल, एशियन गेम्स में स्वर्ण से विश्वकप में ऐतिहासिक प्रदर्शन तक",
+          "canonical_url": "https://www.amarujala.com/sports/indian-women-s-hockey-team-s-remarkable-2026-asian-games-gold-champions-trophy-triumph-and-world-cup-success-2026-12-28",
+          "published_at": "2026-12-27T23:04:48Z",
+          "focus_summary": "ईयर एंडर 2026: भारतीय महिला हॉकी का शानदार साल, एशियन गेम्स में स्वर्ण से विश्वकप में ऐतिहासिक प्रदर्शन तक",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:46.950038Z"
+    },
+    {
+      "event_id": "evt_4d2a024e15",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "राहुल",
+        "गांधी",
+        "ग़द्दार",
+        "टिप्पणी",
+        "सीट",
+        "शेयरिंग"
+      ],
+      "consensus_brief": [
+        {
+          "text": "उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी की सीट शेयरिंग पर बातचीत चल रही है. अखिलेश यादव की कथित आपत्ति के बावजूद राहुल गांधी ने अपने 'गद्दार' वाले बयान को दोहराया है. सवाल ये है कि राहुल को अखिलेश की आपत्ति की परवाह क्यों नहीं है?",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?. उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी की सीट शेयरिंग पर बातचीत चल रही है. अखिलेश यादव की कथि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmn00126kj17o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T12:58:28Z",
+          "focus_summary": "उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी की सीट शेयरिंग पर बातचीत चल रही है. अखिलेश यादव की कथित आपत्ति के बावजूद राहुल गांधी ने अपने 'गद्दार' वाले बयान को दोहराया है. सवाल ये है कि राहुल को अखिलेश की आपत्ति की परवाह क्यों नहीं है?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:46.844104Z"
+    },
+    {
+      "event_id": "evt_88d74197a3",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "क्यूबा पर हमले के बाद बोले ट्रंप, 'हमारा काम अभी ख़त्म नहीं हुआ है'",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "ईरान",
+        "भू-राजनीति",
+        "क्यूबा",
+        "हमले",
+        "ट्रंप"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका के राष्ट्रपति डोनाल्ड ट्रंप ने कहा है कि अमेरिकी सेना ने क्यूबा की राजधानी हवाना में सैन्य ठिकानों और नौसैनिक शिपयार्ड को निशाना बनाया है. उन्होंने क्यूबा को और बड़े हमले की चेतावनी भी दी है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "क्यूबा पर हमले के बाद बोले ट्रंप, 'हमारा काम अभी ख़त्म नहीं हुआ है'. अमेरिका के राष्ट्रपति डोनाल्ड ट्रंप ने कहा है कि अमेरिकी सेना ने क्यूबा की राजधानी हवाना में सैन्य ठिकानों और नौसैनिक शिपयार्ड को निशाना बनाया है. उन्ह",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "Trump Targeted Macron Amid Cuba Strike: 'I Take Care of Business, Unlike Emmanuel'; What He Said on Iran War - 'मैं बातें नहीं काम करता हूं': क्यूबा पर हमले के बीच मैकों पर क्यों भड़के ट्रंप? ईरान और होर्मुज पर क्या कहा?",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "'मैं बातें नहीं काम करता हूं': क्यूबा पर हमले के बीच मैकों पर क्यों भड़के ट्रंप? ईरान और होर्मुज पर क्या कहा?. Trump Targeted Macron Amid Cuba Strike: 'I Take Care of Business, Unlike Emmanuel'; What He Said on Iran War",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "क्यूबा पर हमले के बाद बोले ट्रंप, 'हमारा काम अभी ख़त्म नहीं हुआ है'",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c6lyy795yxvzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-28T15:30:53Z",
+          "focus_summary": "अमेरिका के राष्ट्रपति डोनाल्ड ट्रंप ने कहा है कि अमेरिकी सेना ने क्यूबा की राजधानी हवाना में सैन्य ठिकानों और नौसैनिक शिपयार्ड को निशाना बनाया है. उन्होंने क्यूबा को और बड़े हमले की चेतावनी भी दी है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "'मैं बातें नहीं काम करता हूं': क्यूबा पर हमले के बीच मैकों पर क्यों भड़के ट्रंप? ईरान और होर्मुज पर क्या कहा?",
+          "canonical_url": "https://www.amarujala.com/world/trump-targeted-macron-amid-cuba-strike-i-take-care-of-business-unlike-emmanuel-what-he-said-on-iran-war-2026-12-29",
+          "published_at": "2026-12-28T23:57:44Z",
+          "focus_summary": "Trump Targeted Macron Amid Cuba Strike: 'I Take Care of Business, Unlike Emmanuel'; What He Said on Iran War - 'मैं बातें नहीं काम करता हूं': क्यूबा पर हमले के बीच मैकों पर क्यों भड़के ट्रंप? ईरान और होर्मुज पर क्या कहा?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T02:52:46.754381Z"
     },
     {
       "event_id": "evt_a83c05e1a0",
@@ -3664,56 +5540,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-29T00:49:28.754728Z"
-    },
-    {
-      "event_id": "evt_0331830019",
-      "language": "hi",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "रूस की मिसाइल के फिनलैंड की सीमा में पहुंचने पर राष्ट्रपति पुतिन ने जताया अफसोस",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "रूस",
-        "फिनलैंड",
-        "व्लादिमीर पुतिन",
-        "मिसाइल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "रूस के राष्ट्रपति व्लादिमीर पुतिन ने पुष्टि की है कि पिछले हफ्ते रूस की एक मिसाइल फिनलैंड की सीमा में चली गई थी और उन्होंने इस अनजाने में हुई घटना पर अफसोस जताते हुए जांच के आदेश दिए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "Vladimir Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "रूस की मिसाइल फिनलैंड की सीमा में कैसे पहुंची?: पुतिन ने घटना पर जताया अफसोस, वजह बताई और जांच का दिया भरोसा",
-          "canonical_url": "https://www.amarujala.com/world/vladimir-putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident-2026-12-29",
-          "published_at": "2026-12-29T07:03:18Z",
-          "focus_summary": "पुतिन ने फिनलैंड सीमा में रूसी मिसाइल जाने की घटना को स्वीकार किया और जांच का भरोसा दिलाया।",
-          "unique_detail": "इसे एक अनजाने में हुई घटना (unintentional incident) बताया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:25.583178Z"
     },
     {
       "event_id": "evt_f6753e039d",
@@ -3824,720 +5650,6 @@
       "updated_at": "2026-12-29T00:49:21.027493Z"
     },
     {
-      "event_id": "evt_63151e414b",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "कॉफी विद करण 9: सेमी-फिनाले एपिसोड का प्रोमो जारी, बेटी के पक्ष में महीप कपूर; रणविजय ने किसकी खींची टांग?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कॉफी",
-        "करण",
-        "सेमी",
-        "फिनाले",
-        "एपिसोड",
-        "प्रोमो"
-      ],
-      "consensus_brief": [
-        {
-          "text": "'कॉफी विद करण 9' के सेमी-फिनाले एपिसोड का प्रोमो जारी हो गया है। इसमें मलाइका, नेहा धूपिया, महीप कपूर, रिया चक्रवर्ती, रणविजय और कुशा कपिला नजर आएंगी।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "कॉफी विद करण 9: सेमी-फिनाले एपिसोड का प्रोमो जारी, बेटी के पक्ष में महीप कपूर; रणविजय ने किसकी खींची टांग?. 'कॉफी विद करण 9' के सेमी-फिनाले एपिसोड का प्रोमो जारी हो गया है। इसमें मलाइका, नेहा धूपिया, महीप कपूर, रिया चक्र",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "कॉफी विद करण 9: सेमी-फिनाले एपिसोड का प्रोमो जारी, बेटी के पक्ष में महीप कपूर; रणविजय ने किसकी खींची टांग?",
-          "canonical_url": "https://www.amarujala.com/entertainment/television/koffee-with-karan-9-new-episode-promo-release-malaika-arora-neha-dhupia-maheep-kapoor-rhea-chakraborty-will-be-2026-12-28",
-          "published_at": "2026-12-28T00:02:26Z",
-          "focus_summary": "'कॉफी विद करण 9' के सेमी-फिनाले एपिसोड का प्रोमो जारी हो गया है। इसमें मलाइका, नेहा धूपिया, महीप कपूर, रिया चक्रवर्ती, रणविजय और कुशा कपिला नजर आएंगी।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:19.818566Z"
-    },
-    {
-      "event_id": "evt_a48e71db3d",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "धुरंधर फिल्म विवाद पर गीतकार जावेद अख्तर ने रखी अपनी बात, नसीरुद्दीन शाह की बयानबाजी के बीच दिया बयान",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "जावेद अख्तर",
-        "नसीरुद्दीन शाह",
-        "धुरंधर फिल्म"
-      ],
-      "consensus_brief": [
-        {
-          "text": "गीतकार जावेद अख्तर ने हाल ही में एक बातचीत के दौरान अभिनेता नसीरुद्दीन शाह के बयान और फिल्म 'धुरंधर' को लेकर अपनी राय रखी है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "अब गीतकार जावेद अख्तर ने हाल ही में एक बातचीत के दौरान फिल्म ‘धुरंधर’ का पक्ष लिया है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "धुरंधर: ‘एक दो डायलॉग…’ नसीरुद्दीन शाह की बयानबाजी के बीच फिल्म पर क्या बोले जावेद अख्तर? अभिनय पर कही यह बात",
-          "canonical_url": "https://www.amarujala.com/entertainment/javed-akhtar-recently-expressed-his-views-on-aditya-dhar-dhurandhar-amid-naseeruddin-shah-controversy-2026-12-28",
-          "published_at": "2026-12-28T00:46:16Z",
-          "focus_summary": "नसीरुद्दीन शाह के बयानों और फिल्म धुरंधर को लेकर चल रहे विवाद पर जावेद अख्तर का पक्ष सामने आया है।",
-          "unique_detail": "जावेद अख्तर ने एक बातचीत के दौरान फिल्म धुरंधर का पक्ष लिया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:18.358447Z"
-    },
-    {
-      "event_id": "evt_b0661f897b",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "मलयालम अभिनेता सैजू कुरुप का बयान, कहा- 2027 या 2028 तक बदल सकती है बॉलीवुड की तस्वीर",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "सैजू कुरुप",
-        "मलयालम अभिनेता",
-        "हिंदी सिनेमा",
-        "बॉलीवुड"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मलयालम अभिनेता सैजू कुरुप ने एक इंटरव्यू में कहा है कि हिंदी सिनेमा का मौजूदा दौर जल्द बदलेगा और 2027 या 2028 तक बॉलीवुड की तस्वीर बदल सकती है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "मलयालम अभिनेता सैजू कुरुप को लगता है कि हिंदी सिनेमा का मौजूदा दौर भी जल्द बदलेगा। उन्हें उम्मीद है कि 2027 या 2028 तक बॉलीवुड की तस्वीर बदल सकती है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "इंटरव्यू: '2027 में बदल सकती है बॉलीवुड की तस्वीर', मलयालम अभिनेता सैजू कुरुप बोले- कहानी ही अब असली ताकत",
-          "canonical_url": "https://www.amarujala.com/entertainment/celebs-interviews/aaram-fame-malayalam-actor-saiju-kurup-shared-about-future-of-bollywood-and-malayalam-cinema-in-an-interview-2026-12-28",
-          "published_at": "2026-12-28T01:40:11Z",
-          "focus_summary": "मलयालम अभिनेता सैजू कुरुप का साक्षात्कार जिसमें उन्होंने बॉलीवुड के भविष्य और मजबूत कहानी पर बात की है।",
-          "unique_detail": "सैजू कुरुप के अनुसार 2027 या 2028 तक बॉलीवुड की तस्वीर बदल सकती है और कहानी ही असली ताकत है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:16.088470Z"
-    },
-    {
-      "event_id": "evt_99ee432d31",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "शाहरुख खान की फिल्म किंग ने बॉक्स ऑफिस पर पूरे किए पांच दिन, वीकेंड के बाद कमाई में आई गिरावट",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "शाहरुख खान",
-        "बॉक्स ऑफिस",
-        "किंग"
-      ],
-      "consensus_brief": [
-        {
-          "text": "शाहरुख खान की फिल्म 'किंग' ने बॉक्स ऑफिस पर पांच दिन पूरे कर लिए हैं और अब तक 150 करोड़ रुपये का आंकड़ा पार कर लिया है, हालांकि वीकएंड के बाद इसकी कमाई में गिरावट दर्ज की गई है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "बॉक्स ऑफिस पर 'किंग' ने पांच दिन पूरे कर लिए हैं। अब तक इसने 150 करोड़ रुपये का आंकड़ा पार कर लिया था।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "'किंग' का कलेक्शन: वीकएंड के बाद घटी शाहरुख खान की फिल्म की कमाई, पहले सोमवार को कितने नोट छापे?",
-          "canonical_url": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/king-box-office-collection-day-5-know-total-earning-of-shah-rukh-khan-film-on-monday-2026-12-28",
-          "published_at": "2026-12-28T05:46:16Z",
-          "focus_summary": "शाहरुख खान की फिल्म 'किंग' के पांच दिनों के बॉक्स ऑफिस कलेक्शन और वीकएंड के बाद आई गिरावट की जानकारी।",
-          "unique_detail": "फिल्म ने अब तक 150 करोड़ रुपये का आंकड़ा पार कर लिया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:10.422311Z"
-    },
-    {
-      "event_id": "evt_eb9d74df3f",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "अहान पांडे के कजिन रोनित कनुगा का हुआ निधन, अंतिम विदाई में शामिल हुए कई बॉलीवुड सितारे",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "रोनित कनुगा",
-        "अहान पांडे",
-        "बॉबी देओल",
-        "आर्यन खान",
-        "लारिसा बोन्सिस"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अहान पांडे के कजिन रोनित कनुगा का निधन हो गया है, जिनके अंतिम दर्शन और श्रद्धांजलि देने के लिए बॉलीवुड के कई जाने-माने सितारे पहुंचे।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "अहान पांडे के कजिन रोनित कनुगा का निधन हो गया है। उनके निधन पर बॉलीवुड के कई सेलेब्स पहुंचे हैं।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "कौन थे रोनित कनुगा?: अहान पांडे के कजिन का निधन, बॉबी-आर्यन खान समेत कई सेलेब्स पहुंचे; लारिसा ने जताया दुख",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/ahaan-panday-cousin-ronit-kanuga-last-rites-in-mumbai-alizeh-agnihotri-aryan-khan-and-larissa-bonesi-attend-2026-12-28",
-          "published_at": "2026-12-28T03:11:26Z",
-          "focus_summary": "अहान पांडे के कजिन रोनित कनुगा के निधन और उनके अंतिम संस्कार में बॉलीवुड सेलेब्स के शामिल होने की जानकारी।",
-          "unique_detail": "बॉबी देओल, आर्यन खान और लारिसा जैसे सेलेब्स के पहुंचने और दुख जताने का उल्लेख है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:08.380467Z"
-    },
-    {
-      "event_id": "evt_ccb346d027",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "बिग बॉस 20 के प्रतिभागी काजी तौकीर को मिला शो का साथी, घर में हुआ भव्य स्वागत",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बिग बॉस",
-        "काजी तौकीर",
-        "अमर उजाला"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बिग बॉस 20 से बाहर आने के बाद काजी तौकीर चर्चा में बने हुए हैं और उन्हें शो का साथी मिल गया है जिनका घर में भव्य स्वागत किया गया।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "बिग बॉस 20: काजी तौकीर को मिला शो का साथी, घर में किया भव्य स्वागत; प्रतिभागी ने क्या खासियत बताई?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "बिग बॉस 20: काजी तौकीर को मिला शो का साथी, घर में किया भव्य स्वागत; प्रतिभागी ने क्या खासियत बताई?",
-          "canonical_url": "https://www.amarujala.com/entertainment/television/bigg-boss-20-contestants-qazi-touqeer-welcome-to-taxchar-who-was-his-friend-in-show-2026-12-28",
-          "published_at": "2026-12-28T03:50:32Z",
-          "focus_summary": "बिग बॉस 20 के प्रतिभागी काजी तौकीर के शो के साथी के मिलने और उनके भव्य स्वागत की जानकारी।",
-          "unique_detail": "घर में भव्य स्वागत के दौरान प्रतिभागी ने खासियत बताई।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:06.391919Z"
-    },
-    {
-      "event_id": "evt_8626c53cd4",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "chess",
-      "headline": "वर्ष 2027 में भारतीय शतरंज के सामने होंगी नई चुनौतियां, चेन्नई में जुटेंगे दुनिया भर के दिग्गज खिलाड़ी",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारतीय शतरंज",
-        "चेन्नई",
-        "शतरंज दिग्गज"
-      ],
-      "consensus_brief": [
-        {
-          "text": "वर्ष 2027 भारतीय शतरंज के लिए संभावनाओं और नई चुनौतियों का वर्ष होगा, जिसमें चेन्नई शहर में दुनिया भर के दिग्गज खिलाड़ी जुटेंगे।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "संभावनाओं का साल 2027: भारतीय शतरंज के सामने होंगी नई चुनौतियां, चेन्नई में जुटेंगे दुनिया के दिग्गज.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "संभावनाओं का साल 2027: भारतीय शतरंज के सामने होंगी नई चुनौतियां, चेन्नई में जुटेंगे दुनिया के दिग्गज",
-          "canonical_url": "https://www.amarujala.com/sports/indian-chess-in-2027-new-challenges-and-big-opportunities-for-indian-grandmasters-2026-12-26",
-          "published_at": "2026-12-26T02:46:17Z",
-          "focus_summary": "वर्ष 2027 में भारतीय शतरंज की भविष्य की चुनौतियों और चेन्नई में होने वाले दिग्गजों के जमावड़े पर प्रकाश डाला गया है।",
-          "unique_detail": "चेन्नई को दुनिया भर के दिग्गजों के जुटने के स्थल के रूप में विशेष रूप से उल्लेखित किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:02.878830Z"
-    },
-    {
-      "event_id": "evt_5cb36212ca",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "badminton",
-      "headline": "भारतीय बैडमिंटन के लिए वर्ष 2026 रहा ऐतिहासिक, खिलाड़ियों ने अंतरराष्ट्रीय बीडब्ल्यूएफ टूर पर जीते रिकॉर्ड नौ खिताब",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारतीय बैडमिंटन",
-        "बीडब्ल्यूएफ टूर",
-        "नई पीढ़ी",
-        "अंतरराष्ट्रीय टूर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "साल 2026 भारतीय बैडमिंटन के लिए उपलब्धियों और नई प्रतिभाओं के उभार का वर्ष रहा, जिसमें खिलाड़ियों ने बीडब्ल्यूएफ टूर पर नौ खिताब जीते।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "भारतीय खिलाड़ियों ने अंतरराष्ट्रीय बीडब्ल्यूएफ टूर पर रिकॉर्ड नौ खिताब जीते और चार बार उपविजेता रहे।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "ईयर एंडर 2026: भारतीय बैडमिंटन में नई पीढ़ी का उदय, पुराने सितारों का दम बरकरार; खिताबों का रिकॉर्ड बना",
-          "canonical_url": "https://www.amarujala.com/sports/indian-badminton-shines-in-2026-as-young-stars-rise-and-veterans-make-strong-comebacks-2026-12-28",
-          "published_at": "2026-12-27T22:32:03Z",
-          "focus_summary": "भारतीय बैडमिंटन में वर्ष 2026 की उपलब्धियों और युवा प्रतिभाओं के प्रदर्शन का सारांश।",
-          "unique_detail": "भारतीय खिलाड़ियों ने अंतरराष्ट्रीय बीडब्ल्यूएफ टूर पर रिकॉर्ड नौ खिताब जीते और चार बार उपविजेता रहे।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:49:00.442099Z"
-    },
-    {
-      "event_id": "evt_ee1d2f3602",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "chess",
-      "headline": "कजाखस्तान की राजधानी अस्ताना को मिली 2030 फिडे शतरंज ओलंपियाड की मेजबानी",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "फिडे शतरंज ओलंपियाड",
-        "कजाखस्तान",
-        "अस्ताना",
-        "फिडे"
-      ],
-      "consensus_brief": [
-        {
-          "text": "कजाखस्तान की राजधानी अस्ताना को वर्ष 2030 के फिडे शतरंज ओलंपियाड की मेजबानी सौंपी गई है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "शतरंज: फिडे ओलंपियाड 2030 की मेजबानी करेगा कजाखस्तान, अस्ताना को मिली जिम्मेदारी.",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "फिडे की एक्स्ट्राऑर्डिनरी जनरल असेंबली में हुए मतदान में कजाखस्तान के पक्ष में 113 वोट पड़े।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "फिडे की एक्स्ट्राऑर्डिनरी जनरल असेंबली में मतदान के दौरान कजाखस्तान की दावेदारी को 113 वोट मिले, जबकि 48 वोट विरोध में पड़े।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "शतरंज: फिडे ओलंपियाड 2030 की मेजबानी करेगा कजाखस्तान, अस्ताना को मिली जिम्मेदारी",
-          "canonical_url": "https://www.amarujala.com/sports/astana-to-host-2030-fide-chess-olympiad-2026-12-28",
-          "published_at": "2026-12-27T23:38:17Z",
-          "focus_summary": "अस्ताना, कजाखस्तान को 2030 फिडे शतरंज ओलंपियाड की मेजबानी मिलने की घोषणा और मतदान के आंकड़े।",
-          "unique_detail": "मतदान में कजाखस्तान को 113 वोट मिले और 48 वोट विरोध में पड़े।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:56.886297Z"
-    },
-    {
-      "event_id": "evt_4628767ccc",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "वर्ष 2026 में भारतीय फुटबॉल टीम का न्यूजीलैंड और ब्राजील दौरा रहा ऐतिहासिक",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारतीय फुटबॉल",
-        "न्यूजीलैंड दौरा",
-        "ब्राजील दौरा"
-      ],
-      "consensus_brief": [
-        {
-          "text": "वर्ष 2026 में भारतीय फुटबॉल टीम ने पहली बार न्यूजीलैंड का दौरा किया और इस दौरान ब्राजील की टीम भी दौरे पर आई।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "पहली बार न्यूजीलैंड पहुंची टीम, ब्राजील भी यहां दौरे पर आई.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "ईयर एंडर 2026: भारतीय फुटबॉल के लिए कैसा रहा साल? पहली बार न्यूजीलैंड पहुंची टीम, ब्राजील भी यहां दौरे पर आई",
-          "canonical_url": "https://www.amarujala.com/sports/indian-football-team-visits-new-zealand-for-the-first-time-brazil-makes-historic-india-tour-in-2026-2026-12-28",
-          "published_at": "2026-12-28T00:00:57Z",
-          "focus_summary": "वर्ष 2026 में भारतीय फुटबॉल टीम के प्रदर्शन और दौरों का लेखा-जोखा।",
-          "unique_detail": "भारतीय फुटबॉल टीम का पहली बार न्यूजीलैंड पहुंचना और ब्राजील का दौरा करना।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:54.875103Z"
-    },
-    {
-      "event_id": "evt_757b6b8d14",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "hockey",
-      "headline": "हॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "हॉकी",
-        "इंडिया",
-        "दर्शकों",
-        "तोहफा",
-        "एचआईएल",
-        "मिलेगी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "हॉकी इंडिया ने हीरो हॉकी इंडिया लीग (एचआईएल) 2027 के लिए दर्शकों को बड़ी सौगात देते हुए मोहाली में होने वाले सभी पुरुष और महिला मैचों में मुफ्त प्रवेश देने का एलान किया है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "हॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?. हॉकी इंडिया ने हीरो हॉकी इंडिया लीग (एचआईएल) 2027 के लिए दर्शकों को बड़ी सौगात देते हुए मोहाली में होने वाले सभी पुरुष और मह",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "हॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?",
-          "canonical_url": "https://www.amarujala.com/sports/hockey-india-league-2027-free-entry-for-all-men-s-and-women-s-matches-in-mohali-2026-12-28",
-          "published_at": "2026-12-28T02:13:23Z",
-          "focus_summary": "हॉकी इंडिया ने हीरो हॉकी इंडिया लीग (एचआईएल) 2027 के लिए दर्शकों को बड़ी सौगात देते हुए मोहाली में होने वाले सभी पुरुष और महिला मैचों में मुफ्त प्रवेश देने का एलान किया है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:50.446007Z"
-    },
-    {
-      "event_id": "evt_bff6edfdf5",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "पूर्व भारतीय फुटबॉल कप्तान शब्बीर अली ने निलंबन के फैसले पर उठाए गंभीर सवाल",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "शब्बीर अली",
-        "भारतीय कप्तान",
-        "फुटबॉल निलंबन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "पूर्व भारतीय फुटबॉल कप्तान शब्बीर अली ने अपने निलंबन पर सवाल खड़े किए हैं और कहा है कि उन्हें अपना पक्ष रखने का मौका तक नहीं दिया गया।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "फुटबॉल: निलंबन पर पूर्व भारतीय कप्तान शब्बीर अली ने उठाए सवाल, बोले- अपना पक्ष रखने का मौका तक नहीं मिला.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "फुटबॉल: निलंबन पर पूर्व भारतीय कप्तान शब्बीर अली ने उठाए सवाल, बोले- अपना पक्ष रखने का मौका तक नहीं मिला",
-          "canonical_url": "https://www.amarujala.com/sports/shabbir-ali-questions-one-year-suspension-says-he-was-denied-chance-to-defend-himself-2026-12-28",
-          "published_at": "2026-12-28T03:04:35Z",
-          "focus_summary": "पूर्व भारतीय फुटबॉल कप्तान शब्बीर अली का निलंबन और उस पर उनकी प्रतिक्रिया।",
-          "unique_detail": "शब्बीर अली का यह बयान कि उन्हें अपना पक्ष रखने का मौका नहीं मिला।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:48.872868Z"
-    },
-    {
-      "event_id": "evt_d83676c9ce",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "chess",
-      "headline": "शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "शतरंज",
-        "प्रणव",
-        "वेंकटेश",
-        "बने",
-        "विश्व"
-      ],
-      "consensus_brief": [
-        {
-          "text": "शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय. शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
-          "canonical_url": "https://www.amarujala.com/sports/pranav-venkatesh-becomes-first-indian-since-viswanathan-anand-to-win-world-rapid-championship-2026-12-28",
-          "published_at": "2026-12-28T04:55:35Z",
-          "focus_summary": "शतरंज: प्रणव वेंकटेश बने विश्व रैपिड चैंपियन, विश्वनाथन आनंद के बाद यह उपलब्धि हासिल करने वाले पहले भारतीय",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:47.752765Z"
-    },
-    {
-      "event_id": "evt_0a39a61412",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "संभावनाओं का साल 2027: जैवलिन थ्रो में भारत का मजबूत भविष्य और नीरज चोपड़ा के अलावा अन्य एथलीटों पर विशेष नजर",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "नीरज चोपड़ा",
-        "भारतीय एथलीट",
-        "जैवलिन थ्रो",
-        "वर्ष 2027"
-      ],
-      "consensus_brief": [
-        {
-          "text": "वर्ष 2027 को संभावनाओं का वर्ष माना जा रहा है जिसमें जैवलिन थ्रो में भारत का भविष्य मजबूत नजर आ रहा है और नीरज चोपड़ा के साथ-साथ अन्य भारतीय एथलीटों पर भी सभी की नजरें टिकी रहेंगी।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "संभावनाओं का साल 2027: जैवलिन में भारत का भविष्य मजबूत, नीरज चोपड़ा के अलावा इन भारतीय एथलीटों पर रहेगी नजर",
-          "canonical_url": "https://www.amarujala.com/sports/indian-javelin-throw-in-2027-three-athletes-to-watch-alongside-neeraj-chopra-2026-12-28",
-          "published_at": "2026-12-28T05:38:15Z",
-          "focus_summary": "वर्ष 2027 में जैवलिन खेल में भारत की स्थिति और मजबूत भविष्य की संभावनाओं पर चर्चा की गई है।",
-          "unique_detail": "नीरज चोपड़ा के अतिरिक्त अन्य उभरते हुए भारतीय एथलीटों पर भी ध्यान केंद्रित किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:46.875597Z"
-    },
-    {
       "event_id": "evt_e96f5749f3",
       "language": "hi",
       "section": "national",
@@ -4588,162 +5700,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-29T00:48:45.670213Z"
-    },
-    {
-      "event_id": "evt_075f1e54d7",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "पाकिस्तान और अफ़ग़ानिस्तान क्या बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "पाकिस्तान",
-        "अफ़ग़ानिस्तान",
-        "बड़े",
-        "सैन्य",
-        "टकराव",
-        "बढ़"
-      ],
-      "consensus_brief": [
-        {
-          "text": "पाकिस्तान ने अफ़ग़ानिस्तान के बरमल ज़िले में हवाई हमला किया. इसके बाद अफ़ग़ान तालिबान ने उत्तरी वज़ीरिस्तान में जवाबी हवाई कार्रवाई का दावा किया. ऐसे में सवाल है कि क्या दोनों देश बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "पाकिस्तान और अफ़ग़ानिस्तान क्या बड़े सैन्य टकराव की ओर बढ़ रहे हैं?. पाकिस्तान ने अफ़ग़ानिस्तान के बरमल ज़िले में हवाई हमला किया. इसके बाद अफ़ग़ान तालिबान ने उत्तरी वज़ीरिस्तान में जवाबी हवाई कार्रवाई का दावा किया. ऐसे म",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "पाकिस्तान और अफ़ग़ानिस्तान क्या बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/c6wyyjd0npz1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T15:50:41Z",
-          "focus_summary": "पाकिस्तान ने अफ़ग़ानिस्तान के बरमल ज़िले में हवाई हमला किया. इसके बाद अफ़ग़ान तालिबान ने उत्तरी वज़ीरिस्तान में जवाबी हवाई कार्रवाई का दावा किया. ऐसे में सवाल है कि क्या दोनों देश बड़े सैन्य टकराव की ओर बढ़ रहे हैं?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:43.349719Z"
-    },
-    {
-      "event_id": "evt_634434daba",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "शेख़ हसीना बोलीं, 'फिर बांग्लादेश जाने की कोशिश करूंगी', बेटे ने जताई असहमति",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बांग्लादेश",
-        "शेख़",
-        "हसीना",
-        "बोलीं",
-        "फिर",
-        "जाने"
-      ],
-      "consensus_brief": [
-        {
-          "text": "सोमवार सुबह पेट्रापोल बॉर्डर पहुंचकर शेख़ हसीना ने कहा कि बांग्लादेश में हर किसी पर अत्याचार हो रहा है, वहां के आम लोग बहुत बुरी हालत में हैं और सरकार लोगों की रक्षा नहीं कर पा रही है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "शेख़ हसीना बोलीं, 'फिर बांग्लादेश जाने की कोशिश करूंगी', बेटे ने जताई असहमति. सोमवार सुबह पेट्रापोल बॉर्डर पहुंचकर शेख़ हसीना ने कहा कि बांग्लादेश में हर किसी पर अत्याचार हो रहा है, वहां के आम लोग बहुत बुरी हालत में हैं",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "शेख़ हसीना बोलीं, 'फिर बांग्लादेश जाने की कोशिश करूंगी', बेटे ने जताई असहमति",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cq200g8mrz64o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T12:57:10Z",
-          "focus_summary": "सोमवार सुबह पेट्रापोल बॉर्डर पहुंचकर शेख़ हसीना ने कहा कि बांग्लादेश में हर किसी पर अत्याचार हो रहा है, वहां के आम लोग बहुत बुरी हालत में हैं और सरकार लोगों की रक्षा नहीं कर पा रही है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:43.267286Z"
-    },
-    {
-      "event_id": "evt_2e28505460",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "महिला मित्र की हत्या कर लाश को 3 साल तक फ्रीज़र में रखा, फिर ऐसे पकड़ा गया क़ातिल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "महिला",
-        "मित्र",
-        "हत्या",
-        "लाश",
-        "फ्रीज़र",
-        "रखा"
-      ],
-      "consensus_brief": [
-        {
-          "text": "गॉर्डन और डेलिया मैकइनर्नी एक-दूसरे को क़रीब 20 साल से जानते थे. कैसे अधिकारी डेलिया के हत्यारे गॉर्डन तक पहुंचे.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "महिला मित्र की हत्या कर लाश को 3 साल तक फ्रीज़र में रखा, फिर ऐसे पकड़ा गया क़ातिल. गॉर्डन और डेलिया मैकइनर्नी एक-दूसरे को क़रीब 20 साल से जानते थे. कैसे अधिकारी डेलिया के हत्यारे गॉर्डन तक पहुंचे.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "महिला मित्र की हत्या कर लाश को 3 साल तक फ्रीज़र में रखा, फिर ऐसे पकड़ा गया क़ातिल",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cry88p3vj4e2o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T16:17:01Z",
-          "focus_summary": "गॉर्डन और डेलिया मैकइनर्नी एक-दूसरे को क़रीब 20 साल से जानते थे. कैसे अधिकारी डेलिया के हत्यारे गॉर्डन तक पहुंचे.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:43.196310Z"
     },
     {
       "event_id": "evt_344eaa0186",
@@ -4900,55 +5856,6 @@
       "updated_at": "2026-12-29T00:48:39.895526Z"
     },
     {
-      "event_id": "evt_d9d1550bf3",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "नाइजीरिया के दो गांवों पर बंदूकधारियों के हमले में 18 लोगों की मौत, सुरक्षा व्यवस्था पर उठे सवाल",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "नाइजीरिया",
-        "बंदूकधारी हमला",
-        "गांव"
-      ],
-      "consensus_brief": [
-        {
-          "text": "नाइजीरिया के दो गांवों में बंदूकधारियों के हमले में 18 लोगों की जान चली गई है और सेना के समय पर न पहुंचने को लेकर सवाल खड़े हो रहे हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "नाइजीरिया: दो गांवों पर बंदूकधारियों का हमला, 18 लोगों की मौत; पांच घंटे तक क्यों नहीं पहुंची सेना?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "नाइजीरिया: दो गांवों पर बंदूकधारियों का हमला, 18 लोगों की मौत; पांच घंटे तक क्यों नहीं पहुंची सेना?",
-          "canonical_url": "https://www.amarujala.com/world/gunmen-attack-in-northwestern-nigeria-several-killed-lawmaker-and-residents-say-2026-12-29",
-          "published_at": "2026-12-28T22:02:24Z",
-          "focus_summary": "नाइजीरिया में दो गांवों पर हुए सशस्त्र हमले में 18 लोगों की मौत और सेना के विलंब से पहुंचने की घटना का विवरण।",
-          "unique_detail": "हमले के पांच घंटे बाद भी सेना के न पहुंचने का मुख्य सवाल उठाया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:37.071330Z"
-    },
-    {
       "event_id": "evt_5b705ea212",
       "language": "hi",
       "section": "international",
@@ -5076,105 +5983,6 @@
       "updated_at": "2026-12-29T00:48:32.339273Z"
     },
     {
-      "event_id": "evt_5ccbb92083",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "दिग्गज अभिनेता संजय मिश्रा का शुद्धिकरण कराते हुए वीडियो सोशल मीडिया पर हुआ वायरल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "संजय मिश्रा",
-        "सोशल मीडिया",
-        "वायरल वीडियो"
-      ],
-      "consensus_brief": [
-        {
-          "text": "दिग्गज अभिनेता संजय मिश्रा का एक वीडियो सोशल मीडिया पर वायरल हो रहा है जिसमें पंडित उनका शुद्धिकरण करते नजर आ रहे हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "दिग्गज अभिनेता संजय मिश्रा का एक वीडियो सोशल मीडिया पर वायरल हो रहा है। इसमें कई पंडित उनका शुद्धिकरण करते नजर आ रहे हैं।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "संजय मिश्रा: अभिनेता ने क्यों कराया शुद्धिकरण? वीडियो शेयर कर दी जानकारी; अगली फिल्म से जुड़ा है मामला",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/bollywood-actor-sanjay-mishra-undergoes-shuddhikaran-before-playing-sai-baba-in-film-tera-sai-2026-12-28",
-          "published_at": "2026-12-28T00:37:03Z",
-          "focus_summary": "संजय मिश्रा के शुद्धिकरण वाले वायरल वीडियो और आगामी फिल्म से इसके जुड़े होने की जानकारी।",
-          "unique_detail": "कई पंडित अभिनेता संजय मिश्रा का शुद्धिकरण करते नजर आ रहे हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:30.106002Z"
-    },
-    {
-      "event_id": "evt_5c06890d7b",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "hockey",
-      "headline": "वर्ष 2026 में भारतीय महिला हॉकी टीम का शानदार प्रदर्शन, एशियन गेम्स में स्वर्ण पदक और विश्वकप में रचा इतिहास",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारतीय महिला हॉकी टीम",
-        "एशियन गेम्स",
-        "विश्वकप",
-        "वर्ष 2026"
-      ],
-      "consensus_brief": [
-        {
-          "text": "वर्ष 2026 भारतीय महिला हॉकी के लिए बेहद शानदार रहा, जिसमें टीम ने एशियन गेम्स में स्वर्ण पदक जीतने के साथ-साथ विश्वकप में भी ऐतिहासिक प्रदर्शन किया।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "ईयर एंडर 2026: भारतीय महिला हॉकी का शानदार साल, एशियन गेम्स में स्वर्ण से विश्वकप में ऐतिहासिक प्रदर्शन तक.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "ईयर एंडर 2026: भारतीय महिला हॉकी का शानदार साल, एशियन गेम्स में स्वर्ण से विश्वकप में ऐतिहासिक प्रदर्शन तक",
-          "canonical_url": "https://www.amarujala.com/sports/indian-women-s-hockey-team-s-remarkable-2026-asian-games-gold-champions-trophy-triumph-and-world-cup-success-2026-12-28",
-          "published_at": "2026-12-27T23:04:48Z",
-          "focus_summary": "वर्ष 2026 में भारतीय महिला हॉकी की उपलब्धियों का सारांश, जिसमें एशियन गेम्स और विश्वकप का प्रदर्शन शामिल है।",
-          "unique_detail": "एशियन गेम्स में स्वर्ण पदक और विश्वकप में ऐतिहासिक प्रदर्शन का जिक्र।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:28.221379Z"
-    },
-    {
       "event_id": "evt_e80e5dc12f",
       "language": "hi",
       "section": "national",
@@ -5236,58 +6044,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-29T00:48:26.012977Z"
-    },
-    {
-      "event_id": "evt_4d2a024e15",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "राहुल",
-        "गांधी",
-        "ग़द्दार",
-        "टिप्पणी",
-        "सीट",
-        "शेयरिंग"
-      ],
-      "consensus_brief": [
-        {
-          "text": "उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी की सीट शेयरिंग पर बातचीत चल रही है. अखिलेश यादव की कथित आपत्ति के बावजूद राहुल गांधी ने अपने 'गद्दार' वाले बयान को दोहराया है. सवाल ये है कि राहुल को अखिलेश की आपत्ति की परवाह क्यों नहीं है?",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?. उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी की सीट शेयरिंग पर बातचीत चल रही है. अखिलेश यादव की कथि",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmn00126kj17o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T12:58:28Z",
-          "focus_summary": "उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी की सीट शेयरिंग पर बातचीत चल रही है. अखिलेश यादव की कथित आपत्ति के बावजूद राहुल गांधी ने अपने 'गद्दार' वाले बयान को दोहराया है. सवाल ये है कि राहुल को अखिलेश की आपत्ति की परवाह क्यों नहीं है?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T00:48:17.501032Z"
     },
     {
       "event_id": "evt_665f884091",
@@ -6456,58 +7212,6 @@
       "updated_at": "2026-12-28T15:48:04.455637Z"
     },
     {
-      "event_id": "evt_9de0b6892c",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "कुंभ मेले से चर्चा में आईं मोनालिसा भोसले की शादी को लेकर क्या है विवाद",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कुंभ",
-        "मेले",
-        "चर्चा",
-        "आईं",
-        "मोनालिसा",
-        "भोसले"
-      ],
-      "consensus_brief": [
-        {
-          "text": "प्रयागराज कुंभ में रुद्राक्ष की मालाएं बेचते समय मोनालिसा की तस्वीरें और वीडियो वायरल हुए थे. उन्होंने फ़रमान ख़ान से शादी की, लेकिन मामला पुलिस और कोर्ट तक पहुँच गया. जानिए क्या है पूरा विवाद.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "कुंभ मेले से चर्चा में आईं मोनालिसा भोसले की शादी को लेकर क्या है विवाद. प्रयागराज कुंभ में रुद्राक्ष की मालाएं बेचते समय मोनालिसा की तस्वीरें और वीडियो वायरल हुए थे. उन्होंने फ़रमान ख़ान से शादी की, लेकिन मामला पुलिस और",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "कुंभ मेले से चर्चा में आईं मोनालिसा भोसले की शादी को लेकर क्या है विवाद",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cq1kkmg0zrrgo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T12:13:00Z",
-          "focus_summary": "प्रयागराज कुंभ में रुद्राक्ष की मालाएं बेचते समय मोनालिसा की तस्वीरें और वीडियो वायरल हुए थे. उन्होंने फ़रमान ख़ान से शादी की, लेकिन मामला पुलिस और कोर्ट तक पहुँच गया. जानिए क्या है पूरा विवाद.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-28T15:47:59.159612Z"
-    },
-    {
       "event_id": "evt_dde8e01992",
       "language": "hi",
       "section": "sports",
@@ -7413,58 +8117,6 @@
       "updated_at": "2026-12-28T12:48:47.734765Z"
     },
     {
-      "event_id": "evt_ffcaad9e8c",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "अमेरिका ने क्यूबा पर क्यों किया हमला, दोनों के बीच कितनी पुरानी है दुश्मनी?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमेरिका",
-        "क्यूबा",
-        "हमला",
-        "दोनों",
-        "बीच",
-        "कितनी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "क्यूबा और अमेरिका के बीच दुश्मनी की कहानी नई नहीं है. सत्ता परिवर्तन, सैन्य दख़ल, आर्थिक प्रतिबंध और मिसाइल संकट तक, दोनों देशों में कई बार टकराव हुआ है. आख़िर दोनों देशों की दुश्मनी की जड़ें कितनी पुरानी हैं और नौबत यहां तक कैसे पहुंची?",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "अमेरिका ने क्यूबा पर क्यों किया हमला, दोनों के बीच कितनी पुरानी है दुश्मनी?. क्यूबा और अमेरिका के बीच दुश्मनी की कहानी नई नहीं है. सत्ता परिवर्तन, सैन्य दख़ल, आर्थिक प्रतिबंध और मिसाइल संकट तक, दोनों देशों में कई बार टकर",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "अमेरिका ने क्यूबा पर क्यों किया हमला, दोनों के बीच कितनी पुरानी है दुश्मनी?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/c6dxxnpw74yqo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-28T10:14:34Z",
-          "focus_summary": "क्यूबा और अमेरिका के बीच दुश्मनी की कहानी नई नहीं है. सत्ता परिवर्तन, सैन्य दख़ल, आर्थिक प्रतिबंध और मिसाइल संकट तक, दोनों देशों में कई बार टकराव हुआ है. आख़िर दोनों देशों की दुश्मनी की जड़ें कितनी पुरानी हैं और नौबत यहां तक कैसे पहुंची?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-28T12:48:47.402283Z"
-    },
-    {
       "event_id": "evt_afd9011057",
       "language": "hi",
       "section": "international",
@@ -8270,58 +8922,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-28T09:47:40.737291Z"
-    },
-    {
-      "event_id": "evt_9428bca448",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "उदयभान",
-        "करवरिया",
-        "बीजेपी",
-        "नेता",
-        "जिसे"
-      ],
-      "consensus_brief": [
-        {
-          "text": "यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको लेकर कांग्रेस नेता राहुल गांधी, सपा प्रमुख अखिलेश यादव और आज़ाद समाज पार्टी (कांशीराम) के प्रमुख चंद्रशेखर ने बीजेपी पर निशाना साधा.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद. यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको ल",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद",
-          "canonical_url": "https://www.bbc.com/hindi/articles/ckddd6gv88qzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T12:14:54Z",
-          "focus_summary": "यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको लेकर कांग्रेस नेता राहुल गांधी, सपा प्रमुख अखिलेश यादव और आज़ाद समाज पार्टी (कांशीराम) के प्रमुख चंद्रशेखर ने बीजेपी पर निशाना साधा.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-28T09:47:40.679299Z"
     },
     {
       "event_id": "evt_6e692081d1",
