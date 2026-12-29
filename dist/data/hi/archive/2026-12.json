@@ -1,17 +1,19 @@
 {
   "month": "2026-12",
   "language": "hi",
-  "generated_at": "2026-12-29T09:51:25.489943Z",
+  "generated_at": "2026-12-29T12:12:06.439868Z",
   "top_keywords": [
     {
       "keyword": "भारत",
-      "mention_count": 222,
+      "mention_count": 224,
       "event_ids": [
+        "evt_743f893669",
+        "evt_15f852f852",
+        "evt_19ba65c6fc",
         "evt_e85d992421",
         "evt_5cb36212ca",
         "evt_9428bca448",
         "evt_7899ea5b08",
-        "evt_8127b44c21",
         "evt_8178457b7a",
         "evt_5265c149d3",
         "evt_0a39a61412",
@@ -233,8 +235,10 @@
     },
     {
       "keyword": "अमेरिका",
-      "mention_count": 118,
+      "mention_count": 120,
       "event_ids": [
+        "evt_a5fbcfb098",
+        "evt_aebc01513c",
         "evt_ffcaad9e8c",
         "evt_88d74197a3",
         "evt_5b705ea212",
@@ -470,10 +474,10 @@
       "keyword": "बांग्लादेश",
       "mention_count": 104,
       "event_ids": [
-        "evt_a4d20b47f4",
+        "evt_cd2d46cde1",
+        "evt_15f852f852",
         "evt_5a01ff785e",
         "evt_23976af880",
-        "evt_cd2d46cde1",
         "evt_7899ea5b08",
         "evt_5265c149d3",
         "evt_634434daba",
@@ -636,8 +640,9 @@
     },
     {
       "keyword": "चीन",
-      "mention_count": 50,
+      "mention_count": 51,
       "event_ids": [
+        "evt_a5fbcfb098",
         "evt_4bf26a7f76",
         "evt_f69ef63f54",
         "evt_dbba4c50c8",
@@ -692,8 +697,9 @@
     },
     {
       "keyword": "नीति और चुनाव",
-      "mention_count": 48,
+      "mention_count": 49,
       "event_ids": [
+        "evt_97f6a93a61",
         "evt_edee70ce5f",
         "evt_0f21431af7",
         "evt_55628fd054",
@@ -799,8 +805,9 @@
     },
     {
       "keyword": "हसीना",
-      "mention_count": 45,
+      "mention_count": 46,
       "event_ids": [
+        "evt_cd2d46cde1",
         "evt_5265c149d3",
         "evt_634434daba",
         "evt_956abdfde8",
@@ -850,8 +857,9 @@
     },
     {
       "keyword": "किंग",
-      "mention_count": 43,
+      "mention_count": 44,
       "event_ids": [
+        "evt_e9706e859c",
         "evt_c8bf01ec69",
         "evt_99ee432d31",
         "evt_804fa0fe7a",
@@ -1165,44 +1173,6 @@
       ]
     },
     {
-      "keyword": "बोले",
-      "mention_count": 32,
-      "event_ids": [
-        "evt_ab4de1d33d",
-        "evt_de49771288",
-        "evt_d3f62397cc",
-        "evt_9219364838",
-        "evt_abed991fdf",
-        "evt_4b4a6b66cb",
-        "evt_0f21431af7",
-        "evt_7b787cd366",
-        "evt_e0c6dd44aa",
-        "evt_bfc26aab8e",
-        "evt_6c0863383f",
-        "evt_b763c79f5d",
-        "evt_0a03fb0460",
-        "evt_0dea57a082",
-        "evt_a587fa0365",
-        "evt_ac636916f4",
-        "evt_13266b41e2",
-        "evt_4e295fd5f1",
-        "evt_e2f83ddae5",
-        "evt_ebf1dfc5ee",
-        "evt_d143258ff4",
-        "evt_8b140523da",
-        "evt_5d0c328285",
-        "evt_5dc8898235",
-        "evt_913c8d061d",
-        "evt_aa1de62d27",
-        "evt_bbe6dca186",
-        "evt_9b6838847e",
-        "evt_0b53acaf3e",
-        "evt_221589b139",
-        "evt_c45a42dcb0",
-        "evt_35c3f0f25d"
-      ]
-    },
-    {
       "keyword": "डोनाल्ड ट्रंप",
       "mention_count": 31,
       "event_ids": [
@@ -1237,6 +1207,43 @@
         "evt_3b5c018336",
         "evt_6cc96c3121",
         "evt_0971324229"
+      ]
+    },
+    {
+      "keyword": "बोले",
+      "mention_count": 31,
+      "event_ids": [
+        "evt_de49771288",
+        "evt_d3f62397cc",
+        "evt_9219364838",
+        "evt_abed991fdf",
+        "evt_4b4a6b66cb",
+        "evt_0f21431af7",
+        "evt_7b787cd366",
+        "evt_e0c6dd44aa",
+        "evt_bfc26aab8e",
+        "evt_6c0863383f",
+        "evt_b763c79f5d",
+        "evt_0a03fb0460",
+        "evt_0dea57a082",
+        "evt_a587fa0365",
+        "evt_ac636916f4",
+        "evt_13266b41e2",
+        "evt_4e295fd5f1",
+        "evt_e2f83ddae5",
+        "evt_ebf1dfc5ee",
+        "evt_d143258ff4",
+        "evt_8b140523da",
+        "evt_5d0c328285",
+        "evt_5dc8898235",
+        "evt_913c8d061d",
+        "evt_aa1de62d27",
+        "evt_bbe6dca186",
+        "evt_9b6838847e",
+        "evt_0b53acaf3e",
+        "evt_221589b139",
+        "evt_c45a42dcb0",
+        "evt_35c3f0f25d"
       ]
     },
     {
@@ -1311,42 +1318,6 @@
         "evt_d8a8df09cc",
         "evt_06531fad76",
         "evt_f29ad8e322"
-      ]
-    },
-    {
-      "keyword": "अमर उजाला",
-      "mention_count": 30,
-      "event_ids": [
-        "evt_1a906b01ab",
-        "evt_5dc25848af",
-        "evt_99ee432d31",
-        "evt_0f7242a40c",
-        "evt_136338d7e4",
-        "evt_fdff9d6fdb",
-        "evt_3d5e091480",
-        "evt_8f51a07500",
-        "evt_c2a4e85835",
-        "evt_a77bdc70f9",
-        "evt_1a667b7d4b",
-        "evt_b844045bb7",
-        "evt_dc737f463d",
-        "evt_9b04826c78",
-        "evt_ee8b2e719b",
-        "evt_771627da0c",
-        "evt_9a567acaa6",
-        "evt_35728251e7",
-        "evt_86a688eb02",
-        "evt_862dbada93",
-        "evt_c1e22e28be",
-        "evt_cd418bf182",
-        "evt_a524c41c4d",
-        "evt_134baf5e06",
-        "evt_7c33496bf6",
-        "evt_0bd492c989",
-        "evt_9398300358",
-        "evt_fc38e29822",
-        "evt_630d574842",
-        "evt_5543f03dee"
       ]
     },
     {
@@ -1494,6 +1465,41 @@
       ]
     },
     {
+      "keyword": "अमर उजाला",
+      "mention_count": 29,
+      "event_ids": [
+        "evt_50d08da206",
+        "evt_99ee432d31",
+        "evt_0f7242a40c",
+        "evt_136338d7e4",
+        "evt_fdff9d6fdb",
+        "evt_3d5e091480",
+        "evt_8f51a07500",
+        "evt_c2a4e85835",
+        "evt_a77bdc70f9",
+        "evt_1a667b7d4b",
+        "evt_b844045bb7",
+        "evt_dc737f463d",
+        "evt_9b04826c78",
+        "evt_ee8b2e719b",
+        "evt_771627da0c",
+        "evt_9a567acaa6",
+        "evt_35728251e7",
+        "evt_86a688eb02",
+        "evt_862dbada93",
+        "evt_c1e22e28be",
+        "evt_cd418bf182",
+        "evt_a524c41c4d",
+        "evt_134baf5e06",
+        "evt_7c33496bf6",
+        "evt_0bd492c989",
+        "evt_9398300358",
+        "evt_fc38e29822",
+        "evt_630d574842",
+        "evt_5543f03dee"
+      ]
+    },
+    {
       "keyword": "पहले",
       "mention_count": 29,
       "event_ids": [
@@ -1629,41 +1635,10 @@
       ]
     },
     {
-      "keyword": "शेख हसीना",
+      "keyword": "वापसी",
       "mention_count": 26,
       "event_ids": [
-        "evt_5a01ff785e",
-        "evt_23976af880",
         "evt_cd2d46cde1",
-        "evt_8ec882750b",
-        "evt_2ad84eff42",
-        "evt_bda98b1b73",
-        "evt_afd9011057",
-        "evt_a07e438752",
-        "evt_f606a18b89",
-        "evt_d05f26e5fb",
-        "evt_e59ac37587",
-        "evt_a20c7d065d",
-        "evt_12b0182f5a",
-        "evt_ddc6b0d8a0",
-        "evt_0e13f73fdb",
-        "evt_f1dec966cb",
-        "evt_b84e8b85e9",
-        "evt_62bf6b0611",
-        "evt_422a9718d1",
-        "evt_81b80df9a8",
-        "evt_db47e209dc",
-        "evt_910fc2ee88",
-        "evt_3c2ee2deee",
-        "evt_1834001ff8",
-        "evt_c49bd93ca5",
-        "evt_73121e755c"
-      ]
-    },
-    {
-      "keyword": "वापसी",
-      "mention_count": 25,
-      "event_ids": [
         "evt_956abdfde8",
         "evt_6162726338",
         "evt_eff56a1119",
@@ -1689,6 +1664,130 @@
         "evt_d2b127a914",
         "evt_b3b50d936a",
         "evt_dc8acbe400"
+      ]
+    },
+    {
+      "keyword": "क्यूबा",
+      "mention_count": 25,
+      "event_ids": [
+        "evt_8127b44c21",
+        "evt_dc4a018e13",
+        "evt_ab4de1d33d",
+        "evt_aebc01513c",
+        "evt_ffcaad9e8c",
+        "evt_88d74197a3",
+        "evt_78aa375276",
+        "evt_a83c05e1a0",
+        "evt_454e4315f8",
+        "evt_aa5b420fad",
+        "evt_178c979537",
+        "evt_12189e17af",
+        "evt_9e8e8ac33c",
+        "evt_153e45e7ea",
+        "evt_068775179d",
+        "evt_d4687397d1",
+        "evt_e6dfc874e9",
+        "evt_616e446a19",
+        "evt_af75fccc6d",
+        "evt_9fd536d3fc",
+        "evt_ab7c7b5299",
+        "evt_4706a077dc",
+        "evt_ef4a78052e",
+        "evt_6b68a47dff",
+        "evt_51b9f7f2f2"
+      ]
+    },
+    {
+      "keyword": "मनोरंजन",
+      "mention_count": 25,
+      "event_ids": [
+        "evt_8550f5dcef",
+        "evt_e9706e859c",
+        "evt_c43c42452d",
+        "evt_bdd27c17d7",
+        "evt_92e9768e04",
+        "evt_51ee8e9813",
+        "evt_93bf95e320",
+        "evt_7d2dc1ee6f",
+        "evt_8ba4bbe285",
+        "evt_8f8ec952a3",
+        "evt_cba5f8ae26",
+        "evt_292766cc07",
+        "evt_666d0e5fe7",
+        "evt_8fccf81a88",
+        "evt_b97c3042e1",
+        "evt_f128ab3683",
+        "evt_75bff19985",
+        "evt_3aebe581f4",
+        "evt_cef386a324",
+        "evt_6afa0b0510",
+        "evt_31451f0d68",
+        "evt_ea9e3246a5",
+        "evt_a4b39b26cb",
+        "evt_09828f976a",
+        "evt_dfdadcad30"
+      ]
+    },
+    {
+      "keyword": "विवाद",
+      "mention_count": 25,
+      "event_ids": [
+        "evt_e9706e859c",
+        "evt_6e692081d1",
+        "evt_8cae7b4340",
+        "evt_29b9e835ca",
+        "evt_9dbefe23a4",
+        "evt_85e6c6a895",
+        "evt_6e8bcfe72a",
+        "evt_0c72c26fac",
+        "evt_7979bd5c03",
+        "evt_c71cfa9955",
+        "evt_36b2df7249",
+        "evt_e9131933d3",
+        "evt_061b2625d2",
+        "evt_3e010c07ec",
+        "evt_e0b47de9fa",
+        "evt_24e1d50f8d",
+        "evt_329ec9362e",
+        "evt_b1e877ddc3",
+        "evt_ee596e0d89",
+        "evt_7d22881380",
+        "evt_170b7dc331",
+        "evt_404e0287db",
+        "evt_986c636226",
+        "evt_b3142d9e15",
+        "evt_1ac83c9a2c"
+      ]
+    },
+    {
+      "keyword": "शेख हसीना",
+      "mention_count": 25,
+      "event_ids": [
+        "evt_5a01ff785e",
+        "evt_23976af880",
+        "evt_8ec882750b",
+        "evt_2ad84eff42",
+        "evt_bda98b1b73",
+        "evt_afd9011057",
+        "evt_a07e438752",
+        "evt_f606a18b89",
+        "evt_d05f26e5fb",
+        "evt_e59ac37587",
+        "evt_a20c7d065d",
+        "evt_12b0182f5a",
+        "evt_ddc6b0d8a0",
+        "evt_0e13f73fdb",
+        "evt_f1dec966cb",
+        "evt_b84e8b85e9",
+        "evt_62bf6b0611",
+        "evt_422a9718d1",
+        "evt_81b80df9a8",
+        "evt_db47e209dc",
+        "evt_910fc2ee88",
+        "evt_3c2ee2deee",
+        "evt_1834001ff8",
+        "evt_c49bd93ca5",
+        "evt_73121e755c"
       ]
     },
     {
@@ -1752,36 +1851,6 @@
       ]
     },
     {
-      "keyword": "विवाद",
-      "mention_count": 24,
-      "event_ids": [
-        "evt_6e692081d1",
-        "evt_8cae7b4340",
-        "evt_29b9e835ca",
-        "evt_9dbefe23a4",
-        "evt_85e6c6a895",
-        "evt_6e8bcfe72a",
-        "evt_0c72c26fac",
-        "evt_7979bd5c03",
-        "evt_c71cfa9955",
-        "evt_36b2df7249",
-        "evt_e9131933d3",
-        "evt_061b2625d2",
-        "evt_3e010c07ec",
-        "evt_e0b47de9fa",
-        "evt_24e1d50f8d",
-        "evt_329ec9362e",
-        "evt_b1e877ddc3",
-        "evt_ee596e0d89",
-        "evt_7d22881380",
-        "evt_170b7dc331",
-        "evt_404e0287db",
-        "evt_986c636226",
-        "evt_b3142d9e15",
-        "evt_1ac83c9a2c"
-      ]
-    },
-    {
       "keyword": "इस्राइल",
       "mention_count": 23,
       "event_ids": [
@@ -1811,61 +1880,32 @@
       ]
     },
     {
-      "keyword": "क्यूबा",
+      "keyword": "बीच",
       "mention_count": 23,
       "event_ids": [
-        "evt_ab4de1d33d",
-        "evt_ffcaad9e8c",
-        "evt_8127b44c21",
-        "evt_88d74197a3",
-        "evt_78aa375276",
-        "evt_a83c05e1a0",
-        "evt_454e4315f8",
-        "evt_aa5b420fad",
-        "evt_178c979537",
-        "evt_12189e17af",
-        "evt_9e8e8ac33c",
-        "evt_153e45e7ea",
-        "evt_068775179d",
-        "evt_d4687397d1",
+        "evt_97f6a93a61",
+        "evt_956abdfde8",
         "evt_e6dfc874e9",
-        "evt_616e446a19",
-        "evt_af75fccc6d",
-        "evt_9fd536d3fc",
-        "evt_ab7c7b5299",
-        "evt_4706a077dc",
-        "evt_ef4a78052e",
-        "evt_6b68a47dff",
-        "evt_51b9f7f2f2"
-      ]
-    },
-    {
-      "keyword": "मनोरंजन",
-      "mention_count": 23,
-      "event_ids": [
-        "evt_c43c42452d",
-        "evt_bdd27c17d7",
-        "evt_92e9768e04",
-        "evt_51ee8e9813",
-        "evt_93bf95e320",
-        "evt_7d2dc1ee6f",
-        "evt_8ba4bbe285",
-        "evt_8f8ec952a3",
-        "evt_cba5f8ae26",
-        "evt_292766cc07",
-        "evt_666d0e5fe7",
-        "evt_8fccf81a88",
-        "evt_b97c3042e1",
-        "evt_f128ab3683",
-        "evt_75bff19985",
-        "evt_3aebe581f4",
-        "evt_cef386a324",
-        "evt_6afa0b0510",
-        "evt_31451f0d68",
-        "evt_ea9e3246a5",
-        "evt_a4b39b26cb",
-        "evt_09828f976a",
-        "evt_dfdadcad30"
+        "evt_ce2191ed2e",
+        "evt_0c72c26fac",
+        "evt_fba56fd088",
+        "evt_6ca9636992",
+        "evt_765abe58a3",
+        "evt_814c6615c1",
+        "evt_890cc9a905",
+        "evt_d77457d2f5",
+        "evt_26f0ce8bbc",
+        "evt_8a256f5a49",
+        "evt_45730be5a9",
+        "evt_ab708e3512",
+        "evt_08b48065bc",
+        "evt_6fa7ce0a1c",
+        "evt_72013345f1",
+        "evt_a5da733378",
+        "evt_b80b434afe",
+        "evt_981a3d3a80",
+        "evt_7357302af3",
+        "evt_de24762284"
       ]
     },
     {
@@ -1898,34 +1938,6 @@
       ]
     },
     {
-      "keyword": "क्रिसमस",
-      "mention_count": 22,
-      "event_ids": [
-        "evt_a35d5548c7",
-        "evt_649a4eeebf",
-        "evt_1161a6a80c",
-        "evt_36b2df7249",
-        "evt_bde5fc63b8",
-        "evt_4553461d33",
-        "evt_144265ccb4",
-        "evt_592e228297",
-        "evt_079329193b",
-        "evt_dacbb1ebf6",
-        "evt_c9f4ae8a09",
-        "evt_3d381dfb0a",
-        "evt_5f7e7dc9e4",
-        "evt_20fb8bff54",
-        "evt_3f89e0d905",
-        "evt_4053f89ea2",
-        "evt_dfad27059e",
-        "evt_aae17a42d8",
-        "evt_5361010178",
-        "evt_1954563216",
-        "evt_8f30c580e2",
-        "evt_539b4aec28"
-      ]
-    },
-    {
       "keyword": "दुनिया",
       "mention_count": 22,
       "event_ids": [
@@ -1951,34 +1963,6 @@
         "evt_509f9bbe7e",
         "evt_51d9e76e48",
         "evt_4bf3275c87"
-      ]
-    },
-    {
-      "keyword": "बीच",
-      "mention_count": 22,
-      "event_ids": [
-        "evt_956abdfde8",
-        "evt_e6dfc874e9",
-        "evt_ce2191ed2e",
-        "evt_0c72c26fac",
-        "evt_fba56fd088",
-        "evt_6ca9636992",
-        "evt_765abe58a3",
-        "evt_814c6615c1",
-        "evt_890cc9a905",
-        "evt_d77457d2f5",
-        "evt_26f0ce8bbc",
-        "evt_8a256f5a49",
-        "evt_45730be5a9",
-        "evt_ab708e3512",
-        "evt_08b48065bc",
-        "evt_6fa7ce0a1c",
-        "evt_72013345f1",
-        "evt_a5da733378",
-        "evt_b80b434afe",
-        "evt_981a3d3a80",
-        "evt_7357302af3",
-        "evt_de24762284"
       ]
     },
     {
@@ -2038,6 +2022,61 @@
       ]
     },
     {
+      "keyword": "हुआ",
+      "mention_count": 22,
+      "event_ids": [
+        "evt_a4d20b47f4",
+        "evt_40e70a9a90",
+        "evt_ecdc5a6193",
+        "evt_86475bec2c",
+        "evt_3e010c07ec",
+        "evt_baa5e9dbb7",
+        "evt_5a774d4d30",
+        "evt_7128d57656",
+        "evt_e05ef3af24",
+        "evt_606f6a6f35",
+        "evt_a1c59a2d49",
+        "evt_e41e8ae915",
+        "evt_4d8a96c30c",
+        "evt_0b8b85e208",
+        "evt_3bf8f6524c",
+        "evt_2e59e5fb0a",
+        "evt_ef6f2b740c",
+        "evt_dae744f0e5",
+        "evt_8f0d92db22",
+        "evt_0d568396f7",
+        "evt_cb4a3dbf19",
+        "evt_f9a933691f"
+      ]
+    },
+    {
+      "keyword": "क्रिसमस",
+      "mention_count": 21,
+      "event_ids": [
+        "evt_649a4eeebf",
+        "evt_1161a6a80c",
+        "evt_36b2df7249",
+        "evt_bde5fc63b8",
+        "evt_4553461d33",
+        "evt_144265ccb4",
+        "evt_592e228297",
+        "evt_079329193b",
+        "evt_dacbb1ebf6",
+        "evt_c9f4ae8a09",
+        "evt_3d381dfb0a",
+        "evt_5f7e7dc9e4",
+        "evt_20fb8bff54",
+        "evt_3f89e0d905",
+        "evt_4053f89ea2",
+        "evt_dfad27059e",
+        "evt_aae17a42d8",
+        "evt_5361010178",
+        "evt_1954563216",
+        "evt_8f30c580e2",
+        "evt_539b4aec28"
+      ]
+    },
+    {
       "keyword": "सरकार",
       "mention_count": 21,
       "event_ids": [
@@ -2062,60 +2101,6 @@
         "evt_bbb46476ff",
         "evt_405092c91e",
         "evt_1b3089ce0b"
-      ]
-    },
-    {
-      "keyword": "हमला",
-      "mention_count": 21,
-      "event_ids": [
-        "evt_2ce859eed2",
-        "evt_8127b44c21",
-        "evt_d9d1550bf3",
-        "evt_d4687397d1",
-        "evt_e6dfc874e9",
-        "evt_af75fccc6d",
-        "evt_7726f47845",
-        "evt_022efd64c7",
-        "evt_78ddd6d228",
-        "evt_b74483410f",
-        "evt_10b24b510c",
-        "evt_da18a185fb",
-        "evt_e379554946",
-        "evt_d1f815ace2",
-        "evt_1fffd79b2e",
-        "evt_51b9f7f2f2",
-        "evt_e16ac42b01",
-        "evt_167da7c057",
-        "evt_3077824715",
-        "evt_adc68925a2",
-        "evt_f9aa15a896"
-      ]
-    },
-    {
-      "keyword": "हुआ",
-      "mention_count": 21,
-      "event_ids": [
-        "evt_40e70a9a90",
-        "evt_ecdc5a6193",
-        "evt_86475bec2c",
-        "evt_3e010c07ec",
-        "evt_baa5e9dbb7",
-        "evt_5a774d4d30",
-        "evt_7128d57656",
-        "evt_e05ef3af24",
-        "evt_606f6a6f35",
-        "evt_a1c59a2d49",
-        "evt_e41e8ae915",
-        "evt_4d8a96c30c",
-        "evt_0b8b85e208",
-        "evt_3bf8f6524c",
-        "evt_2e59e5fb0a",
-        "evt_ef6f2b740c",
-        "evt_dae744f0e5",
-        "evt_8f0d92db22",
-        "evt_0d568396f7",
-        "evt_cb4a3dbf19",
-        "evt_f9a933691f"
       ]
     },
     {
@@ -2197,6 +2182,58 @@
       ]
     },
     {
+      "keyword": "हमला",
+      "mention_count": 20,
+      "event_ids": [
+        "evt_2ce859eed2",
+        "evt_d9d1550bf3",
+        "evt_d4687397d1",
+        "evt_e6dfc874e9",
+        "evt_af75fccc6d",
+        "evt_7726f47845",
+        "evt_022efd64c7",
+        "evt_78ddd6d228",
+        "evt_b74483410f",
+        "evt_10b24b510c",
+        "evt_da18a185fb",
+        "evt_e379554946",
+        "evt_d1f815ace2",
+        "evt_1fffd79b2e",
+        "evt_51b9f7f2f2",
+        "evt_e16ac42b01",
+        "evt_167da7c057",
+        "evt_3077824715",
+        "evt_adc68925a2",
+        "evt_f9aa15a896"
+      ]
+    },
+    {
+      "keyword": "हुई",
+      "mention_count": 20,
+      "event_ids": [
+        "evt_8550f5dcef",
+        "evt_eff56a1119",
+        "evt_0c49bcbbaa",
+        "evt_f300c7d5cd",
+        "evt_f96d490de9",
+        "evt_2a8b22f811",
+        "evt_67402f61f2",
+        "evt_4c938eff2e",
+        "evt_3cec8ed733",
+        "evt_031cf6172a",
+        "evt_e3ec2d25af",
+        "evt_7ee0be23f6",
+        "evt_e8e1823b6d",
+        "evt_02e5f32aba",
+        "evt_dc1ecca077",
+        "evt_e93aa96af1",
+        "evt_56bba4a761",
+        "evt_981a3d3a80",
+        "evt_d192aef55e",
+        "evt_77a8c0d09e"
+      ]
+    },
+    {
       "keyword": "साइबर",
       "mention_count": 19,
       "event_ids": [
@@ -2219,31 +2256,6 @@
         "evt_167da7c057",
         "evt_ac08578300",
         "evt_76ef7ca209"
-      ]
-    },
-    {
-      "keyword": "हुई",
-      "mention_count": 19,
-      "event_ids": [
-        "evt_eff56a1119",
-        "evt_0c49bcbbaa",
-        "evt_f300c7d5cd",
-        "evt_f96d490de9",
-        "evt_2a8b22f811",
-        "evt_67402f61f2",
-        "evt_4c938eff2e",
-        "evt_3cec8ed733",
-        "evt_031cf6172a",
-        "evt_e3ec2d25af",
-        "evt_7ee0be23f6",
-        "evt_e8e1823b6d",
-        "evt_02e5f32aba",
-        "evt_dc1ecca077",
-        "evt_e93aa96af1",
-        "evt_56bba4a761",
-        "evt_981a3d3a80",
-        "evt_d192aef55e",
-        "evt_77a8c0d09e"
       ]
     },
     {
@@ -2319,27 +2331,27 @@
       ]
     },
     {
-      "keyword": "सलमान खान",
+      "keyword": "सलमान",
       "mention_count": 18,
       "event_ids": [
         "evt_c1504d317e",
-        "evt_258aa3d0da",
-        "evt_a25ed111ad",
-        "evt_19528e45ba",
-        "evt_a4ea1a43cd",
-        "evt_9d0c3254e6",
-        "evt_6937647f47",
-        "evt_bb407a0ffb",
-        "evt_d92573585d",
-        "evt_9da5f5a5f8",
-        "evt_620c4be81a",
-        "evt_da15fed02d",
-        "evt_b011effc6c",
-        "evt_c61e72811b",
-        "evt_e4d601c129",
-        "evt_cf58f129e4",
-        "evt_cb389f995f",
-        "evt_1ce20b9218"
+        "evt_577c8defba",
+        "evt_aae2d1cb19",
+        "evt_a2b4d36810",
+        "evt_f881eab682",
+        "evt_c4d44a13d8",
+        "evt_ba4a1a4bea",
+        "evt_c43c42452d",
+        "evt_5477c3283d",
+        "evt_e827662bf6",
+        "evt_267e9b113f",
+        "evt_05cccf1397",
+        "evt_96cf3ce52c",
+        "evt_10a5a093fc",
+        "evt_bbe6dca186",
+        "evt_8f0d92db22",
+        "evt_e2601723a1",
+        "evt_0a371d7254"
       ]
     },
     {
@@ -2413,26 +2425,26 @@
       ]
     },
     {
-      "keyword": "सलमान",
+      "keyword": "सलमान खान",
       "mention_count": 17,
       "event_ids": [
-        "evt_577c8defba",
-        "evt_aae2d1cb19",
-        "evt_a2b4d36810",
-        "evt_f881eab682",
-        "evt_c4d44a13d8",
-        "evt_ba4a1a4bea",
-        "evt_c43c42452d",
-        "evt_5477c3283d",
-        "evt_e827662bf6",
-        "evt_267e9b113f",
-        "evt_05cccf1397",
-        "evt_96cf3ce52c",
-        "evt_10a5a093fc",
-        "evt_bbe6dca186",
-        "evt_8f0d92db22",
-        "evt_e2601723a1",
-        "evt_0a371d7254"
+        "evt_258aa3d0da",
+        "evt_a25ed111ad",
+        "evt_19528e45ba",
+        "evt_a4ea1a43cd",
+        "evt_9d0c3254e6",
+        "evt_6937647f47",
+        "evt_bb407a0ffb",
+        "evt_d92573585d",
+        "evt_9da5f5a5f8",
+        "evt_620c4be81a",
+        "evt_da15fed02d",
+        "evt_b011effc6c",
+        "evt_c61e72811b",
+        "evt_e4d601c129",
+        "evt_cf58f129e4",
+        "evt_cb389f995f",
+        "evt_1ce20b9218"
       ]
     },
     {
@@ -2480,28 +2492,6 @@
       ]
     },
     {
-      "keyword": "प्रधानमंत्री",
-      "mention_count": 16,
-      "event_ids": [
-        "evt_a4d20b47f4",
-        "evt_e470dad115",
-        "evt_52d7a71e8b",
-        "evt_656e3315b5",
-        "evt_21cc06f264",
-        "evt_0b4f35cbfc",
-        "evt_0c9fd77268",
-        "evt_9939c4fbb0",
-        "evt_ae2391e27a",
-        "evt_af98347add",
-        "evt_f3703eeef1",
-        "evt_6aeb491e37",
-        "evt_dd80a8a31d",
-        "evt_9df93ced7d",
-        "evt_0971324229",
-        "evt_2785615370"
-      ]
-    },
-    {
       "keyword": "प्रधानमंत्री मोदी",
       "mention_count": 16,
       "event_ids": [
@@ -2546,6 +2536,50 @@
       ]
     },
     {
+      "keyword": "बिना",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_f65c52e30d",
+        "evt_15e7a12c5f",
+        "evt_796b1e7333",
+        "evt_ee5cf3fcbe",
+        "evt_7fce40a43d",
+        "evt_bc815b08b5",
+        "evt_933b43187f",
+        "evt_bf458b19ad",
+        "evt_938770905d",
+        "evt_28480c7520",
+        "evt_92e479a307",
+        "evt_0b2197c52f",
+        "evt_c4e24b23b0",
+        "evt_60761d0332",
+        "evt_59c3c4bf95",
+        "evt_6d3cd7ff96"
+      ]
+    },
+    {
+      "keyword": "रिलीज",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_e3cfd0b6b5",
+        "evt_d3836af535",
+        "evt_16c8912428",
+        "evt_4ca8d0d2cc",
+        "evt_8f1bdec36a",
+        "evt_f16d4ad76e",
+        "evt_93bf95e320",
+        "evt_7128d57656",
+        "evt_1954563216",
+        "evt_cba5f8ae26",
+        "evt_a587fa0365",
+        "evt_fe1620c369",
+        "evt_e3242691ce",
+        "evt_6afa0b0510",
+        "evt_f72a1381d0",
+        "evt_4928c9f568"
+      ]
+    },
+    {
       "keyword": "वर्ल्ड",
       "mention_count": 16,
       "event_ids": [
@@ -2586,6 +2620,27 @@
         "evt_46483b8734",
         "evt_de25052f97",
         "evt_1324c5fc1b"
+      ]
+    },
+    {
+      "keyword": "इतिहास और संस्कृति",
+      "mention_count": 15,
+      "event_ids": [
+        "evt_461db313a2",
+        "evt_555c30f593",
+        "evt_37bdbc3360",
+        "evt_eb8a048958",
+        "evt_7cedb75667",
+        "evt_0d5fe6454e",
+        "evt_9b871053c0",
+        "evt_25dca0467d",
+        "evt_9fa28e2e1f",
+        "evt_7a333cec61",
+        "evt_7d2d646f6d",
+        "evt_e3242691ce",
+        "evt_f9dea923e0",
+        "evt_0471138a7b",
+        "evt_0874ee39b0"
       ]
     },
     {
@@ -2673,45 +2728,45 @@
       ]
     },
     {
-      "keyword": "बिना",
+      "keyword": "प्रधानमंत्री",
       "mention_count": 15,
       "event_ids": [
-        "evt_15e7a12c5f",
-        "evt_796b1e7333",
-        "evt_ee5cf3fcbe",
-        "evt_7fce40a43d",
-        "evt_bc815b08b5",
-        "evt_933b43187f",
-        "evt_bf458b19ad",
-        "evt_938770905d",
-        "evt_28480c7520",
-        "evt_92e479a307",
-        "evt_0b2197c52f",
-        "evt_c4e24b23b0",
-        "evt_60761d0332",
-        "evt_59c3c4bf95",
-        "evt_6d3cd7ff96"
+        "evt_e470dad115",
+        "evt_52d7a71e8b",
+        "evt_656e3315b5",
+        "evt_21cc06f264",
+        "evt_0b4f35cbfc",
+        "evt_0c9fd77268",
+        "evt_9939c4fbb0",
+        "evt_ae2391e27a",
+        "evt_af98347add",
+        "evt_f3703eeef1",
+        "evt_6aeb491e37",
+        "evt_dd80a8a31d",
+        "evt_9df93ced7d",
+        "evt_0971324229",
+        "evt_2785615370"
       ]
     },
     {
-      "keyword": "रिलीज",
+      "keyword": "राहुल",
       "mention_count": 15,
       "event_ids": [
-        "evt_d3836af535",
-        "evt_16c8912428",
-        "evt_4ca8d0d2cc",
-        "evt_8f1bdec36a",
-        "evt_f16d4ad76e",
-        "evt_93bf95e320",
-        "evt_7128d57656",
-        "evt_1954563216",
-        "evt_cba5f8ae26",
-        "evt_a587fa0365",
-        "evt_fe1620c369",
-        "evt_e3242691ce",
-        "evt_6afa0b0510",
-        "evt_f72a1381d0",
-        "evt_4928c9f568"
+        "evt_a4d20b47f4",
+        "evt_6c0863383f",
+        "evt_097b367903",
+        "evt_8e7553a312",
+        "evt_87e22d3592",
+        "evt_2b31b4ba37",
+        "evt_6d87b6da71",
+        "evt_24e1d50f8d",
+        "evt_71fc4fa660",
+        "evt_d143258ff4",
+        "evt_831bda48a1",
+        "evt_5dc8898235",
+        "evt_913c8d061d",
+        "evt_5f3454e4e7",
+        "evt_35c3f0f25d"
       ]
     },
     {
@@ -2757,26 +2812,6 @@
       ]
     },
     {
-      "keyword": "इतिहास और संस्कृति",
-      "mention_count": 14,
-      "event_ids": [
-        "evt_555c30f593",
-        "evt_37bdbc3360",
-        "evt_eb8a048958",
-        "evt_7cedb75667",
-        "evt_0d5fe6454e",
-        "evt_9b871053c0",
-        "evt_25dca0467d",
-        "evt_9fa28e2e1f",
-        "evt_7a333cec61",
-        "evt_7d2d646f6d",
-        "evt_e3242691ce",
-        "evt_f9dea923e0",
-        "evt_0471138a7b",
-        "evt_0874ee39b0"
-      ]
-    },
-    {
       "keyword": "कश्मीर",
       "mention_count": 14,
       "event_ids": [
@@ -2794,6 +2829,26 @@
         "evt_05319643f3",
         "evt_3edbd3ddef",
         "evt_2228ca54b7"
+      ]
+    },
+    {
+      "keyword": "जन्मदिन",
+      "mention_count": 14,
+      "event_ids": [
+        "evt_f2aa60997d",
+        "evt_855ec86d2c",
+        "evt_a25ed111ad",
+        "evt_19528e45ba",
+        "evt_aae2d1cb19",
+        "evt_a2b4d36810",
+        "evt_f881eab682",
+        "evt_c4d44a13d8",
+        "evt_ba4a1a4bea",
+        "evt_0d089e24d8",
+        "evt_6808d04569",
+        "evt_cc6b9955e9",
+        "evt_0d568396f7",
+        "evt_f209450544"
       ]
     },
     {
@@ -2837,26 +2892,6 @@
       ]
     },
     {
-      "keyword": "राहुल",
-      "mention_count": 14,
-      "event_ids": [
-        "evt_6c0863383f",
-        "evt_097b367903",
-        "evt_8e7553a312",
-        "evt_87e22d3592",
-        "evt_2b31b4ba37",
-        "evt_6d87b6da71",
-        "evt_24e1d50f8d",
-        "evt_71fc4fa660",
-        "evt_d143258ff4",
-        "evt_831bda48a1",
-        "evt_5dc8898235",
-        "evt_913c8d061d",
-        "evt_5f3454e4e7",
-        "evt_35c3f0f25d"
-      ]
-    },
-    {
       "keyword": "लेकर",
       "mention_count": 14,
       "event_ids": [
@@ -2874,6 +2909,46 @@
         "evt_7f25e99c54",
         "evt_976c379baf",
         "evt_7bd67a62b4"
+      ]
+    },
+    {
+      "keyword": "लॉन्च",
+      "mention_count": 14,
+      "event_ids": [
+        "evt_98565c1b6f",
+        "evt_5d5907ecf9",
+        "evt_5c9cb72741",
+        "evt_28271ca230",
+        "evt_66a490bdcc",
+        "evt_ac566ab8c1",
+        "evt_da872ffe8c",
+        "evt_a91e3c8d75",
+        "evt_de1cb93c03",
+        "evt_90af58e75a",
+        "evt_0d15e423bd",
+        "evt_665696dbf0",
+        "evt_018d5e2a11",
+        "evt_4ea558ac6a"
+      ]
+    },
+    {
+      "keyword": "शाहरुख",
+      "mention_count": 14,
+      "event_ids": [
+        "evt_8550f5dcef",
+        "evt_c8bf01ec69",
+        "evt_6e8bcfe72a",
+        "evt_ad55c0c119",
+        "evt_16c8912428",
+        "evt_baafd4e32c",
+        "evt_f16d4ad76e",
+        "evt_8fccf81a88",
+        "evt_bfa72e2c54",
+        "evt_4e295fd5f1",
+        "evt_ea9e3246a5",
+        "evt_cafd9d179f",
+        "evt_a4b39b26cb",
+        "evt_5ddf69e913"
       ]
     },
     {
@@ -2897,26 +2972,6 @@
       ]
     },
     {
-      "keyword": "सोशल मीडिया",
-      "mention_count": 14,
-      "event_ids": [
-        "evt_c1504d317e",
-        "evt_5ccbb92083",
-        "evt_258aa3d0da",
-        "evt_3de9b9071b",
-        "evt_bc0def0117",
-        "evt_130a57280f",
-        "evt_fc414d33b4",
-        "evt_80ec9096dc",
-        "evt_7bdcae4200",
-        "evt_f43003aade",
-        "evt_c859295efc",
-        "evt_c5ff042af0",
-        "evt_48bc95f333",
-        "evt_32dedf493c"
-      ]
-    },
-    {
       "keyword": "अभिनेता",
       "mention_count": 13,
       "event_ids": [
@@ -2933,25 +2988,6 @@
         "evt_a8a67514ed",
         "evt_c38fb266b6",
         "evt_e18b74fb29"
-      ]
-    },
-    {
-      "keyword": "अमेरिकी",
-      "mention_count": 13,
-      "event_ids": [
-        "evt_8127b44c21",
-        "evt_78aa375276",
-        "evt_e96f5749f3",
-        "evt_d4687397d1",
-        "evt_af75fccc6d",
-        "evt_cfbfb6a2c9",
-        "evt_814c6615c1",
-        "evt_b1666e4b8d",
-        "evt_702c65c2f0",
-        "evt_2cca404d90",
-        "evt_de25052f97",
-        "evt_ac08578300",
-        "evt_4a7e301d61"
       ]
     },
     {
@@ -3028,25 +3064,6 @@
         "evt_d8a8df09cc",
         "evt_06531fad76",
         "evt_f29ad8e322"
-      ]
-    },
-    {
-      "keyword": "जन्मदिन",
-      "mention_count": 13,
-      "event_ids": [
-        "evt_855ec86d2c",
-        "evt_a25ed111ad",
-        "evt_19528e45ba",
-        "evt_aae2d1cb19",
-        "evt_a2b4d36810",
-        "evt_f881eab682",
-        "evt_c4d44a13d8",
-        "evt_ba4a1a4bea",
-        "evt_0d089e24d8",
-        "evt_6808d04569",
-        "evt_cc6b9955e9",
-        "evt_0d568396f7",
-        "evt_f209450544"
       ]
     },
     {
@@ -3164,25 +3181,6 @@
       ]
     },
     {
-      "keyword": "लॉन्च",
-      "mention_count": 13,
-      "event_ids": [
-        "evt_5d5907ecf9",
-        "evt_5c9cb72741",
-        "evt_28271ca230",
-        "evt_66a490bdcc",
-        "evt_ac566ab8c1",
-        "evt_da872ffe8c",
-        "evt_a91e3c8d75",
-        "evt_de1cb93c03",
-        "evt_90af58e75a",
-        "evt_0d15e423bd",
-        "evt_665696dbf0",
-        "evt_018d5e2a11",
-        "evt_4ea558ac6a"
-      ]
-    },
-    {
       "keyword": "व्यापार",
       "mention_count": 13,
       "event_ids": [
@@ -3202,29 +3200,29 @@
       ]
     },
     {
-      "keyword": "शाहरुख",
+      "keyword": "सोशल मीडिया",
       "mention_count": 13,
       "event_ids": [
-        "evt_c8bf01ec69",
-        "evt_6e8bcfe72a",
-        "evt_ad55c0c119",
-        "evt_16c8912428",
-        "evt_baafd4e32c",
-        "evt_f16d4ad76e",
-        "evt_8fccf81a88",
-        "evt_bfa72e2c54",
-        "evt_4e295fd5f1",
-        "evt_ea9e3246a5",
-        "evt_cafd9d179f",
-        "evt_a4b39b26cb",
-        "evt_5ddf69e913"
+        "evt_5ccbb92083",
+        "evt_258aa3d0da",
+        "evt_3de9b9071b",
+        "evt_bc0def0117",
+        "evt_130a57280f",
+        "evt_fc414d33b4",
+        "evt_80ec9096dc",
+        "evt_7bdcae4200",
+        "evt_f43003aade",
+        "evt_c859295efc",
+        "evt_c5ff042af0",
+        "evt_48bc95f333",
+        "evt_32dedf493c"
       ]
     },
     {
       "keyword": "हमले",
       "mention_count": 13,
       "event_ids": [
-        "evt_ab4de1d33d",
+        "evt_aebc01513c",
         "evt_88d74197a3",
         "evt_78aa375276",
         "evt_12189e17af",
@@ -3257,9 +3255,2013 @@
         "evt_09828f976a",
         "evt_8128ca4fb7"
       ]
+    },
+    {
+      "keyword": "अमेरिकी",
+      "mention_count": 12,
+      "event_ids": [
+        "evt_78aa375276",
+        "evt_e96f5749f3",
+        "evt_d4687397d1",
+        "evt_af75fccc6d",
+        "evt_cfbfb6a2c9",
+        "evt_814c6615c1",
+        "evt_b1666e4b8d",
+        "evt_702c65c2f0",
+        "evt_2cca404d90",
+        "evt_de25052f97",
+        "evt_ac08578300",
+        "evt_4a7e301d61"
+      ]
     }
   ],
   "archived_stories": [
+    {
+      "event_id": "evt_4f1e3341d9",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "व्हाट्सएप का नया फीचर: अब एक जगह मिलेंगी सभी फोटो और वीडियो, पुरानी चैट देखने के लिए नहीं करना होगा स्क्रॉल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "व्हाट्सएप",
+        "नया",
+        "फीचर",
+        "जगह",
+        "मिलेंगी",
+        "सभी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "WhatsApp New Media Hub Android Beta Photos Videos Links Shared Chats Groups Feature",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "व्हाट्सएप का नया फीचर: अब एक जगह मिलेंगी सभी फोटो और वीडियो, पुरानी चैट देखने के लिए नहीं करना होगा स्क्रॉल. WhatsApp New Media Hub Android Beta Photos Videos Links Shared Chats Groups Feature",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "व्हाट्सएप का नया फीचर: अब एक जगह मिलेंगी सभी फोटो और वीडियो, पुरानी चैट देखने के लिए नहीं करना होगा स्क्रॉल",
+          "canonical_url": "https://www.amarujala.com/technology/mobile-apps/whatsapp-new-media-hub-android-beta-photos-videos-links-shared-chats-groups-feature-2026-12-29",
+          "published_at": "2026-12-29T06:43:03Z",
+          "focus_summary": "WhatsApp New Media Hub Android Beta Photos Videos Links Shared Chats Groups Feature",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:12:05.958260Z"
+    },
+    {
+      "event_id": "evt_e117c2fe62",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "व्हाट्सएप पर 2500 रुपये के गिफ्ट का फर्जी मैसेज वायरल: गलती से भी लिंक पर न करें क्लिक, पीआईबी ने किया अलर्ट",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "व्हाट्सएप",
+        "रुपये",
+        "गिफ्ट",
+        "फर्जी",
+        "मैसेज",
+        "वायरल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "व्हाट्सएप पर प्रधानमंत्री मोदी के नाम से 2,500 रुपये देने का फर्जी मैसेज वायरल हो रहा है। PIB Fact Check ने इसे पूरी तरह फर्जी बताते हुए लोगों को अलर्ट किया है। मैसेज में दिए लिंक से निजी और बैंकिंग जानकारी चोरी होने का खतरा है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "व्हाट्सएप पर 2500 रुपये के गिफ्ट का फर्जी मैसेज वायरल: गलती से भी लिंक पर न करें क्लिक, पीआईबी ने किया अलर्ट. व्हाट्सएप पर प्रधानमंत्री मोदी के नाम से 2,500 रुपये देने का फर्जी मैसेज वायरल हो रहा है। PIB Fact Check ने इस",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "व्हाट्सएप पर 2500 रुपये के गिफ्ट का फर्जी मैसेज वायरल: गलती से भी लिंक पर न करें क्लिक, पीआईबी ने किया अलर्ट",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/whatsapp-new-year-gift-scam-fake-rs-2500-message-alert-2026-12-29",
+          "published_at": "2026-12-29T07:25:04Z",
+          "focus_summary": "व्हाट्सएप पर प्रधानमंत्री मोदी के नाम से 2,500 रुपये देने का फर्जी मैसेज वायरल हो रहा है। PIB Fact Check ने इसे पूरी तरह फर्जी बताते हुए लोगों को अलर्ट किया है। मैसेज में दिए लिंक से निजी और बैंकिंग जानकारी चोरी होने का खतरा है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:12:05.862272Z"
+    },
+    {
+      "event_id": "evt_4ed69d8775",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "आधार के ये काम जल्द नहीं रहेंगे मुफ्त: 3 डेडलाइन खत्म होते ही देना होगा शुल्क, जानें कब तक है छूट?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "आधार",
+        "काम",
+        "जल्द",
+        "रहेंगे",
+        "मुफ्त",
+        "डेडलाइन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ईमेल आईडी जोड़ने या बदलने की मुफ्त सुविधा 31 दिसंबर 2026 तक है। पहचान और पते के दस्तावेज ऑनलाइन मुफ्त अपडेट करने की आखिरी तारीख 14 जून 2027 है। 5 से 17 साल के बच्चों का बायोमेट्रिक अपडेट 30 सितंबर 2027 तक मुफ्त है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "आधार के ये काम जल्द नहीं रहेंगे मुफ्त: 3 डेडलाइन खत्म होते ही देना होगा शुल्क, जानें कब तक है छूट?. ईमेल आईडी जोड़ने या बदलने की मुफ्त सुविधा 31 दिसंबर 2026 तक है। पहचान और पते के दस्तावेज ऑनलाइन मुफ्त अपडेट करने की आखिर",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "आधार के ये काम जल्द नहीं रहेंगे मुफ्त: 3 डेडलाइन खत्म होते ही देना होगा शुल्क, जानें कब तक है छूट?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/aadhaar-update-2026-free-email-id-document-and-biometric-update-deadlines-check-last-dates-and-fees-2026-12-29",
+          "published_at": "2026-12-28T19:57:26Z",
+          "focus_summary": "ईमेल आईडी जोड़ने या बदलने की मुफ्त सुविधा 31 दिसंबर 2026 तक है। पहचान और पते के दस्तावेज ऑनलाइन मुफ्त अपडेट करने की आखिरी तारीख 14 जून 2027 है। 5 से 17 साल के बच्चों का बायोमेट्रिक अपडेट 30 सितंबर 2027 तक मुफ्त है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:12:05.746963Z"
+    },
+    {
+      "event_id": "evt_ed81e507d5",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "आईबीएम-माइक्रोसॉफ्ट कर्मचारियों की विदाई: 31 दिसंबर होगा आखिरी दिन; एग्जिट ऑफर क्या, किन लोगों को जाना होगा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "आईबीएम",
+        "माइक्रोसॉफ्ट",
+        "कर्मचारियों",
+        "विदाई",
+        "दिसंबर",
+        "आखिरी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "IBM Microsoft Employees Exit December 31 2026 Voluntary Exit Offer International Transfer",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "आईबीएम-माइक्रोसॉफ्ट कर्मचारियों की विदाई: 31 दिसंबर होगा आखिरी दिन; एग्जिट ऑफर क्या, किन लोगों को जाना होगा?. IBM Microsoft Employees Exit December 31 2026 Voluntary Exit Offer International Transfer",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "आईबीएम-माइक्रोसॉफ्ट कर्मचारियों की विदाई: 31 दिसंबर होगा आखिरी दिन; एग्जिट ऑफर क्या, किन लोगों को जाना होगा?",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/technology/tech-diary/ibm-microsoft-employees-exit-december-31-2026-voluntary-exit-offer-international-transfer-2026-12-29",
+          "published_at": "2026-12-28T20:17:22Z",
+          "focus_summary": "IBM Microsoft Employees Exit December 31 2026 Voluntary Exit Offer International Transfer",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:12:05.622524Z"
+    },
+    {
+      "event_id": "evt_b8d4849476",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "पुणे पुलिस की वेबसाइट से हटा पुराना लिंक: सट्टेबाजी की साइट पर पहुंचा रहा था डोमेन, क्या है पूरा मामला?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "पुणे",
+        "पुलिस",
+        "वेबसाइट",
+        "हटा",
+        "पुराना",
+        "लिंक"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पुणे पुलिस ने अपनी वेबसाइट से punenoc.in का लिंक हटा दिया है। यह डोमेन 26 दिसंबर को सट्टेबाजी की वेबसाइट चलाने वाले किसी व्यक्ति ने खरीदा था। पुलिस ने साइबर थाने को डोमेन ट्रांसफर की जांच और कानूनी कार्रवाई के निर्देश दिए हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "पुणे पुलिस की वेबसाइट से हटा पुराना लिंक: सट्टेबाजी की साइट पर पहुंचा रहा था डोमेन, क्या है पूरा मामला?. पुणे पुलिस ने अपनी वेबसाइट से punenoc.in का लिंक हटा दिया है। यह डोमेन 26 दिसंबर को सट्टेबाजी की वेबसाइट चलाने वाले",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "पुणे पुलिस की वेबसाइट से हटा पुराना लिंक: सट्टेबाजी की साइट पर पहुंचा रहा था डोमेन, क्या है पूरा मामला?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/pune-police-remove-old-domain-link-after-it-redirects-users-to-betting-site-2026-12-29",
+          "published_at": "2026-12-28T20:47:33Z",
+          "focus_summary": "पुणे पुलिस ने अपनी वेबसाइट से punenoc.in का लिंक हटा दिया है। यह डोमेन 26 दिसंबर को सट्टेबाजी की वेबसाइट चलाने वाले किसी व्यक्ति ने खरीदा था। पुलिस ने साइबर थाने को डोमेन ट्रांसफर की जांच और कानूनी कार्रवाई के निर्देश दिए हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:12:05.549208Z"
+    },
+    {
+      "event_id": "evt_743f893669",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "रियलमी के एक फैसले से भारत में जा सकती हैं 17,000 नौकरियां",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "रियलमी",
+        "भारत",
+        "पीयूष गोयल",
+        "व्यवसाय मॉडल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "रियलमी के एक नए फैसले और बिजनेस मॉडल में बदलाव के कारण भारत में लगभग 17,000 नौकरियां खतरे में पड़ सकती हैं, जिसको लेकर डिस्ट्रीब्यूटर्स और कंपनी के बीच विवाद उत्पन्न हो गया है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "रियलमी के एक फैसले से भारत में जा सकती हैं 17,000 नौकरियां: डिस्ट्रीब्यूटर्स और कंपनी के बीच क्या है विवाद?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "रियलमी के एक फैसले से भारत में जा सकती हैं 17,000 नौकरियां: डिस्ट्रीब्यूटर्स और कंपनी के बीच क्या है विवाद?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/realme-india-distributors-dispute-business-model-change-17000-jobs-8000-crore-investment-piyush-goyal-2026-12-29",
+          "published_at": "2026-12-28T21:12:57Z",
+          "focus_summary": "रियलमी कंपनी के व्यापार मॉडल में बदलाव और डिस्ट्रीब्यूटर्स के साथ विवाद के कारण भारत में 17,000 नौकरियों पर मंडराते संकट का विवरण।",
+          "unique_detail": "विवाद के दायरे में 8000 करोड़ रुपये के निवेश और पीयूष गोयल से जुड़े संदर्भ शामिल हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:12:04.643584Z"
+    },
+    {
+      "event_id": "evt_98565c1b6f",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "सैमसंग ने खुद ही बिगाड़ा एस27 अल्ट्रा का खेल: लॉन्च किया 200एमपी का नया सेंसर, पर अपने फोन में नहीं देगा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सैमसंग",
+        "खुद",
+        "बिगाड़ा",
+        "अल्ट्रा",
+        "खेल",
+        "लॉन्च"
+      ],
+      "consensus_brief": [
+        {
+          "text": "samsung galaxy s27 ultra release date isocell hpu 200mp camera sensor rival vivo oppo",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "सैमसंग ने खुद ही बिगाड़ा एस27 अल्ट्रा का खेल: लॉन्च किया 200एमपी का नया सेंसर, पर अपने फोन में नहीं देगा. samsung galaxy s27 ultra release date isocell hpu 200mp camera sensor rival vivo oppo",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "सैमसंग ने खुद ही बिगाड़ा एस27 अल्ट्रा का खेल: लॉन्च किया 200एमपी का नया सेंसर, पर अपने फोन में नहीं देगा",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/samsung-galaxy-s27-ultra-release-date-isocell-hpu-200mp-camera-sensor-rival-vivo-oppo-2026-12-29",
+          "published_at": "2026-12-28T22:23:39Z",
+          "focus_summary": "samsung galaxy s27 ultra release date isocell hpu 200mp camera sensor rival vivo oppo",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:12:03.492422Z"
+    },
+    {
+      "event_id": "evt_50d08da206",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "एंथ्रोपिक के इंजीनियर का चौंकाने वाला बयान, कहा- एआई को मिलनी चाहिए जान लेने की इजाजत",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "एंथ्रोपिक",
+        "कृत्रिम बुद्धिमत्ता",
+        "अमर उजाला"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एंथ्रोपिक कंपनी के एक इंजीनियर ने चौंकाने वाला बयान देते हुए कहा है कि कृत्रिम बुद्धिमत्ता को जान लेने की इजाजत मिलनी चाहिए।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "'एआई को मिलनी चाहिए जान लेने की इजाजत': एंथ्रोपिक के इंजीनियर ने दिया चौंकाने वाला बयान, कंपनी ने पल्ला झाड़ा.",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "इस विवादित बयान के सामने आने के बाद कंपनी ने तुरंत इस मामले से पल्ला झाड़ लिया है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "कंपनी ने पल्ला झाड़ा.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "'एआई को मिलनी चाहिए जान लेने की इजाजत': एंथ्रोपिक के इंजीनियर ने दिया चौंकाने वाला बयान, कंपनी ने पल्ला झाड़ा",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/ai-should-be-allowed-to-kill-anthropic-engineer-makes-shocking-statement-company-distances-itself-2026-12-29",
+          "published_at": "2026-12-28T22:53:04Z",
+          "focus_summary": "एंथ्रोपिक के इंजीनियर के बयान और कंपनी की प्रतिक्रिया पर आधारित रिपोर्ट।",
+          "unique_detail": "इंजीनियर द्वारा एआई को जान लेने की अनुमति देने संबंधी बयान देना और कंपनी द्वारा उससे दूरी बनाना।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:12:02.610611Z"
+    },
+    {
+      "event_id": "evt_ca02459981",
+      "language": "hi",
+      "section": "environment_climate",
+      "sport_tag": null,
+      "headline": "अब टोल प्लाजा पर रुकने की झंझट खत्म: छह महीने में देशभर में लागू होगा MLFF सिस्टम, नितिन गडकरी ने किया एलान",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "टोल",
+        "प्लाजा",
+        "रुकने",
+        "झंझट",
+        "खत्म",
+        "महीने"
+      ],
+      "consensus_brief": [
+        {
+          "text": "छह महीने में देशभर में लागू होगा एमएलएफएफ टोल सिस्टम। बिना रुके टोल भुगतान की मिलेगी सुविधा। समय और ईंधन की भी होगी बचत। लॉजिस्टिक्स लागत और प्रदूषण में कमी की उम्मीद।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "अब टोल प्लाजा पर रुकने की झंझट खत्म: छह महीने में देशभर में लागू होगा MLFF सिस्टम, नितिन गडकरी ने किया एलान. छह महीने में देशभर में लागू होगा एमएलएफएफ टोल सिस्टम। बिना रुके टोल भुगतान की मिलेगी सुविधा। समय और ईंधन की भी",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "अब टोल प्लाजा पर रुकने की झंझट खत्म: छह महीने में देशभर में लागू होगा MLFF सिस्टम, नितिन गडकरी ने किया एलान",
+          "canonical_url": "https://www.amarujala.com/automobiles/no-more-toll-stops-mlff-system-roll-out-across-india-in-6-months-2026-12-29",
+          "published_at": "2026-12-28T23:09:44Z",
+          "focus_summary": "छह महीने में देशभर में लागू होगा एमएलएफएफ टोल सिस्टम। बिना रुके टोल भुगतान की मिलेगी सुविधा। समय और ईंधन की भी होगी बचत। लॉजिस्टिक्स लागत और प्रदूषण में कमी की उम्मीद।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:12:01.252096Z"
+    },
+    {
+      "event_id": "evt_461db313a2",
+      "language": "hi",
+      "section": "culture",
+      "sport_tag": null,
+      "headline": "ऑस्ट्रेलिया बनाम न्यूजीलैंड: स्टीव स्मिथ ने मेलबर्न में रचा इतिहास, पोंटिंग को कौन सा रिकॉर्ड बनाकर पछाड़ा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "इतिहास और संस्कृति",
+        "ऑस्ट्रेलिया",
+        "बनाम",
+        "न्यूजीलैंड",
+        "स्टीव",
+        "स्मिथ"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ऑस्ट्रेलिया बनाम न्यूजीलैंड: स्टीव स्मिथ ने मेलबर्न में रचा इतिहास, पोंटिंग को कौन सा रिकॉर्ड बनाकर पछाड़ा?",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "ऑस्ट्रेलिया बनाम न्यूजीलैंड: स्टीव स्मिथ ने मेलबर्न में रचा इतिहास, पोंटिंग को कौन सा रिकॉर्ड बनाकर पछाड़ा?. ऑस्ट्रेलिया बनाम न्यूजीलैंड: स्टीव स्मिथ ने मेलबर्न में रचा इतिहास, पोंटिंग को कौन सा रिकॉर्ड बनाकर पछाड़ा?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "ऑस्ट्रेलिया बनाम न्यूजीलैंड: स्टीव स्मिथ ने मेलबर्न में रचा इतिहास, पोंटिंग को कौन सा रिकॉर्ड बनाकर पछाड़ा?",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/cricket/cricket-news/steve-smith-breaks-ricky-ponting-s-record-at-mcg-creates-history-against-new-zealand-2026-12-29",
+          "published_at": "2026-12-28T22:30:20Z",
+          "focus_summary": "ऑस्ट्रेलिया बनाम न्यूजीलैंड: स्टीव स्मिथ ने मेलबर्न में रचा इतिहास, पोंटिंग को कौन सा रिकॉर्ड बनाकर पछाड़ा?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:12:01.139377Z"
+    },
+    {
+      "event_id": "evt_5dc25848af",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "एलन मस्क की मैनेजरों को सलाह, एआई एजेंट्स को चैटबॉट नहीं समझदार कर्मचारी समझें",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "एलन मस्क",
+        "एआई एजेंट्स",
+        "मैनेजरों की सलाह"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एलन मस्क ने मैनेजरों को सलाह दी है कि वे एआई एजेंट्स को केवल चैटबॉट न समझें बल्कि उन्हें समझदार कर्मचारी मानें।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "एलन मस्क की मैनेजरों को सलाह: एआई एजेंट्स को चैटबॉट नहीं, समझदार कर्मचारी समझें; क्यों कही ये बात?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "एलन मस्क की मैनेजरों को सलाह: एआई एजेंट्स को चैटबॉट नहीं, समझदार कर्मचारी समझें; क्यों कही ये बात?",
+          "canonical_url": "https://www.amarujala.com/world/elon-musk-s-advice-for-managers-treat-ai-agents-like-highly-intelligent-employees-2026-12-29",
+          "published_at": "2026-12-29T02:53:24Z",
+          "focus_summary": "एलन मस्क द्वारा मैनेजरों को एआई एजेंट्स को लेकर दी गई सलाह के बारे में बताया गया है।",
+          "unique_detail": "एआई एजेंट्स को चैटबॉट के बजाय समझदार कर्मचारी समझने की बात कही गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:58.448338Z"
+    },
+    {
+      "event_id": "evt_999eb8970a",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "होर्मुज जलडमरूमध्य में जहाज पर हुए ड्रोन हमले में एक भारतीय नाविक की मौत, विदेश मंत्रालय ने दी जानकारी",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारतीय विदेश मंत्रालय",
+        "ड्रोन हमला",
+        "भारतीय नाविक",
+        "होर्मुज"
+      ],
+      "consensus_brief": [
+        {
+          "text": "होर्मुज क्षेत्र में एक जहाज पर हुए ड्रोन हमले के कारण एक भारतीय नाविक की मौत हो गई है, जबकि जहाज पर सवार अन्य 16 भारतीय सुरक्षित बताए जा रहे हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "होर्मुज में जहाज पर ड्रोन हमला: भारतीय नाविक की मौत, बाकी 16 सुरक्षित; भारतीय विदेश मंत्रालय ने क्या कहा?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "होर्मुज में जहाज पर ड्रोन हमला: भारतीय नाविक की मौत, बाकी 16 सुरक्षित; भारतीय विदेश मंत्रालय ने क्या कहा?",
+          "canonical_url": "https://www.amarujala.com/world/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-near-uae-hindi-update-2026-12-29",
+          "published_at": "2026-12-29T04:33:14Z",
+          "focus_summary": "होर्मुज में जहाज पर ड्रोन हमले और एक भारतीय नाविक की मृत्यु की घटना की जानकारी।",
+          "unique_detail": "जहाज पर कुल 17 भारतीय सवार थे जिनमें से 16 सुरक्षित हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:56.627505Z"
+    },
+    {
+      "event_id": "evt_8127b44c21",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "क्यूबा में अमेरिकी हमले के 24 घंटे बाद भारतीय राजदूत ने दी जानकारी, कोई भी नागरिक नहीं फंसा",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "क्यूबा",
+        "भारतीय राजदूत",
+        "अमेरिकी हमला"
+      ],
+      "consensus_brief": [
+        {
+          "text": "क्यूबा में हुए अमेरिकी हमले के 24 घंटे बाद भारतीय राजदूत ने स्थिति की जानकारी दी है और स्पष्ट किया है कि वहां कोई भी भारतीय नागरिक नहीं फंसा है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "क्यूबा में अमेरिकी हमला: 24 घंटे बाद कैसे हैं हालात? भारतीय राजदूत ने दिया अपडेट, कोई भी नागरिक नहीं फंसा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "क्यूबा में अमेरिकी हमला: 24 घंटे बाद कैसे हैं हालात? भारतीय राजदूत ने दिया अपडेट, कोई भी नागरिक नहीं फंसा",
+          "canonical_url": "https://www.amarujala.com/world/cuba-mostly-normal-after-us-attacks-indian-ambassador-gives-update-says-no-indians-are-stranded-2026-12-29",
+          "published_at": "2026-12-29T05:52:50Z",
+          "focus_summary": "क्यूबा में अमेरिकी हमले के बाद के हालातों और भारतीय नागरिकों की सुरक्षा पर भारतीय राजदूत का अपडेट।",
+          "unique_detail": "हमले के 24 घंटे बाद भी किसी भी भारतीय नागरिक के न फंसे होने की पुष्टि की गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:54.825838Z"
+    },
+    {
+      "event_id": "evt_cd2d46cde1",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "बांग्लादेश: हसीना की घर वापसी की कोशिश के बाद बिगड़े हालात, हिंसा से अब तक 17 की मौत-कई घायल, क्या है अपडेट?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बांग्लादेश",
+        "हसीना",
+        "वापसी",
+        "कोशिश",
+        "बिगड़े",
+        "हालात"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बांग्लादेश: हसीना की घर वापसी की कोशिश के बाद बिगड़े हालात, हिंसा से अब तक 17 की मौत-कई घायल, क्या है अपडेट? Bangladesh Unrest update: Violence Erupts After Hasina's Return Bid, many Killed; Political Offices Targeted",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "बांग्लादेश: हसीना की घर वापसी की कोशिश के बाद बिगड़े हालात, हिंसा से अब तक 17 की मौत-कई घायल, क्या है अपडेट?. बांग्लादेश: हसीना की घर वापसी की कोशिश के बाद बिगड़े हालात, हिंसा से अब तक 17 की मौत-कई घायल, क्या है अपडेट? B",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "बांग्लादेश: हसीना की घर वापसी की कोशिश के बाद बिगड़े हालात, हिंसा से अब तक 17 की मौत-कई घायल, क्या है अपडेट?",
+          "canonical_url": "https://www.amarujala.com/world/bangladesh-unrest-update-violence-erupts-after-hasina-s-return-bid-many-killed-political-offices-targeted-2026-12-29",
+          "published_at": "2026-12-28T21:31:43Z",
+          "focus_summary": "बांग्लादेश: हसीना की घर वापसी की कोशिश के बाद बिगड़े हालात, हिंसा से अब तक 17 की मौत-कई घायल, क्या है अपडेट? Bangladesh Unrest update: Violence Erupts After Hasina's Return Bid, many Killed; Political Offices Targeted",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:50.913086Z"
+    },
+    {
+      "event_id": "evt_a5fbcfb098",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "ताइवान और अमेरिका के बीच चिप कारोबार और चीन के बयानों को लेकर उपजा विवाद",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ताइवान",
+        "अमेरिका",
+        "चीन",
+        "चिप कारोबार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका के साथ हुए बयानों और चिप कारोबार को लेकर ताइवान में नाराजगी और विवाद की स्थिति पैदा हो गई है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "ट्रंप ऐसा क्या बोल गए जो भड़क उठा ताइवान?: अमेरिका को दी साथ चलने की नसीहत, चीन और चिप कारोबार से जुड़ा विवाद",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "ट्रंप ऐसा क्या बोल गए जो भड़क उठा ताइवान?: अमेरिका को दी साथ चलने की नसीहत, चीन और चिप कारोबार से जुड़ा विवाद",
+          "canonical_url": "https://www.amarujala.com/world/trump-calls-taiwan-part-of-china-taiwan-pushes-back-will-us-tensions-impact-global-chip-supply-2026-12-29",
+          "published_at": "2026-12-28T21:43:49Z",
+          "focus_summary": "ट्रंप के बयानों के कारण ताइवान के भड़कने और अमेरिका-चीन के बीच चिप कारोबार से जुड़े विवाद की चर्चा।",
+          "unique_detail": "अमेरिका को साथ चलने की नसीहत देने और चिप कारोबार से जुड़े विवाद का जिक्र।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:49.184878Z"
+    },
+    {
+      "event_id": "evt_dc4a018e13",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "क्यूबा में अमेरिकी एयर स्ट्राइक के बाद भारत सरकार ने जारी की नागरिकों के लिए अहम एडवाइजरी",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "क्यूबा",
+        "भारतीय एडवाइजरी",
+        "एयर स्ट्राइक",
+        "विदेश मंत्रालय"
+      ],
+      "consensus_brief": [
+        {
+          "text": "क्यूबा में अमेरिकी एयर स्ट्राइक के बाद भारत ने अपने नागरिकों के लिए एक नई एडवाइजरी जारी की है।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "क्यूबा में हमला: यूएस की एयर स्ट्राइक के बाद भारत ने जारी की एडवाइजरी, कौन-कौन से दस्तावेज साथ रखने को कहा?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "क्यूबा में हमला: यूएस की एयर स्ट्राइक के बाद भारत ने जारी की एडवाइजरी, कौन-कौन से दस्तावेज साथ रखने को कहा?",
+          "canonical_url": "https://www.amarujala.com/world/attack-in-cuba-india-issues-an-advisory-following-us-airstrikes-what-documents-has-it-asked-people-to-carry-2026-12-29",
+          "published_at": "2026-12-28T22:06:29Z",
+          "focus_summary": "क्यूबा में अमेरिकी एयर स्ट्राइक के मद्देनजर भारत द्वारा एडवाइजरी जारी करना।",
+          "unique_detail": "नागरिकों को दस्तावेज साथ रखने के निर्देश दिए गए हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:46.441788Z"
+    },
+    {
+      "event_id": "evt_15f852f852",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "शेख़ हसीना की स्वदेश वापसी की कोशिशों से भारत और बांग्लादेश के रिश्तों में बढ़ा तनाव",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "शेख़ हसीना",
+        "भारत",
+        "बांग्लादेश",
+        "द्विपक्षीय संबंध"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत और बांग्लादेश के रिश्तों में सुधार के शुरुआती संकेत मिल रहे थे, लेकिन शेख़ हसीना की स्वदेश लौटने की कोशिश ने तनाव फिर बढ़ा दिया है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "भारत और बांग्लादेश के रिश्तों में सुधार के शुरुआती संकेत दिखने लगे थे. लेकिन शेख़ हसीना की नाटकीय तरीक़े से स्वदेश लौटने की कोशिश ने रिश्तों में फिर तनाव बढ़ने का ख़तरा पैदा कर दिया है.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "शेख़ हसीना को लेकर भारत की बांग्लादेश नीति का इम्तिहान, क्या कह रहे हैं जानकार?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/ckd6650ldx8do?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T06:27:47Z",
+          "focus_summary": "शेख़ हसीना की स्वदेश वापसी के प्रयासों के बाद भारत और बांग्लादेश के कूटनीतिक रिश्तों पर पड़े प्रभाव का विश्लेषण।",
+          "unique_detail": "शेख़ हसीना के नाटकीय तरीके से स्वदेश लौटने की कोशिश से दोनों देशों के संबंधों में नया तनाव पैदा हो गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:42.954337Z"
+    },
+    {
+      "event_id": "evt_757b6b8d14",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "hockey",
+      "headline": "हॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "हॉकी",
+        "इंडिया",
+        "दर्शकों",
+        "तोहफा",
+        "एचआईएल",
+        "मिलेगी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हॉकी इंडिया ने हीरो हॉकी इंडिया लीग (एचआईएल) 2027 के लिए दर्शकों को बड़ी सौगात देते हुए मोहाली में होने वाले सभी पुरुष और महिला मैचों में मुफ्त प्रवेश देने का एलान किया है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "हॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?. हॉकी इंडिया ने हीरो हॉकी इंडिया लीग (एचआईएल) 2027 के लिए दर्शकों को बड़ी सौगात देते हुए मोहाली में होने वाले सभी पुरुष और मह",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "हॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?",
+          "canonical_url": "https://www.amarujala.com/sports/hockey-india-league-2027-free-entry-for-all-men-s-and-women-s-matches-in-mohali-2026-12-28",
+          "published_at": "2026-12-28T02:13:23Z",
+          "focus_summary": "हॉकी इंडिया ने हीरो हॉकी इंडिया लीग (एचआईएल) 2027 के लिए दर्शकों को बड़ी सौगात देते हुए मोहाली में होने वाले सभी पुरुष और महिला मैचों में मुफ्त प्रवेश देने का एलान किया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:39.811275Z"
+    },
+    {
+      "event_id": "evt_ab4de1d33d",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "क्रिस्टियानो रोनाल्डो ने क्यूबा पर हमले के बाद दुनिया के बड़े नेताओं से की खास अपील और संन्यास पर तोड़ी चुप्पी",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "क्रिस्टियानो रोनाल्डो",
+        "अमेरिकी हमला",
+        "क्यूबा",
+        "दुबई"
+      ],
+      "consensus_brief": [
+        {
+          "text": "क्रिस्टियानो रोनाल्डो ने क्यूबा पर अमेरिकी हमले की पुष्टि के बाद दुबई के एक मंच से दुनिया के बड़े नेताओं से खास अपील की और अपने संन्यास पर भी बात की।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "क्यूबा पर अमेरिकी हमले की पुष्टि के ठीक एक दिन बाद दुबई के मंच से क्रिस्टियानो रोनाल्डो ने दुनिया के बड़े नेताओं से ऐसा क्या कह दिया?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "क्यूबा पर हमले के बाद क्या बोले क्रिस्टियानो रोनाल्डो?: बड़े नेताओं से की खास अपील, संन्यास पर भी तोड़ी चुप्पी",
+          "canonical_url": "https://www.amarujala.com/sports/football/why-did-cristiano-ronaldo-urge-world-leaders-to-stop-the-war-after-donald-trump-s-cuba-strike-2026-12-29",
+          "published_at": "2026-12-29T05:46:58Z",
+          "focus_summary": "क्रिस्टियानो रोनाल्डो द्वारा क्यूबा पर हमले के बाद नेताओं से अपील और संन्यास पर चर्चा।",
+          "unique_detail": "दुबई के मंच से यह बयान दिया गया है और 1,000 गोल के करीब पहुंचने की बात कही गई है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:37.017319Z"
+    },
+    {
+      "event_id": "evt_a35d5548c7",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "लियोनल मेसी ने बाढ़ पीड़ितों की मदद के लिए बढ़ाई हाथ, 11 साल की बच्ची की क्रिसमस चिट्ठी पर लिया संज्ञान",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "लियोनल मेसी",
+        "एंटोनिया गार्सिया",
+        "क्रिसमस चिट्ठी",
+        "बाढ़ पीड़ित"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अर्जेंटीना की 11 वर्षीय एंटोनिया गार्सिया ने अपने बाढ़ प्रभावित कस्बे के लोगों की मदद के लिए लियोनल मेसी को क्रिसमस चिट्ठी लिखी, जिसके बाद मेसी ने राहत सामग्री भेजने की पहल की है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "अर्जेंटीना की 11 वर्षीय एंटोनिया गार्सिया ने बाढ़ प्रभावित अपने कस्बे के लोगों की मदद के लिए लियोनल मेसी को क्रिसमस चिट्ठी लिखी।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "11 साल की बच्ची की क्रिसमस चिट्ठी पढ़कर क्यों पिघला लियोनल मेसी का दिल? बाढ़ पीड़ितों की मदद के लिए बढ़ाया हाथ",
+          "canonical_url": "https://www.amarujala.com/sports/football/lionel-messi-responds-to-11-year-old-girl-s-christmas-letter-offers-help-to-flood-hit-argentine-town-2026-12-29",
+          "published_at": "2026-12-28T19:34:30Z",
+          "focus_summary": "लियोनल मेसी ने 11 साल की बच्ची एंटोनिया गार्सिया की क्रिसमस चिट्ठी पढ़कर बाढ़ पीड़ितों की मदद के लिए राहत सामग्री भेजने की पहल की है।",
+          "unique_detail": "बच्ची ने अपने बाढ़ प्रभावित कस्बे के लोगों की मदद के लिए लियोनल मेसी को क्रिसमस चिट्ठी लिखी थी।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:34.958583Z"
+    },
+    {
+      "event_id": "evt_969e90f1b1",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "हरमिलन बैंस: 800-1500 मीटर की धाविका अब WWE रिंग में उतरने को तैयार, एशियाड मेडलिस्ट ट्रायआउट के लिए चुनी गईं",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "हरमिलन",
+        "बैंस",
+        "मीटर",
+        "धाविका",
+        "रिंग",
+        "उतरने"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एशियन गेम्स में दो रजत पदक जीत चुकीं भारतीय धाविका हरमिलन बैंस अब प्रोफेशनल रेसलिंग में नई पारी शुरू करने की तैयारी में हैं। उनका चयन WWE ट्रायआउट के लिए हुआ है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "हरमिलन बैंस: 800-1500 मीटर की धाविका अब WWE रिंग में उतरने को तैयार, एशियाड मेडलिस्ट ट्रायआउट के लिए चुनी गईं. एशियन गेम्स में दो रजत पदक जीत चुकीं भारतीय धाविका हरमिलन बैंस अब प्रोफेशनल रेसलिंग में नई पारी शुरू करने की",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "हरमिलन बैंस: 800-1500 मीटर की धाविका अब WWE रिंग में उतरने को तैयार, एशियाड मेडलिस्ट ट्रायआउट के लिए चुनी गईं",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/sports/asian-games-medalist-harmilan-bains-selected-for-wwe-tryout-set-for-new-career-challenge-2026-12-29",
+          "published_at": "2026-12-28T22:47:00Z",
+          "focus_summary": "एशियन गेम्स में दो रजत पदक जीत चुकीं भारतीय धाविका हरमिलन बैंस अब प्रोफेशनल रेसलिंग में नई पारी शुरू करने की तैयारी में हैं। उनका चयन WWE ट्रायआउट के लिए हुआ है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:33.767532Z"
+    },
+    {
+      "event_id": "evt_8f17bbc2b7",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "वैभव सूर्यवंशी और ईशान किशन: 15 साल की आँधी और दो साल का बनवास",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "वैभव",
+        "सूर्यवंशी",
+        "ईशान",
+        "किशन",
+        "आँधी",
+        "बनवास"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एक तरफ़ 15 साल के वैभव सूर्यवंशी की उड़ान है और दूसरी तरफ़ ईशान किशन की मुश्किलों के बाद वापसी. श्रीलंका के ख़िलाफ़ सिरीज़ में दोनों चमके, लेकिन ईशान की कहानी में पिछले दो साल का संघर्ष भी शामिल है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "वैभव सूर्यवंशी और ईशान किशन: 15 साल की आँधी और दो साल का बनवास. एक तरफ़ 15 साल के वैभव सूर्यवंशी की उड़ान है और दूसरी तरफ़ ईशान किशन की मुश्किलों के बाद वापसी. श्रीलंका के ख़िलाफ़ सिरीज़ में दोनों चमके, लेकिन ईशान की कहा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "वैभव सूर्यवंशी और ईशान किशन: 15 साल की आँधी और दो साल का बनवास",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmwyypjj9j90o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T04:22:51Z",
+          "focus_summary": "एक तरफ़ 15 साल के वैभव सूर्यवंशी की उड़ान है और दूसरी तरफ़ ईशान किशन की मुश्किलों के बाद वापसी. श्रीलंका के ख़िलाफ़ सिरीज़ में दोनों चमके, लेकिन ईशान की कहानी में पिछले दो साल का संघर्ष भी शामिल है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:33.115140Z"
+    },
+    {
+      "event_id": "evt_aebc01513c",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "क्यूबा पर हमले के ज़रिए क्या हासिल करना चाहते हैं डोनाल्ड ट्रंप, अमेरिका के सामने क्या है चुनौती?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "क्यूबा",
+        "हमले",
+        "ज़रिए",
+        "हासिल",
+        "चाहते"
+      ],
+      "consensus_brief": [
+        {
+          "text": "क्यूबा पर हमले को ट्रंप ने राष्ट्रीय सुरक्षा और उसे 'आज़ाद' कराने की कोशिश बताया है. लेकिन इस सैन्य कार्रवाई के ज़रिए वह क्या हासिल करना चाहते हैं और आगे क्या होगा, यह साफ़ नहीं है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "क्यूबा पर हमले के ज़रिए क्या हासिल करना चाहते हैं डोनाल्ड ट्रंप, अमेरिका के सामने क्या है चुनौती?. क्यूबा पर हमले को ट्रंप ने राष्ट्रीय सुरक्षा और उसे 'आज़ाद' कराने की कोशिश बताया है. लेकिन इस सैन्य कार्रवाई के ज़रिए वह",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "क्यूबा पर हमले के ज़रिए क्या हासिल करना चाहते हैं डोनाल्ड ट्रंप, अमेरिका के सामने क्या है चुनौती?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cqgll048r9r0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T02:13:33Z",
+          "focus_summary": "क्यूबा पर हमले को ट्रंप ने राष्ट्रीय सुरक्षा और उसे 'आज़ाद' कराने की कोशिश बताया है. लेकिन इस सैन्य कार्रवाई के ज़रिए वह क्या हासिल करना चाहते हैं और आगे क्या होगा, यह साफ़ नहीं है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:32.208179Z"
+    },
+    {
+      "event_id": "evt_78a7aa15a5",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "जम्मू-कश्मीर के कई इलाकों में भारी बर्फबारी के कारण यातायात बाधित और पर्यटक फंसे",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "जम्मू-कश्मीर",
+        "भारी बर्फबारी",
+        "खराब मौसम"
+      ],
+      "consensus_brief": [
+        {
+          "text": "जम्मू-कश्मीर के कई इलाकों में भारी बर्फबारी हुई है जिससे सड़क, हवाई और रेल यातायात प्रभावित हुआ है और बड़ी संख्या में पर्यटक फंसे हुए हैं।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "जम्मू-कश्मीर के कई इलाक़ों में कई फुट बर्फ़ जमने की बात कही जा रही है. खराब मौसम की वजह से सड़क, हवाई और रेल यातायात प्रभावित है. बड़ी संख्या में यहां पर्यटक फंसे हुए हैं.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "जम्मू-कश्मीर: कई इलाक़ों में भारी बर्फ़बारी, फंसे पर्यटक, देखिए ताज़ा हालात- ग्राउंड रिपोर्ट",
+          "canonical_url": "https://www.bbc.com/hindi/watch/cqe88y24k799o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T08:14:56Z",
+          "focus_summary": "जम्मू-कश्मीर में भारी बर्फबारी और खराब मौसम के कारण उत्पन्न हुए हालात और पर्यटकों के फंसने की ग्राउंड रिपोर्ट।",
+          "unique_detail": "कई इलाकों में कई फुट बर्फ जमने की बात कही जा रही है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:30.693364Z"
+    },
+    {
+      "event_id": "evt_f65c52e30d",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "बिना निशान छोड़े सांप काटे तो तुरंत क्या करना चाहिए, एक्सपर्ट ने ये बताया",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बिना",
+        "निशान",
+        "छोड़े",
+        "सांप",
+        "काटे",
+        "तुरंत"
+      ],
+      "consensus_brief": [
+        {
+          "text": "विशेषज्ञों का कहना है कि सांप के काटने के मामलों में बड़ी चुनौती सिर्फ़ प्राइमरी हेल्थ सेंटर पर एंटीवेनम दवा उपलब्ध कराना नहीं, बल्कि समय रहते यह पहचान करना भी है कि मरीज़ के शरीर पर ज़हर का असर किस तरह हो रहा है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "बिना निशान छोड़े सांप काटे तो तुरंत क्या करना चाहिए, एक्सपर्ट ने ये बताया. विशेषज्ञों का कहना है कि सांप के काटने के मामलों में बड़ी चुनौती सिर्फ़ प्राइमरी हेल्थ सेंटर पर एंटीवेनम दवा उपलब्ध कराना नहीं, बल्कि समय रहते यह",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "बिना निशान छोड़े सांप काटे तो तुरंत क्या करना चाहिए, एक्सपर्ट ने ये बताया",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c5744kk82xg1o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T10:54:45Z",
+          "focus_summary": "विशेषज्ञों का कहना है कि सांप के काटने के मामलों में बड़ी चुनौती सिर्फ़ प्राइमरी हेल्थ सेंटर पर एंटीवेनम दवा उपलब्ध कराना नहीं, बल्कि समय रहते यह पहचान करना भी है कि मरीज़ के शरीर पर ज़हर का असर किस तरह हो रहा है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:23.804443Z"
+    },
+    {
+      "event_id": "evt_97f6a93a61",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "अखिलेश ने बीजेपी और चुनाव आयोग के बीच 'कनेक्शन' का आरोप लगाया, जानिए पूरा मामला",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नीति और चुनाव",
+        "अखिलेश",
+        "बीजेपी",
+        "चुनाव",
+        "आयोग",
+        "बीच"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अखिलेश यादव वैसे तो लगातार एसआईआर और वोटर लिस्ट में गड़बड़ी को लेकर चुनाव आयोग पर हमलावर हैं. लेकिन ये मामला थोड़ा अलग है. उन्होंने आइब्रॉड-7 और वर्मिलियन कम्युनिकेशन नाम की दो कंपनियों, बीजेपी और चुनाव आयोग के बीच सांठगांठ का आरोप लगाया है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "अखिलेश ने बीजेपी और चुनाव आयोग के बीच 'कनेक्शन' का आरोप लगाया, जानिए पूरा मामला. अखिलेश यादव वैसे तो लगातार एसआईआर और वोटर लिस्ट में गड़बड़ी को लेकर चुनाव आयोग पर हमलावर हैं. लेकिन ये मामला थोड़ा अलग है. उन्होंने आइब्रॉड",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अखिलेश ने बीजेपी और चुनाव आयोग के बीच 'कनेक्शन' का आरोप लगाया, जानिए पूरा मामला",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cj3vvwxvz5k7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T10:30:37Z",
+          "focus_summary": "अखिलेश यादव वैसे तो लगातार एसआईआर और वोटर लिस्ट में गड़बड़ी को लेकर चुनाव आयोग पर हमलावर हैं. लेकिन ये मामला थोड़ा अलग है. उन्होंने आइब्रॉड-7 और वर्मिलियन कम्युनिकेशन नाम की दो कंपनियों, बीजेपी और चुनाव आयोग के बीच सांठगांठ का आरोप लगाया है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:23.699437Z"
+    },
+    {
+      "event_id": "evt_a4d20b47f4",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "राहुल गांधी के जिस 'वनवासी' बयान पर हुआ था हंगामा उस पर उन्होंने अब ये कहा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "राहुल",
+        "गांधी",
+        "जिस",
+        "वनवासी",
+        "बयान",
+        "हुआ"
+      ],
+      "consensus_brief": [
+        {
+          "text": "लोकसभा में आदिवासी और वनवासी शब्दों को लेकर दिए गए बयान पर हुए हंगामे के बाद कांग्रेस नेता राहुल गांधी ने एक बार फिर प्रतिक्रिया दी है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "राहुल गांधी के जिस 'वनवासी' बयान पर हुआ था हंगामा उस पर उन्होंने अब ये कहा?. लोकसभा में आदिवासी और वनवासी शब्दों को लेकर दिए गए बयान पर हुए हंगामे के बाद कांग्रेस नेता राहुल गांधी ने एक बार फिर प्रतिक्रिया दी है.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "राहुल गांधी के जिस 'वनवासी' बयान पर हुआ था हंगामा उस पर उन्होंने अब ये कहा?",
+          "canonical_url": "https://www.bbc.co.uk/hindi/live/cmpddev5ggglt?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T12:10:03.090611Z",
+          "focus_summary": "लोकसभा में आदिवासी और वनवासी शब्दों को लेकर दिए गए बयान पर हुए हंगामे के बाद कांग्रेस नेता राहुल गांधी ने एक बार फिर प्रतिक्रिया दी है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:23.510750Z"
+    },
+    {
+      "event_id": "evt_de49771288",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "कमल हासन : 47 साल तक थलाईवा के साथ काम न करने पर बोले एक्टर, चिरंजीवी के टॉक शो पर रजनीकांत को लेकर कही यह बात",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कमल",
+        "हासन",
+        "थलाईवा",
+        "काम",
+        "बोले",
+        "एक्टर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "फिल्म ‘धर्मन’ से लगभग चार दशक बाद कमल हासन और रजनीकांत साथ काम करने वाले हैं। चिरंजीवी के टॉक शो ‘मेगवर्स’ में कमल ने एक लंबे वक्त के बाद काम करने पर बात की उन्होंने बताया कि 70 के दशक में कमल हासन और रजनीकांत की पॉपुलर जोड़ी आखिर क्यों टूटी?",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "कमल हासन : 47 साल तक थलाईवा के साथ काम न करने पर बोले एक्टर, चिरंजीवी के टॉक शो पर रजनीकांत को लेकर कही यह बात. फिल्म ‘धर्मन’ से लगभग चार दशक बाद कमल हासन और रजनीकांत साथ काम करने वाले हैं। चिरंजीवी के टॉक शो ‘मेगवर्स’ म",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "कमल हासन : 47 साल तक थलाईवा के साथ काम न करने पर बोले एक्टर, चिरंजीवी के टॉक शो पर रजनीकांत को लेकर कही यह बात",
+          "canonical_url": "https://www.amarujala.com/entertainment/south-cinema/kamal-haasan-revealed-why-he-stopped-working-with-rajinikanth-after-being-a-popular-co-stars-of-south-cinema-2026-12-29",
+          "published_at": "2026-12-29T06:49:18Z",
+          "focus_summary": "फिल्म ‘धर्मन’ से लगभग चार दशक बाद कमल हासन और रजनीकांत साथ काम करने वाले हैं। चिरंजीवी के टॉक शो ‘मेगवर्स’ में कमल ने एक लंबे वक्त के बाद काम करने पर बात की उन्होंने बताया कि 70 के दशक में कमल हासन और रजनीकांत की पॉपुलर जोड़ी आखिर क्यों टूटी?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:23.390050Z"
+    },
+    {
+      "event_id": "evt_ccce56806a",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "प्रीतम: ‘लगता है जैसे वह अभी वापस आ जाएंगी’; मां को याद कर भावुक हुए संगीतकार, पोस्ट साझा कर बताया मन का हाल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "प्रीतम",
+        "लगता",
+        "जैसे",
+        "अभी",
+        "वापस",
+        "जाएंगी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कुछ वक्त पहले ही प्रीतम और उनकी मां अनुराधा चक्रवर्ती का साथ छूटा है। अब अपनी मां को याद करते हुए प्रीतम ने उनके लिए अपनी भावनाएं व्यक्त की हैं। इतना ही नहीं उन्होंने अपनी मां के साथ उनके आखिरी तीन महीनों को भी याद किया।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "प्रीतम: ‘लगता है जैसे वह अभी वापस आ जाएंगी’; मां को याद कर भावुक हुए संगीतकार, पोस्ट साझा कर बताया मन का हाल. कुछ वक्त पहले ही प्रीतम और उनकी मां अनुराधा चक्रवर्ती का साथ छूटा है। अब अपनी मां को याद करते हुए प्रीतम ने उन",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "प्रीतम: ‘लगता है जैसे वह अभी वापस आ जाएंगी’; मां को याद कर भावुक हुए संगीतकार, पोस्ट साझा कर बताया मन का हाल",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/music-composer-pritam-chakraborty-has-shared-an-emotional-note-after-his-mother-anuradha-chakraborty-death-2026-12-29",
+          "published_at": "2026-12-28T19:31:03Z",
+          "focus_summary": "कुछ वक्त पहले ही प्रीतम और उनकी मां अनुराधा चक्रवर्ती का साथ छूटा है। अब अपनी मां को याद करते हुए प्रीतम ने उनके लिए अपनी भावनाएं व्यक्त की हैं। इतना ही नहीं उन्होंने अपनी मां के साथ उनके आखिरी तीन महीनों को भी याद किया।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:23.270435Z"
+    },
+    {
+      "event_id": "evt_1a906b01ab",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "करिश्मा तन्ना: मां बनने के पांच महीने बाद ही अभिनेत्री ने किया जबरदस्त ट्रांसफॉर्मेशन, शेयर की शानदार तस्वीरें",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "करिश्मा",
+        "तन्ना",
+        "मां",
+        "बनने",
+        "पांच",
+        "महीने"
+      ],
+      "consensus_brief": [
+        {
+          "text": "करिश्मा तन्ना ने जुलाई 2026 में बेटे को जन्म दिया। अब महज पांच महीने बाद ही अभिनेत्री ने ट्रांसफॉर्मेशन की तस्वीरें शेयर की हैं। करिश्मा ब्लैक एंड व्हाइट मोनोकिनी में दिखाई दे रही हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "करिश्मा तन्ना: मां बनने के पांच महीने बाद ही अभिनेत्री ने किया जबरदस्त ट्रांसफॉर्मेशन, शेयर की शानदार तस्वीरें. करिश्मा तन्ना ने जुलाई 2026 में बेटे को जन्म दिया। अब महज पांच महीने बाद ही अभिनेत्री ने ट्रांसफॉर्मेशन की त",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "करिश्मा तन्ना: मां बनने के पांच महीने बाद ही अभिनेत्री ने किया जबरदस्त ट्रांसफॉर्मेशन, शेयर की शानदार तस्वीरें",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/entertainment/karishma-tanna-share-photos-actress-incredible-transformation-five-months-after-becoming-mother-2026-12-29",
+          "published_at": "2026-12-28T20:09:47Z",
+          "focus_summary": "करिश्मा तन्ना ने जुलाई 2026 में बेटे को जन्म दिया। अब महज पांच महीने बाद ही अभिनेत्री ने ट्रांसफॉर्मेशन की तस्वीरें शेयर की हैं। करिश्मा ब्लैक एंड व्हाइट मोनोकिनी में दिखाई दे रही हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:22.531881Z"
+    },
+    {
+      "event_id": "evt_c1504d317e",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "मॉन्स्टर टीजर: 30 से ज्यादा देशों में सलमान की पहली झलक का जलवा, मेकर्स ने दी खुशखबरी; बनाया अनोखा रिकॉर्ड",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मॉन्स्टर",
+        "टीजर",
+        "ज्यादा",
+        "देशों",
+        "सलमान",
+        "पहली"
+      ],
+      "consensus_brief": [
+        {
+          "text": "फिल्म ‘मॉन्स्टर’ की रिलीज के लिए दुनिया में फैंस काफी उत्साहित हैं। इस फिल्म का टाइटल लुक लगभग 30 देशों में ट्रेंड कर रहा है। इसकी जानकारी मेकर्स ने एक्स पोस्ट के जरिए फैंस को दी।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "मॉन्स्टर टीजर: 30 से ज्यादा देशों में सलमान की पहली झलक का जलवा, मेकर्स ने दी खुशखबरी; बनाया अनोखा रिकॉर्ड. फिल्म ‘मॉन्स्टर’ की रिलीज के लिए दुनिया में फैंस काफी उत्साहित हैं। इस फिल्म का टाइटल लुक लगभग 30 देशों में ट्रे",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "मॉन्स्टर टीजर: 30 से ज्यादा देशों में सलमान की पहली झलक का जलवा, मेकर्स ने दी खुशखबरी; बनाया अनोखा रिकॉर्ड",
+          "canonical_url": "https://www.amarujala.com/entertainment/salman-khan-starrer-monster-poster-teaser-trending-in-30-countries-on-youtube-2026-12-29",
+          "published_at": "2026-12-28T20:11:10Z",
+          "focus_summary": "फिल्म ‘मॉन्स्टर’ की रिलीज के लिए दुनिया में फैंस काफी उत्साहित हैं। इस फिल्म का टाइटल लुक लगभग 30 देशों में ट्रेंड कर रहा है। इसकी जानकारी मेकर्स ने एक्स पोस्ट के जरिए फैंस को दी।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:22.421534Z"
+    },
+    {
+      "event_id": "evt_8550f5dcef",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "क्या हैक हुई शाहरुख की कंपनी की वेबसाइट?: वायरल फोटो में दिखा ‘धुरंधर’ का पोस्टर, बॉलीवुड को दी कैसी चेतावनी?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मनोरंजन",
+        "हैक",
+        "हुई",
+        "शाहरुख",
+        "कंपनी",
+        "वेबसाइट"
+      ],
+      "consensus_brief": [
+        {
+          "text": "सोशल मीडिया पर एक स्क्रीनशॉट तेजी से वायरल हो रहा है। इसमें रेड चिलीज एंटरटेनमेंट की वेबसाइट की हैक होने की खबर सामने आई है। फिलहाल इस मामले में कोई आधिकारिक बयान सामने नहीं आया है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "क्या हैक हुई शाहरुख की कंपनी की वेबसाइट?: वायरल फोटो में दिखा ‘धुरंधर’ का पोस्टर, बॉलीवुड को दी कैसी चेतावनी?. सोशल मीडिया पर एक स्क्रीनशॉट तेजी से वायरल हो रहा है। इसमें रेड चिलीज एंटरटेनमेंट की वेबसाइट की हैक होने की ख",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "क्या हैक हुई शाहरुख की कंपनी की वेबसाइट?: वायरल फोटो में दिखा ‘धुरंधर’ का पोस्टर, बॉलीवुड को दी कैसी चेतावनी?",
+          "canonical_url": "https://www.amarujala.com/entertainment/shahrukh-khan-production-house-red-chillies-website-hacked-viral-page-shows-dhurandhar-2026-12-29",
+          "published_at": "2026-12-28T21:22:34Z",
+          "focus_summary": "सोशल मीडिया पर एक स्क्रीनशॉट तेजी से वायरल हो रहा है। इसमें रेड चिलीज एंटरटेनमेंट की वेबसाइट की हैक होने की खबर सामने आई है। फिलहाल इस मामले में कोई आधिकारिक बयान सामने नहीं आया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:22.310467Z"
+    },
+    {
+      "event_id": "evt_e3cfd0b6b5",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "हैरी पॉटर एंड द फिलॉसफर्स स्टोन: रिलीज के 3 दिन में छाया जादू, सीरीज को दुनियाभर में मिले इतने करोड़ दर्शक",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "हैरी",
+        "पॉटर",
+        "फिलॉसफर्स",
+        "स्टोन",
+        "रिलीज",
+        "छाया"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हैरी पॉटर की जादुई दुनिया एक बार फिर दर्शकों के बीच लौट आई है। 'हैरी पॉटर एंड द फिलॉसफर्स स्टोन' को लेकर फैंस में काफी एक्साइटमेंट है। अब सीरीज ने रिलीज के कुछ ही दिनों में बड़ी उपलब्धि हासिल की है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "हैरी पॉटर एंड द फिलॉसफर्स स्टोन: रिलीज के 3 दिन में छाया जादू, सीरीज को दुनियाभर में मिले इतने करोड़ दर्शक. हैरी पॉटर की जादुई दुनिया एक बार फिर दर्शकों के बीच लौट आई है। 'हैरी पॉटर एंड द फिलॉसफर्स स्टोन' को लेकर फैंस मे",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "हैरी पॉटर एंड द फिलॉसफर्स स्टोन: रिलीज के 3 दिन में छाया जादू, सीरीज को दुनियाभर में मिले इतने करोड़ दर्शक",
+          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/harry-potter-series-gets-around-46-million-global-viewers-in-first-3-days-2026-12-29",
+          "published_at": "2026-12-28T22:15:26Z",
+          "focus_summary": "हैरी पॉटर की जादुई दुनिया एक बार फिर दर्शकों के बीच लौट आई है। 'हैरी पॉटर एंड द फिलॉसफर्स स्टोन' को लेकर फैंस में काफी एक्साइटमेंट है। अब सीरीज ने रिलीज के कुछ ही दिनों में बड़ी उपलब्धि हासिल की है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:22.214495Z"
+    },
+    {
+      "event_id": "evt_f2aa60997d",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "ट्विंकल खन्ना बर्थडे: पत्नी के जन्मदिन पर अक्षय ने लुटाया प्यार; प्यारी तस्वीर शेयर कर खास अंदाज में दी बधाई",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ट्विंकल",
+        "खन्ना",
+        "बर्थडे",
+        "पत्नी",
+        "जन्मदिन",
+        "अक्षय"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एक्ट्रेस ट्विंकल खन्ना आज अपना 53वां जन्मदिन मना रही हैं। इस मौके पर उनके पति और एक्टर अक्षय कुमार ने उन्हें खास तरीके से विश किया है। जानिए क्या है पूरा मामला।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "ट्विंकल खन्ना बर्थडे: पत्नी के जन्मदिन पर अक्षय ने लुटाया प्यार; प्यारी तस्वीर शेयर कर खास अंदाज में दी बधाई. एक्ट्रेस ट्विंकल खन्ना आज अपना 53वां जन्मदिन मना रही हैं। इस मौके पर उनके पति और एक्टर अक्षय कुमार ने उन्हें ख",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "ट्विंकल खन्ना बर्थडे: पत्नी के जन्मदिन पर अक्षय ने लुटाया प्यार; प्यारी तस्वीर शेयर कर खास अंदाज में दी बधाई",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/akshay-kumar-birthday-wish-for-twinkle-khanna-actor-shares-unseen-photo-and-calls-her-his-jackpot-2026-12-29",
+          "published_at": "2026-12-28T22:52:54Z",
+          "focus_summary": "एक्ट्रेस ट्विंकल खन्ना आज अपना 53वां जन्मदिन मना रही हैं। इस मौके पर उनके पति और एक्टर अक्षय कुमार ने उन्हें खास तरीके से विश किया है। जानिए क्या है पूरा मामला।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:22.119046Z"
+    },
+    {
+      "event_id": "evt_19ba65c6fc",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "chess",
+      "headline": "शतरंज: राष्ट्रपति मुर्मू और पीएम मोदी ने प्रणव वी को दी बधाई, विश्व रैपिड चैंपियन बनने पर कही ये बात",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "शतरंज",
+        "प्रणव",
+        "विश्व",
+        "रैपिड",
+        "चैंपियन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारतीय ग्रैंडमास्टर प्रणव वी ने विश्व रैपिड शतरंज चैंपियनशिप का खिताब जीतकर इतिहास रच दिया। वह इस उपलब्धि को हासिल करने वाले दूसरे भारतीय बने।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "शतरंज: राष्ट्रपति मुर्मू और पीएम मोदी ने प्रणव वी को दी बधाई, विश्व रैपिड चैंपियन बनने पर कही ये बात. भारतीय ग्रैंडमास्टर प्रणव वी ने विश्व रैपिड शतरंज चैंपियनशिप का खिताब जीतकर इतिहास रच दिया। वह इस उपलब्धि को हासिल करन",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "शतरंज: राष्ट्रपति मुर्मू और पीएम मोदी ने प्रणव वी को दी बधाई, विश्व रैपिड चैंपियन बनने पर कही ये बात",
+          "canonical_url": "https://www.amarujala.com/sports/other-sports/pm-modi-congratulates-pranav-v-on-historic-fide-world-rapid-championship-triumph-2026-12-29",
+          "published_at": "2026-12-28T22:16:15Z",
+          "focus_summary": "भारतीय ग्रैंडमास्टर प्रणव वी ने विश्व रैपिड शतरंज चैंपियनशिप का खिताब जीतकर इतिहास रच दिया। वह इस उपलब्धि को हासिल करने वाले दूसरे भारतीय बने।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:21.997423Z"
+    },
+    {
+      "event_id": "evt_5a88e3a708",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "सीएम कमल योजना: बैंक से निकाल लिए पहली किस्त के 10 हजार रुपये, तो क्या नहीं मिलेगी दूसरी किस्त? नियम जानें",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सीएम",
+        "कमल",
+        "योजना",
+        "किस्त",
+        "आगे",
+        "बढ़ा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "यूपी की सीएम कमल योजना के तहत महिलाओं को दो किस्तों में कुल 20000 रुपये की आर्थिक मदद दी जा रही है पहली किस्त के 10000 रुपये कई पात्र महिलाओं को मिल चुके हैं और कई महिलाओं को अभी भी मिल रहे हैं",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "सीएम कमल योजना: बैंक से निकाल लिए पहली किस्त के 10 हजार रुपये, तो क्या नहीं मिलेगी दूसरी किस्त? नियम जानें. यूपी की सीएम कमल योजना के तहत महिलाओं को दो किस्तों में कुल 20000 रुपये की आर्थिक मदद दी जा रही है पहली किस्त के",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "सीएम कमल योजना: बैंक से निकाल लिए पहली किस्त के 10 हजार रुपये, तो क्या नहीं मिलेगी दूसरी किस्त? नियम जानें",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/utility/cm-kamal-yojana-will-withdrawing-the-first-rs-10000-stop-the-second-installment-know-the-rules-2026-12-29",
+          "published_at": "2026-12-28T22:22:02Z",
+          "focus_summary": "यूपी की सीएम कमल योजना के तहत महिलाओं को दो किस्तों में कुल 20000 रुपये की आर्थिक मदद दी जा रही है पहली किस्त के 10000 रुपये कई पात्र महिलाओं को मिल चुके हैं और कई महिलाओं को अभी भी मिल रहे हैं",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:21.892662Z"
+    },
+    {
+      "event_id": "evt_4d2a024e15",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "अखिलेश यादव की आपत्ति के बावजूद राहुल गांधी ने दोहराया गद्दार वाला बयान",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "राहुल गांधी",
+        "अखिलेश यादव",
+        "उत्तर प्रदेश",
+        "सीट शेयरिंग"
+      ],
+      "consensus_brief": [
+        {
+          "text": "उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी के बीच सीट शेयरिंग को लेकर बातचीत चल रही है, इसी दौरान राहुल गांधी के 'गद्दार' वाले बयान को लेकर विवाद सामने आया है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी की सीट शेयरिंग पर बातचीत चल रही है.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmn00126kj17o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-24T12:58:28Z",
+          "focus_summary": "अखिलेश यादव की आपत्ति के बाद भी राहुल गांधी द्वारा अपने 'गद्दार' वाले बयान पर अड़े रहने और इसके पीछे की राजनीतिक हलचल का जिक्र।",
+          "unique_detail": "अखिलेश के ऐतराज़ के बावजूद राहुल गांधी ने कहा कि उन्हें किसी की परवाह नहीं है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:20.964661Z"
+    },
+    {
+      "event_id": "evt_e9706e859c",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "शाहरुख़ ख़ान ने अपने सोशल मीडिया हैंडल से हटाया 'किंग' का ट्रेलर, अब फ़िल्म के 'बुर्क़ा सीन' पर क्यों हो रहा है विवाद?",
+      "status_flag": "BREAKING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "मनोरंजन",
+        "किंग",
+        "ट्रेलर",
+        "विवाद",
+        "शाहरुख़",
+        "ख़ान"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अब फ़िल्म 'किंग' के एक दूसरे सीन को लेकर शिकायत दर्ज कराई गई है. इस सीन में बुर्क़ा पहनी एक महिला को अस्पताल में धमाका करते हुए दिखाया गया है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "शाहरुख़ ख़ान ने अपने सोशल मीडिया हैंडल से हटाया 'किंग' का ट्रेलर, अब फ़िल्म के 'बुर्क़ा सीन' पर क्यों हो रहा है विवाद?. अब फ़िल्म 'किंग' के एक दूसरे सीन को लेकर शिकायत दर्ज कराई गई है. इस सीन में बुर्क़ा पहनी एक महिला को",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "'किंग' का ट्रेलर 15 दिसंबर को आया था। अब शाहरुख खान की इस फिल्म के ट्रेलर को सभी सोशल मीडिया से हटा दिया गया है। बता दें कि 'किंग' पहले ही अपने दो सीन को लेकर विवादों में घिरी हुई है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "किंग: दुर्गा पूजा और बुर्का विवाद के बीच यूट्यूब से क्यों हटा फिल्म का ट्रेलर? यूजर्स के मन में उठे कई सवाल. 'किंग' का ट्रेलर 15 दिसंबर को आया था। अब शाहरुख खान की इस फिल्म के ट्रेलर को सभी सोशल मीडिया से हटा दिया गया है",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "शाहरुख़ ख़ान ने अपने सोशल मीडिया हैंडल से हटाया 'किंग' का ट्रेलर, अब फ़िल्म के 'बुर्क़ा सीन' पर क्यों हो रहा है विवाद?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cwn88r1y0p23o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T11:35:20Z",
+          "focus_summary": "अब फ़िल्म 'किंग' के एक दूसरे सीन को लेकर शिकायत दर्ज कराई गई है. इस सीन में बुर्क़ा पहनी एक महिला को अस्पताल में धमाका करते हुए दिखाया गया है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "किंग: दुर्गा पूजा और बुर्का विवाद के बीच यूट्यूब से क्यों हटा फिल्म का ट्रेलर? यूजर्स के मन में उठे कई सवाल",
+          "canonical_url": "https://www.amarujala.com/entertainment/king-trailer-disappeared-from-social-media-amid-controversy-shahrukh-khan-suhana-film-2026-12-29",
+          "published_at": "2026-12-29T07:04:56Z",
+          "focus_summary": "'किंग' का ट्रेलर 15 दिसंबर को आया था। अब शाहरुख खान की इस फिल्म के ट्रेलर को सभी सोशल मीडिया से हटा दिया गया है। बता दें कि 'किंग' पहले ही अपने दो सीन को लेकर विवादों में घिरी हुई है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2026-12-29T12:11:15.103595Z"
+    },
     {
       "event_id": "evt_e85d992421",
       "language": "hi",
@@ -3361,345 +5363,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-29T09:51:17.281071Z"
-    },
-    {
-      "event_id": "evt_4f1e3341d9",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "व्हाट्सएप का नया फीचर: अब एक जगह मिलेंगी सभी फोटो और वीडियो, पुरानी चैट देखने के लिए नहीं करना होगा स्क्रॉल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "व्हाट्सएप",
-        "नया",
-        "फीचर",
-        "जगह",
-        "मिलेंगी",
-        "सभी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "WhatsApp New Media Hub Android Beta Photos Videos Links Shared Chats Groups Feature",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "व्हाट्सएप का नया फीचर: अब एक जगह मिलेंगी सभी फोटो और वीडियो, पुरानी चैट देखने के लिए नहीं करना होगा स्क्रॉल. WhatsApp New Media Hub Android Beta Photos Videos Links Shared Chats Groups Feature",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "व्हाट्सएप का नया फीचर: अब एक जगह मिलेंगी सभी फोटो और वीडियो, पुरानी चैट देखने के लिए नहीं करना होगा स्क्रॉल",
-          "canonical_url": "https://www.amarujala.com/technology/mobile-apps/whatsapp-new-media-hub-android-beta-photos-videos-links-shared-chats-groups-feature-2026-12-29",
-          "published_at": "2026-12-29T06:43:03Z",
-          "focus_summary": "WhatsApp New Media Hub Android Beta Photos Videos Links Shared Chats Groups Feature",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:51:10.702301Z"
-    },
-    {
-      "event_id": "evt_e117c2fe62",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "व्हाट्सएप पर 2500 रुपये के गिफ्ट का फर्जी मैसेज वायरल: गलती से भी लिंक पर न करें क्लिक, पीआईबी ने किया अलर्ट",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "व्हाट्सएप",
-        "रुपये",
-        "गिफ्ट",
-        "फर्जी",
-        "मैसेज",
-        "वायरल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "व्हाट्सएप पर प्रधानमंत्री मोदी के नाम से 2,500 रुपये देने का फर्जी मैसेज वायरल हो रहा है। PIB Fact Check ने इसे पूरी तरह फर्जी बताते हुए लोगों को अलर्ट किया है। मैसेज में दिए लिंक से निजी और बैंकिंग जानकारी चोरी होने का खतरा है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "व्हाट्सएप पर 2500 रुपये के गिफ्ट का फर्जी मैसेज वायरल: गलती से भी लिंक पर न करें क्लिक, पीआईबी ने किया अलर्ट. व्हाट्सएप पर प्रधानमंत्री मोदी के नाम से 2,500 रुपये देने का फर्जी मैसेज वायरल हो रहा है। PIB Fact Check ने इस",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "व्हाट्सएप पर 2500 रुपये के गिफ्ट का फर्जी मैसेज वायरल: गलती से भी लिंक पर न करें क्लिक, पीआईबी ने किया अलर्ट",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/whatsapp-new-year-gift-scam-fake-rs-2500-message-alert-2026-12-29",
-          "published_at": "2026-12-29T07:25:04Z",
-          "focus_summary": "व्हाट्सएप पर प्रधानमंत्री मोदी के नाम से 2,500 रुपये देने का फर्जी मैसेज वायरल हो रहा है। PIB Fact Check ने इसे पूरी तरह फर्जी बताते हुए लोगों को अलर्ट किया है। मैसेज में दिए लिंक से निजी और बैंकिंग जानकारी चोरी होने का खतरा है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:51:10.001202Z"
-    },
-    {
-      "event_id": "evt_4ed69d8775",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "आधार कार्ड से जुड़े बायोमेट्रिक अपडेट और दस्तावेज सुधार के लिए तय की गईं नई डेडलाइन, जानिए कब तक उठा सकेंगे मुफ्त सेवाओं का लाभ",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "आधार कार्ड",
-        "बायोमेट्रिक अपडेट",
-        "दस्तावेज अपडेट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) द्वारा आधार से जुड़ी विभिन्न सेवाओं को मुफ्त में अपडेट करने के लिए अलग-अलग डेडलाइन निर्धारित की गई हैं, जिसके बाद शुल्क देना होगा।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "आधार के ये काम जल्द नहीं रहेंगे मुफ्त: 3 डेडलाइन खत्म होते ही देना होगा शुल्क, जानें कब तक है छूट?",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "ईमेल आईडी जोड़ने या बदलने की मुफ्त सुविधा 31 दिसंबर 2026 तक उपलब्ध है, जबकि ऑनलाइन दस्तावेज अपडेट करने की अंतिम तिथि 14 जून 2027 है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "ईमेल आईडी जोड़ने या बदलने की मुफ्त सुविधा 31 दिसंबर 2026 तक है। पहचान और पते के दस्तावेज ऑनलाइन मुफ्त अपडेट करने की आखिरी तारीख 14 जून 2027 है।",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "बच्चों के बायोमेट्रिक अपडेट के संबंध में 5 से 17 वर्ष की आयु के बच्चों के लिए यह सुविधा 30 सितंबर 2027 तक पूरी तरह मुफ्त रखी गई है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "5 से 17 साल के बच्चों का बायोमेट्रिक अपडेट 30 सितंबर 2027 तक मुफ्त है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "आधार के ये काम जल्द नहीं रहेंगे मुफ्त: 3 डेडलाइन खत्म होते ही देना होगा शुल्क, जानें कब तक है छूट?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/aadhaar-update-2026-free-email-id-document-and-biometric-update-deadlines-check-last-dates-and-fees-2026-12-29",
-          "published_at": "2026-12-28T19:57:26Z",
-          "focus_summary": "आधार कार्ड पर ईमेल आईडी अपडेट, दस्तावेज सुधार और बच्चों के बायोमेट्रिक अपडेट के लिए मुफ्त सेवाओं की समय सीमा समाप्त होने और नई डेडलाइन की जानकारी दी गई है।",
-          "unique_detail": "ईमेल अपडेट के लिए 31 दिसंबर 2026, दस्तावेज अपडेट के लिए 14 जून 2027 और बच्चों के बायोमेट्रिक अपडेट के लिए 30 सितंबर 2027 की तारीख तय की गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:51:07.855659Z"
-    },
-    {
-      "event_id": "evt_ed81e507d5",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "आईबीएम और माइक्रोसॉफ्ट के कर्मचारियों के लिए 31 दिसंबर होगा आखिरी दिन, सामने आया एग्जिट ऑफर",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "आईबीएम",
-        "माइक्रोसॉफ्ट",
-        "एग्जिट ऑफर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "आईबीएम और माइक्रोसॉफ्ट के कर्मचारियों के लिए 31 दिसंबर को आखिरी दिन तय किया गया है और कर्मचारियों के सामने एग्जिट ऑफर का विकल्प आया है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "आईबीएम-माइक्रोसॉफ्ट कर्मचारियों की विदाई: 31 दिसंबर होगा आखिरी दिन; एग्जिट ऑफर क्या, किन लोगों को जाना होगा?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "आईबीएम-माइक्रोसॉफ्ट कर्मचारियों की विदाई: 31 दिसंबर होगा आखिरी दिन; एग्जिट ऑफर क्या, किन लोगों को जाना होगा?",
-          "canonical_url": "https://www.amarujala.com/photo-gallery/technology/tech-diary/ibm-microsoft-employees-exit-december-31-2026-voluntary-exit-offer-international-transfer-2026-12-29",
-          "published_at": "2026-12-28T20:17:22Z",
-          "focus_summary": "आईबीएम और माइक्रोसॉफ्ट के कर्मचारियों की विदाई और 31 दिसंबर को आखिरी दिन होने की जानकारी दी गई है।",
-          "unique_detail": "एग्जिट ऑफर और किन लोगों को जाना होगा, इस पर चर्चा की गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:50:59.037190Z"
-    },
-    {
-      "event_id": "evt_b8d4849476",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "पुणे पुलिस की वेबसाइट से सट्टेबाजी साइट का लिंक हटा, साइबर थाने को सौंपी गई जांच",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "पुणे पुलिस",
-        "सट्टेबाजी वेबसाइट",
-        "साइबर थाना"
-      ],
-      "consensus_brief": [
-        {
-          "text": "पुणे पुलिस ने अपनी आधिकारिक वेबसाइट से एक पुराने डोमेन का लिंक हटा लिया है, जो कथित तौर पर सट्टेबाजी की वेबसाइट पर रीडायरेक्ट कर रहा था।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "पुणे पुलिस ने अपनी वेबसाइट से punenoc.in का लिंक हटा दिया है।",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "यह डोमेन 26 दिसंबर को किसी अन्य व्यक्ति द्वारा खरीदा गया था, जिसके बाद पुलिस ने साइबर थाने को मामले की जांच और कानूनी कार्रवाई के निर्देश दिए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "यह डोमेन 26 दिसंबर को सट्टेबाजी की वेबसाइट चलाने वाले किसी व्यक्ति ने खरीदा था।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "पुणे पुलिस की वेबसाइट से हटा पुराना लिंक: सट्टेबाजी की साइट पर पहुंचा रहा था डोमेन, क्या है पूरा मामला?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/pune-police-remove-old-domain-link-after-it-redirects-users-to-betting-site-2026-12-29",
-          "published_at": "2026-12-28T20:47:33Z",
-          "focus_summary": "पुणे पुलिस की वेबसाइट पर पुराना डोमेन सट्टेबाजी साइट पर ले जाने के मामले में लिंक हटाया गया और जांच शुरू हुई।",
-          "unique_detail": "यह डोमेन 26 दिसंबर को सट्टेबाजी की वेबसाइट चलाने वाले किसी व्यक्ति द्वारा खरीदा गया था।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:50:56.321180Z"
-    },
-    {
-      "event_id": "evt_743f893669",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "रियलमी के नए बिजनेस मॉडल से भारत में 17 हजार नौकरियों पर संकट, डिस्ट्रीब्यूटर्स ने जताई नाराजगी",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "रियलमी",
-        "डिस्ट्रीब्यूटर्स",
-        "पीयूष गोयल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "रियलमी के एक फैसले के कारण भारत में 17,000 नौकरियां जाने का खतरा पैदा हो गया है, जिससे डिस्ट्रीब्यूटर्स नाराज हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "रियलमी के एक फैसले से भारत में जा सकती है 17,000 नौकरियां: डिस्ट्रीब्यूटर्स क्यों हुए नाराज?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "रियलमी के एक फैसले से भारत में जा सकती है 17,000 नौकरियां: डिस्ट्रीब्यूटर्स क्यों हुए नाराज? जानें पूरा मामला",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/realme-india-distributors-dispute-business-model-change-17000-jobs-8000-crore-investment-piyush-goyal-2026-12-29",
-          "published_at": "2026-12-28T21:12:57Z",
-          "focus_summary": "रियलमी के बिजनेस मॉडल में बदलाव के कारण भारत में डिस्ट्रीब्यूटर्स की नाराजगी और 17,000 नौकरियों पर मंडराते संकट का मामला।",
-          "unique_detail": "8000 करोड़ रुपये के निवेश और पीयूष गोयल से जुड़ा संदर्भ सामने आया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:50:53.923726Z"
     },
     {
       "event_id": "evt_5cb36212ca",
@@ -3866,56 +5529,6 @@
       "updated_at": "2026-12-29T09:50:47.275241Z"
     },
     {
-      "event_id": "evt_757b6b8d14",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "hockey",
-      "headline": "हॉकी इंडिया ने हीरो हॉकी इंडिया लीग 2027 के मोहाली मैचों में दर्शकों के लिए मुफ्त प्रवेश का एलान किया",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "हॉकी इंडिया",
-        "हॉकी इंडिया लीग",
-        "मोहाली",
-        "पुरुष और महिला मैच"
-      ],
-      "consensus_brief": [
-        {
-          "text": "हॉकी इंडिया ने हीरो हॉकी इंडिया लीग 2027 के तहत मोहाली में आयोजित होने वाले सभी पुरुष और महिला मैचों में दर्शकों के लिए मुफ्त प्रवेश की घोषणा की है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "हॉकी इंडिया ने हीरो हॉकी इंडिया लीग (एचआईएल) 2027 के लिए दर्शकों को बड़ी सौगात देते हुए मोहाली में होने वाले सभी पुरुष और महिला मैचों में मुफ्त प्रवेश देने का एलान किया है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "हॉकी इंडिया का दर्शकों को तोहफा: एचआईएल 2027 में मिलेगी फ्री एंट्री! कब से शुरू होंगे मुकाबले?",
-          "canonical_url": "https://www.amarujala.com/sports/hockey-india-league-2027-free-entry-for-all-men-s-and-women-s-matches-in-mohali-2026-12-28",
-          "published_at": "2026-12-28T02:13:23Z",
-          "focus_summary": "हॉकी इंडिया ने एचआईएल 2027 के मोहाली मैचों में दर्शकों को मुफ्त एंट्री देने की घोषणा की है।",
-          "unique_detail": "मोहाली में होने वाले सभी पुरुष और महिला मैचों में मुफ्त प्रवेश दिया जाएगा।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:50:43.371622Z"
-    },
-    {
       "event_id": "evt_d83676c9ce",
       "language": "hi",
       "section": "sports",
@@ -4027,110 +5640,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-29T09:50:39.097278Z"
-    },
-    {
-      "event_id": "evt_ab4de1d33d",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "क्यूबा पर हमले के बाद क्या बोले क्रिस्टियानो रोनाल्डो?: बड़े नेताओं से की खास अपील, संन्यास पर भी तोड़ी चुप्पी",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "क्यूबा",
-        "हमले",
-        "बोले",
-        "क्रिस्टियानो",
-        "रोनाल्डो",
-        "बड़े"
-      ],
-      "consensus_brief": [
-        {
-          "text": "क्यूबा पर अमेरिकी हमले की पुष्टि के ठीक एक दिन बाद दुबई के मंच से क्रिस्टियानो रोनाल्डो ने दुनिया के बड़े नेताओं से ऐसा क्या कह दिया? साथ ही 1,000 गोल के करीब पहुंचकर संन्यास पर उनकी पत्नी ने क्या शर्त रखी है?",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "क्यूबा पर हमले के बाद क्या बोले क्रिस्टियानो रोनाल्डो?: बड़े नेताओं से की खास अपील, संन्यास पर भी तोड़ी चुप्पी. क्यूबा पर अमेरिकी हमले की पुष्टि के ठीक एक दिन बाद दुबई के मंच से क्रिस्टियानो रोनाल्डो ने दुनिया के बड़े ने",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "क्यूबा पर हमले के बाद क्या बोले क्रिस्टियानो रोनाल्डो?: बड़े नेताओं से की खास अपील, संन्यास पर भी तोड़ी चुप्पी",
-          "canonical_url": "https://www.amarujala.com/sports/football/why-did-cristiano-ronaldo-urge-world-leaders-to-stop-the-war-after-donald-trump-s-cuba-strike-2026-12-29",
-          "published_at": "2026-12-29T05:46:58Z",
-          "focus_summary": "क्यूबा पर अमेरिकी हमले की पुष्टि के ठीक एक दिन बाद दुबई के मंच से क्रिस्टियानो रोनाल्डो ने दुनिया के बड़े नेताओं से ऐसा क्या कह दिया? साथ ही 1,000 गोल के करीब पहुंचकर संन्यास पर उनकी पत्नी ने क्या शर्त रखी है?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:50:37.375276Z"
-    },
-    {
-      "event_id": "evt_a35d5548c7",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "11 साल की बच्ची की क्रिसमस चिट्ठी पढ़कर क्यों पिघला लियोनल मेसी का दिल? बाढ़ पीड़ितों की मदद के लिए बढ़ाया हाथ",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बच्ची",
-        "क्रिसमस",
-        "चिट्ठी",
-        "पढ़कर",
-        "पिघला",
-        "लियोनल"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अर्जेंटीना की 11 वर्षीय एंटोनिया गार्सिया ने बाढ़ प्रभावित अपने कस्बे के लोगों की मदद के लिए लियोनल मेसी को क्रिसमस चिट्ठी लिखी। बच्ची की अपील पर मेसी ने परिवार से संपर्क कर राहत सामग्री भेजने की पहल की है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "11 साल की बच्ची की क्रिसमस चिट्ठी पढ़कर क्यों पिघला लियोनल मेसी का दिल? बाढ़ पीड़ितों की मदद के लिए बढ़ाया हाथ. अर्जेंटीना की 11 वर्षीय एंटोनिया गार्सिया ने बाढ़ प्रभावित अपने कस्बे के लोगों की मदद के लिए लियोनल मेसी को",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "11 साल की बच्ची की क्रिसमस चिट्ठी पढ़कर क्यों पिघला लियोनल मेसी का दिल? बाढ़ पीड़ितों की मदद के लिए बढ़ाया हाथ",
-          "canonical_url": "https://www.amarujala.com/sports/football/lionel-messi-responds-to-11-year-old-girl-s-christmas-letter-offers-help-to-flood-hit-argentine-town-2026-12-29",
-          "published_at": "2026-12-28T19:34:30Z",
-          "focus_summary": "अर्जेंटीना की 11 वर्षीय एंटोनिया गार्सिया ने बाढ़ प्रभावित अपने कस्बे के लोगों की मदद के लिए लियोनल मेसी को क्रिसमस चिट्ठी लिखी। बच्ची की अपील पर मेसी ने परिवार से संपर्क कर राहत सामग्री भेजने की पहल की है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:50:36.082963Z"
     },
     {
       "event_id": "evt_9c3b2bef9f",
@@ -4310,258 +5819,6 @@
       "updated_at": "2026-12-29T09:50:11.744893Z"
     },
     {
-      "event_id": "evt_de49771288",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "कमल हासन : 47 साल तक थलाईवा के साथ काम न करने पर बोले एक्टर, चिरंजीवी के टॉक शो पर रजनीकांत को लेकर कही यह बात",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "कमल",
-        "हासन",
-        "थलाईवा",
-        "काम",
-        "बोले",
-        "एक्टर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "फिल्म ‘धर्मन’ से लगभग चार दशक बाद कमल हासन और रजनीकांत साथ काम करने वाले हैं। चिरंजीवी के टॉक शो ‘मेगवर्स’ में कमल ने एक लंबे वक्त के बाद काम करने पर बात की उन्होंने बताया कि 70 के दशक में कमल हासन और रजनीकांत की पॉपुलर जोड़ी आखिर क्यों टूटी?",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "कमल हासन : 47 साल तक थलाईवा के साथ काम न करने पर बोले एक्टर, चिरंजीवी के टॉक शो पर रजनीकांत को लेकर कही यह बात. फिल्म ‘धर्मन’ से लगभग चार दशक बाद कमल हासन और रजनीकांत साथ काम करने वाले हैं। चिरंजीवी के टॉक शो ‘मेगवर्स’ म",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "कमल हासन : 47 साल तक थलाईवा के साथ काम न करने पर बोले एक्टर, चिरंजीवी के टॉक शो पर रजनीकांत को लेकर कही यह बात",
-          "canonical_url": "https://www.amarujala.com/entertainment/south-cinema/kamal-haasan-revealed-why-he-stopped-working-with-rajinikanth-after-being-a-popular-co-stars-of-south-cinema-2026-12-29",
-          "published_at": "2026-12-29T06:49:18Z",
-          "focus_summary": "फिल्म ‘धर्मन’ से लगभग चार दशक बाद कमल हासन और रजनीकांत साथ काम करने वाले हैं। चिरंजीवी के टॉक शो ‘मेगवर्स’ में कमल ने एक लंबे वक्त के बाद काम करने पर बात की उन्होंने बताया कि 70 के दशक में कमल हासन और रजनीकांत की पॉपुलर जोड़ी आखिर क्यों टूटी?",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:50:04.283845Z"
-    },
-    {
-      "event_id": "evt_ccce56806a",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "प्रीतम: ‘लगता है जैसे वह अभी वापस आ जाएंगी’; मां को याद कर भावुक हुए संगीतकार, पोस्ट साझा कर बताया मन का हाल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "प्रीतम",
-        "लगता",
-        "जैसे",
-        "अभी",
-        "वापस",
-        "जाएंगी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "कुछ वक्त पहले ही प्रीतम और उनकी मां अनुराधा चक्रवर्ती का साथ छूटा है। अब अपनी मां को याद करते हुए प्रीतम ने उनके लिए अपनी भावनाएं व्यक्त की हैं। इतना ही नहीं उन्होंने अपनी मां के साथ उनके आखिरी तीन महीनों को भी याद किया।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "प्रीतम: ‘लगता है जैसे वह अभी वापस आ जाएंगी’; मां को याद कर भावुक हुए संगीतकार, पोस्ट साझा कर बताया मन का हाल. कुछ वक्त पहले ही प्रीतम और उनकी मां अनुराधा चक्रवर्ती का साथ छूटा है। अब अपनी मां को याद करते हुए प्रीतम ने उन",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "प्रीतम: ‘लगता है जैसे वह अभी वापस आ जाएंगी’; मां को याद कर भावुक हुए संगीतकार, पोस्ट साझा कर बताया मन का हाल",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/music-composer-pritam-chakraborty-has-shared-an-emotional-note-after-his-mother-anuradha-chakraborty-death-2026-12-29",
-          "published_at": "2026-12-28T19:31:03Z",
-          "focus_summary": "कुछ वक्त पहले ही प्रीतम और उनकी मां अनुराधा चक्रवर्ती का साथ छूटा है। अब अपनी मां को याद करते हुए प्रीतम ने उनके लिए अपनी भावनाएं व्यक्त की हैं। इतना ही नहीं उन्होंने अपनी मां के साथ उनके आखिरी तीन महीनों को भी याद किया।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:50:03.697630Z"
-    },
-    {
-      "event_id": "evt_1a906b01ab",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "मां बनने के पांच महीने बाद करिश्मा तन्ना ने शेयर की जबरदस्त ट्रांसफॉर्मेशन तस्वीरें",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "करिश्मा तन्ना",
-        "ट्रांसफॉर्मेशन तस्वीरें",
-        "अमर उजाला"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अभिनेत्री करिश्मा तन्ना ने जुलाई 2026 में बेटे को जन्म देने के महज पांच महीने बाद अपनी ट्रांसफॉर्मेशन तस्वीरें साझा की हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "करिश्मा तन्ना: मां बनने के पांच महीने बाद ही अभिनेत्री ने किया जबरदस्त ट्रांसफॉर्मेशन, शेयर की शानदार तस्वीरें.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "करिश्मा तन्ना: मां बनने के पांच महीने बाद ही अभिनेत्री ने किया जबरदस्त ट्रांसफॉर्मेशन, शेयर की शानदार तस्वीरें",
-          "canonical_url": "https://www.amarujala.com/photo-gallery/entertainment/karishma-tanna-share-photos-actress-incredible-transformation-five-months-after-becoming-mother-2026-12-29",
-          "published_at": "2026-12-28T20:09:47Z",
-          "focus_summary": "अभिनेत्री करिश्मा तन्ना ने बेटे के जन्म के पांच महीने बाद अपना ट्रांसफॉर्मेशन दिखाया है।",
-          "unique_detail": "करिश्मा ब्लैक एंड व्हाइट मोनोकिनी में दिखाई दे रही हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:50:02.798007Z"
-    },
-    {
-      "event_id": "evt_c1504d317e",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "सलमान खान की फिल्म मॉन्स्टर का टीजर दुनिया के तीस से ज्यादा देशों में ट्रेंड कर रहा है",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "सलमान खान",
-        "फिल्म मॉन्स्टर",
-        "टीजर",
-        "सोशल मीडिया"
-      ],
-      "consensus_brief": [
-        {
-          "text": "फिल्म 'मॉन्स्टर' का टीजर तीस से अधिक देशों में ट्रेंड कर रहा है और निर्माताओं ने इसकी आधिकारिक जानकारी साझा की है।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "इस फिल्म का टाइटल लुक लगभग 30 देशों में ट्रेंड कर रहा है। इसकी जानकारी मेकर्स ने एक्स पोस्ट के जरिए फैंस को दी।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "मॉन्स्टर टीजर: 30 से ज्यादा देशों में सलमान की पहली झलक का जलवा, मेकर्स ने दी खुशखबरी; बनाया अनोखा रिकॉर्ड",
-          "canonical_url": "https://www.amarujala.com/entertainment/salman-khan-starrer-monster-poster-teaser-trending-in-30-countries-on-youtube-2026-12-29",
-          "published_at": "2026-12-28T20:11:10Z",
-          "focus_summary": "फिल्म 'मॉन्स्टर' के टीजर और टाइटल लुक के तीस से अधिक देशों में ट्रेंड करने की जानकारी दी गई है।",
-          "unique_detail": "यह सलमान खान की पहली झलक का जलवा है जिसे तीस से ज्यादा देशों में अनोखा रिकॉर्ड बनाते हुए देखा गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:49:57.480988Z"
-    },
-    {
-      "event_id": "evt_8550f5dcef",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "शाहरुख खान की प्रोडक्शन कंपनी रेड चिलीज एंटरटेनमेंट की वेबसाइट हैक होने का दावा",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "रेड चिलीज एंटरटेनमेंट",
-        "वेबसाइट हैक",
-        "बॉलीवुड"
-      ],
-      "consensus_brief": [
-        {
-          "text": "सोशल मीडिया पर वायरल हो रहे स्क्रीनशॉट के अनुसार शाहरुख खान की कंपनी रेड चिलीज एंटरटेनमेंट की वेबसाइट हैक होने का दावा किया जा रहा है।",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "रेड चिलीज की वेबसाइट हैक होने का दावा: वायरल संदेश में दिखा ‘धुरंधर’ का पोस्टर, बॉलीवुड को दी कैसी चेतावनी?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "रेड चिलीज की वेबसाइट हैक होने का दावा: वायरल संदेश में दिखा ‘धुरंधर’ का पोस्टर, बॉलीवुड को दी कैसी चेतावनी?",
-          "canonical_url": "https://www.amarujala.com/entertainment/shahrukh-khan-production-house-red-chillies-website-hacked-viral-page-shows-dhurandhar-2026-12-29",
-          "published_at": "2026-12-28T21:22:34Z",
-          "focus_summary": "रेड चिलीज की वेबसाइट हैक होने और वायरल संदेश में 'धुरंधर' का पोस्टर दिखने की खबर।",
-          "unique_detail": "वायरल संदेश में 'धुरंधर' का पोस्टर और बॉलीवुड को चेतावनी देने का स्क्रीनशॉट सामने आया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:49:52.551253Z"
-    },
-    {
       "event_id": "evt_b87c4923a7",
       "language": "hi",
       "section": "national",
@@ -4666,156 +5923,6 @@
       "updated_at": "2026-12-29T09:49:45.365284Z"
     },
     {
-      "event_id": "evt_8f17bbc2b7",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "वैभव सूर्यवंशी और ईशान किशन: 15 साल की आँधी और दो साल का बनवास",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "वैभव",
-        "सूर्यवंशी",
-        "ईशान",
-        "किशन",
-        "आँधी",
-        "बनवास"
-      ],
-      "consensus_brief": [
-        {
-          "text": "एक तरफ़ 15 साल के वैभव सूर्यवंशी की उड़ान है और दूसरी तरफ़ ईशान किशन की मुश्किलों के बाद वापसी. श्रीलंका के ख़िलाफ़ सिरीज़ में दोनों चमके, लेकिन ईशान की कहानी में पिछले दो साल का संघर्ष भी शामिल है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "वैभव सूर्यवंशी और ईशान किशन: 15 साल की आँधी और दो साल का बनवास. एक तरफ़ 15 साल के वैभव सूर्यवंशी की उड़ान है और दूसरी तरफ़ ईशान किशन की मुश्किलों के बाद वापसी. श्रीलंका के ख़िलाफ़ सिरीज़ में दोनों चमके, लेकिन ईशान की कहा",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "वैभव सूर्यवंशी और ईशान किशन: 15 साल की आँधी और दो साल का बनवास",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmwyypjj9j90o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-29T04:22:51Z",
-          "focus_summary": "एक तरफ़ 15 साल के वैभव सूर्यवंशी की उड़ान है और दूसरी तरफ़ ईशान किशन की मुश्किलों के बाद वापसी. श्रीलंका के ख़िलाफ़ सिरीज़ में दोनों चमके, लेकिन ईशान की कहानी में पिछले दो साल का संघर्ष भी शामिल है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:49:37.570554Z"
-    },
-    {
-      "event_id": "evt_78a7aa15a5",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "जम्मू-कश्मीर के कई इलाकों में भारी बर्फबारी के कारण यातायात बाधित और पर्यटक फंसे",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "जम्मू-कश्मीर",
-        "भारी बर्फबारी",
-        "खराब मौसम"
-      ],
-      "consensus_brief": [
-        {
-          "text": "जम्मू-कश्मीर के कई इलाकों में भारी बर्फबारी हुई है जिससे सड़क, हवाई और रेल यातायात प्रभावित हुआ है और बड़ी संख्या में पर्यटक फंस गए हैं।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "जम्मू-कश्मीर के कई इलाक़ों में कई फुट बर्फ़ जमने की बात कही जा रही है. खराब मौसम की वजह से सड़क, हवाई और रेल यातायात प्रभावित है. बड़ी संख्या में यहां पर्यटक फंसे हुए हैं.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "जम्मू-कश्मीर: कई इलाक़ों में भारी बर्फ़बारी, फंसे पर्यटक, देखिए ताज़ा हालात- ग्राउंड रिपोर्ट",
-          "canonical_url": "https://www.bbc.com/hindi/watch/cqe88y24k799o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-29T08:14:56Z",
-          "focus_summary": "जम्मू-कश्मीर में भारी बर्फबारी और खराब मौसम के कारण उत्पन्न हुए हालात और यातायात पर पड़े प्रभाव की ग्राउंड रिपोर्ट।",
-          "unique_detail": "कई इलाकों में कई फुट बर्फ जमने के कारण बड़ी संख्या में पर्यटकों के फंसने की सूचना है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:49:36.029979Z"
-    },
-    {
-      "event_id": "evt_a4d20b47f4",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "बांग्लादेश के प्रधानमंत्री तारिक़ रहमान का बयान, जनता ने फ़ासीवादी गुट की साज़िश को नाकाम किया",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बांग्लादेश",
-        "तारिक़ रहमान",
-        "प्रधानमंत्री"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बांग्लादेश के प्रधानमंत्री तारिक़ रहमान ने बयान दिया है कि देश की जनता ने एकजुट होकर सत्ता से हटाए गए फ़ासीवादी गुट की साज़िश को नाकाम कर दिया है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "जनता ने एकजुट होकर फ़ासीवादी को नाकाम कर दिया",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "बांग्लादेश के प्रधानमंत्री बोले- \"जनता ने एकजुट होकर फ़ासीवादी को नाकाम कर दिया\"",
-          "canonical_url": "https://www.bbc.co.uk/hindi/live/cmpddev5ggglt?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-29T09:46:43.647135Z",
-          "focus_summary": "बांग्लादेश के प्रधानमंत्री तारिक़ रहमान द्वारा देश की जनता की एकजुटता और फ़ासीवादी गुट की साज़िश को विफल करने पर दिया गया बयान।",
-          "unique_detail": "प्रधानमंत्री तारिक़ रहमान ने सत्ता से हटाए गए फ़ासीवादी गुट का ज़िक्र किया।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:49:26.703904Z"
-    },
-    {
       "event_id": "evt_5a01ff785e",
       "language": "hi",
       "section": "international",
@@ -4867,105 +5974,6 @@
       "updated_at": "2026-12-29T09:49:22.282824Z"
     },
     {
-      "event_id": "evt_5dc25848af",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "एलन मस्क की मैनेजरों को सलाह, एआई एजेंट्स को चैटबॉट नहीं बल्कि समझदार कर्मचारी समझें",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "एलन मस्क",
-        "एआई एजेंट्स",
-        "अमर उजाला"
-      ],
-      "consensus_brief": [
-        {
-          "text": "एलन मस्क ने मैनेजरों को सलाह दी है कि वे एआई एजेंट्स को केवल चैटबॉट न समझें, बल्कि उन्हें एक समझदार कर्मचारी की तरह देखें।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "एलन मस्क की मैनेजरों को सलाह: एआई एजेंट्स को चैटबॉट नहीं, समझदार कर्मचारी समझें; क्यों कही ये बात?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "एलन मस्क की मैनेजरों को सलाह: एआई एजेंट्स को चैटबॉट नहीं, समझदार कर्मचारी समझें; क्यों कही ये बात?",
-          "canonical_url": "https://www.amarujala.com/world/elon-musk-s-advice-for-managers-treat-ai-agents-like-highly-intelligent-employees-2026-12-29",
-          "published_at": "2026-12-29T02:53:24Z",
-          "focus_summary": "एलन मस्क द्वारा मैनेजरों को एआई एजेंट्स को लेकर दी गई सलाह का जिक्र।",
-          "unique_detail": "एआई एजेंट्स को चैटबॉट के बजाय समझदार कर्मचारी मानने की सलाह।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:49:20.304329Z"
-    },
-    {
-      "event_id": "evt_999eb8970a",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "होर्मुज जलडमरूमध्य में जहाज पर ड्रोन हमला, एक भारतीय नाविक की मौत और सोलह सुरक्षित",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारतीय नाविक",
-        "भारतीय विदेश मंत्रालय",
-        "ड्रोन हमला",
-        "होर्मुज"
-      ],
-      "consensus_brief": [
-        {
-          "text": "होर्मुज क्षेत्र में एक जहाज पर हुए ड्रोन हमले में एक भारतीय नाविक की मौत हो गई है जबकि बाकी 16 नाविक सुरक्षित बताए जा रहे हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "होर्मुज में जहाज पर ड्रोन हमला: भारतीय नाविक की मौत, बाकी 16 सुरक्षित; भारतीय विदेश मंत्रालय ने क्या कहा?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "होर्मुज में जहाज पर ड्रोन हमला: भारतीय नाविक की मौत, बाकी 16 सुरक्षित; भारतीय विदेश मंत्रालय ने क्या कहा?",
-          "canonical_url": "https://www.amarujala.com/world/indian-seafarer-dies-after-drone-attack-on-vessel-carrying-17-indians-near-uae-hindi-update-2026-12-29",
-          "published_at": "2026-12-29T04:33:14Z",
-          "focus_summary": "होर्मुज के पास जहाज पर हुए ड्रोन हमले में भारतीय नाविक की मृत्यु और अन्य की सुरक्षा की जानकारी।",
-          "unique_detail": "जहाज पर कुल 17 भारतीय सवार थे जिनमें से एक की मौत हुई और 16 सुरक्षित हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:49:18.410795Z"
-    },
-    {
       "event_id": "evt_23976af880",
       "language": "hi",
       "section": "international",
@@ -5014,106 +6022,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-29T09:49:14.293452Z"
-    },
-    {
-      "event_id": "evt_cd2d46cde1",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "बांग्लादेश में शेख हसीना की वापसी की कोशिश के बाद भड़की हिंसा, सत्रह लोगों की मौत और कई घायल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "बांग्लादेश",
-        "शेख हसीना",
-        "हिंसा",
-        "राजनीतिक कार्यालय"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बांग्लादेश में शेख हसीना की घर वापसी की कोशिश के बाद हालात बिगड़ गए हैं और भड़की हिंसा में अब तक 17 लोगों की मौत हो चुकी है तथा कई लोग घायल हुए हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "बांग्लादेश: हसीना की घर वापसी की कोशिश के बाद बिगड़े हालात, हिंसा से अब तक 17 की मौत-कई घायल, क्या है अपडेट?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "बांग्लादेश: हसीना की घर वापसी की कोशिश के बाद बिगड़े हालात, हिंसा से अब तक 17 की मौत-कई घायल, क्या है अपडेट?",
-          "canonical_url": "https://www.amarujala.com/world/bangladesh-unrest-update-violence-erupts-after-hasina-s-return-bid-many-killed-political-offices-targeted-2026-12-29",
-          "published_at": "2026-12-28T21:31:43Z",
-          "focus_summary": "बांग्लादेश में हिंसा और राजनीतिक कार्यालयों को निशाना बनाए जाने की घटना",
-          "unique_detail": "हिंसा में अब तक 17 लोगों की मौत और कई लोगों के घायल होने की पुष्टि",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:49:05.469962Z"
-    },
-    {
-      "event_id": "evt_4d2a024e15",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "अखिलेश यादव की आपत्ति के बावजूद राहुल गांधी ने दोहराया गद्दार बयान",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "राहुल गांधी",
-        "अखिलेश यादव",
-        "समाजवादी पार्टी",
-        "सीट शेयरिंग"
-      ],
-      "consensus_brief": [
-        {
-          "text": "उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी के बीच सीट शेयरिंग को लेकर बातचीत चल रही है, जिसके बीच राहुल गांधी के 'गद्दार' वाले बयान को लेकर विवाद बना हुआ है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "उत्तर प्रदेश में कांग्रेस और समाजवादी पार्टी की सीट शेयरिंग पर बातचीत चल रही है.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "अखिलेश के ऐतराज़ के बावजूद 'गद्दार' पर अड़े राहुल गांधी, बोले- 'मुझे किसी की परवाह नहीं', क्या है इसके पीछे की राजनीति?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmn00126kj17o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-24T12:58:28Z",
-          "focus_summary": "अखिलेश यादव के ऐतराज़ के बाद भी राहुल गांधी ने अपने 'गद्दार' वाले बयान को दोहराया है और यूपी में सीट शेयरिंग पर बातचीत जारी है।",
-          "unique_detail": "राहुल गांधी ने कहा कि उन्हें किसी की परवाह नहीं है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T09:49:01.633244Z"
     },
     {
       "event_id": "evt_7899ea5b08",
@@ -6140,58 +7048,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2026-12-29T06:47:58.103165Z"
-    },
-    {
-      "event_id": "evt_8127b44c21",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "क्यूबा में अमेरिकी हमला: 24 घंटे बाद कैसे हैं हालात? भारतीय राजदूत ने दिया अपडेट, कोई भी नागरिक नहीं फंसा",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "क्यूबा",
-        "अमेरिकी",
-        "हमला",
-        "घंटे",
-        "हालात"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अक्यूबा में अमेरिकी हमला: 24 घंटे बाद कैसे हैं हालात? भारतीय राजदूत ने दिया अपडेट, कोई भी नागरिक नहीं फंसा Cuba Mostly Normal After US Attacks: Indian Ambassador Gives Update, Says No Indians Are Stranded",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "क्यूबा में अमेरिकी हमला: 24 घंटे बाद कैसे हैं हालात? भारतीय राजदूत ने दिया अपडेट, कोई भी नागरिक नहीं फंसा. अक्यूबा में अमेरिकी हमला: 24 घंटे बाद कैसे हैं हालात? भारतीय राजदूत ने दिया अपडेट, कोई भी नागरिक नहीं फंसा Cuba M",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "क्यूबा में अमेरिकी हमला: 24 घंटे बाद कैसे हैं हालात? भारतीय राजदूत ने दिया अपडेट, कोई भी नागरिक नहीं फंसा",
-          "canonical_url": "https://www.amarujala.com/world/cuba-mostly-normal-after-us-attacks-indian-ambassador-gives-update-says-no-indians-are-stranded-2026-12-29",
-          "published_at": "2026-12-29T05:52:50Z",
-          "focus_summary": "अक्यूबा में अमेरिकी हमला: 24 घंटे बाद कैसे हैं हालात? भारतीय राजदूत ने दिया अपडेट, कोई भी नागरिक नहीं फंसा Cuba Mostly Normal After US Attacks: Indian Ambassador Gives Update, Says No Indians Are Stranded",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2026-12-29T06:47:52.584566Z"
     },
     {
       "event_id": "evt_c8bf01ec69",
