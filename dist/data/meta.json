@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:08:54.400093+00:00",
+  "generated_at": "2026-12-30T00:47:38.986405+00:00",
   "default_language": "en",
   "sections": [
     {
@@ -50,6 +50,12 @@
   "in_focus": {
     "en": [
       {
+        "event_id": "evt_736661f0a6",
+        "headline": "US Faces Diplomatic Isolation at UN Security Council Following Military Strikes on Cuba",
+        "section": "international",
+        "source_count": 5
+      },
+      {
         "event_id": "evt_5a46a1c7bf",
         "headline": "US isolated as UN security council members condemn attack on Cuba",
         "section": "international",
@@ -58,12 +64,6 @@
       {
         "event_id": "evt_b0ff17ed5e",
         "headline": "An 11-year-old takes Mongolia's highest Buddhist throne",
-        "section": "international",
-        "source_count": 3
-      },
-      {
-        "event_id": "evt_cd5e15e3af",
-        "headline": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
         "section": "international",
         "source_count": 3
       }
@@ -85,12 +85,14 @@
   },
   "daily_quotes": {
     "en": {
-      "text": "Miracles happen, but you have to do a lot of work for them.",
-      "author": "Haim Weizmann"
+      "tone": "hope",
+      "text": "The arc of the moral universe is long, but it bends toward justice.",
+      "author": "Theodore Parker"
     },
     "hi": {
-      "text": "असंभव जैसी कोई चीज़ नहीं होती, शब्द खुद कहते हैं 'मैं संभव हूँ'!",
-      "author": "शाहरुख खान"
+      "tone": "caution",
+      "text": "विवेक के बिना सूचना केवल शोर है।",
+      "author": "संपादकीय सूत्र"
     }
   },
   "languages": [
@@ -100,7 +102,7 @@
       "native_name": "English",
       "direction": "ltr",
       "fallback_notice": "",
-      "story_count": 151
+      "story_count": 150
     },
     {
       "code": "hi",
