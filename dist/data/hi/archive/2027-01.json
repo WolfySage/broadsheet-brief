@@ -1,19 +1,21 @@
 {
   "month": "2027-01",
   "language": "hi",
-  "generated_at": "2027-01-02T06:47:54.013253Z",
+  "generated_at": "2027-01-02T09:47:30.818541Z",
   "top_keywords": [
     {
       "keyword": "भारत",
-      "mention_count": 19,
+      "mention_count": 21,
       "event_ids": [
         "evt_9c9e4d234e",
         "evt_a14704a4b3",
+        "evt_23d18fd89c",
+        "evt_9428bca448",
+        "evt_68d0f884da",
         "evt_10776f1673",
         "evt_e725c3e4e4",
         "evt_7f32ed6bc7",
         "evt_97b76ae59b",
-        "evt_9428bca448",
         "evt_89c187cfb3",
         "evt_175a4b6cc6",
         "evt_08110621da",
@@ -29,33 +31,17 @@
       ]
     },
     {
-      "keyword": "अमेरिका",
-      "mention_count": 14,
-      "event_ids": [
-        "evt_7af8e91caf",
-        "evt_e725c3e4e4",
-        "evt_51bea92b05",
-        "evt_e9801c6b0c",
-        "evt_d60126a2fa",
-        "evt_d91638b194",
-        "evt_a85df1a4c7",
-        "evt_f45f24ccdd",
-        "evt_ce26150a73",
-        "evt_d9f5fabc79",
-        "evt_e4d76a1e0c",
-        "evt_e114f1e180",
-        "evt_b8b6c6e243",
-        "evt_a5d202b237"
-      ]
-    },
-    {
       "keyword": "भू-राजनीति",
-      "mention_count": 13,
+      "mention_count": 17,
       "event_ids": [
         "evt_7af8e91caf",
+        "evt_e9801c6b0c",
+        "evt_68d0f884da",
+        "evt_f45f24ccdd",
+        "evt_4c426c4bfe",
+        "evt_8cd4d6b211",
         "evt_e725c3e4e4",
         "evt_97b76ae59b",
-        "evt_e9801c6b0c",
         "evt_d60126a2fa",
         "evt_d91638b194",
         "evt_ce26150a73",
@@ -68,17 +54,44 @@
       ]
     },
     {
-      "keyword": "ईरान",
-      "mention_count": 11,
+      "keyword": "अमेरिका",
+      "mention_count": 16,
       "event_ids": [
         "evt_7af8e91caf",
-        "evt_f91da3de21",
-        "evt_97b76ae59b",
         "evt_e9801c6b0c",
-        "evt_e45a97456a",
+        "evt_f45f24ccdd",
+        "evt_4c426c4bfe",
+        "evt_8cd4d6b211",
+        "evt_e725c3e4e4",
+        "evt_51bea92b05",
         "evt_d60126a2fa",
         "evt_d91638b194",
+        "evt_a85df1a4c7",
+        "evt_ce26150a73",
+        "evt_d9f5fabc79",
+        "evt_e4d76a1e0c",
+        "evt_e114f1e180",
+        "evt_b8b6c6e243",
+        "evt_a5d202b237"
+      ]
+    },
+    {
+      "keyword": "ईरान",
+      "mention_count": 16,
+      "event_ids": [
+        "evt_7af8e91caf",
+        "evt_e45a97456a",
+        "evt_091a77be5d",
+        "evt_8fb783239e",
+        "evt_44bcb22733",
+        "evt_e9801c6b0c",
         "evt_f45f24ccdd",
+        "evt_4c426c4bfe",
+        "evt_8cd4d6b211",
+        "evt_f91da3de21",
+        "evt_97b76ae59b",
+        "evt_d60126a2fa",
+        "evt_d91638b194",
         "evt_ce26150a73",
         "evt_ffc9614f66",
         "evt_a832e8895d"
@@ -100,14 +113,28 @@
     },
     {
       "keyword": "खान",
-      "mention_count": 6,
+      "mention_count": 7,
       "event_ids": [
+        "evt_c094ff7aac",
         "evt_61d22249c2",
         "evt_49b61829e7",
         "evt_daab503678",
         "evt_e4ff1787b9",
         "evt_b7a320525a",
         "evt_3599caff40"
+      ]
+    },
+    {
+      "keyword": "बांग्लादेश",
+      "mention_count": 7,
+      "event_ids": [
+        "evt_68d0f884da",
+        "evt_e825440719",
+        "evt_df1790f709",
+        "evt_f6cd05df78",
+        "evt_0fe6b80f8f",
+        "evt_c2aeda2392",
+        "evt_af1ee783c7"
       ]
     },
     {
@@ -120,18 +147,6 @@
         "evt_d3ff2bc36e",
         "evt_5cff8ac1bb",
         "evt_aae7c4278c"
-      ]
-    },
-    {
-      "keyword": "बांग्लादेश",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_e825440719",
-        "evt_df1790f709",
-        "evt_f6cd05df78",
-        "evt_0fe6b80f8f",
-        "evt_c2aeda2392",
-        "evt_af1ee783c7"
       ]
     },
     {
@@ -170,6 +185,17 @@
       ]
     },
     {
+      "keyword": "बिना",
+      "mention_count": 5,
+      "event_ids": [
+        "evt_14ef50d534",
+        "evt_23d18fd89c",
+        "evt_628c076b31",
+        "evt_e114f1e180",
+        "evt_9cedacd6ac"
+      ]
+    },
+    {
       "keyword": "हिमस्खलन",
       "mention_count": 5,
       "event_ids": [
@@ -178,6 +204,16 @@
         "evt_0a55ea0527",
         "evt_052417ee02",
         "evt_445e160ce7"
+      ]
+    },
+    {
+      "keyword": "एशिया",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_44bcb22733",
+        "evt_8cd4d6b211",
+        "evt_d60126a2fa",
+        "evt_ce26150a73"
       ]
     },
     {
@@ -201,6 +237,16 @@
       ]
     },
     {
+      "keyword": "कौन",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_f5b91f87c9",
+        "evt_8fb783239e",
+        "evt_a5f16e0fe9",
+        "evt_e4ff1787b9"
+      ]
+    },
+    {
       "keyword": "डोनाल्ड ट्रंप",
       "mention_count": 4,
       "event_ids": [
@@ -211,6 +257,36 @@
       ]
     },
     {
+      "keyword": "दुनिया",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_8fb783239e",
+        "evt_ffc9614f66",
+        "evt_24d34b2f7c",
+        "evt_4f4b3c67b3"
+      ]
+    },
+    {
+      "keyword": "नया",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_68d0f884da",
+        "evt_998e4df43b",
+        "evt_9cedacd6ac",
+        "evt_d5189d7f23"
+      ]
+    },
+    {
+      "keyword": "पश्चिम",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_44bcb22733",
+        "evt_8cd4d6b211",
+        "evt_d60126a2fa",
+        "evt_ce26150a73"
+      ]
+    },
+    {
       "keyword": "फैंस",
       "mention_count": 4,
       "event_ids": [
@@ -218,6 +294,26 @@
         "evt_b7a320525a",
         "evt_d0adb2475e",
         "evt_ae37f5f0ac"
+      ]
+    },
+    {
+      "keyword": "फोन",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_9c9e4d234e",
+        "evt_f5b91f87c9",
+        "evt_24d34b2f7c",
+        "evt_2132516092"
+      ]
+    },
+    {
+      "keyword": "बीच",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_6d0883cb9c",
+        "evt_97f6a93a61",
+        "evt_74a39f0625",
+        "evt_0f0539523d"
       ]
     },
     {
@@ -238,6 +334,64 @@
         "evt_026eb6c59f",
         "evt_6c7ebe9514",
         "evt_acaab14d6c"
+      ]
+    },
+    {
+      "keyword": "बोले",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_cfbc6d1ded",
+        "evt_f91da3de21",
+        "evt_af5e3e0e0d",
+        "evt_3230404c7f"
+      ]
+    },
+    {
+      "keyword": "मनोरंजन",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_23d18fd89c",
+        "evt_7a2ff37e3e",
+        "evt_026eb6c59f",
+        "evt_815c93b600"
+      ]
+    },
+    {
+      "keyword": "शेयर",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_e9ff66c44f",
+        "evt_268bfe418d",
+        "evt_a268e7f32b",
+        "evt_aae7c4278c"
+      ]
+    },
+    {
+      "keyword": "हमलों",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_f45f24ccdd",
+        "evt_0fe097d5b9",
+        "evt_d91638b194",
+        "evt_ffc9614f66"
+      ]
+    },
+    {
+      "keyword": "अक्षय",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_85c0603bcf",
+        "evt_ae37f5f0ac",
+        "evt_023a00d3d0"
+      ]
+    },
+    {
+      "keyword": "इसराइल",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_f45f24ccdd",
+        "evt_4c426c4bfe",
+        "evt_d91638b194"
       ]
     },
     {
@@ -268,12 +422,30 @@
       ]
     },
     {
+      "keyword": "कुमार",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_85c0603bcf",
+        "evt_ae37f5f0ac",
+        "evt_023a00d3d0"
+      ]
+    },
+    {
       "keyword": "क्यूबा",
       "mention_count": 3,
       "event_ids": [
         "evt_d9f5fabc79",
         "evt_a832e8895d",
         "evt_b8b6c6e243"
+      ]
+    },
+    {
+      "keyword": "खेल",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_cfbc6d1ded",
+        "evt_be032c8da1",
+        "evt_061007d55d"
       ]
     },
     {
@@ -286,15 +458,6 @@
       ]
     },
     {
-      "keyword": "दुनिया",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_ffc9614f66",
-        "evt_24d34b2f7c",
-        "evt_4f4b3c67b3"
-      ]
-    },
-    {
       "keyword": "दुबई",
       "mention_count": 3,
       "event_ids": [
@@ -304,12 +467,12 @@
       ]
     },
     {
-      "keyword": "नया",
+      "keyword": "नीति और चुनाव",
       "mention_count": 3,
       "event_ids": [
-        "evt_998e4df43b",
-        "evt_9cedacd6ac",
-        "evt_d5189d7f23"
+        "evt_6d0883cb9c",
+        "evt_97f6a93a61",
+        "evt_8660be37c7"
       ]
     },
     {
@@ -322,57 +485,12 @@
       ]
     },
     {
-      "keyword": "फोन",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_9c9e4d234e",
-        "evt_24d34b2f7c",
-        "evt_2132516092"
-      ]
-    },
-    {
       "keyword": "बड़ा",
       "mention_count": 3,
       "event_ids": [
         "evt_d9f5fabc79",
         "evt_04562c73aa",
         "evt_499d01dffd"
-      ]
-    },
-    {
-      "keyword": "बिना",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_628c076b31",
-        "evt_e114f1e180",
-        "evt_9cedacd6ac"
-      ]
-    },
-    {
-      "keyword": "बीच",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_74a39f0625",
-        "evt_97f6a93a61",
-        "evt_0f0539523d"
-      ]
-    },
-    {
-      "keyword": "बोले",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_f91da3de21",
-        "evt_af5e3e0e0d",
-        "evt_3230404c7f"
-      ]
-    },
-    {
-      "keyword": "मनोरंजन",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_7a2ff37e3e",
-        "evt_026eb6c59f",
-        "evt_815c93b600"
       ]
     },
     {
@@ -421,6 +539,15 @@
       ]
     },
     {
+      "keyword": "लोगों",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_f45f24ccdd",
+        "evt_0a55ea0527",
+        "evt_052417ee02"
+      ]
+    },
+    {
       "keyword": "वालों",
       "mention_count": 3,
       "event_ids": [
@@ -430,20 +557,20 @@
       ]
     },
     {
-      "keyword": "शेयर",
-      "mention_count": 3,
-      "event_ids": [
-        "evt_268bfe418d",
-        "evt_a268e7f32b",
-        "evt_aae7c4278c"
-      ]
-    },
-    {
       "keyword": "साइबर",
       "mention_count": 3,
       "event_ids": [
-        "evt_0fe097d5b9",
         "evt_1185e7f3c8",
+        "evt_0fe097d5b9",
+        "evt_3230404c7f"
+      ]
+    },
+    {
+      "keyword": "सुरक्षा",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_1185e7f3c8",
+        "evt_0adb244a68",
         "evt_3230404c7f"
       ]
     },
@@ -457,20 +584,30 @@
       ]
     },
     {
-      "keyword": "हमलों",
+      "keyword": "हमला",
       "mention_count": 3,
       "event_ids": [
-        "evt_0fe097d5b9",
-        "evt_d91638b194",
-        "evt_ffc9614f66"
+        "evt_b9c4737409",
+        "evt_175a4b6cc6",
+        "evt_04562c73aa"
       ]
     },
     {
-      "keyword": "अक्षय",
-      "mention_count": 2,
+      "keyword": "हमले",
+      "mention_count": 3,
       "event_ids": [
-        "evt_ae37f5f0ac",
-        "evt_023a00d3d0"
+        "evt_e45a97456a",
+        "evt_44bcb22733",
+        "evt_8cd4d6b211"
+      ]
+    },
+    {
+      "keyword": "हुए",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_44bcb22733",
+        "evt_daab503678",
+        "evt_b7a320525a"
       ]
     },
     {
@@ -514,19 +651,11 @@
       ]
     },
     {
-      "keyword": "इसराइल",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_d91638b194",
-        "evt_f45f24ccdd"
-      ]
-    },
-    {
       "keyword": "ईरानी",
       "mention_count": 2,
       "event_ids": [
-        "evt_97b76ae59b",
-        "evt_e9801c6b0c"
+        "evt_e9801c6b0c",
+        "evt_97b76ae59b"
       ]
     },
     {
@@ -551,14 +680,6 @@
       "event_ids": [
         "evt_998e4df43b",
         "evt_236b3ff757"
-      ]
-    },
-    {
-      "keyword": "एशिया",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_d60126a2fa",
-        "evt_ce26150a73"
       ]
     },
     {
@@ -610,14 +731,6 @@
       ]
     },
     {
-      "keyword": "कुमार",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_ae37f5f0ac",
-        "evt_023a00d3d0"
-      ]
-    },
-    {
       "keyword": "कुशा",
       "mention_count": 2,
       "event_ids": [
@@ -631,14 +744,6 @@
       "event_ids": [
         "evt_fd49d59ab4",
         "evt_ac501f3850"
-      ]
-    },
-    {
-      "keyword": "कौन",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_a5f16e0fe9",
-        "evt_e4ff1787b9"
       ]
     },
     {
@@ -666,11 +771,11 @@
       ]
     },
     {
-      "keyword": "खेल",
+      "keyword": "खिलाफ",
       "mention_count": 2,
       "event_ids": [
-        "evt_be032c8da1",
-        "evt_061007d55d"
+        "evt_c094ff7aac",
+        "evt_2a963fa466"
       ]
     },
     {
@@ -703,6 +808,14 @@
       "event_ids": [
         "evt_89c187cfb3",
         "evt_f6cd05df78"
+      ]
+    },
+    {
+      "keyword": "चुनाव",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_6d0883cb9c",
+        "evt_97f6a93a61"
       ]
     },
     {
@@ -741,8 +854,8 @@
       "keyword": "ट्रंप",
       "mention_count": 2,
       "event_ids": [
-        "evt_7f32ed6bc7",
-        "evt_e45a97456a"
+        "evt_e45a97456a",
+        "evt_7f32ed6bc7"
       ]
     },
     {
@@ -818,14 +931,6 @@
       ]
     },
     {
-      "keyword": "नीति और चुनाव",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_97f6a93a61",
-        "evt_8660be37c7"
-      ]
-    },
-    {
       "keyword": "नीतू कपूर",
       "mention_count": 2,
       "event_ids": [
@@ -856,73 +961,1983 @@
         "evt_0fe6b80f8f",
         "evt_3599caff40"
       ]
-    },
-    {
-      "keyword": "परिसीमन आयोग",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_bf28492a58",
-        "evt_445e160ce7"
-      ]
-    },
-    {
-      "keyword": "पश्चिम",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_d60126a2fa",
-        "evt_ce26150a73"
-      ]
-    },
-    {
-      "keyword": "पासवर्ड",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_fc1e4c9b4a",
-        "evt_51e625cb4d"
-      ]
-    },
-    {
-      "keyword": "पीएम",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_af5e3e0e0d",
-        "evt_aae7c4278c"
-      ]
-    },
-    {
-      "keyword": "प्यारी",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_61d22249c2",
-        "evt_49b61829e7"
-      ]
-    },
-    {
-      "keyword": "प्रभास",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_b0d9eb7801",
-        "evt_d0adb2475e"
-      ]
-    },
-    {
-      "keyword": "बड़ी",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_7f32ed6bc7",
-        "evt_0fe6b80f8f"
-      ]
-    },
-    {
-      "keyword": "बदला",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_f91da3de21",
-        "evt_ff39c2270d"
-      ]
     }
   ],
   "archived_stories": [
+    {
+      "event_id": "evt_bf7bebb8c6",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "क्लॉड यूजर्स की प्राइवेसी पर सवाल: 2 मामलों में घिरी एंथ्रोपिक ने मांगी माफी, अब बदलेगी डेटा जुटाने के तरीके",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "क्लॉड",
+        "यूजर्स",
+        "प्राइवेसी",
+        "सवाल",
+        "मामलों",
+        "घिरी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एंथ्रोपिक ने निजता से जुड़ी अपनी गलतियों के लिए माफी मांगी है। एक हफ्ते के भीतर कंपनी ने दो मामलों का खुलासा किया। कंपनी डेटा जुटाने के तरीकों और बाहरी वेंडरों की समीक्षा करेगी। निजता के सिद्धांत सार्वजनिक करने और निवेश बढ़ाने की भी योजना है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "क्लॉड यूजर्स की प्राइवेसी पर सवाल: 2 मामलों में घिरी एंथ्रोपिक ने मांगी माफी, अब बदलेगी डेटा जुटाने के तरीके. एंथ्रोपिक ने निजता से जुड़ी अपनी गलतियों के लिए माफी मांगी है। एक हफ्ते के भीतर कंपनी ने दो मामलों का खुलासा क",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "क्लॉड यूजर्स की प्राइवेसी पर सवाल: 2 मामलों में घिरी एंथ्रोपिक ने मांगी माफी, अब बदलेगी डेटा जुटाने के तरीके",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/anthropic-apologises-after-two-privacy-incidents-2027-01-01",
+          "published_at": "2026-12-31T23:58:40Z",
+          "focus_summary": "एंथ्रोपिक ने निजता से जुड़ी अपनी गलतियों के लिए माफी मांगी है। एक हफ्ते के भीतर कंपनी ने दो मामलों का खुलासा किया। कंपनी डेटा जुटाने के तरीकों और बाहरी वेंडरों की समीक्षा करेगी। निजता के सिद्धांत सार्वजनिक करने और निवेश बढ़ाने की भी योजना है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:30.279182Z"
+    },
+    {
+      "event_id": "evt_9c9e4d234e",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "आएगा",
+        "मोबाइल",
+        "फोन",
+        "ब्रांड",
+        "चिप"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाटन होगा। चिप उद्योग से जुड़ी सामग्री और मशीनरी बनाने वाली कंपनियों ने निवेश का भरोसा दिया है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?. भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाट",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/indias-own-mobile-phone-brand-in-2027-ashwini-vaishnaw-2027-01-01",
+          "published_at": "2027-01-01T00:58:28Z",
+          "focus_summary": "भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाटन होगा। चिप उद्योग से जुड़ी सामग्री और मशीनरी बनाने वाली कंपनियों ने निवेश का भरोसा दिया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:30.187662Z"
+    },
+    {
+      "event_id": "evt_1185e7f3c8",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "साइबर",
+        "खर्च",
+        "सुरक्षा",
+        "मजबूत",
+        "माइक्रोसॉफ्ट",
+        "लॉन्च"
+      ],
+      "consensus_brief": [
+        {
+          "text": "माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमजोरियों की पहचान और पेनेट्रेशन टेस्टिंग में इस्तेमाल किया जा सकता है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?. माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमज",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/microsoft-launches-mai-cyber-2-flash-ai-model-detect-software-vulnerabilities-up-to-lower-cost-2027-01-02",
+          "published_at": "2027-01-02T03:48:32Z",
+          "focus_summary": "माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमजोरियों की पहचान और पेनेट्रेशन टेस्टिंग में इस्तेमाल किया जा सकता है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:30.095169Z"
+    },
+    {
+      "event_id": "evt_e9506b0f12",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "महज 97 रुपये में BSNL का ट्रिपल फायदा: अनलिमिटेड कॉलिंग, डेटा व एसएमएस, कौन उठा सकता है फायदा? जान लें यह शर्त",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "फायदा",
+        "महज",
+        "रुपये",
+        "ट्रिपल",
+        "अनलिमिटेड",
+        "कॉलिंग"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बीएसएनएल ने नए साल पर 97 रुपये का रिचार्ज पेश किया। इसमें 20 दिन की वैधता और अनलिमिटेड कॉलिंग मिलेगी।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "महज 97 रुपये में BSNL का ट्रिपल फायदा: अनलिमिटेड कॉलिंग, डेटा व एसएमएस, कौन उठा सकता है फायदा? जान लें यह शर्त. बीएसएनएल ने नए साल पर 97 रुपये का रिचार्ज पेश किया। इसमें 20 दिन की वैधता और अनलिमिटेड कॉलिंग मिलेगी।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "महज 97 रुपये में BSNL का ट्रिपल फायदा: अनलिमिटेड कॉलिंग, डेटा व एसएमएस, कौन उठा सकता है फायदा? जान लें यह शर्त",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/bsnl-new-year-offer-97-recharge-plan-brings-unlimited-calling-data-sms-for-20-days-2027-01-02",
+          "published_at": "2027-01-02T05:34:57Z",
+          "focus_summary": "बीएसएनएल ने नए साल पर 97 रुपये का रिचार्ज पेश किया। इसमें 20 दिन की वैधता और अनलिमिटेड कॉलिंग मिलेगी।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:29.978044Z"
+    },
+    {
+      "event_id": "evt_9c21a2bd78",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "दुबई घूमने जा रहे हैं तो करा लें ये रिचार्ज: जिओ, एयरटेल और वीआई के रोमिंग प्लान में कौन दे रहा ज्यादा फायदा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "दुबई",
+        "घूमने",
+        "करा",
+        "लें",
+        "रिचार्ज",
+        "जिओ"
+      ],
+      "consensus_brief": [
+        {
+          "text": "जिओ का यूएई रोमिंग प्लान 898 रुपये से शुरू होता है, जिसमें 7 दिन की वैधता मिलती है। एयरटेल के प्रीपेड रोमिंग पैक की शुरुआती कीमत 698 रुपये है। पात्र एयरटेल पोस्टपेड ग्राहकों को हर 12 महीने में 5 दिन का फ्री रोमिंग बेनिफिट मिल सकता है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "दुबई घूमने जा रहे हैं तो करा लें ये रिचार्ज: जिओ, एयरटेल और वीआई के रोमिंग प्लान में कौन दे रहा ज्यादा फायदा?. जिओ का यूएई रोमिंग प्लान 898 रुपये से शुरू होता है, जिसमें 7 दिन की वैधता मिलती है। एयरटेल के प्रीपेड रोमिंग",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "दुबई घूमने जा रहे हैं तो करा लें ये रिचार्ज: जिओ, एयरटेल और वीआई के रोमिंग प्लान में कौन दे रहा ज्यादा फायदा?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/dubai-international-roaming-plans-2027-jio-vs-airtel-vs-vi-2027-01-02",
+          "published_at": "2027-01-02T06:13:37Z",
+          "focus_summary": "जिओ का यूएई रोमिंग प्लान 898 रुपये से शुरू होता है, जिसमें 7 दिन की वैधता मिलती है। एयरटेल के प्रीपेड रोमिंग पैक की शुरुआती कीमत 698 रुपये है। पात्र एयरटेल पोस्टपेड ग्राहकों को हर 12 महीने में 5 दिन का फ्री रोमिंग बेनिफिट मिल सकता है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:29.862829Z"
+    },
+    {
+      "event_id": "evt_d7f9686d99",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "गुप्त वीडियो बेचने वालों को हैकर का अनाेखा जवाब: 75 हजार क्लिप्स उड़ाकर डाल दिए टॉयलेट फुटेज, कैसे खुला राज?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "गुप्त",
+        "वीडियो",
+        "बेचने",
+        "वालों",
+        "हैकर",
+        "अनाेखा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हैक्टिविस्ट मार्था रूट ने महिलाओं के गुप्त वीडियो बेचने वाली एक कथित वेबसाइट को हैक किया। इस प्लेटफॉर्म पर महिलाओं की बिना सहमति रिकॉर्ड की गई निजी वीडियो क्लिप बेची जाती थीं।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "गुप्त वीडियो बेचने वालों को हैकर का अनाेखा जवाब: 75 हजार क्लिप्स उड़ाकर डाल दिए टॉयलेट फुटेज, कैसे खुला राज?. हैक्टिविस्ट मार्था रूट ने महिलाओं के गुप्त वीडियो बेचने वाली एक कथित वेबसाइट को हैक किया। इस प्लेटफॉर्म पर महि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "गुप्त वीडियो बेचने वालों को हैकर का अनाेखा जवाब: 75 हजार क्लिप्स उड़ाकर डाल दिए टॉयलेट फुटेज, कैसे खुला राज?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/pink-power-ranger-hacker-takes-down-voyeur-website-replaces-75-000-videos-with-toilet-footage-2027-01-02",
+          "published_at": "2027-01-02T06:22:54Z",
+          "focus_summary": "हैक्टिविस्ट मार्था रूट ने महिलाओं के गुप्त वीडियो बेचने वाली एक कथित वेबसाइट को हैक किया। इस प्लेटफॉर्म पर महिलाओं की बिना सहमति रिकॉर्ड की गई निजी वीडियो क्लिप बेची जाती थीं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:29.753041Z"
+    },
+    {
+      "event_id": "evt_5eacb42ac4",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "2027 में व्हाट्सएप को मिल सकती है टक्कर: अश्विनी वैष्णव ने जताई देसी विकल्प की उम्मीद, जानें क्या कहा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "व्हाट्सएप",
+        "मिल",
+        "टक्कर",
+        "अश्विनी",
+        "वैष्णव",
+        "जताई"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत में 2027 तक व्हाट्सएप और टेलिग्राम जैसे मैसेजिंग एप का घरेलू विकल्प आ सकता है। अश्विनी वैष्णव ने देश में सुरक्षित और आत्मनिर्भर डिजिटल प्लेटफॉर्म बनाने पर जोर दिया।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "2027 में व्हाट्सएप को मिल सकती है टक्कर: अश्विनी वैष्णव ने जताई देसी विकल्प की उम्मीद, जानें क्या कहा?. भारत में 2027 तक व्हाट्सएप और टेलिग्राम जैसे मैसेजिंग एप का घरेलू विकल्प आ सकता है। अश्विनी वैष्णव ने देश में सुरक्ष",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "2027 में व्हाट्सएप को मिल सकती है टक्कर: अश्विनी वैष्णव ने जताई देसी विकल्प की उम्मीद, जानें क्या कहा?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/whatsapp-alternative-india-may-get-a-desi-messaging-app-in-2027-2027-01-02",
+          "published_at": "2027-01-01T19:57:25Z",
+          "focus_summary": "भारत में 2027 तक व्हाट्सएप और टेलिग्राम जैसे मैसेजिंग एप का घरेलू विकल्प आ सकता है। अश्विनी वैष्णव ने देश में सुरक्षित और आत्मनिर्भर डिजिटल प्लेटफॉर्म बनाने पर जोर दिया।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:29.628327Z"
+    },
+    {
+      "event_id": "evt_f5b91f87c9",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "नथिंग फोन 4सी या वीवो वाई32 5G: बैटरी और कैमरे में कौन आगे? जानें आपके लिए कौन-सा फोन बेहतर",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "फोन",
+        "कौन",
+        "नथिंग",
+        "वीवो",
+        "वाई",
+        "बैटरी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नथिंग फोन (4c) की शुरुआती कीमत 23,999 रुपये है, जबकि वीवो Y32 5G के लिए 28,999 रुपये देने होंगे। वीवो फोन में 8000mAh की बड़ी बैटरी और 44W फास्ट चार्जिंग मिलती है। नथिंग फोन (4c) में 50MP के साथ 5MP अल्ट्रा-वाइड कैमरा दिया गया है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "नथिंग फोन 4सी या वीवो वाई32 5G: बैटरी और कैमरे में कौन आगे? जानें आपके लिए कौन-सा फोन बेहतर. नथिंग फोन (4c) की शुरुआती कीमत 23,999 रुपये है, जबकि वीवो Y32 5G के लिए 28,999 रुपये देने होंगे। वीवो फोन में 8000mAh की बड़ी ब",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "नथिंग फोन 4सी या वीवो वाई32 5G: बैटरी और कैमरे में कौन आगे? जानें आपके लिए कौन-सा फोन बेहतर",
+          "canonical_url": "https://www.amarujala.com/technology/gadgets/nothing-phone-4c-vs-vivo-y32-5g-price-specs-compared-2027-01-02",
+          "published_at": "2027-01-01T21:29:33Z",
+          "focus_summary": "नथिंग फोन (4c) की शुरुआती कीमत 23,999 रुपये है, जबकि वीवो Y32 5G के लिए 28,999 रुपये देने होंगे। वीवो फोन में 8000mAh की बड़ी बैटरी और 44W फास्ट चार्जिंग मिलती है। नथिंग फोन (4c) में 50MP के साथ 5MP अल्ट्रा-वाइड कैमरा दिया गया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:29.514657Z"
+    },
+    {
+      "event_id": "evt_a14704a4b3",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "chess",
+      "headline": "शतरंज: मैग्नस कार्लसन ने 10वीं बार जीता वर्ल्ड ब्लिट्ज खिताब, भारतीय खिलाड़ियों का अभियान क्यों रहा फीका?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "शतरंज",
+        "मैग्नस",
+        "कार्लसन",
+        "वीं",
+        "जीता"
+      ],
+      "consensus_brief": [
+        {
+          "text": "मैग्नस कार्लसन ने एक बार फिर शतरंज की दुनिया पर अपना दबदबा कायम किया और रिकॉर्ड 10वां विश्व ब्लिट्ज खिताब जीत लिया। दूसरी ओर, भारतीय दिग्गज नॉकआउट की दौड़ से बाहर रहे। महिला वर्ग में चीन की झू जिनेर ने नया इतिहास रचा।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "शतरंज: मैग्नस कार्लसन ने 10वीं बार जीता वर्ल्ड ब्लिट्ज खिताब, भारतीय खिलाड़ियों का अभियान क्यों रहा फीका?. मैग्नस कार्लसन ने एक बार फिर शतरंज की दुनिया पर अपना दबदबा कायम किया और रिकॉर्ड 10वां विश्व ब्लिट्ज खिताब जीत लिय",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "शतरंज: मैग्नस कार्लसन ने 10वीं बार जीता वर्ल्ड ब्लिट्ज खिताब, भारतीय खिलाड़ियों का अभियान क्यों रहा फीका?",
+          "canonical_url": "https://www.amarujala.com/sports/magnus-carlsen-wins-record-10th-world-blitz-title-as-indian-grandmasters-miss-knockouts-2026-12-31",
+          "published_at": "2026-12-31T03:32:14Z",
+          "focus_summary": "मैग्नस कार्लसन ने एक बार फिर शतरंज की दुनिया पर अपना दबदबा कायम किया और रिकॉर्ड 10वां विश्व ब्लिट्ज खिताब जीत लिया। दूसरी ओर, भारतीय दिग्गज नॉकआउट की दौड़ से बाहर रहे। महिला वर्ग में चीन की झू जिनेर ने नया इतिहास रचा।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:29.396882Z"
+    },
+    {
+      "event_id": "evt_3c2403808c",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "ऑस्ट्रेलियन ओपन: पहले ग्रैंडस्लैम से पूर्व खेले जाएंगे सात अभ्यास टूर्नामेंट, मिश्रित टीम यूनाइटेड कप भी शामिल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ऑस्ट्रेलियन",
+        "ओपन",
+        "पहले",
+        "ग्रैंडस्लैम",
+        "पूर्व",
+        "खेले"
+      ],
+      "consensus_brief": [
+        {
+          "text": "साल का पहला ग्रैंडस्लैम ऑस्ट्रेलियन ओपन कुछ ही दिनों में शुरू होने वाला है। इस टूर्नामेंट से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे। इन टूर्नामेंट में मिश्रित टीम यूनाइटेड कप भी शामिल है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "ऑस्ट्रेलियन ओपन: पहले ग्रैंडस्लैम से पूर्व खेले जाएंगे सात अभ्यास टूर्नामेंट, मिश्रित टीम यूनाइटेड कप भी शामिल. साल का पहला ग्रैंडस्लैम ऑस्ट्रेलियन ओपन कुछ ही दिनों में शुरू होने वाला है। इस टूर्नामेंट से पहले सात अभ्यास",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ऑस्ट्रेलियन ओपन: पहले ग्रैंडस्लैम से पूर्व खेले जाएंगे सात अभ्यास टूर्नामेंट, मिश्रित टीम यूनाइटेड कप भी शामिल",
+          "canonical_url": "https://www.amarujala.com/sports/tennis/seven-warmup-tournaments-ahead-of-the-year-first-grand-slam-australian-open-know-all-details-2027-01-01",
+          "published_at": "2027-01-01T02:38:58Z",
+          "focus_summary": "साल का पहला ग्रैंडस्लैम ऑस्ट्रेलियन ओपन कुछ ही दिनों में शुरू होने वाला है। इस टूर्नामेंट से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे। इन टूर्नामेंट में मिश्रित टीम यूनाइटेड कप भी शामिल है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:29.288585Z"
+    },
+    {
+      "event_id": "evt_4306743298",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "ब्राजील: फुटबॉलर आर्थर सेल्स का 24 साल की उम्र में निधन, ट्रेनिंग के दौरान हुए थे चोटिल; जानें कैसा रहा करियर",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ब्राजील",
+        "फुटबॉलर",
+        "आर्थर",
+        "सेल्स",
+        "उम्र",
+        "निधन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ब्राजील के 24 वर्षीय फुटबॉलर आर्थर सेल्स का ट्रेनिंग के दौरान सिर में गंभीर चोट लगने के करीब दो सप्ताह बाद निधन हो गया। वह दक्षिण अफ्रीकी क्लब मामेलोडी सनडाउंस के लिए खेलते थे।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "ब्राजील: फुटबॉलर आर्थर सेल्स का 24 साल की उम्र में निधन, ट्रेनिंग के दौरान हुए थे चोटिल; जानें कैसा रहा करियर. ब्राजील के 24 वर्षीय फुटबॉलर आर्थर सेल्स का ट्रेनिंग के दौरान सिर में गंभीर चोट लगने के करीब दो सप्ताह बाद नि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ब्राजील: फुटबॉलर आर्थर सेल्स का 24 साल की उम्र में निधन, ट्रेनिंग के दौरान हुए थे चोटिल; जानें कैसा रहा करियर",
+          "canonical_url": "https://www.amarujala.com/sports/football/brazilian-soccer-player-arthur-sales-has-died-after-sustaining-a-serious-injury-in-training-2027-01-02",
+          "published_at": "2027-01-02T05:57:59Z",
+          "focus_summary": "ब्राजील के 24 वर्षीय फुटबॉलर आर्थर सेल्स का ट्रेनिंग के दौरान सिर में गंभीर चोट लगने के करीब दो सप्ताह बाद निधन हो गया। वह दक्षिण अफ्रीकी क्लब मामेलोडी सनडाउंस के लिए खेलते थे।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:29.181440Z"
+    },
+    {
+      "event_id": "evt_cfbc6d1ded",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "बीएफआई: खेल मंत्रालय के निलंबन पर क्या बोले अध्यक्ष अजय सिंह? फैसले पर जताई निराशा; जानें क्यों उठाया कदम",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बीएफआई",
+        "खेल",
+        "मंत्रालय",
+        "निलंबन",
+        "बोले",
+        "अध्यक्ष"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारतीय मुक्केबाजी महासंघ (बीएफआई) के अध्यक्ष अजय सिंह ने खेल मंत्रालय द्वारा महासंघ को निलंबित करने के फैसले पर निराशा जताई है। अजय ने साथ ही पिछले साल मुक्केबाजी में भारत के दबदबे का जिक्र भी किया है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "बीएफआई: खेल मंत्रालय के निलंबन पर क्या बोले अध्यक्ष अजय सिंह? फैसले पर जताई निराशा; जानें क्यों उठाया कदम. भारतीय मुक्केबाजी महासंघ (बीएफआई) के अध्यक्ष अजय सिंह ने खेल मंत्रालय द्वारा महासंघ को निलंबित करने के फैसले पर न",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "बीएफआई: खेल मंत्रालय के निलंबन पर क्या बोले अध्यक्ष अजय सिंह? फैसले पर जताई निराशा; जानें क्यों उठाया कदम",
+          "canonical_url": "https://www.amarujala.com/sports/boxing-federation-of-india-president-ajay-singh-expressed-disappointment-after-suspension-by-sports-ministry-2027-01-02",
+          "published_at": "2027-01-01T20:58:08Z",
+          "focus_summary": "भारतीय मुक्केबाजी महासंघ (बीएफआई) के अध्यक्ष अजय सिंह ने खेल मंत्रालय द्वारा महासंघ को निलंबित करने के फैसले पर निराशा जताई है। अजय ने साथ ही पिछले साल मुक्केबाजी में भारत के दबदबे का जिक्र भी किया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:29.069692Z"
+    },
+    {
+      "event_id": "evt_7af8e91caf",
+      "language": "hi",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "ईरान",
+        "भू-राजनीति",
+        "युद्ध और शांति",
+        "एक्सप्लेनर",
+        "महीनों"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेमाल हुआ? इस हमले के लिए दोनों देशों ने क्या तरकीब आजमाई? आइये जानते हैं...",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?. अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेम",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?",
+          "canonical_url": "https://www.amarujala.com/world/us-israel-attack-iran-mojtaba-khamenei-and-irgc-officials-leaders-targeted-b1-bombers-and-moab-used-explainer-2027-01-02",
+          "published_at": "2027-01-02T03:17:56Z",
+          "focus_summary": "अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेमाल हुआ? इस हमले के लिए दोनों देशों ने क्या तरकीब आजमाई? आइये जानते हैं...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:28.946086Z"
+    },
+    {
+      "event_id": "evt_6cf2972fcb",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "लव एंड वॉर: भंसाली की फिल्म का पहला गाना रिलीज, ‘डू यू लव मी...’ में आलिया ने लगाया बोल्डनेस का तड़का",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "वॉर",
+        "भंसाली",
+        "फिल्म",
+        "पहला",
+        "गाना",
+        "रिलीज"
+      ],
+      "consensus_brief": [
+        {
+          "text": "‘लव एंड वॉर’ का गाना ‘डू यू लव मी लाइक ए डॉग’ रिलीज हो चुका है। यह नया गाना पुराने दौर के संगीत की झलक दिखाता है। वहीं आलिया भट्ट इस गाने में अपने पिछले लुक्स से काफी अलग नजर आ रही हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "लव एंड वॉर: भंसाली की फिल्म का पहला गाना रिलीज, ‘डू यू लव मी...’ में आलिया ने लगाया बोल्डनेस का तड़का. ‘लव एंड वॉर’ का गाना ‘डू यू लव मी लाइक ए डॉग’ रिलीज हो चुका है। यह नया गाना पुराने दौर के संगीत की झलक दिखाता है। वही",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "लव एंड वॉर: भंसाली की फिल्म का पहला गाना रिलीज, ‘डू यू लव मी...’ में आलिया ने लगाया बोल्डनेस का तड़का",
+          "canonical_url": "https://www.amarujala.com/entertainment/love-and-war-movie-first-song-do-you-love-me-like-a-dog-released-featuring-alia-bhatt-and-vicky-kaushal-2027-01-02",
+          "published_at": "2027-01-01T19:44:54Z",
+          "focus_summary": "‘लव एंड वॉर’ का गाना ‘डू यू लव मी लाइक ए डॉग’ रिलीज हो चुका है। यह नया गाना पुराने दौर के संगीत की झलक दिखाता है। वहीं आलिया भट्ट इस गाने में अपने पिछले लुक्स से काफी अलग नजर आ रही हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:28.853566Z"
+    },
+    {
+      "event_id": "evt_85c0603bcf",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "अक्षय कुमार: प्रियदर्शन की फिल्म में फिर भूमि पेडनेकर संग स्क्रीन साझा करेंगे 'खिलाड़ी'? जानें क्या होगी कहानी",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अक्षय",
+        "कुमार",
+        "प्रियदर्शन",
+        "फिल्म",
+        "फिर",
+        "भूमि"
+      ],
+      "consensus_brief": [
+        {
+          "text": "प्रियदर्शन एक बार फिर अपनी नई फिल्म को लेकर चर्चा में हैं। बताया जा रहा है कि इसमें अक्षय कुमार और भूमि पेडनेकर नजर आ सकते हैं। इस फिल्म की कहानी 1960 के दशक पर आधारित होगी।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "अक्षय कुमार: प्रियदर्शन की फिल्म में फिर भूमि पेडनेकर संग स्क्रीन साझा करेंगे 'खिलाड़ी'? जानें क्या होगी कहानी. प्रियदर्शन एक बार फिर अपनी नई फिल्म को लेकर चर्चा में हैं। बताया जा रहा है कि इसमें अक्षय कुमार और भूमि पेडने",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "अक्षय कुमार: प्रियदर्शन की फिल्म में फिर भूमि पेडनेकर संग स्क्रीन साझा करेंगे 'खिलाड़ी'? जानें क्या होगी कहानी",
+          "canonical_url": "https://www.amarujala.com/entertainment/akshay-kumar-bhumi-pednekar-share-screen-again-in-priyadarshan-action-comedy-adventure-2027-01-02",
+          "published_at": "2027-01-01T20:04:35Z",
+          "focus_summary": "प्रियदर्शन एक बार फिर अपनी नई फिल्म को लेकर चर्चा में हैं। बताया जा रहा है कि इसमें अक्षय कुमार और भूमि पेडनेकर नजर आ सकते हैं। इस फिल्म की कहानी 1960 के दशक पर आधारित होगी।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:28.752239Z"
+    },
+    {
+      "event_id": "evt_e9ff66c44f",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "अवनीत कौर: अभिनेत्री ने क्रॉप टॉप में शेयर की तस्वीरें, वेस्ट चेन ने खींचा फैंस का ध्यान; क्या बोले यूजर्स?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अवनीत",
+        "कौर",
+        "अभिनेत्री",
+        "क्रॉप",
+        "टॉप",
+        "शेयर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अवनीत कौर ने सोशल मीडिया पर अपनी नई तस्वीरें शेयर की हैं। कई फैंस उनकी तस्वीरों को लाइक कर रहे हैं और उस पर कमेंट कर रहे हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "अवनीत कौर: अभिनेत्री ने क्रॉप टॉप में शेयर की तस्वीरें, वेस्ट चेन ने खींचा फैंस का ध्यान; क्या बोले यूजर्स?. अवनीत कौर ने सोशल मीडिया पर अपनी नई तस्वीरें शेयर की हैं। कई फैंस उनकी तस्वीरों को लाइक कर रहे हैं और उस पर कमे",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "अवनीत कौर: अभिनेत्री ने क्रॉप टॉप में शेयर की तस्वीरें, वेस्ट चेन ने खींचा फैंस का ध्यान; क्या बोले यूजर्स?",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/avneet-kaur-share-photos-in-crop-top-from-us-user-like-her-chain-2027-01-02",
+          "published_at": "2027-01-01T20:34:23Z",
+          "focus_summary": "अवनीत कौर ने सोशल मीडिया पर अपनी नई तस्वीरें शेयर की हैं। कई फैंस उनकी तस्वीरों को लाइक कर रहे हैं और उस पर कमेंट कर रहे हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:28.635104Z"
+    },
+    {
+      "event_id": "evt_14ef50d534",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "गोलमाल 5: बिना हेलमेट बाइक पर निकली अजय की गैंग, दिल्ली पुलिस ने किया ये काम; रोहित शेट्टी का रिएक्शन वायरल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "गोलमाल",
+        "बिना",
+        "हेलमेट",
+        "बाइक",
+        "निकली",
+        "अजय"
+      ],
+      "consensus_brief": [
+        {
+          "text": "'गोलमाल 5' 8 जनवरी को सिनेमाघरों में रिलीज होने को तैयार है। फिल्म का निर्देशन और निर्माण रोहित शेट्टी ने किया है। अब हाल ही में दिल्ली पुलिस ने इसका एक पोस्टर शेयर किया और सुरक्षा का संदेश दिया।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "गोलमाल 5: बिना हेलमेट बाइक पर निकली अजय की गैंग, दिल्ली पुलिस ने किया ये काम; रोहित शेट्टी का रिएक्शन वायरल. 'गोलमाल 5' 8 जनवरी को सिनेमाघरों में रिलीज होने को तैयार है। फिल्म का निर्देशन और निर्माण रोहित शेट्टी ने किया",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "गोलमाल 5: बिना हेलमेट बाइक पर निकली अजय की गैंग, दिल्ली पुलिस ने किया ये काम; रोहित शेट्टी का रिएक्शन वायरल",
+          "canonical_url": "https://www.amarujala.com/entertainment/golmaal-5-delhi-police-fixes-movie-poster-with-helmets-rohit-shetty-reacts-2027-01-02",
+          "published_at": "2027-01-01T20:44:26Z",
+          "focus_summary": "'गोलमाल 5' 8 जनवरी को सिनेमाघरों में रिलीज होने को तैयार है। फिल्म का निर्देशन और निर्माण रोहित शेट्टी ने किया है। अब हाल ही में दिल्ली पुलिस ने इसका एक पोस्टर शेयर किया और सुरक्षा का संदेश दिया।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:28.523182Z"
+    },
+    {
+      "event_id": "evt_a41d8ed445",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "वायरल वीडियो: 'मुझे लगा कोई अंकल हैं', भेष बदल कर हार्डी संधू ने किया परफॉर्म; यूजर्स ने किए ऐसे कमेंट",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "वायरल",
+        "वीडियो",
+        "मुझे",
+        "लगा",
+        "कोई",
+        "अंकल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हार्डी संधू ने शिमला में अपना भेष बदल कर परफॉर्म किया है। उनका परफॉर्मेंस देखने के लिए भीड़ लग गई।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "वायरल वीडियो: 'मुझे लगा कोई अंकल हैं', भेष बदल कर हार्डी संधू ने किया परफॉर्म; यूजर्स ने किए ऐसे कमेंट. हार्डी संधू ने शिमला में अपना भेष बदल कर परफॉर्म किया है। उनका परफॉर्मेंस देखने के लिए भीड़ लग गई।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "वायरल वीडियो: 'मुझे लगा कोई अंकल हैं', भेष बदल कर हार्डी संधू ने किया परफॉर्म; यूजर्स ने किए ऐसे कमेंट",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/harrdy-sandhu-perform-in-shimla-as-old-man-users-get-shocked-after-seeing-his-viral-video-2027-01-02",
+          "published_at": "2027-01-01T21:06:41Z",
+          "focus_summary": "हार्डी संधू ने शिमला में अपना भेष बदल कर परफॉर्म किया है। उनका परफॉर्मेंस देखने के लिए भीड़ लग गई।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:28.406227Z"
+    },
+    {
+      "event_id": "evt_86111e7702",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "कुशल टंडन: 'इंसानियत कहां है?', माही विज के पिता के अंतिम संस्कार की कवरेज पर भड़के अभिनेता; की ये अपील",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "कुशल",
+        "टंडन",
+        "इंसानियत",
+        "माही",
+        "विज",
+        "पिता"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कुशल टंडन ने सोशल मीडिया पर नाराजगी जाहिर की है। उनका कहना है कि शोक में डूब परिवार को निजता की जरूरत होती है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "कुशल टंडन: 'इंसानियत कहां है?', माही विज के पिता के अंतिम संस्कार की कवरेज पर भड़के अभिनेता; की ये अपील. कुशल टंडन ने सोशल मीडिया पर नाराजगी जाहिर की है। उनका कहना है कि शोक में डूब परिवार को निजता की जरूरत होती है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "कुशल टंडन: 'इंसानियत कहां है?', माही विज के पिता के अंतिम संस्कार की कवरेज पर भड़के अभिनेता; की ये अपील",
+          "canonical_url": "https://www.amarujala.com/entertainment/television/kushal-tandon-got-angry-on-coverage-of-mahhi-vij-fathers-funeral-2027-01-02",
+          "published_at": "2027-01-01T21:29:38Z",
+          "focus_summary": "कुशल टंडन ने सोशल मीडिया पर नाराजगी जाहिर की है। उनका कहना है कि शोक में डूब परिवार को निजता की जरूरत होती है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:28.295564Z"
+    },
+    {
+      "event_id": "evt_c094ff7aac",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "फराह खान: क्यों निर्देशक के खिलाफ दर्ज हुई थीं 13 एफआईआर? पंजाब में जलाए गए थे पुतले; वर्षों बाद बताया किस्सा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "फराह",
+        "खान",
+        "निर्देशक",
+        "खिलाफ",
+        "दर्ज",
+        "हुई"
+      ],
+      "consensus_brief": [
+        {
+          "text": "फराह खान के खिलाफ 13 एफआईआर दर्ज हो चुकी हैं। इस बात का खुलासा उन्होंने कॉमेडियन तन्मय भट्ट और रोहन जोशी के साथ बात करते हुए किया। साथ ही फराह ने बातचीत में यह भी बताया कि उन्हें यूट्यूब वीडियो बनाना क्यों पसंद है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "फराह खान: क्यों निर्देशक के खिलाफ दर्ज हुई थीं 13 एफआईआर? पंजाब में जलाए गए थे पुतले; वर्षों बाद बताया किस्सा. फराह खान के खिलाफ 13 एफआईआर दर्ज हो चुकी हैं। इस बात का खुलासा उन्होंने कॉमेडियन तन्मय भट्ट और रोहन जोशी के स",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "फराह खान: क्यों निर्देशक के खिलाफ दर्ज हुई थीं 13 एफआईआर? पंजाब में जलाए गए थे पुतले; वर्षों बाद बताया किस्सा",
+          "canonical_url": "https://www.amarujala.com/entertainment/farah-khan-reveals-she-facing-13-fir-burnt-her-effigies-in-punjab-2027-01-02",
+          "published_at": "2027-01-01T21:35:32Z",
+          "focus_summary": "फराह खान के खिलाफ 13 एफआईआर दर्ज हो चुकी हैं। इस बात का खुलासा उन्होंने कॉमेडियन तन्मय भट्ट और रोहन जोशी के साथ बात करते हुए किया। साथ ही फराह ने बातचीत में यह भी बताया कि उन्हें यूट्यूब वीडियो बनाना क्यों पसंद है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:28.167230Z"
+    },
+    {
+      "event_id": "evt_23d18fd89c",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "साल 2026 की वो भारतीय फ़िल्में, जो बिना शोर मचाए दिलो-दिमाग पर छा गईं",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "मनोरंजन",
+        "भारतीय",
+        "फ़िल्में",
+        "बिना",
+        "शोर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एक फ़िल्म समीक्षक के मुताबिक़ कम बजट की फ़िल्मों की कामयाबी बताती है कि सिर्फ़ बड़े पैमाने पर बनी फ़िल्में ही दर्शकों को सिनेमाघरों तक नहीं खींचतीं.अगर आप चाहते हैं कि लोग आपकी फिल्में देखने आएं तो आपको लोगों, कला और भावनाओं से जुड़ना होगा.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "साल 2026 की वो भारतीय फ़िल्में, जो बिना शोर मचाए दिलो-दिमाग पर छा गईं. एक फ़िल्म समीक्षक के मुताबिक़ कम बजट की फ़िल्मों की कामयाबी बताती है कि सिर्फ़ बड़े पैमाने पर बनी फ़िल्में ही दर्शकों को सिनेमाघरों तक नहीं खींचतीं.अ",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "साल 2026 की वो भारतीय फ़िल्में, जो बिना शोर मचाए दिलो-दिमाग पर छा गईं",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cqlyyzvryz43o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T09:21:10Z",
+          "focus_summary": "एक फ़िल्म समीक्षक के मुताबिक़ कम बजट की फ़िल्मों की कामयाबी बताती है कि सिर्फ़ बड़े पैमाने पर बनी फ़िल्में ही दर्शकों को सिनेमाघरों तक नहीं खींचतीं.अगर आप चाहते हैं कि लोग आपकी फिल्में देखने आएं तो आपको लोगों, कला और भावनाओं से जुड़ना होगा.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:28.067821Z"
+    },
+    {
+      "event_id": "evt_6d0883cb9c",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "यूपी: चुनाव की आहट के बीच बढ़ी दलों में सेंधमारी, आचार संहिता के बाद साफ होगी सीटों की तस्वीर",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नीति और चुनाव",
+        "यूपी",
+        "चुनाव",
+        "आहट",
+        "बीच",
+        "बढ़ी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "Elections in UP: यूपी में इंडिया गठबंधन और राजग के सहयोगियों के बीच सीटों का बंटवारा आचार संहिता लागू होने के बाद ही साफ हो पाएगा।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "यूपी: चुनाव की आहट के बीच बढ़ी दलों में सेंधमारी, आचार संहिता के बाद साफ होगी सीटों की तस्वीर. Elections in UP: यूपी में इंडिया गठबंधन और राजग के सहयोगियों के बीच सीटों का बंटवारा आचार संहिता लागू होने के बाद ही साफ हो प",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "यूपी: चुनाव की आहट के बीच बढ़ी दलों में सेंधमारी, आचार संहिता के बाद साफ होगी सीटों की तस्वीर",
+          "canonical_url": "https://www.amarujala.com/lucknow/up-the-picture-regarding-seat-allocations-will-become-clear-once-the-model-code-of-conduct-is-in-place-will-t-2027-01-02",
+          "published_at": "2027-01-02T03:51:27Z",
+          "focus_summary": "Elections in UP: यूपी में इंडिया गठबंधन और राजग के सहयोगियों के बीच सीटों का बंटवारा आचार संहिता लागू होने के बाद ही साफ हो पाएगा।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:27.947737Z"
+    },
+    {
+      "event_id": "evt_0adb244a68",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "कोहली की सुरक्षा में चूक: महिला प्रशंसक ने तोड़ा सुरक्षा घेरा, पुलिसकर्मी को काटने का आरोप; पति हिरासत में",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सुरक्षा",
+        "कोहली",
+        "चूक",
+        "महिला",
+        "प्रशंसक",
+        "तोड़ा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "विराट कोहली के लिए कोलकाता में फैंस का जबरदस्त क्रेज देखने को मिला। जिम्बाब्वे के खिलाफ पहले वनडे मैच के लिए कोलकाता पहुंचे कोहली की सुरक्षा में चूक हुई।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "कोहली की सुरक्षा में चूक: महिला प्रशंसक ने तोड़ा सुरक्षा घेरा, पुलिसकर्मी को काटने का आरोप; पति हिरासत में. विराट कोहली के लिए कोलकाता में फैंस का जबरदस्त क्रेज देखने को मिला। जिम्बाब्वे के खिलाफ पहले वनडे मैच के लिए कोल",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "कोहली की सुरक्षा में चूक: महिला प्रशंसक ने तोड़ा सुरक्षा घेरा, पुलिसकर्मी को काटने का आरोप; पति हिरासत में",
+          "canonical_url": "https://www.amarujala.com/cricket/cricket-news/ind-vs-zim-man-detained-after-wife-allegedly-bites-scratches-police-officers-in-attempt-to-meet-virat-kohli-2027-01-02",
+          "published_at": "2027-01-02T05:16:39Z",
+          "focus_summary": "विराट कोहली के लिए कोलकाता में फैंस का जबरदस्त क्रेज देखने को मिला। जिम्बाब्वे के खिलाफ पहले वनडे मैच के लिए कोलकाता पहुंचे कोहली की सुरक्षा में चूक हुई।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:27.831675Z"
+    },
+    {
+      "event_id": "evt_c7b4fc825f",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "महाराष्ट्र: राकांपा-एसपी से अलग होकर नई पार्टी के गठन पर क्या बोले रोहित पवार, क्यों किया कांग्रेस का जिक्र?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "महाराष्ट्र",
+        "राकांपा",
+        "एसपी",
+        "अलग",
+        "होकर",
+        "पार्टी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "महाराष्ट्र: राकांपा-एसपी से अलग होकर नई पार्टी के गठन पर क्या बोले रोहित पवार, क्यों किया कांग्रेस का जिक्र? Maharashtra: Rohit Pawar Rules Out New Party, Rejects Third Front; Vows to Fight BJP, Backs Congress Ideology",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "महाराष्ट्र: राकांपा-एसपी से अलग होकर नई पार्टी के गठन पर क्या बोले रोहित पवार, क्यों किया कांग्रेस का जिक्र?. महाराष्ट्र: राकांपा-एसपी से अलग होकर नई पार्टी के गठन पर क्या बोले रोहित पवार, क्यों किया कांग्रेस का जिक्र? M",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "महाराष्ट्र: राकांपा-एसपी से अलग होकर नई पार्टी के गठन पर क्या बोले रोहित पवार, क्यों किया कांग्रेस का जिक्र?",
+          "canonical_url": "https://www.amarujala.com/india-news/maharashtra-rohit-pawar-rules-out-new-party-rejects-third-front-vows-to-fight-bjp-backs-congress-ideology-2027-01-02",
+          "published_at": "2027-01-02T07:09:13Z",
+          "focus_summary": "महाराष्ट्र: राकांपा-एसपी से अलग होकर नई पार्टी के गठन पर क्या बोले रोहित पवार, क्यों किया कांग्रेस का जिक्र? Maharashtra: Rohit Pawar Rules Out New Party, Rejects Third Front; Vows to Fight BJP, Backs Congress Ideology",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:27.729501Z"
+    },
+    {
+      "event_id": "evt_b9c4737409",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "बिहार: पटना में पुलिस टीम पर हमला, डायल 112 के जवानों को दौड़ा-दौड़ाकर पीटा; महिला सिपाही का सिर फटा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बिहार",
+        "पटना",
+        "पुलिस",
+        "टीम",
+        "हमला",
+        "डायल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पटना के करोड़ीचक गांव में पारिवारिक विवाद सुलझाने पहुंची डायल 112 की पुलिस टीम पर लोगों ने हमला कर दिया। पथराव में महिला आरक्षी काजल कुमारी का सिर फट गया। एम्स में उन्हें चार टांके लगाए गए।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "बिहार: पटना में पुलिस टीम पर हमला, डायल 112 के जवानों को दौड़ा-दौड़ाकर पीटा; महिला सिपाही का सिर फटा. पटना के करोड़ीचक गांव में पारिवारिक विवाद सुलझाने पहुंची डायल 112 की पुलिस टीम पर लोगों ने हमला कर दिया। पथराव में महि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "बिहार: पटना में पुलिस टीम पर हमला, डायल 112 के जवानों को दौड़ा-दौड़ाकर पीटा; महिला सिपाही का सिर फटा",
+          "canonical_url": "https://www.amarujala.com/bihar/patna/bihar-police-team-attacked-in-patna-dial-112-personnel-chased-and-beaten-2027-01-02",
+          "published_at": "2027-01-01T20:48:20Z",
+          "focus_summary": "पटना के करोड़ीचक गांव में पारिवारिक विवाद सुलझाने पहुंची डायल 112 की पुलिस टीम पर लोगों ने हमला कर दिया। पथराव में महिला आरक्षी काजल कुमारी का सिर फट गया। एम्स में उन्हें चार टांके लगाए गए।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:27.620722Z"
+    },
+    {
+      "event_id": "evt_9428bca448",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "उदयभान",
+        "करवरिया",
+        "बीजेपी",
+        "नेता",
+        "जिसे"
+      ],
+      "consensus_brief": [
+        {
+          "text": "यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको लेकर कांग्रेस नेता राहुल गांधी, सपा प्रमुख अखिलेश यादव और आज़ाद समाज पार्टी (कांशीराम) के प्रमुख चंद्रशेखर ने बीजेपी पर निशाना साधा.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद. यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको ल",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद",
+          "canonical_url": "https://www.bbc.com/hindi/articles/ckddd6gv88qzo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T12:14:54Z",
+          "focus_summary": "यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको लेकर कांग्रेस नेता राहुल गांधी, सपा प्रमुख अखिलेश यादव और आज़ाद समाज पार्टी (कांशीराम) के प्रमुख चंद्रशेखर ने बीजेपी पर निशाना साधा.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:27.527263Z"
+    },
+    {
+      "event_id": "evt_97f6a93a61",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "अखिलेश ने बीजेपी और चुनाव आयोग के बीच 'कनेक्शन' का आरोप लगाया, जानिए पूरा मामला",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नीति और चुनाव",
+        "अखिलेश",
+        "बीजेपी",
+        "चुनाव",
+        "आयोग",
+        "बीच"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अखिलेश यादव वैसे तो लगातार एसआईआर और वोटर लिस्ट में गड़बड़ी को लेकर चुनाव आयोग पर हमलावर हैं. लेकिन ये मामला थोड़ा अलग है. उन्होंने आइब्रॉड-7 और वर्मिलियन कम्युनिकेशन नाम की दो कंपनियों, बीजेपी और चुनाव आयोग के बीच सांठगांठ का आरोप लगाया है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "अखिलेश ने बीजेपी और चुनाव आयोग के बीच 'कनेक्शन' का आरोप लगाया, जानिए पूरा मामला. अखिलेश यादव वैसे तो लगातार एसआईआर और वोटर लिस्ट में गड़बड़ी को लेकर चुनाव आयोग पर हमलावर हैं. लेकिन ये मामला थोड़ा अलग है. उन्होंने आइब्रॉड",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अखिलेश ने बीजेपी और चुनाव आयोग के बीच 'कनेक्शन' का आरोप लगाया, जानिए पूरा मामला",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cj3vvwxvz5k7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-29T10:30:37Z",
+          "focus_summary": "अखिलेश यादव वैसे तो लगातार एसआईआर और वोटर लिस्ट में गड़बड़ी को लेकर चुनाव आयोग पर हमलावर हैं. लेकिन ये मामला थोड़ा अलग है. उन्होंने आइब्रॉड-7 और वर्मिलियन कम्युनिकेशन नाम की दो कंपनियों, बीजेपी और चुनाव आयोग के बीच सांठगांठ का आरोप लगाया है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:27.408878Z"
+    },
+    {
+      "event_id": "evt_e45a97456a",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ईरान",
+        "हमले",
+        "ख़िलाफ़",
+        "ट्रंप",
+        "महाभियोग",
+        "तैयारी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे मुझे महाभियोग के ज़रिए पद से हटाने का कोई न कोई बहाना ढूंढ लेंगे.\"",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल. ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cwy8lzg30mm9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T03:26:58Z",
+          "focus_summary": "ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे मुझे महाभियोग के ज़रिए पद से हटाने का कोई न कोई बहाना ढूंढ लेंगे.\"",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:27.284331Z"
+    },
+    {
+      "event_id": "evt_091a77be5d",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "क्या है मदर ऑफ ऑल बॉम्ब?: 10 साल बाद ईरान बना निशाना, लॉन्च में लगते हैं खास जहाज, कितनी तबाही मचाने में सक्षम",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ईरान",
+        "मदर",
+        "बॉम्ब",
+        "बना",
+        "निशाना",
+        "लॉन्च"
+      ],
+      "consensus_brief": [
+        {
+          "text": "21 हजार पाउंड वजनी जीबीयू-43 बम से दहला ईरानी ठिकाना; ट्रंप बोले- आधुनिक सैन्य युग में शायद ही कभी देखा गया ऐसा हमला।",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "क्या है मदर ऑफ ऑल बॉम्ब?: 10 साल बाद ईरान बना निशाना, लॉन्च में लगते हैं खास जहाज, कितनी तबाही मचाने में सक्षम. 21 हजार पाउंड वजनी जीबीयू-43 बम से दहला ईरानी ठिकाना; ट्रंप बोले- आधुनिक सैन्य युग में शायद ही कभी देखा गया",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "क्या है मदर ऑफ ऑल बॉम्ब?: 10 साल बाद ईरान बना निशाना, लॉन्च में लगते हैं खास जहाज, कितनी तबाही मचाने में सक्षम",
+          "canonical_url": "https://www.amarujala.com/world/what-is-mother-of-all-bombs-know-how-powerful-it-is-us-attacks-iran-with-west-asia-conflict-explainer-2027-01-02",
+          "published_at": "2027-01-01T19:35:36Z",
+          "focus_summary": "21 हजार पाउंड वजनी जीबीयू-43 बम से दहला ईरानी ठिकाना; ट्रंप बोले- आधुनिक सैन्य युग में शायद ही कभी देखा गया ऐसा हमला।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:27.168959Z"
+    },
+    {
+      "event_id": "evt_8fb783239e",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "कौन हैं मोजतबा खामेनेई: कब से दुनिया के सामने नहीं आए ईरानी सुप्रीम लीडर, अभी कहां हुआ निशाना बनाने का दावा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ईरान",
+        "कौन",
+        "मोजतबा",
+        "खामेनेई",
+        "दुनिया",
+        "सामने"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कौन हैं मोजतबा खामेनेई: कब से दुनिया के सामने नहीं आए ईरानी सुप्रीम लीडर, अभी कहां हुआ निशाना बनाने का दावा?",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "कौन हैं मोजतबा खामेनेई: कब से दुनिया के सामने नहीं आए ईरानी सुप्रीम लीडर, अभी कहां हुआ निशाना बनाने का दावा?. कौन हैं मोजतबा खामेनेई: कब से दुनिया के सामने नहीं आए ईरानी सुप्रीम लीडर, अभी कहां हुआ निशाना बनाने का दावा?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "कौन हैं मोजतबा खामेनेई: कब से दुनिया के सामने नहीं आए ईरानी सुप्रीम लीडर, अभी कहां हुआ निशाना बनाने का दावा?",
+          "canonical_url": "https://www.amarujala.com/world/who-is-mojtaba-khamenei-when-was-he-last-seen-where-was-he-targeted-2027-01-02",
+          "published_at": "2027-01-01T21:05:57Z",
+          "focus_summary": "कौन हैं मोजतबा खामेनेई: कब से दुनिया के सामने नहीं आए ईरानी सुप्रीम लीडर, अभी कहां हुआ निशाना बनाने का दावा?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:27.048185Z"
+    },
+    {
+      "event_id": "evt_44bcb22733",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "पश्चिम एशिया तनाव: ईरान में कहां-कहां हुए हमले? ट्रंप ने साझा किया 159 जगहों वाला नक्शा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ईरान",
+        "पश्चिम",
+        "एशिया",
+        "तनाव",
+        "हुए",
+        "हमले"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पश्चिम एशिया तनाव: ईरान में कहां-कहां हुए हमले? ट्रंप ने साझा किया 159 जगहों वाला नक्शा",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "पश्चिम एशिया तनाव: ईरान में कहां-कहां हुए हमले? ट्रंप ने साझा किया 159 जगहों वाला नक्शा. पश्चिम एशिया तनाव: ईरान में कहां-कहां हुए हमले? ट्रंप ने साझा किया 159 जगहों वाला नक्शा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "पश्चिम एशिया तनाव: ईरान में कहां-कहां हुए हमले? ट्रंप ने साझा किया 159 जगहों वाला नक्शा",
+          "canonical_url": "https://www.amarujala.com/world/west-asia-tension-where-were-the-attacks-in-iran-trump-shares-a-map-showing-159-locations-2027-01-02",
+          "published_at": "2027-01-01T21:12:18Z",
+          "focus_summary": "पश्चिम एशिया तनाव: ईरान में कहां-कहां हुए हमले? ट्रंप ने साझा किया 159 जगहों वाला नक्शा",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:26.925603Z"
+    },
+    {
+      "event_id": "evt_e9801c6b0c",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका ने ईरानी द्वीप पर 'मदर ऑफ़ ऑल बॉम्ब्स' गिराने की पुष्टि की, कितना ख़तरनाक है ये बम?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "ईरान",
+        "भू-राजनीति",
+        "ईरानी",
+        "द्वीप",
+        "मदर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिकी सेंट्रल कमांड (सेंटकॉम) ने पुष्टि की है कि उसने दो जनवरी को ईरान पर 'मदर ऑफ़ ऑल बॉम्ब्स' का इस्तेमाल किया है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "अमेरिका ने ईरानी द्वीप पर 'मदर ऑफ़ ऑल बॉम्ब्स' गिराने की पुष्टि की, कितना ख़तरनाक है ये बम?. अमेरिकी सेंट्रल कमांड (सेंटकॉम) ने पुष्टि की है कि उसने दो जनवरी को ईरान पर 'मदर ऑफ़ ऑल बॉम्ब्स' का इस्तेमाल किया है.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अमेरिका ने ईरानी द्वीप पर 'मदर ऑफ़ ऑल बॉम्ब्स' गिराने की पुष्टि की, कितना ख़तरनाक है ये बम?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c670p8j1pne0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T04:38:33Z",
+          "focus_summary": "अमेरिकी सेंट्रल कमांड (सेंटकॉम) ने पुष्टि की है कि उसने दो जनवरी को ईरान पर 'मदर ऑफ़ ऑल बॉम्ब्स' का इस्तेमाल किया है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:26.816071Z"
+    },
+    {
+      "event_id": "evt_68d0f884da",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "बांग्लादेश में सत्ता का नया समीकरण, भारत के लिए कितनी बड़ी रणनीतिक चुनौती?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "बांग्लादेश",
+        "भू-राजनीति",
+        "सत्ता",
+        "नया",
+        "समीकरण"
+      ],
+      "consensus_brief": [
+        {
+          "text": "करीब 15 साल तक बांग्लादेश की सत्ता में रहीं शेख़ हसीना की वतन वापसी का रास्ता मुश्किल है. 2024 में सत्ता से बेदखल होने के बाद से वो भारत में हैं और बांग्लादेश सरकार उनके प्रत्यर्पण की मांग कर रही है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "बांग्लादेश में सत्ता का नया समीकरण, भारत के लिए कितनी बड़ी रणनीतिक चुनौती?. करीब 15 साल तक बांग्लादेश की सत्ता में रहीं शेख़ हसीना की वतन वापसी का रास्ता मुश्किल है. 2024 में सत्ता से बेदखल होने के बाद से वो भारत में हैं",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "बांग्लादेश में सत्ता का नया समीकरण, भारत के लिए कितनी बड़ी रणनीतिक चुनौती?",
+          "canonical_url": "https://www.bbc.com/hindi/watch/cm8661y1xq94o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T08:00:50Z",
+          "focus_summary": "करीब 15 साल तक बांग्लादेश की सत्ता में रहीं शेख़ हसीना की वतन वापसी का रास्ता मुश्किल है. 2024 में सत्ता से बेदखल होने के बाद से वो भारत में हैं और बांग्लादेश सरकार उनके प्रत्यर्पण की मांग कर रही है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:26.699695Z"
+    },
+    {
+      "event_id": "evt_f45f24ccdd",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका और इसराइल के हमलों में ईरान में 22 लोगों की मौत, 95 से ज़्यादा घायल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "इसराइल",
+        "ईरान",
+        "भू-राजनीति",
+        "हमलों",
+        "लोगों"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ईरानी अधिकारियों के मुताबिक़, अमेरिका और इसराइल के ताज़ा हमलों में फ़ार्स प्रांत, मशहद और ख़ुर्रमशहर में कम से कम 22 लोगों की मौत हुई है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "अमेरिका और इसराइल के हमलों में ईरान में 22 लोगों की मौत, 95 से ज़्यादा घायल. ईरानी अधिकारियों के मुताबिक़, अमेरिका और इसराइल के ताज़ा हमलों में फ़ार्स प्रांत, मशहद और ख़ुर्रमशहर में कम से कम 22 लोगों की मौत हुई है.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अमेरिका और इसराइल के हमलों में ईरान में 22 लोगों की मौत, 95 से ज़्यादा घायल",
+          "canonical_url": "https://www.bbc.co.uk/hindi/live/cm200xv7qg72t?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T09:46:22.218928Z",
+          "focus_summary": "ईरानी अधिकारियों के मुताबिक़, अमेरिका और इसराइल के ताज़ा हमलों में फ़ार्स प्रांत, मशहद और ख़ुर्रमशहर में कम से कम 22 लोगों की मौत हुई है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:26.573928Z"
+    },
+    {
+      "event_id": "evt_4c426c4bfe",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "ईरान पर हमलों के लिए अमेरिका और इसराइल ने यही समय क्यों चुना?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "इसराइल",
+        "ईरान",
+        "भू-राजनीति",
+        "बारे",
+        "पता"
+      ],
+      "consensus_brief": [
+        {
+          "text": "डेमोक्रेटिक पार्टी के अमेरिकी कांग्रेस का नियंत्रण संभालने से महज दो दिन पहले राष्ट्रपति ने क्यूबा और ईरान में बड़े सैन्य अभियान शुरू किए हैं. ट्रंप ने दावा किया है कि इन हमलों में ईरान के शीर्ष लीडर मोजतबा ख़ामेनेई को निशाना बनाया गया.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "ईरान पर हमलों के लिए अमेरिका और इसराइल ने यही समय क्यों चुना?. डेमोक्रेटिक पार्टी के अमेरिकी कांग्रेस का नियंत्रण संभालने से महज दो दिन पहले राष्ट्रपति ने क्यूबा और ईरान में बड़े सैन्य अभियान शुरू किए हैं. ट्रंप ने दावा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "ईरान पर हमलों के लिए अमेरिका और इसराइल ने यही समय क्यों चुना?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmkggrnr49d7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T06:47:46Z",
+          "focus_summary": "डेमोक्रेटिक पार्टी के अमेरिकी कांग्रेस का नियंत्रण संभालने से महज दो दिन पहले राष्ट्रपति ने क्यूबा और ईरान में बड़े सैन्य अभियान शुरू किए हैं. ट्रंप ने दावा किया है कि इन हमलों में ईरान के शीर्ष लीडर मोजतबा ख़ामेनेई को निशाना बनाया गया.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:26.456125Z"
+    },
+    {
+      "event_id": "evt_0f5f716fd4",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "राहुल गांधी की 'ग़द्दार' टिप्पणी और सीट शेयरिंग पर विवाद से इंडिया गठबंधन में दरार पड़ गई है?",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "राहुल",
+        "गांधी",
+        "सीट",
+        "गठबंधन",
+        "दरार",
+        "ग़द्दार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एक तरफ़ कांग्रेस नेता राहुल गांधी हैं के 'गद्दार' जैसी टिप्पणियां कर रहे हैं. दूसरी ओर समाजवादी पार्टी नेता अखिलेश यादव ने गुजरात में संकेतों में 'सबको साथ लेकर चलने' की नसीहत दी है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "राहुल गांधी की 'ग़द्दार' टिप्पणी और सीट शेयरिंग पर विवाद से इंडिया गठबंधन में दरार पड़ गई है?. एक तरफ़ कांग्रेस नेता राहुल गांधी हैं के 'गद्दार' जैसी टिप्पणियां कर रहे हैं. दूसरी ओर समाजवादी पार्टी नेता अखिलेश यादव ने गु",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "उत्तर प्रदेश में सपा और कांग्रेस के बीच गठबंधन का पेच फंसा है। कांग्रेस की यूपी स्क्रीनिंग कमेटी की बैठक आज होगी। इसमें सपा के 44 सीटों के ऑफर, उम्मीदवारों के नाम और गठबंधन या अकेले लड़ने पर फैसला होगा।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "यूपी: सपा-कांग्रेस गठबंधन फंसा, विदेश दौरे पर गए राहुल गांधी; अब कैसे होगा सीट बंटवारा; विपक्ष में आएगी दरार!. उत्तर प्रदेश में सपा और कांग्रेस के बीच गठबंधन का पेच फंसा है। कांग्रेस की यूपी स्क्रीनिंग कमेटी की बैठक आज ह",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "राहुल गांधी की 'ग़द्दार' टिप्पणी और सीट शेयरिंग पर विवाद से इंडिया गठबंधन में दरार पड़ गई है?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cqx22wnng4ryo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T04:25:40Z",
+          "focus_summary": "एक तरफ़ कांग्रेस नेता राहुल गांधी हैं के 'गद्दार' जैसी टिप्पणियां कर रहे हैं. दूसरी ओर समाजवादी पार्टी नेता अखिलेश यादव ने गुजरात में संकेतों में 'सबको साथ लेकर चलने' की नसीहत दी है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "यूपी: सपा-कांग्रेस गठबंधन फंसा, विदेश दौरे पर गए राहुल गांधी; अब कैसे होगा सीट बंटवारा; विपक्ष में आएगी दरार!",
+          "canonical_url": "https://www.amarujala.com/uttar-pradesh/up-politics-sp-congress-alliance-in-trouble-as-rahul-gandhi-leaves-for-kazakhstan-seat-sharing-uncertain-2027-01-02",
+          "published_at": "2027-01-02T03:03:25Z",
+          "focus_summary": "उत्तर प्रदेश में सपा और कांग्रेस के बीच गठबंधन का पेच फंसा है। कांग्रेस की यूपी स्क्रीनिंग कमेटी की बैठक आज होगी। इसमें सपा के 44 सीटों के ऑफर, उम्मीदवारों के नाम और गठबंधन या अकेले लड़ने पर फैसला होगा।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:26.338860Z"
+    },
+    {
+      "event_id": "evt_8cd4d6b211",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "पश्चिम एशिया: ईरान पर हमले से भड़के पेजेशकियान, अमेरिका को बताया विश्वासघाती; यूएस-इस्राइल को क्या चेतावनी दी?",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "ईरान",
+        "भू-राजनीति",
+        "पश्चिम",
+        "एशिया",
+        "हमले"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पश्चिम एशिया: ईरान पर हमले से भड़के पेजेशकियान, अमेरिका को बताया विश्वासघाती; यूएस-इस्राइल को क्या चेतावनी दी? West Asia Crisis: Pezeshkian Calls US Treacherous, Warns of Crushing Response to US-Israel Attacks on Iran",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "पश्चिम एशिया: ईरान पर हमले से भड़के पेजेशकियान, अमेरिका को बताया विश्वासघाती; यूएस-इस्राइल को क्या चेतावनी दी?. पश्चिम एशिया: ईरान पर हमले से भड़के पेजेशकियान, अमेरिका को बताया विश्वासघाती; यूएस-इस्राइल को क्या चेतावनी द",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "पश्चिम एशिया तनाव: अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएंगे West Asia tension Iran incensed by US-Israel strikes Rezaei says We will teach enemy an unforgettable lesson",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "ईरान में इमरजेंसी जैसे हालात: स्कूलों में ऑनलाइन पढ़ाई, सरकारी दफ्तर बंद; अमेरिका को रेजाई ने दी खुली चेतावनी. पश्चिम एशिया तनाव: अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएंग",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "पश्चिम एशिया: ईरान पर हमले से भड़के पेजेशकियान, अमेरिका को बताया विश्वासघाती; यूएस-इस्राइल को क्या चेतावनी दी?",
+          "canonical_url": "https://www.amarujala.com/world/west-asia-crisis-pezeshkian-calls-us-treacherous-warns-of-crushing-response-to-us-israel-attacks-on-iran-2027-01-02",
+          "published_at": "2027-01-01T20:38:56Z",
+          "focus_summary": "पश्चिम एशिया: ईरान पर हमले से भड़के पेजेशकियान, अमेरिका को बताया विश्वासघाती; यूएस-इस्राइल को क्या चेतावनी दी? West Asia Crisis: Pezeshkian Calls US Treacherous, Warns of Crushing Response to US-Israel Attacks on Iran",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "ईरान में इमरजेंसी जैसे हालात: स्कूलों में ऑनलाइन पढ़ाई, सरकारी दफ्तर बंद; अमेरिका को रेजाई ने दी खुली चेतावनी",
+          "canonical_url": "https://www.amarujala.com/world/west-asia-tension-iran-incensed-by-us-israel-strikes-rezaei-says-we-will-teach-enemy-an-unforgettable-lesson-2027-01-02",
+          "published_at": "2027-01-02T06:19:14Z",
+          "focus_summary": "पश्चिम एशिया तनाव: अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएंगे West Asia tension Iran incensed by US-Israel strikes Rezaei says We will teach enemy an unforgettable lesson",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T09:47:26.223764Z"
+    },
     {
       "event_id": "evt_4fac6ea52c",
       "language": "hi",
@@ -1028,370 +3043,6 @@
       "updated_at": "2027-01-02T06:47:53.437761Z"
     },
     {
-      "event_id": "evt_bf7bebb8c6",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "क्लॉड यूजर्स की प्राइवेसी पर सवाल: 2 मामलों में घिरी एंथ्रोपिक ने मांगी माफी, अब बदलेगी डेटा जुटाने के तरीके",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "क्लॉड",
-        "यूजर्स",
-        "प्राइवेसी",
-        "सवाल",
-        "मामलों",
-        "घिरी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "एंथ्रोपिक ने निजता से जुड़ी अपनी गलतियों के लिए माफी मांगी है। एक हफ्ते के भीतर कंपनी ने दो मामलों का खुलासा किया। कंपनी डेटा जुटाने के तरीकों और बाहरी वेंडरों की समीक्षा करेगी। निजता के सिद्धांत सार्वजनिक करने और निवेश बढ़ाने की भी योजना है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "क्लॉड यूजर्स की प्राइवेसी पर सवाल: 2 मामलों में घिरी एंथ्रोपिक ने मांगी माफी, अब बदलेगी डेटा जुटाने के तरीके. एंथ्रोपिक ने निजता से जुड़ी अपनी गलतियों के लिए माफी मांगी है। एक हफ्ते के भीतर कंपनी ने दो मामलों का खुलासा क",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "क्लॉड यूजर्स की प्राइवेसी पर सवाल: 2 मामलों में घिरी एंथ्रोपिक ने मांगी माफी, अब बदलेगी डेटा जुटाने के तरीके",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/anthropic-apologises-after-two-privacy-incidents-2027-01-01",
-          "published_at": "2026-12-31T23:58:40Z",
-          "focus_summary": "एंथ्रोपिक ने निजता से जुड़ी अपनी गलतियों के लिए माफी मांगी है। एक हफ्ते के भीतर कंपनी ने दो मामलों का खुलासा किया। कंपनी डेटा जुटाने के तरीकों और बाहरी वेंडरों की समीक्षा करेगी। निजता के सिद्धांत सार्वजनिक करने और निवेश बढ़ाने की भी योजना है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:53.371516Z"
-    },
-    {
-      "event_id": "evt_9c9e4d234e",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "आएगा",
-        "मोबाइल",
-        "फोन",
-        "ब्रांड",
-        "चिप"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाटन होगा। चिप उद्योग से जुड़ी सामग्री और मशीनरी बनाने वाली कंपनियों ने निवेश का भरोसा दिया है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?. भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाट",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/indias-own-mobile-phone-brand-in-2027-ashwini-vaishnaw-2027-01-01",
-          "published_at": "2027-01-01T00:58:28Z",
-          "focus_summary": "भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाटन होगा। चिप उद्योग से जुड़ी सामग्री और मशीनरी बनाने वाली कंपनियों ने निवेश का भरोसा दिया है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:53.299763Z"
-    },
-    {
-      "event_id": "evt_1185e7f3c8",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "साइबर",
-        "खर्च",
-        "सुरक्षा",
-        "मजबूत",
-        "माइक्रोसॉफ्ट",
-        "लॉन्च"
-      ],
-      "consensus_brief": [
-        {
-          "text": "माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमजोरियों की पहचान और पेनेट्रेशन टेस्टिंग में इस्तेमाल किया जा सकता है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?. माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमज",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/microsoft-launches-mai-cyber-2-flash-ai-model-detect-software-vulnerabilities-up-to-lower-cost-2027-01-02",
-          "published_at": "2027-01-02T03:48:32Z",
-          "focus_summary": "माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमजोरियों की पहचान और पेनेट्रेशन टेस्टिंग में इस्तेमाल किया जा सकता है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:53.227508Z"
-    },
-    {
-      "event_id": "evt_e9506b0f12",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "महज 97 रुपये में BSNL का ट्रिपल फायदा: अनलिमिटेड कॉलिंग, डेटा व एसएमएस, कौन उठा सकता है फायदा? जान लें यह शर्त",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "फायदा",
-        "महज",
-        "रुपये",
-        "ट्रिपल",
-        "अनलिमिटेड",
-        "कॉलिंग"
-      ],
-      "consensus_brief": [
-        {
-          "text": "बीएसएनएल ने नए साल पर 97 रुपये का रिचार्ज पेश किया। इसमें 20 दिन की वैधता और अनलिमिटेड कॉलिंग मिलेगी।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "महज 97 रुपये में BSNL का ट्रिपल फायदा: अनलिमिटेड कॉलिंग, डेटा व एसएमएस, कौन उठा सकता है फायदा? जान लें यह शर्त. बीएसएनएल ने नए साल पर 97 रुपये का रिचार्ज पेश किया। इसमें 20 दिन की वैधता और अनलिमिटेड कॉलिंग मिलेगी।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "महज 97 रुपये में BSNL का ट्रिपल फायदा: अनलिमिटेड कॉलिंग, डेटा व एसएमएस, कौन उठा सकता है फायदा? जान लें यह शर्त",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/bsnl-new-year-offer-97-recharge-plan-brings-unlimited-calling-data-sms-for-20-days-2027-01-02",
-          "published_at": "2027-01-02T05:34:57Z",
-          "focus_summary": "बीएसएनएल ने नए साल पर 97 रुपये का रिचार्ज पेश किया। इसमें 20 दिन की वैधता और अनलिमिटेड कॉलिंग मिलेगी।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:53.152496Z"
-    },
-    {
-      "event_id": "evt_9c21a2bd78",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "दुबई घूमने जा रहे हैं तो करा लें ये रिचार्ज: जिओ, एयरटेल और वीआई के रोमिंग प्लान में कौन दे रहा ज्यादा फायदा?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "दुबई",
-        "घूमने",
-        "करा",
-        "लें",
-        "रिचार्ज",
-        "जिओ"
-      ],
-      "consensus_brief": [
-        {
-          "text": "जिओ का यूएई रोमिंग प्लान 898 रुपये से शुरू होता है, जिसमें 7 दिन की वैधता मिलती है। एयरटेल के प्रीपेड रोमिंग पैक की शुरुआती कीमत 698 रुपये है। पात्र एयरटेल पोस्टपेड ग्राहकों को हर 12 महीने में 5 दिन का फ्री रोमिंग बेनिफिट मिल सकता है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "दुबई घूमने जा रहे हैं तो करा लें ये रिचार्ज: जिओ, एयरटेल और वीआई के रोमिंग प्लान में कौन दे रहा ज्यादा फायदा?. जिओ का यूएई रोमिंग प्लान 898 रुपये से शुरू होता है, जिसमें 7 दिन की वैधता मिलती है। एयरटेल के प्रीपेड रोमिंग",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "दुबई घूमने जा रहे हैं तो करा लें ये रिचार्ज: जिओ, एयरटेल और वीआई के रोमिंग प्लान में कौन दे रहा ज्यादा फायदा?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/dubai-international-roaming-plans-2027-jio-vs-airtel-vs-vi-2027-01-02",
-          "published_at": "2027-01-02T06:13:37Z",
-          "focus_summary": "जिओ का यूएई रोमिंग प्लान 898 रुपये से शुरू होता है, जिसमें 7 दिन की वैधता मिलती है। एयरटेल के प्रीपेड रोमिंग पैक की शुरुआती कीमत 698 रुपये है। पात्र एयरटेल पोस्टपेड ग्राहकों को हर 12 महीने में 5 दिन का फ्री रोमिंग बेनिफिट मिल सकता है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:52.379187Z"
-    },
-    {
-      "event_id": "evt_d7f9686d99",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "गुप्त वीडियो बेचने वालों को हैकर का अनाेखा जवाब: 75 हजार क्लिप्स उड़ाकर डाल दिए टॉयलेट फुटेज, कैसे खुला राज?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "गुप्त",
-        "वीडियो",
-        "बेचने",
-        "वालों",
-        "हैकर",
-        "अनाेखा"
-      ],
-      "consensus_brief": [
-        {
-          "text": "हैक्टिविस्ट मार्था रूट ने महिलाओं के गुप्त वीडियो बेचने वाली एक कथित वेबसाइट को हैक किया। इस प्लेटफॉर्म पर महिलाओं की बिना सहमति रिकॉर्ड की गई निजी वीडियो क्लिप बेची जाती थीं।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "गुप्त वीडियो बेचने वालों को हैकर का अनाेखा जवाब: 75 हजार क्लिप्स उड़ाकर डाल दिए टॉयलेट फुटेज, कैसे खुला राज?. हैक्टिविस्ट मार्था रूट ने महिलाओं के गुप्त वीडियो बेचने वाली एक कथित वेबसाइट को हैक किया। इस प्लेटफॉर्म पर महि",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "गुप्त वीडियो बेचने वालों को हैकर का अनाेखा जवाब: 75 हजार क्लिप्स उड़ाकर डाल दिए टॉयलेट फुटेज, कैसे खुला राज?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/pink-power-ranger-hacker-takes-down-voyeur-website-replaces-75-000-videos-with-toilet-footage-2027-01-02",
-          "published_at": "2027-01-02T06:22:54Z",
-          "focus_summary": "हैक्टिविस्ट मार्था रूट ने महिलाओं के गुप्त वीडियो बेचने वाली एक कथित वेबसाइट को हैक किया। इस प्लेटफॉर्म पर महिलाओं की बिना सहमति रिकॉर्ड की गई निजी वीडियो क्लिप बेची जाती थीं।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:52.322002Z"
-    },
-    {
-      "event_id": "evt_a14704a4b3",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "chess",
-      "headline": "शतरंज: मैग्नस कार्लसन ने 10वीं बार जीता वर्ल्ड ब्लिट्ज खिताब, भारतीय खिलाड़ियों का अभियान क्यों रहा फीका?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "शतरंज",
-        "मैग्नस",
-        "कार्लसन",
-        "वीं",
-        "जीता"
-      ],
-      "consensus_brief": [
-        {
-          "text": "मैग्नस कार्लसन ने एक बार फिर शतरंज की दुनिया पर अपना दबदबा कायम किया और रिकॉर्ड 10वां विश्व ब्लिट्ज खिताब जीत लिया। दूसरी ओर, भारतीय दिग्गज नॉकआउट की दौड़ से बाहर रहे। महिला वर्ग में चीन की झू जिनेर ने नया इतिहास रचा।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "शतरंज: मैग्नस कार्लसन ने 10वीं बार जीता वर्ल्ड ब्लिट्ज खिताब, भारतीय खिलाड़ियों का अभियान क्यों रहा फीका?. मैग्नस कार्लसन ने एक बार फिर शतरंज की दुनिया पर अपना दबदबा कायम किया और रिकॉर्ड 10वां विश्व ब्लिट्ज खिताब जीत लिय",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "शतरंज: मैग्नस कार्लसन ने 10वीं बार जीता वर्ल्ड ब्लिट्ज खिताब, भारतीय खिलाड़ियों का अभियान क्यों रहा फीका?",
-          "canonical_url": "https://www.amarujala.com/sports/magnus-carlsen-wins-record-10th-world-blitz-title-as-indian-grandmasters-miss-knockouts-2026-12-31",
-          "published_at": "2026-12-31T03:32:14Z",
-          "focus_summary": "मैग्नस कार्लसन ने एक बार फिर शतरंज की दुनिया पर अपना दबदबा कायम किया और रिकॉर्ड 10वां विश्व ब्लिट्ज खिताब जीत लिया। दूसरी ओर, भारतीय दिग्गज नॉकआउट की दौड़ से बाहर रहे। महिला वर्ग में चीन की झू जिनेर ने नया इतिहास रचा।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:52.241979Z"
-    },
-    {
       "event_id": "evt_be032c8da1",
       "language": "hi",
       "section": "sports",
@@ -1442,108 +3093,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2027-01-02T06:47:52.188448Z"
-    },
-    {
-      "event_id": "evt_3c2403808c",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "ऑस्ट्रेलियन ओपन से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे, मिश्रित टीम यूनाइटेड कप भी शामिल",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ऑस्ट्रेलियन ओपन",
-        "यूनाइटेड कप",
-        "ग्रैंडस्लैम",
-        "अभ्यास टूर्नामेंट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "साल के पहले ग्रैंडस्लैम ऑस्ट्रेलियन ओपन के शुरू होने से पहले कुल सात अभ्यास टूर्नामेंट खेले जाएंगे, जिसमें मिश्रित टीम यूनाइटेड कप भी शामिल है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "इस टूर्नामेंट से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे। इन टूर्नामेंट में मिश्रित टीम यूनाइटेड कप भी शामिल है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "ऑस्ट्रेलियन ओपन: पहले ग्रैंडस्लैम से पूर्व खेले जाएंगे सात अभ्यास टूर्नामेंट, मिश्रित टीम यूनाइटेड कप भी शामिल",
-          "canonical_url": "https://www.amarujala.com/sports/tennis/seven-warmup-tournaments-ahead-of-the-year-first-grand-slam-australian-open-know-all-details-2027-01-01",
-          "published_at": "2027-01-01T02:38:58Z",
-          "focus_summary": "ऑस्ट्रेलियन ओपन ग्रैंडस्लैम से पूर्व सात अभ्यास टूर्नामेंटों के आयोजन की जानकारी, जिसमें यूनाइटेड कप शामिल है।",
-          "unique_detail": "मिश्रित टीम यूनाइटेड कप को भी अभ्यास टूर्नामेंटों में शामिल किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:51.326747Z"
-    },
-    {
-      "event_id": "evt_4306743298",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "ब्राजील: फुटबॉलर आर्थर सेल्स का 24 साल की उम्र में निधन, ट्रेनिंग के दौरान हुए थे चोटिल; जानें कैसा रहा करियर",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ब्राजील",
-        "फुटबॉलर",
-        "आर्थर",
-        "सेल्स",
-        "उम्र",
-        "निधन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "ब्राजील के 24 वर्षीय फुटबॉलर आर्थर सेल्स का ट्रेनिंग के दौरान सिर में गंभीर चोट लगने के करीब दो सप्ताह बाद निधन हो गया। वह दक्षिण अफ्रीकी क्लब मामेलोडी सनडाउंस के लिए खेलते थे।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "ब्राजील: फुटबॉलर आर्थर सेल्स का 24 साल की उम्र में निधन, ट्रेनिंग के दौरान हुए थे चोटिल; जानें कैसा रहा करियर. ब्राजील के 24 वर्षीय फुटबॉलर आर्थर सेल्स का ट्रेनिंग के दौरान सिर में गंभीर चोट लगने के करीब दो सप्ताह बाद नि",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "ब्राजील: फुटबॉलर आर्थर सेल्स का 24 साल की उम्र में निधन, ट्रेनिंग के दौरान हुए थे चोटिल; जानें कैसा रहा करियर",
-          "canonical_url": "https://www.amarujala.com/sports/football/brazilian-soccer-player-arthur-sales-has-died-after-sustaining-a-serious-injury-in-training-2027-01-02",
-          "published_at": "2027-01-02T05:57:59Z",
-          "focus_summary": "ब्राजील के 24 वर्षीय फुटबॉलर आर्थर सेल्स का ट्रेनिंग के दौरान सिर में गंभीर चोट लगने के करीब दो सप्ताह बाद निधन हो गया। वह दक्षिण अफ्रीकी क्लब मामेलोडी सनडाउंस के लिए खेलते थे।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:50.445088Z"
     },
     {
       "event_id": "evt_baad752719",
@@ -1908,58 +3457,6 @@
       "updated_at": "2027-01-02T06:47:47.745175Z"
     },
     {
-      "event_id": "evt_7af8e91caf",
-      "language": "hi",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमेरिका",
-        "ईरान",
-        "भू-राजनीति",
-        "युद्ध और शांति",
-        "एक्सप्लेनर",
-        "महीनों"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेमाल हुआ? इस हमले के लिए दोनों देशों ने क्या तरकीब आजमाई? आइये जानते हैं...",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?. अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेम",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?",
-          "canonical_url": "https://www.amarujala.com/world/us-israel-attack-iran-mojtaba-khamenei-and-irgc-officials-leaders-targeted-b1-bombers-and-moab-used-explainer-2027-01-02",
-          "published_at": "2027-01-02T03:17:56Z",
-          "focus_summary": "अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेमाल हुआ? इस हमले के लिए दोनों देशों ने क्या तरकीब आजमाई? आइये जानते हैं...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:47.661091Z"
-    },
-    {
       "event_id": "evt_e725c3e4e4",
       "language": "hi",
       "section": "war_peace",
@@ -2269,58 +3766,6 @@
       "updated_at": "2027-01-02T06:47:44.573878Z"
     },
     {
-      "event_id": "evt_e9801c6b0c",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "अमेरिका ने ईरानी द्वीप पर 'मदर ऑफ़ ऑल बॉम्ब्स' गिराने की पुष्टि की, कितना ख़तरनाक है ये बम?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमेरिका",
-        "ईरान",
-        "भू-राजनीति",
-        "ईरानी",
-        "द्वीप",
-        "मदर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिकी सेंट्रल कमांड (सेंटकॉम) ने पुष्टि की है कि उसने दो जनवरी को ईरान पर 'मदर ऑफ़ ऑल बॉम्ब्स' का इस्तेमाल किया है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "अमेरिका ने ईरानी द्वीप पर 'मदर ऑफ़ ऑल बॉम्ब्स' गिराने की पुष्टि की, कितना ख़तरनाक है ये बम?. अमेरिकी सेंट्रल कमांड (सेंटकॉम) ने पुष्टि की है कि उसने दो जनवरी को ईरान पर 'मदर ऑफ़ ऑल बॉम्ब्स' का इस्तेमाल किया है.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "अमेरिका ने ईरानी द्वीप पर 'मदर ऑफ़ ऑल बॉम्ब्स' गिराने की पुष्टि की, कितना ख़तरनाक है ये बम?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/c670p8j1pne0o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-02T04:38:33Z",
-          "focus_summary": "अमेरिकी सेंट्रल कमांड (सेंटकॉम) ने पुष्टि की है कि उसने दो जनवरी को ईरान पर 'मदर ऑफ़ ऑल बॉम्ब्स' का इस्तेमाल किया है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:42.959444Z"
-    },
-    {
       "event_id": "evt_61d22249c2",
       "language": "hi",
       "section": "national",
@@ -2477,58 +3922,6 @@
       "updated_at": "2027-01-02T06:47:42.734929Z"
     },
     {
-      "event_id": "evt_e45a97456a",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ईरान",
-        "हमले",
-        "ख़िलाफ़",
-        "ट्रंप",
-        "महाभियोग",
-        "तैयारी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे मुझे महाभियोग के ज़रिए पद से हटाने का कोई न कोई बहाना ढूंढ लेंगे.\"",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल. ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cwy8lzg30mm9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-02T03:26:58Z",
-          "focus_summary": "ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे मुझे महाभियोग के ज़रिए पद से हटाने का कोई न कोई बहाना ढूंढ लेंगे.\"",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:38.714077Z"
-    },
-    {
       "event_id": "evt_d60126a2fa",
       "language": "hi",
       "section": "war_peace",
@@ -2683,83 +4076,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2027-01-02T06:47:35.875146Z"
-    },
-    {
-      "event_id": "evt_0f5f716fd4",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "राहुल गांधी की 'ग़द्दार' टिप्पणी और सीट शेयरिंग पर विवाद से इंडिया गठबंधन में दरार पड़ गई है?",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "राहुल",
-        "गांधी",
-        "सीट",
-        "गठबंधन",
-        "दरार",
-        "ग़द्दार"
-      ],
-      "consensus_brief": [
-        {
-          "text": "एक तरफ़ कांग्रेस नेता राहुल गांधी हैं के 'गद्दार' जैसी टिप्पणियां कर रहे हैं. दूसरी ओर समाजवादी पार्टी नेता अखिलेश यादव ने गुजरात में संकेतों में 'सबको साथ लेकर चलने' की नसीहत दी है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "राहुल गांधी की 'ग़द्दार' टिप्पणी और सीट शेयरिंग पर विवाद से इंडिया गठबंधन में दरार पड़ गई है?. एक तरफ़ कांग्रेस नेता राहुल गांधी हैं के 'गद्दार' जैसी टिप्पणियां कर रहे हैं. दूसरी ओर समाजवादी पार्टी नेता अखिलेश यादव ने गु",
-              "verified": true
-            }
-          ]
-        },
-        {
-          "text": "उत्तर प्रदेश में सपा और कांग्रेस के बीच गठबंधन का पेच फंसा है। कांग्रेस की यूपी स्क्रीनिंग कमेटी की बैठक आज होगी। इसमें सपा के 44 सीटों के ऑफर, उम्मीदवारों के नाम और गठबंधन या अकेले लड़ने पर फैसला होगा।",
-          "supporting_source_ids": [
-            "amar_ujala_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_hi",
-              "verbatim_quote": "यूपी: सपा-कांग्रेस गठबंधन फंसा, विदेश दौरे पर गए राहुल गांधी; अब कैसे होगा सीट बंटवारा; विपक्ष में आएगी दरार!. उत्तर प्रदेश में सपा और कांग्रेस के बीच गठबंधन का पेच फंसा है। कांग्रेस की यूपी स्क्रीनिंग कमेटी की बैठक आज ह",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "राहुल गांधी की 'ग़द्दार' टिप्पणी और सीट शेयरिंग पर विवाद से इंडिया गठबंधन में दरार पड़ गई है?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cqx22wnng4ryo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T04:25:40Z",
-          "focus_summary": "एक तरफ़ कांग्रेस नेता राहुल गांधी हैं के 'गद्दार' जैसी टिप्पणियां कर रहे हैं. दूसरी ओर समाजवादी पार्टी नेता अखिलेश यादव ने गुजरात में संकेतों में 'सबको साथ लेकर चलने' की नसीहत दी है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        },
-        {
-          "source_id": "amar_ujala_hi",
-          "source_name": "Amar Ujala",
-          "language": "hi",
-          "article_title": "यूपी: सपा-कांग्रेस गठबंधन फंसा, विदेश दौरे पर गए राहुल गांधी; अब कैसे होगा सीट बंटवारा; विपक्ष में आएगी दरार!",
-          "canonical_url": "https://www.amarujala.com/uttar-pradesh/up-politics-sp-congress-alliance-in-trouble-as-rahul-gandhi-leaves-for-kazakhstan-seat-sharing-uncertain-2027-01-02",
-          "published_at": "2027-01-02T03:03:25Z",
-          "focus_summary": "उत्तर प्रदेश में सपा और कांग्रेस के बीच गठबंधन का पेच फंसा है। कांग्रेस की यूपी स्क्रीनिंग कमेटी की बैठक आज होगी। इसमें सपा के 44 सीटों के ऑफर, उम्मीदवारों के नाम और गठबंधन या अकेले लड़ने पर फैसला होगा।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T06:47:35.815812Z"
     },
     {
       "event_id": "evt_061007d55d",
@@ -3224,58 +4540,6 @@
       "updated_at": "2027-01-02T05:35:56.012375Z"
     },
     {
-      "event_id": "evt_9428bca448",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "उदयभान",
-        "करवरिया",
-        "बीजेपी",
-        "नेता",
-        "जिसे"
-      ],
-      "consensus_brief": [
-        {
-          "text": "यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको लेकर कांग्रेस नेता राहुल गांधी, सपा प्रमुख अखिलेश यादव और आज़ाद समाज पार्टी (कांशीराम) के प्रमुख चंद्रशेखर ने बीजेपी पर निशाना साधा.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद. यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको ल",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "उदयभान करवरिया: वो बीजेपी नेता जिसे विधायक की हत्या के केस में हुई उम्रक़ैद, अब 'आरक्षण मुक्त भारत' के बयान पर विवाद",
-          "canonical_url": "https://www.bbc.com/hindi/articles/ckddd6gv88qzo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-26T12:14:54Z",
-          "focus_summary": "यूपी में बीजेपी के पूर्व विधायक उदयभान करवरिया का 'आरक्षण' से जुड़ा बयान सोशल मीडिया पर वायरल है. इसको लेकर कांग्रेस नेता राहुल गांधी, सपा प्रमुख अखिलेश यादव और आज़ाद समाज पार्टी (कांशीराम) के प्रमुख चंद्रशेखर ने बीजेपी पर निशाना साधा.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:35:54.749364Z"
-    },
-    {
       "event_id": "evt_c66cd2261f",
       "language": "hi",
       "section": "international",
@@ -3378,56 +4642,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2027-01-02T05:35:50.087093Z"
-    },
-    {
-      "event_id": "evt_f45f24ccdd",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "अमेरिका और इसराइल के हमलों में ईरान के शीर्ष अधिकारी अली बाग़ेरी कानी की मौत का दावा",
-      "status_flag": "BREAKING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमेरिका",
-        "इसराइल",
-        "ईरान",
-        "अली बाग़ेरी कानी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिका और इसराइल के हमलों में ईरान के शीर्ष अधिकारी अली बाग़ेरी कानी की मौत का दावा किया गया है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "अमेरिका इसराइल हमले में ईरान के एक और शीर्ष अधिकारी अली बाग़ेरी कानी की मौत का दावा.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "अमेरिका इसराइल हमले में ईरान के एक और शीर्ष अधिकारी अली बाग़ेरी कानी की मौत का दावा",
-          "canonical_url": "https://www.bbc.co.uk/hindi/live/cm200xv7qg72t?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-02T05:33:48.641219Z",
-          "focus_summary": "ईरान की सुप्रीम नेशनल सिक्योरिटी काउंसिल के सचिवालय में अंतरराष्ट्रीय मामलों के उप-निदेशक अली बाग़ेरी कानी की अमेरिका और इसराइल के हमलों में मौत की खबर।",
-          "unique_detail": "करीबी सूत्रों के हवाले से अंतरराष्ट्रीय मामलों के उप-निदेशक अली बाग़ेरी कानी की मौत का दावा किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:35:43.467379Z"
     },
     {
       "event_id": "evt_6721abe77e",
@@ -4578,58 +5792,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2027-01-02T00:47:26.591716Z"
-    },
-    {
-      "event_id": "evt_97f6a93a61",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "अखिलेश ने बीजेपी और चुनाव आयोग के बीच 'कनेक्शन' का आरोप लगाया, जानिए पूरा मामला",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "नीति और चुनाव",
-        "अखिलेश",
-        "बीजेपी",
-        "चुनाव",
-        "आयोग",
-        "बीच"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अखिलेश यादव वैसे तो लगातार एसआईआर और वोटर लिस्ट में गड़बड़ी को लेकर चुनाव आयोग पर हमलावर हैं. लेकिन ये मामला थोड़ा अलग है. उन्होंने आइब्रॉड-7 और वर्मिलियन कम्युनिकेशन नाम की दो कंपनियों, बीजेपी और चुनाव आयोग के बीच सांठगांठ का आरोप लगाया है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "अखिलेश ने बीजेपी और चुनाव आयोग के बीच 'कनेक्शन' का आरोप लगाया, जानिए पूरा मामला. अखिलेश यादव वैसे तो लगातार एसआईआर और वोटर लिस्ट में गड़बड़ी को लेकर चुनाव आयोग पर हमलावर हैं. लेकिन ये मामला थोड़ा अलग है. उन्होंने आइब्रॉड",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "अखिलेश ने बीजेपी और चुनाव आयोग के बीच 'कनेक्शन' का आरोप लगाया, जानिए पूरा मामला",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cj3vvwxvz5k7o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2026-12-29T10:30:37Z",
-          "focus_summary": "अखिलेश यादव वैसे तो लगातार एसआईआर और वोटर लिस्ट में गड़बड़ी को लेकर चुनाव आयोग पर हमलावर हैं. लेकिन ये मामला थोड़ा अलग है. उन्होंने आइब्रॉड-7 और वर्मिलियन कम्युनिकेशन नाम की दो कंपनियों, बीजेपी और चुनाव आयोग के बीच सांठगांठ का आरोप लगाया है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T00:47:25.315982Z"
     },
     {
       "event_id": "evt_aa225cdd11",
