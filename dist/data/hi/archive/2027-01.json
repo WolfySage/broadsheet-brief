@@ -1,16 +1,19 @@
 {
   "month": "2027-01",
   "language": "hi",
-  "generated_at": "2027-01-02T05:36:28.316987Z",
+  "generated_at": "2027-01-02T06:47:54.013253Z",
   "top_keywords": [
     {
       "keyword": "भारत",
-      "mention_count": 16,
+      "mention_count": 19,
       "event_ids": [
         "evt_9c9e4d234e",
+        "evt_a14704a4b3",
+        "evt_10776f1673",
         "evt_e725c3e4e4",
-        "evt_9428bca448",
         "evt_7f32ed6bc7",
+        "evt_97b76ae59b",
+        "evt_9428bca448",
         "evt_89c187cfb3",
         "evt_175a4b6cc6",
         "evt_08110621da",
@@ -27,12 +30,15 @@
     },
     {
       "keyword": "अमेरिका",
-      "mention_count": 11,
+      "mention_count": 14,
       "event_ids": [
         "evt_7af8e91caf",
         "evt_e725c3e4e4",
-        "evt_a85df1a4c7",
         "evt_51bea92b05",
+        "evt_e9801c6b0c",
+        "evt_d60126a2fa",
+        "evt_d91638b194",
+        "evt_a85df1a4c7",
         "evt_f45f24ccdd",
         "evt_ce26150a73",
         "evt_d9f5fabc79",
@@ -44,10 +50,14 @@
     },
     {
       "keyword": "भू-राजनीति",
-      "mention_count": 9,
+      "mention_count": 13,
       "event_ids": [
         "evt_7af8e91caf",
         "evt_e725c3e4e4",
+        "evt_97b76ae59b",
+        "evt_e9801c6b0c",
+        "evt_d60126a2fa",
+        "evt_d91638b194",
         "evt_ce26150a73",
         "evt_8df085ece2",
         "evt_c2aeda2392",
@@ -55,6 +65,23 @@
         "evt_1beceea2f2",
         "evt_af1ee783c7",
         "evt_aae7c4278c"
+      ]
+    },
+    {
+      "keyword": "ईरान",
+      "mention_count": 11,
+      "event_ids": [
+        "evt_7af8e91caf",
+        "evt_f91da3de21",
+        "evt_97b76ae59b",
+        "evt_e9801c6b0c",
+        "evt_e45a97456a",
+        "evt_d60126a2fa",
+        "evt_d91638b194",
+        "evt_f45f24ccdd",
+        "evt_ce26150a73",
+        "evt_ffc9614f66",
+        "evt_a832e8895d"
       ]
     },
     {
@@ -69,18 +96,6 @@
         "evt_fe7ae6e3da",
         "evt_c2aeda2392",
         "evt_0e5f5c82a5"
-      ]
-    },
-    {
-      "keyword": "ईरान",
-      "mention_count": 6,
-      "event_ids": [
-        "evt_7af8e91caf",
-        "evt_e45a97456a",
-        "evt_f45f24ccdd",
-        "evt_ce26150a73",
-        "evt_ffc9614f66",
-        "evt_a832e8895d"
       ]
     },
     {
@@ -99,12 +114,36 @@
       "keyword": "चीन",
       "mention_count": 6,
       "event_ids": [
-        "evt_998e4df43b",
         "evt_e725c3e4e4",
+        "evt_998e4df43b",
         "evt_8df085ece2",
         "evt_d3ff2bc36e",
         "evt_5cff8ac1bb",
         "evt_aae7c4278c"
+      ]
+    },
+    {
+      "keyword": "बांग्लादेश",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_e825440719",
+        "evt_df1790f709",
+        "evt_f6cd05df78",
+        "evt_0fe6b80f8f",
+        "evt_c2aeda2392",
+        "evt_af1ee783c7"
+      ]
+    },
+    {
+      "keyword": "युद्ध और शांति",
+      "mention_count": 6,
+      "event_ids": [
+        "evt_7af8e91caf",
+        "evt_e725c3e4e4",
+        "evt_d60126a2fa",
+        "evt_ce26150a73",
+        "evt_8df085ece2",
+        "evt_2a963fa466"
       ]
     },
     {
@@ -120,35 +159,45 @@
       ]
     },
     {
-      "keyword": "बांग्लादेश",
-      "mention_count": 5,
-      "event_ids": [
-        "evt_df1790f709",
-        "evt_f6cd05df78",
-        "evt_0fe6b80f8f",
-        "evt_c2aeda2392",
-        "evt_af1ee783c7"
-      ]
-    },
-    {
-      "keyword": "युद्ध और शांति",
-      "mention_count": 5,
-      "event_ids": [
-        "evt_7af8e91caf",
-        "evt_e725c3e4e4",
-        "evt_ce26150a73",
-        "evt_8df085ece2",
-        "evt_2a963fa466"
-      ]
-    },
-    {
       "keyword": "किंग",
-      "mention_count": 4,
+      "mention_count": 5,
       "event_ids": [
+        "evt_baad752719",
         "evt_fc15ca4656",
         "evt_b7a12083e4",
         "evt_1aedd38fb8",
         "evt_6834337c36"
+      ]
+    },
+    {
+      "keyword": "हिमस्खलन",
+      "mention_count": 5,
+      "event_ids": [
+        "evt_a96126e0ae",
+        "evt_c4072096fc",
+        "evt_0a55ea0527",
+        "evt_052417ee02",
+        "evt_445e160ce7"
+      ]
+    },
+    {
+      "keyword": "ऑफिस",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_baad752719",
+        "evt_b7a12083e4",
+        "evt_1aedd38fb8",
+        "evt_6834337c36"
+      ]
+    },
+    {
+      "keyword": "कश्मीर",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_a96126e0ae",
+        "evt_c4072096fc",
+        "evt_0a55ea0527",
+        "evt_052417ee02"
       ]
     },
     {
@@ -172,6 +221,16 @@
       ]
     },
     {
+      "keyword": "बॉक्स",
+      "mention_count": 4,
+      "event_ids": [
+        "evt_baad752719",
+        "evt_b7a12083e4",
+        "evt_1aedd38fb8",
+        "evt_6834337c36"
+      ]
+    },
+    {
       "keyword": "बॉलीवुड",
       "mention_count": 4,
       "event_ids": [
@@ -179,16 +238,6 @@
         "evt_026eb6c59f",
         "evt_6c7ebe9514",
         "evt_acaab14d6c"
-      ]
-    },
-    {
-      "keyword": "हिमस्खलन",
-      "mention_count": 4,
-      "event_ids": [
-        "evt_c4072096fc",
-        "evt_0a55ea0527",
-        "evt_052417ee02",
-        "evt_445e160ce7"
       ]
     },
     {
@@ -201,7 +250,7 @@
       ]
     },
     {
-      "keyword": "ऑफिस",
+      "keyword": "कमाई",
       "mention_count": 3,
       "event_ids": [
         "evt_b7a12083e4",
@@ -210,12 +259,12 @@
       ]
     },
     {
-      "keyword": "कमाई",
+      "keyword": "काम",
       "mention_count": 3,
       "event_ids": [
-        "evt_b7a12083e4",
-        "evt_1aedd38fb8",
-        "evt_6834337c36"
+        "evt_4fac6ea52c",
+        "evt_10776f1673",
+        "evt_48bd2d5527"
       ]
     },
     {
@@ -228,12 +277,30 @@
       ]
     },
     {
+      "keyword": "गुरेज़",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_c4072096fc",
+        "evt_0a55ea0527",
+        "evt_052417ee02"
+      ]
+    },
+    {
       "keyword": "दुनिया",
       "mention_count": 3,
       "event_ids": [
         "evt_ffc9614f66",
         "evt_24d34b2f7c",
         "evt_4f4b3c67b3"
+      ]
+    },
+    {
+      "keyword": "दुबई",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_9c21a2bd78",
+        "evt_97b76ae59b",
+        "evt_74a39f0625"
       ]
     },
     {
@@ -291,12 +358,12 @@
       ]
     },
     {
-      "keyword": "बॉक्स",
+      "keyword": "बोले",
       "mention_count": 3,
       "event_ids": [
-        "evt_b7a12083e4",
-        "evt_1aedd38fb8",
-        "evt_6834337c36"
+        "evt_f91da3de21",
+        "evt_af5e3e0e0d",
+        "evt_3230404c7f"
       ]
     },
     {
@@ -336,12 +403,30 @@
       ]
     },
     {
+      "keyword": "लें",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_9c21a2bd78",
+        "evt_9cedacd6ac",
+        "evt_2132516092"
+      ]
+    },
+    {
       "keyword": "लेकर",
       "mention_count": 3,
       "event_ids": [
-        "evt_998e4df43b",
         "evt_4fac6ea52c",
+        "evt_998e4df43b",
         "evt_0d0aad6ffe"
+      ]
+    },
+    {
+      "keyword": "वालों",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_d7f9686d99",
+        "evt_811b89d568",
+        "evt_499d01dffd"
       ]
     },
     {
@@ -357,9 +442,9 @@
       "keyword": "साइबर",
       "mention_count": 3,
       "event_ids": [
-        "evt_3230404c7f",
         "evt_0fe097d5b9",
-        "evt_1185e7f3c8"
+        "evt_1185e7f3c8",
+        "evt_3230404c7f"
       ]
     },
     {
@@ -372,6 +457,15 @@
       ]
     },
     {
+      "keyword": "हमलों",
+      "mention_count": 3,
+      "event_ids": [
+        "evt_0fe097d5b9",
+        "evt_d91638b194",
+        "evt_ffc9614f66"
+      ]
+    },
+    {
       "keyword": "अक्षय",
       "mention_count": 2,
       "event_ids": [
@@ -380,11 +474,27 @@
       ]
     },
     {
+      "keyword": "अभिनेता",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_aa8065f138",
+        "evt_594d9cfac4"
+      ]
+    },
+    {
       "keyword": "अमर उजाला",
       "mention_count": 2,
       "event_ids": [
         "evt_9b39b90013",
         "evt_c2cd580ff6"
+      ]
+    },
+    {
+      "keyword": "अवामी",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_e825440719",
+        "evt_df1790f709"
       ]
     },
     {
@@ -404,6 +514,30 @@
       ]
     },
     {
+      "keyword": "इसराइल",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_d91638b194",
+        "evt_f45f24ccdd"
+      ]
+    },
+    {
+      "keyword": "ईरानी",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_97b76ae59b",
+        "evt_e9801c6b0c"
+      ]
+    },
+    {
+      "keyword": "उम्र",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_4306743298",
+        "evt_08762dc7d0"
+      ]
+    },
+    {
       "keyword": "एंथ्रोपिक",
       "mention_count": 2,
       "event_ids": [
@@ -417,6 +551,14 @@
       "event_ids": [
         "evt_998e4df43b",
         "evt_236b3ff757"
+      ]
+    },
+    {
+      "keyword": "एशिया",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_d60126a2fa",
+        "evt_ce26150a73"
       ]
     },
     {
@@ -452,19 +594,19 @@
       ]
     },
     {
-      "keyword": "कश्मीर",
+      "keyword": "काजी",
       "mention_count": 2,
       "event_ids": [
-        "evt_0a55ea0527",
-        "evt_052417ee02"
+        "evt_a96126e0ae",
+        "evt_ff9dfc912a"
       ]
     },
     {
-      "keyword": "काम",
+      "keyword": "कार्लसन",
       "mention_count": 2,
       "event_ids": [
-        "evt_48bd2d5527",
-        "evt_4fac6ea52c"
+        "evt_a14704a4b3",
+        "evt_898dcae210"
       ]
     },
     {
@@ -524,6 +666,22 @@
       ]
     },
     {
+      "keyword": "खेल",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_be032c8da1",
+        "evt_061007d55d"
+      ]
+    },
+    {
+      "keyword": "गांव",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_c4072096fc",
+        "evt_026eb6c59f"
+      ]
+    },
+    {
       "keyword": "गाजा",
       "mention_count": 2,
       "event_ids": [
@@ -540,19 +698,19 @@
       ]
     },
     {
-      "keyword": "गुरेज़",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_0a55ea0527",
-        "evt_052417ee02"
-      ]
-    },
-    {
       "keyword": "चाहता",
       "mention_count": 2,
       "event_ids": [
         "evt_89c187cfb3",
         "evt_f6cd05df78"
+      ]
+    },
+    {
+      "keyword": "जम्मू",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_a96126e0ae",
+        "evt_052417ee02"
       ]
     },
     {
@@ -583,8 +741,8 @@
       "keyword": "ट्रंप",
       "mention_count": 2,
       "event_ids": [
-        "evt_e45a97456a",
-        "evt_7f32ed6bc7"
+        "evt_7f32ed6bc7",
+        "evt_e45a97456a"
       ]
     },
     {
@@ -628,6 +786,22 @@
       ]
     },
     {
+      "keyword": "तौकीर",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_a96126e0ae",
+        "evt_ff9dfc912a"
+      ]
+    },
+    {
+      "keyword": "देशों",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_d91638b194",
+        "evt_fc1e4c9b4a"
+      ]
+    },
+    {
       "keyword": "धुरंधर",
       "mention_count": 2,
       "event_ids": [
@@ -649,6 +823,22 @@
       "event_ids": [
         "evt_97f6a93a61",
         "evt_8660be37c7"
+      ]
+    },
+    {
+      "keyword": "नीतू कपूर",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_312ded1661",
+        "evt_3457b8c6a1"
+      ]
+    },
+    {
+      "keyword": "नेशनल",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_be032c8da1",
+        "evt_5e7af8367e"
       ]
     },
     {
@@ -676,11 +866,27 @@
       ]
     },
     {
+      "keyword": "पश्चिम",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_d60126a2fa",
+        "evt_ce26150a73"
+      ]
+    },
+    {
       "keyword": "पासवर्ड",
       "mention_count": 2,
       "event_ids": [
         "evt_fc1e4c9b4a",
         "evt_51e625cb4d"
+      ]
+    },
+    {
+      "keyword": "पीएम",
+      "mention_count": 2,
+      "event_ids": [
+        "evt_af5e3e0e0d",
+        "evt_aae7c4278c"
       ]
     },
     {
@@ -708,216 +914,458 @@
       ]
     },
     {
-      "keyword": "बधाई",
+      "keyword": "बदला",
       "mention_count": 2,
       "event_ids": [
-        "evt_268bfe418d",
-        "evt_8417a48142"
-      ]
-    },
-    {
-      "keyword": "बीजेपी",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_9428bca448",
-        "evt_97f6a93a61"
-      ]
-    },
-    {
-      "keyword": "बैंक",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_51e625cb4d",
-        "evt_67350fe720"
-      ]
-    },
-    {
-      "keyword": "बैंकिंग",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_ff39c2270d",
-        "evt_67350fe720"
-      ]
-    },
-    {
-      "keyword": "बॉक्स ऑफिस",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_fc15ca4656",
-        "evt_2705bc4742"
-      ]
-    },
-    {
-      "keyword": "ब्रिटेन",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_c66cd2261f",
-        "evt_1beceea2f2"
-      ]
-    },
-    {
-      "keyword": "महंगे",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_376ff002e2",
-        "evt_0253997ccd"
-      ]
-    },
-    {
-      "keyword": "महाकाल",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_594d9cfac4",
-        "evt_4f4ba0f1a2"
-      ]
-    },
-    {
-      "keyword": "महाभियोग",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_75ca4a3af4",
-        "evt_e45a97456a"
-      ]
-    },
-    {
-      "keyword": "महीनों",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_7af8e91caf",
-        "evt_239f54d4f6"
-      ]
-    },
-    {
-      "keyword": "राष्ट्रपति",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_c2aeda2392",
-        "evt_811b89d568"
-      ]
-    },
-    {
-      "keyword": "राहुल गांधी",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_351e236bdb",
-        "evt_bf28492a58"
-      ]
-    },
-    {
-      "keyword": "रोहित शर्मा",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_2b0835c9be",
-        "evt_f7b5fd1dd3"
-      ]
-    },
-    {
-      "keyword": "लें",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_9cedacd6ac",
-        "evt_2132516092"
-      ]
-    },
-    {
-      "keyword": "लोगों",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_0a55ea0527",
-        "evt_052417ee02"
-      ]
-    },
-    {
-      "keyword": "वंतूर",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_49b61829e7",
-        "evt_e4ff1787b9"
-      ]
-    },
-    {
-      "keyword": "वालों",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_811b89d568",
-        "evt_499d01dffd"
-      ]
-    },
-    {
-      "keyword": "विवाद",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_74a39f0625",
-        "evt_d0603dd4c7"
-      ]
-    },
-    {
-      "keyword": "शर्मा",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_268bfe418d",
-        "evt_8660be37c7"
-      ]
-    },
-    {
-      "keyword": "शाहरुख खान",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_fc15ca4656",
-        "evt_2705bc4742"
-      ]
-    },
-    {
-      "keyword": "शी जिनपिंग",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_9c3b43cc78",
-        "evt_d3ff2bc36e"
-      ]
-    },
-    {
-      "keyword": "सलमान खान",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_6c7ebe9514",
-        "evt_acaab14d6c"
-      ]
-    },
-    {
-      "keyword": "साझा",
-      "mention_count": 2,
-      "event_ids": [
-        "evt_daab503678",
-        "evt_b7a320525a"
+        "evt_f91da3de21",
+        "evt_ff39c2270d"
       ]
     }
   ],
   "archived_stories": [
     {
+      "event_id": "evt_4fac6ea52c",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "फुटबॉल खेलने से लेकर घर के काम तक: एलन मस्क के ऑप्टिमस जेन 3 ने किया कमाल, क्या है टेस्ला के रोबोट की खासियत?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "फुटबॉल",
+        "खेलने",
+        "लेकर",
+        "काम",
+        "एलन",
+        "मस्क"
+      ],
+      "consensus_brief": [
+        {
+          "text": "टेस्ला ने अपने ऑप्टिमस जेन 3 ह्यूमनॉइड रोबोट का नया वीडियो जारी कर उसकी क्षमताएं दिखाई। रोबोट फुटबॉल खेलने के साथ सोफा उठाने और किराने का सामान संभालने जैसे काम करते नजर आया।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "फुटबॉल खेलने से लेकर घर के काम तक: एलन मस्क के ऑप्टिमस जेन 3 ने किया कमाल, क्या है टेस्ला के रोबोट की खासियत?. टेस्ला ने अपने ऑप्टिमस जेन 3 ह्यूमनॉइड रोबोट का नया वीडियो जारी कर उसकी क्षमताएं दिखाई। रोबोट फुटबॉल खेलने के",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "फुटबॉल खेलने से लेकर घर के काम तक: एलन मस्क के ऑप्टिमस जेन 3 ने किया कमाल, क्या है टेस्ला के रोबोट की खासियत?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/tesla-unveils-optimus-gen-3-humanoid-robot-plays-football-lifts-sofas-without-human-control-2027-01-01",
+          "published_at": "2026-12-31T22:40:06Z",
+          "focus_summary": "टेस्ला ने अपने ऑप्टिमस जेन 3 ह्यूमनॉइड रोबोट का नया वीडियो जारी कर उसकी क्षमताएं दिखाई। रोबोट फुटबॉल खेलने के साथ सोफा उठाने और किराने का सामान संभालने जैसे काम करते नजर आया।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:53.527156Z"
+    },
+    {
+      "event_id": "evt_0fe097d5b9",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "साइबर हमलों से हिला वर्जीनिया: गवर्नर ने लगाई इमरजेंसी, क्या एआई बना रहा है हैकर्स को और खतरनाक?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "साइबर",
+        "हमलों",
+        "हिला",
+        "वर्जीनिया",
+        "गवर्नर",
+        "लगाई"
+      ],
+      "consensus_brief": [
+        {
+          "text": "वर्जीनिया में बढ़ते साइबर हमलों के चलते आपातकाल घोषित किया गया है। साइबर सुरक्षा में मदद के लिए नेशनल गार्ड के जवान लगाए गए हैं। दिसंबर में ऐसा कदम उठाने वाला यह पांचवां अमेरिकी राज्य है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "साइबर हमलों से हिला वर्जीनिया: गवर्नर ने लगाई इमरजेंसी, क्या एआई बना रहा है हैकर्स को और खतरनाक?. वर्जीनिया में बढ़ते साइबर हमलों के चलते आपातकाल घोषित किया गया है। साइबर सुरक्षा में मदद के लिए नेशनल गार्ड के जवान लगाए ग",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "साइबर हमलों से हिला वर्जीनिया: गवर्नर ने लगाई इमरजेंसी, क्या एआई बना रहा है हैकर्स को और खतरनाक?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/virginia-declares-emergency-over-ai-assisted-cyber-threats-2027-01-01",
+          "published_at": "2026-12-31T23:03:06Z",
+          "focus_summary": "वर्जीनिया में बढ़ते साइबर हमलों के चलते आपातकाल घोषित किया गया है। साइबर सुरक्षा में मदद के लिए नेशनल गार्ड के जवान लगाए गए हैं। दिसंबर में ऐसा कदम उठाने वाला यह पांचवां अमेरिकी राज्य है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:53.437761Z"
+    },
+    {
+      "event_id": "evt_bf7bebb8c6",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "क्लॉड यूजर्स की प्राइवेसी पर सवाल: 2 मामलों में घिरी एंथ्रोपिक ने मांगी माफी, अब बदलेगी डेटा जुटाने के तरीके",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "क्लॉड",
+        "यूजर्स",
+        "प्राइवेसी",
+        "सवाल",
+        "मामलों",
+        "घिरी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एंथ्रोपिक ने निजता से जुड़ी अपनी गलतियों के लिए माफी मांगी है। एक हफ्ते के भीतर कंपनी ने दो मामलों का खुलासा किया। कंपनी डेटा जुटाने के तरीकों और बाहरी वेंडरों की समीक्षा करेगी। निजता के सिद्धांत सार्वजनिक करने और निवेश बढ़ाने की भी योजना है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "क्लॉड यूजर्स की प्राइवेसी पर सवाल: 2 मामलों में घिरी एंथ्रोपिक ने मांगी माफी, अब बदलेगी डेटा जुटाने के तरीके. एंथ्रोपिक ने निजता से जुड़ी अपनी गलतियों के लिए माफी मांगी है। एक हफ्ते के भीतर कंपनी ने दो मामलों का खुलासा क",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "क्लॉड यूजर्स की प्राइवेसी पर सवाल: 2 मामलों में घिरी एंथ्रोपिक ने मांगी माफी, अब बदलेगी डेटा जुटाने के तरीके",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/anthropic-apologises-after-two-privacy-incidents-2027-01-01",
+          "published_at": "2026-12-31T23:58:40Z",
+          "focus_summary": "एंथ्रोपिक ने निजता से जुड़ी अपनी गलतियों के लिए माफी मांगी है। एक हफ्ते के भीतर कंपनी ने दो मामलों का खुलासा किया। कंपनी डेटा जुटाने के तरीकों और बाहरी वेंडरों की समीक्षा करेगी। निजता के सिद्धांत सार्वजनिक करने और निवेश बढ़ाने की भी योजना है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:53.371516Z"
+    },
+    {
+      "event_id": "evt_9c9e4d234e",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "आएगा",
+        "मोबाइल",
+        "फोन",
+        "ब्रांड",
+        "चिप"
+      ],
+      "consensus_brief": [
+        {
+          "text": "भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाटन होगा। चिप उद्योग से जुड़ी सामग्री और मशीनरी बनाने वाली कंपनियों ने निवेश का भरोसा दिया है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?. भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाट",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/indias-own-mobile-phone-brand-in-2027-ashwini-vaishnaw-2027-01-01",
+          "published_at": "2027-01-01T00:58:28Z",
+          "focus_summary": "भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाटन होगा। चिप उद्योग से जुड़ी सामग्री और मशीनरी बनाने वाली कंपनियों ने निवेश का भरोसा दिया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:53.299763Z"
+    },
+    {
+      "event_id": "evt_1185e7f3c8",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "साइबर",
+        "खर्च",
+        "सुरक्षा",
+        "मजबूत",
+        "माइक्रोसॉफ्ट",
+        "लॉन्च"
+      ],
+      "consensus_brief": [
+        {
+          "text": "माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमजोरियों की पहचान और पेनेट्रेशन टेस्टिंग में इस्तेमाल किया जा सकता है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?. माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमज",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/microsoft-launches-mai-cyber-2-flash-ai-model-detect-software-vulnerabilities-up-to-lower-cost-2027-01-02",
+          "published_at": "2027-01-02T03:48:32Z",
+          "focus_summary": "माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमजोरियों की पहचान और पेनेट्रेशन टेस्टिंग में इस्तेमाल किया जा सकता है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:53.227508Z"
+    },
+    {
+      "event_id": "evt_e9506b0f12",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "महज 97 रुपये में BSNL का ट्रिपल फायदा: अनलिमिटेड कॉलिंग, डेटा व एसएमएस, कौन उठा सकता है फायदा? जान लें यह शर्त",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "फायदा",
+        "महज",
+        "रुपये",
+        "ट्रिपल",
+        "अनलिमिटेड",
+        "कॉलिंग"
+      ],
+      "consensus_brief": [
+        {
+          "text": "बीएसएनएल ने नए साल पर 97 रुपये का रिचार्ज पेश किया। इसमें 20 दिन की वैधता और अनलिमिटेड कॉलिंग मिलेगी।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "महज 97 रुपये में BSNL का ट्रिपल फायदा: अनलिमिटेड कॉलिंग, डेटा व एसएमएस, कौन उठा सकता है फायदा? जान लें यह शर्त. बीएसएनएल ने नए साल पर 97 रुपये का रिचार्ज पेश किया। इसमें 20 दिन की वैधता और अनलिमिटेड कॉलिंग मिलेगी।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "महज 97 रुपये में BSNL का ट्रिपल फायदा: अनलिमिटेड कॉलिंग, डेटा व एसएमएस, कौन उठा सकता है फायदा? जान लें यह शर्त",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/bsnl-new-year-offer-97-recharge-plan-brings-unlimited-calling-data-sms-for-20-days-2027-01-02",
+          "published_at": "2027-01-02T05:34:57Z",
+          "focus_summary": "बीएसएनएल ने नए साल पर 97 रुपये का रिचार्ज पेश किया। इसमें 20 दिन की वैधता और अनलिमिटेड कॉलिंग मिलेगी।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:53.152496Z"
+    },
+    {
+      "event_id": "evt_9c21a2bd78",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "दुबई घूमने जा रहे हैं तो करा लें ये रिचार्ज: जिओ, एयरटेल और वीआई के रोमिंग प्लान में कौन दे रहा ज्यादा फायदा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "दुबई",
+        "घूमने",
+        "करा",
+        "लें",
+        "रिचार्ज",
+        "जिओ"
+      ],
+      "consensus_brief": [
+        {
+          "text": "जिओ का यूएई रोमिंग प्लान 898 रुपये से शुरू होता है, जिसमें 7 दिन की वैधता मिलती है। एयरटेल के प्रीपेड रोमिंग पैक की शुरुआती कीमत 698 रुपये है। पात्र एयरटेल पोस्टपेड ग्राहकों को हर 12 महीने में 5 दिन का फ्री रोमिंग बेनिफिट मिल सकता है।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "दुबई घूमने जा रहे हैं तो करा लें ये रिचार्ज: जिओ, एयरटेल और वीआई के रोमिंग प्लान में कौन दे रहा ज्यादा फायदा?. जिओ का यूएई रोमिंग प्लान 898 रुपये से शुरू होता है, जिसमें 7 दिन की वैधता मिलती है। एयरटेल के प्रीपेड रोमिंग",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "दुबई घूमने जा रहे हैं तो करा लें ये रिचार्ज: जिओ, एयरटेल और वीआई के रोमिंग प्लान में कौन दे रहा ज्यादा फायदा?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/dubai-international-roaming-plans-2027-jio-vs-airtel-vs-vi-2027-01-02",
+          "published_at": "2027-01-02T06:13:37Z",
+          "focus_summary": "जिओ का यूएई रोमिंग प्लान 898 रुपये से शुरू होता है, जिसमें 7 दिन की वैधता मिलती है। एयरटेल के प्रीपेड रोमिंग पैक की शुरुआती कीमत 698 रुपये है। पात्र एयरटेल पोस्टपेड ग्राहकों को हर 12 महीने में 5 दिन का फ्री रोमिंग बेनिफिट मिल सकता है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:52.379187Z"
+    },
+    {
+      "event_id": "evt_d7f9686d99",
+      "language": "hi",
+      "section": "sci_tech",
+      "sport_tag": null,
+      "headline": "गुप्त वीडियो बेचने वालों को हैकर का अनाेखा जवाब: 75 हजार क्लिप्स उड़ाकर डाल दिए टॉयलेट फुटेज, कैसे खुला राज?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "गुप्त",
+        "वीडियो",
+        "बेचने",
+        "वालों",
+        "हैकर",
+        "अनाेखा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हैक्टिविस्ट मार्था रूट ने महिलाओं के गुप्त वीडियो बेचने वाली एक कथित वेबसाइट को हैक किया। इस प्लेटफॉर्म पर महिलाओं की बिना सहमति रिकॉर्ड की गई निजी वीडियो क्लिप बेची जाती थीं।",
+          "supporting_source_ids": [
+            "amar_ujala_tech_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_tech_hi",
+              "verbatim_quote": "गुप्त वीडियो बेचने वालों को हैकर का अनाेखा जवाब: 75 हजार क्लिप्स उड़ाकर डाल दिए टॉयलेट फुटेज, कैसे खुला राज?. हैक्टिविस्ट मार्था रूट ने महिलाओं के गुप्त वीडियो बेचने वाली एक कथित वेबसाइट को हैक किया। इस प्लेटफॉर्म पर महि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_tech_hi",
+          "source_name": "Amar Ujala Technology",
+          "language": "hi",
+          "article_title": "गुप्त वीडियो बेचने वालों को हैकर का अनाेखा जवाब: 75 हजार क्लिप्स उड़ाकर डाल दिए टॉयलेट फुटेज, कैसे खुला राज?",
+          "canonical_url": "https://www.amarujala.com/technology/tech-diary/pink-power-ranger-hacker-takes-down-voyeur-website-replaces-75-000-videos-with-toilet-footage-2027-01-02",
+          "published_at": "2027-01-02T06:22:54Z",
+          "focus_summary": "हैक्टिविस्ट मार्था रूट ने महिलाओं के गुप्त वीडियो बेचने वाली एक कथित वेबसाइट को हैक किया। इस प्लेटफॉर्म पर महिलाओं की बिना सहमति रिकॉर्ड की गई निजी वीडियो क्लिप बेची जाती थीं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:52.322002Z"
+    },
+    {
       "event_id": "evt_a14704a4b3",
       "language": "hi",
       "section": "sports",
       "sport_tag": "chess",
-      "headline": "शतरंज: मैग्नस कार्लसन ने जीता 10वां विश्व ब्लिट्ज खिताब, भारतीय खिलाड़ियों का अभियान रहा फीका",
-      "status_flag": "CONFIRMED",
+      "headline": "शतरंज: मैग्नस कार्लसन ने 10वीं बार जीता वर्ल्ड ब्लिट्ज खिताब, भारतीय खिलाड़ियों का अभियान क्यों रहा फीका?",
+      "status_flag": "DEVELOPING",
       "parent_topic": null,
       "image_url": null,
       "keywords": [
-        "मैग्नस कार्लसन",
-        "विश्व ब्लिट्ज खिताब",
-        "भारतीय खिलाड़ी",
-        "झू जिनेर"
+        "भारत",
+        "शतरंज",
+        "मैग्नस",
+        "कार्लसन",
+        "वीं",
+        "जीता"
       ],
       "consensus_brief": [
         {
-          "text": "मैग्नस कार्लसन ने रिकॉर्ड 10वीं बार विश्व ब्लिट्ज शतरंज खिताब अपने नाम कर लिया है, जबकि भारतीय खिलाड़ी नॉकआउट दौर से बाहर हो गए।",
+          "text": "मैग्नस कार्लसन ने एक बार फिर शतरंज की दुनिया पर अपना दबदबा कायम किया और रिकॉर्ड 10वां विश्व ब्लिट्ज खिताब जीत लिया। दूसरी ओर, भारतीय दिग्गज नॉकआउट की दौड़ से बाहर रहे। महिला वर्ग में चीन की झू जिनेर ने नया इतिहास रचा।",
           "supporting_source_ids": [
             "amar_ujala_sport_hi"
           ],
           "quotes": [
             {
               "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "मैग्नस कार्लसन ने एक बार फिर शतरंज की दुनिया पर अपना दबदबा कायम किया और रिकॉर्ड 10वां विश्व ब्लिट्ज खिताब जीत लिया।",
+              "verbatim_quote": "शतरंज: मैग्नस कार्लसन ने 10वीं बार जीता वर्ल्ड ब्लिट्ज खिताब, भारतीय खिलाड़ियों का अभियान क्यों रहा फीका?. मैग्नस कार्लसन ने एक बार फिर शतरंज की दुनिया पर अपना दबदबा कायम किया और रिकॉर्ड 10वां विश्व ब्लिट्ज खिताब जीत लिय",
               "verified": true
             }
           ]
@@ -933,15 +1381,1385 @@
           "article_title": "शतरंज: मैग्नस कार्लसन ने 10वीं बार जीता वर्ल्ड ब्लिट्ज खिताब, भारतीय खिलाड़ियों का अभियान क्यों रहा फीका?",
           "canonical_url": "https://www.amarujala.com/sports/magnus-carlsen-wins-record-10th-world-blitz-title-as-indian-grandmasters-miss-knockouts-2026-12-31",
           "published_at": "2026-12-31T03:32:14Z",
-          "focus_summary": "मैग्नस कार्लसन के 10वें विश्व ब्लिट्ज खिताब जीतने और भारतीय खिलाड़ियों के प्रदर्शन का विवरण।",
-          "unique_detail": "महिला वर्ग में चीन की झू जिनेर द्वारा इतिहास रचने की बात कही गई है।",
+          "focus_summary": "मैग्नस कार्लसन ने एक बार फिर शतरंज की दुनिया पर अपना दबदबा कायम किया और रिकॉर्ड 10वां विश्व ब्लिट्ज खिताब जीत लिया। दूसरी ओर, भारतीय दिग्गज नॉकआउट की दौड़ से बाहर रहे। महिला वर्ग में चीन की झू जिनेर ने नया इतिहास रचा।",
+          "unique_detail": null,
           "is_translated_fallback": false,
           "is_curated_default": true
         }
       ],
       "social_pulse": [],
       "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:36:18.437190Z"
+      "updated_at": "2027-01-02T06:47:52.241979Z"
+    },
+    {
+      "event_id": "evt_be032c8da1",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "नेशनल",
+        "गेम्स",
+        "खेल",
+        "मंत्री",
+        "मांडविया",
+        "मेघालय"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा. नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा",
+          "canonical_url": "https://www.amarujala.com/sports/meghalaya-cm-conrad-sangma-sports-minister-mandaviya-review-preparations-for-2027-national-games-2027-01-01",
+          "published_at": "2027-01-01T01:11:15Z",
+          "focus_summary": "नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:52.188448Z"
+    },
+    {
+      "event_id": "evt_3c2403808c",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "ऑस्ट्रेलियन ओपन से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे, मिश्रित टीम यूनाइटेड कप भी शामिल",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ऑस्ट्रेलियन ओपन",
+        "यूनाइटेड कप",
+        "ग्रैंडस्लैम",
+        "अभ्यास टूर्नामेंट"
+      ],
+      "consensus_brief": [
+        {
+          "text": "साल के पहले ग्रैंडस्लैम ऑस्ट्रेलियन ओपन के शुरू होने से पहले कुल सात अभ्यास टूर्नामेंट खेले जाएंगे, जिसमें मिश्रित टीम यूनाइटेड कप भी शामिल है।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "इस टूर्नामेंट से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे। इन टूर्नामेंट में मिश्रित टीम यूनाइटेड कप भी शामिल है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ऑस्ट्रेलियन ओपन: पहले ग्रैंडस्लैम से पूर्व खेले जाएंगे सात अभ्यास टूर्नामेंट, मिश्रित टीम यूनाइटेड कप भी शामिल",
+          "canonical_url": "https://www.amarujala.com/sports/tennis/seven-warmup-tournaments-ahead-of-the-year-first-grand-slam-australian-open-know-all-details-2027-01-01",
+          "published_at": "2027-01-01T02:38:58Z",
+          "focus_summary": "ऑस्ट्रेलियन ओपन ग्रैंडस्लैम से पूर्व सात अभ्यास टूर्नामेंटों के आयोजन की जानकारी, जिसमें यूनाइटेड कप शामिल है।",
+          "unique_detail": "मिश्रित टीम यूनाइटेड कप को भी अभ्यास टूर्नामेंटों में शामिल किया गया है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:51.326747Z"
+    },
+    {
+      "event_id": "evt_4306743298",
+      "language": "hi",
+      "section": "sports",
+      "sport_tag": "general_sport",
+      "headline": "ब्राजील: फुटबॉलर आर्थर सेल्स का 24 साल की उम्र में निधन, ट्रेनिंग के दौरान हुए थे चोटिल; जानें कैसा रहा करियर",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ब्राजील",
+        "फुटबॉलर",
+        "आर्थर",
+        "सेल्स",
+        "उम्र",
+        "निधन"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ब्राजील के 24 वर्षीय फुटबॉलर आर्थर सेल्स का ट्रेनिंग के दौरान सिर में गंभीर चोट लगने के करीब दो सप्ताह बाद निधन हो गया। वह दक्षिण अफ्रीकी क्लब मामेलोडी सनडाउंस के लिए खेलते थे।",
+          "supporting_source_ids": [
+            "amar_ujala_sport_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_sport_hi",
+              "verbatim_quote": "ब्राजील: फुटबॉलर आर्थर सेल्स का 24 साल की उम्र में निधन, ट्रेनिंग के दौरान हुए थे चोटिल; जानें कैसा रहा करियर. ब्राजील के 24 वर्षीय फुटबॉलर आर्थर सेल्स का ट्रेनिंग के दौरान सिर में गंभीर चोट लगने के करीब दो सप्ताह बाद नि",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_sport_hi",
+          "source_name": "Amar Ujala Sports",
+          "language": "hi",
+          "article_title": "ब्राजील: फुटबॉलर आर्थर सेल्स का 24 साल की उम्र में निधन, ट्रेनिंग के दौरान हुए थे चोटिल; जानें कैसा रहा करियर",
+          "canonical_url": "https://www.amarujala.com/sports/football/brazilian-soccer-player-arthur-sales-has-died-after-sustaining-a-serious-injury-in-training-2027-01-02",
+          "published_at": "2027-01-02T05:57:59Z",
+          "focus_summary": "ब्राजील के 24 वर्षीय फुटबॉलर आर्थर सेल्स का ट्रेनिंग के दौरान सिर में गंभीर चोट लगने के करीब दो सप्ताह बाद निधन हो गया। वह दक्षिण अफ्रीकी क्लब मामेलोडी सनडाउंस के लिए खेलते थे।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:50.445088Z"
+    },
+    {
+      "event_id": "evt_baad752719",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "बॉक्स ऑफिस: नए साल पर 'किंग' ने लगाई छलांग, 'मैसा' ने कितने नोट छापे? सबसे आगे निकली साउथ की ये फिल्म",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बॉक्स",
+        "ऑफिस",
+        "किंग",
+        "लगाई",
+        "छलांग",
+        "मैसा"
+      ],
+      "consensus_brief": [
+        {
+          "text": "रश्मिका की फिल्म ने बॉक्स ऑफिस पर ठीक-ठाक शुरुआत की है। नए साल के पहले दिन 'किंग' की कमाई में उछाल आया है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "बॉक्स ऑफिस: नए साल पर 'किंग' ने लगाई छलांग, 'मैसा' ने कितने नोट छापे? सबसे आगे निकली साउथ की ये फिल्म. रश्मिका की फिल्म ने बॉक्स ऑफिस पर ठीक-ठाक शुरुआत की है। नए साल के पहले दिन 'किंग' की कमाई में उछाल आया है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "बॉक्स ऑफिस: नए साल पर 'किंग' ने लगाई छलांग, 'मैसा' ने कितने नोट छापे? सबसे आगे निकली साउथ की ये फिल्म",
+          "canonical_url": "https://www.amarujala.com/photo-gallery/entertainment/bollywood/king-box-office-collection-mysaa-total-earning-know-about-irandu-vaanam-2027-01-02",
+          "published_at": "2027-01-02T03:15:46Z",
+          "focus_summary": "रश्मिका की फिल्म ने बॉक्स ऑफिस पर ठीक-ठाक शुरुआत की है। नए साल के पहले दिन 'किंग' की कमाई में उछाल आया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:50.321290Z"
+    },
+    {
+      "event_id": "evt_10776f1673",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "रेमा: क्या भारत आएंगे 'काम डाउन' फेम नाइजीरियन सिंगर? पीएम मोदी के निमंत्रण को आभार के साथ स्वीकार किया",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "रेमा",
+        "आएंगे",
+        "काम",
+        "डाउन",
+        "फेम"
+      ],
+      "consensus_brief": [
+        {
+          "text": "हाल ही में पीएम मोदी ने नाइजीरियाई गायक रेमा को भारत आने का निमंत्रण दिया। सिंगर ने आभार जताते हुए इस निमंत्रण को स्वीकार किया है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "रेमा: क्या भारत आएंगे 'काम डाउन' फेम नाइजीरियन सिंगर? पीएम मोदी के निमंत्रण को आभार के साथ स्वीकार किया. हाल ही में पीएम मोदी ने नाइजीरियाई गायक रेमा को भारत आने का निमंत्रण दिया। सिंगर ने आभार जताते हुए इस निमंत्रण को स",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "रेमा: क्या भारत आएंगे 'काम डाउन' फेम नाइजीरियन सिंगर? पीएम मोदी के निमंत्रण को आभार के साथ स्वीकार किया",
+          "canonical_url": "https://www.amarujala.com/entertainment/hollywood/calm-down-fame-singer-rema-accepts-pm-modi-invitation-to-visit-india-in-2027-know-about-him-2027-01-02",
+          "published_at": "2027-01-02T04:06:40Z",
+          "focus_summary": "हाल ही में पीएम मोदी ने नाइजीरियाई गायक रेमा को भारत आने का निमंत्रण दिया। सिंगर ने आभार जताते हुए इस निमंत्रण को स्वीकार किया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:50.250909Z"
+    },
+    {
+      "event_id": "evt_5e7af8367e",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "चित्रार्थ: नहीं रहे नेशनल अवॉर्ड विनिंग डायरेक्टर, राज बब्बर ने नम आंखों से दी निर्देशक को विदाई",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "चित्रार्थ",
+        "नेशनल",
+        "अवॉर्ड",
+        "विनिंग",
+        "डायरेक्टर",
+        "राज"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नेशनल अवॉर्ड विजेता डायरेक्टर चित्रार्थ ने दुनिया को अलविदा कह दिया है। फिल्ममेकर के निधन पर राज बब्बर ने शोक जताया और श्रद्धांजलि दी। निर्देशक के अंतिम संस्कार में शामिल होने के लिए अनूप सोनी भी पहुंचे थे।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "चित्रार्थ: नहीं रहे नेशनल अवॉर्ड विनिंग डायरेक्टर, राज बब्बर ने नम आंखों से दी निर्देशक को विदाई. नेशनल अवॉर्ड विजेता डायरेक्टर चित्रार्थ ने दुनिया को अलविदा कह दिया है। फिल्ममेकर के निधन पर राज बब्बर ने शोक जताया और श्र",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "चित्रार्थ: नहीं रहे नेशनल अवॉर्ड विनिंग डायरेक्टर, राज बब्बर ने नम आंखों से दी निर्देशक को विदाई",
+          "canonical_url": "https://www.amarujala.com/entertainment/chitrarth-death-actor-raj-babbar-paid-tribute-his-first-director-and-national-award-winner-2027-01-02",
+          "published_at": "2027-01-02T04:17:54Z",
+          "focus_summary": "नेशनल अवॉर्ड विजेता डायरेक्टर चित्रार्थ ने दुनिया को अलविदा कह दिया है। फिल्ममेकर के निधन पर राज बब्बर ने शोक जताया और श्रद्धांजलि दी। निर्देशक के अंतिम संस्कार में शामिल होने के लिए अनूप सोनी भी पहुंचे थे।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:50.171795Z"
+    },
+    {
+      "event_id": "evt_aa8065f138",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "अनुपम खेर: 'असफलता एक घटना है', अभिनेता ने बताया सफलता का असली मतलब, गांधी और मंडेला के बारे में क्या कहा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अनुपम",
+        "खेर",
+        "असफलता",
+        "घटना",
+        "अभिनेता",
+        "सफलता"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अनुपम खेर ने नागपुर में हुए कार्यक्रम में हिस्सा लिया। यहां उन्होंने सफलता का असली मतलब बताया है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "अनुपम खेर: 'असफलता एक घटना है', अभिनेता ने बताया सफलता का असली मतलब, गांधी और मंडेला के बारे में क्या कहा?. अनुपम खेर ने नागपुर में हुए कार्यक्रम में हिस्सा लिया। यहां उन्होंने सफलता का असली मतलब बताया है।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "अनुपम खेर: 'असफलता एक घटना है', अभिनेता ने बताया सफलता का असली मतलब, गांधी और मंडेला के बारे में क्या कहा?",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/anupam-kher-explains-the-real-meaning-of-success-talk-about-gandhi-and-mandela-in-khasdar-sanskritik-mahotsav-2027-01-02",
+          "published_at": "2027-01-02T04:48:39Z",
+          "focus_summary": "अनुपम खेर ने नागपुर में हुए कार्यक्रम में हिस्सा लिया। यहां उन्होंने सफलता का असली मतलब बताया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:50.087480Z"
+    },
+    {
+      "event_id": "evt_a5f16e0fe9",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "धुरंधर 2: कौन हैं प्रकाश बेलावड़ी? जिन्होंने रणवीर सिंह की एक्टिंग पर उठाए सवाल, बताया किस सीन में हुई चूक",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "धुरंधर",
+        "कौन",
+        "प्रकाश",
+        "बेलावड़ी",
+        "जिन्होंने",
+        "रणवीर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "प्रकाश बेलावड़ी ने 'धुरंधर' और 'धुरंधर 2' को लेकर अपनी राय रखी। उन्होंने रणवीर के अभिनय को लेकर कहा सवाल उठाए। बता दें कि प्रकाश बेलावड़ी अभिनेता होने के साथ-साथ निर्देशक और स्क्रीनराइटर भी हैं।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "धुरंधर 2: कौन हैं प्रकाश बेलावड़ी? जिन्होंने रणवीर सिंह की एक्टिंग पर उठाए सवाल, बताया किस सीन में हुई चूक. प्रकाश बेलावड़ी ने 'धुरंधर' और 'धुरंधर 2' को लेकर अपनी राय रखी। उन्होंने रणवीर के अभिनय को लेकर कहा सवाल उठाए। ब",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "धुरंधर 2: कौन हैं प्रकाश बेलावड़ी? जिन्होंने रणवीर सिंह की एक्टिंग पर उठाए सवाल, बताया किस सीन में हुई चूक",
+          "canonical_url": "https://www.amarujala.com/entertainment/prakash-belawadi-opens-up-on-ranveer-singh-acting-in-dhurandhar-praised-aditya-dhar-2027-01-02",
+          "published_at": "2027-01-02T05:07:18Z",
+          "focus_summary": "प्रकाश बेलावड़ी ने 'धुरंधर' और 'धुरंधर 2' को लेकर अपनी राय रखी। उन्होंने रणवीर के अभिनय को लेकर कहा सवाल उठाए। बता दें कि प्रकाश बेलावड़ी अभिनेता होने के साथ-साथ निर्देशक और स्क्रीनराइटर भी हैं।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:50.010736Z"
+    },
+    {
+      "event_id": "evt_312ded1661",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "भजन गायक अनूप जलोटा नीतू कपूर के वायरल वीडियो पर दिए बयान के बाद विवादों में घिरे, AICWA ने मांगी माफी",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अनूप जलोटा",
+        "नीतू कपूर",
+        "वायरल वीडियो",
+        "भजन सम्राट"
+      ],
+      "consensus_brief": [
+        {
+          "text": "नीतू कपूर के वायरल वीडियो पर बयान देने के कारण भजन गायक अनूप जलोटा विवादों में आ गए हैं, जिस पर AICWA ने उन्हें फटकार लगाई है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "नीतू कपूर वाले वायरल वीडियो पर बयान देकर भजन गायक अनूप जलोटा विवादों में आ गए हैं।",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "अनूप जलोटा: क्या नीतू कपूर का बचाव कर फंस गए भजन सम्राट? एआईसीडब्ल्यूए ने सुना दी खरी-खोटी, की ये मांग",
+          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/aicwa-scold-anup-jalota-over-defend-indian-celebs-who-were-doing-party-with-pakistani-actors-2027-01-02",
+          "published_at": "2027-01-02T05:42:39Z",
+          "focus_summary": "अनूप जलोटा द्वारा नीतू कपूर के वायरल वीडियो पर दिए गए बयान की आलोचना और AICWA द्वारा माफी की मांग।",
+          "unique_detail": "AICWA ने अनूप जलोटा को खरी-खोटी सुनाई है और सार्वजनिक रूप से माफी की मांग की है।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:49.147376Z"
+    },
+    {
+      "event_id": "evt_a96126e0ae",
+      "language": "hi",
+      "section": "entertainment",
+      "sport_tag": null,
+      "headline": "काजी तौकीर: जम्मू-कश्मीर में हिमस्खलन से मची तबाही पर गायक ने जताया दुख, पीड़ित परिवारों के लिए मांगी दुआ",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "काजी",
+        "तौकीर",
+        "जम्मू",
+        "कश्मीर",
+        "हिमस्खलन",
+        "मची"
+      ],
+      "consensus_brief": [
+        {
+          "text": "जम्मू-कश्मीर में भारी बर्फबारी और हिमस्खलन के चलते भारी तबाही मची है। अब इस पर कश्मीर के रहने वाले काजी तौकीर ने अपना रिएक्शन दिया है। काजी तौकीर ने इस त्रासदी पर दुख जाहिर किया है।",
+          "supporting_source_ids": [
+            "amar_ujala_ent_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_ent_hi",
+              "verbatim_quote": "काजी तौकीर: जम्मू-कश्मीर में हिमस्खलन से मची तबाही पर गायक ने जताया दुख, पीड़ित परिवारों के लिए मांगी दुआ. जम्मू-कश्मीर में भारी बर्फबारी और हिमस्खलन के चलते भारी तबाही मची है। अब इस पर कश्मीर के रहने वाले काजी तौकीर ने",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_ent_hi",
+          "source_name": "Amar Ujala Entertainment",
+          "language": "hi",
+          "article_title": "काजी तौकीर: जम्मू-कश्मीर में हिमस्खलन से मची तबाही पर गायक ने जताया दुख, पीड़ित परिवारों के लिए मांगी दुआ",
+          "canonical_url": "https://www.amarujala.com/entertainment/qazi-touqeer-expresses-grief-over-devastation-caused-avalanche-in-jammu-kashmir-2027-01-02",
+          "published_at": "2027-01-02T05:57:33Z",
+          "focus_summary": "जम्मू-कश्मीर में भारी बर्फबारी और हिमस्खलन के चलते भारी तबाही मची है। अब इस पर कश्मीर के रहने वाले काजी तौकीर ने अपना रिएक्शन दिया है। काजी तौकीर ने इस त्रासदी पर दुख जाहिर किया है।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:47.745175Z"
+    },
+    {
+      "event_id": "evt_7af8e91caf",
+      "language": "hi",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "ईरान",
+        "भू-राजनीति",
+        "युद्ध और शांति",
+        "एक्सप्लेनर",
+        "महीनों"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेमाल हुआ? इस हमले के लिए दोनों देशों ने क्या तरकीब आजमाई? आइये जानते हैं...",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?. अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेम",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?",
+          "canonical_url": "https://www.amarujala.com/world/us-israel-attack-iran-mojtaba-khamenei-and-irgc-officials-leaders-targeted-b1-bombers-and-moab-used-explainer-2027-01-02",
+          "published_at": "2027-01-02T03:17:56Z",
+          "focus_summary": "अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेमाल हुआ? इस हमले के लिए दोनों देशों ने क्या तरकीब आजमाई? आइये जानते हैं...",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:47.661091Z"
+    },
+    {
+      "event_id": "evt_e725c3e4e4",
+      "language": "hi",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "पाकिस्तान",
+        "चीन",
+        "अमेरिका",
+        "भू-राजनीति",
+        "युद्ध और शांति"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नबस को दिए एक इंटरव्यू में भारत से तनाव से जुड़े सवालों का जवाब दिया है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा. पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नब",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cjvggvdvkpexo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T16:06:05Z",
+          "focus_summary": "पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नबस को दिए एक इंटरव्यू में भारत से तनाव से जुड़े सवालों का जवाब दिया है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:47.588899Z"
+    },
+    {
+      "event_id": "evt_e825440719",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अवामी लीग की आईसीसी और यूएन से शिकायत: बांग्लादेश में 50 प्रदर्शनकारियों की हत्या का आरोप, पत्र में क्या कहा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "बांग्लादेश",
+        "अवामी",
+        "लीग",
+        "आईसीसी",
+        "यूएन",
+        "शिकायत"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अवामी लीग की आईसीसी और यूएन से शिकायत: बांग्लादेश में 50 प्रदर्शनकारियों की हत्या का आरोप, पत्र में क्या कहा?",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "अवामी लीग की आईसीसी और यूएन से शिकायत: बांग्लादेश में 50 प्रदर्शनकारियों की हत्या का आरोप, पत्र में क्या कहा?. अवामी लीग की आईसीसी और यूएन से शिकायत: बांग्लादेश में 50 प्रदर्शनकारियों की हत्या का आरोप, पत्र में क्या कहा?",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "अवामी लीग की आईसीसी और यूएन से शिकायत: बांग्लादेश में 50 प्रदर्शनकारियों की हत्या का आरोप, पत्र में क्या कहा?",
+          "canonical_url": "https://www.amarujala.com/world/awami-league-complaint-icc-un-bangladesh-protesters-killing-allegations-2027-01-02",
+          "published_at": "2027-01-02T02:23:58Z",
+          "focus_summary": "अवामी लीग की आईसीसी और यूएन से शिकायत: बांग्लादेश में 50 प्रदर्शनकारियों की हत्या का आरोप, पत्र में क्या कहा?",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:47.511742Z"
+    },
+    {
+      "event_id": "evt_7f32ed6bc7",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "ट्रंप",
+        "ट्रेड",
+        "डील",
+        "बड़ी",
+        "उपलब्धि"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?--Trump Lists India-US Trade Deal Among Major Achievements of 2026",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?. ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?--Tr",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?",
+          "canonical_url": "https://www.amarujala.com/world/trump-lists-india-us-trade-deal-among-major-achievements-of-2026-2027-01-02",
+          "published_at": "2027-01-02T03:03:03Z",
+          "focus_summary": "ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?--Trump Lists India-US Trade Deal Among Major Achievements of 2026",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:47.433889Z"
+    },
+    {
+      "event_id": "evt_f91da3de21",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "ईरान का बदला लेने का एलान: गालिबाफ बोले- अब होगा विनाशकारी प्रहार, आठ देशों में हमले का अलर्ट; और भड़केगी जंग?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ईरान",
+        "बदला",
+        "लेने",
+        "एलान",
+        "गालिबाफ",
+        "बोले"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ईरान का बदला लेने का एलान: गालिबाफ बोले- अब होगा विनाशकारी प्रहार, आठ देशों में हमले का अलर्ट; और भड़केगी जंग?--Iran Warns of Devastating Strikes as Retaliatory Attacks Trigger Alerts Across 8 Countries",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "ईरान का बदला लेने का एलान: गालिबाफ बोले- अब होगा विनाशकारी प्रहार, आठ देशों में हमले का अलर्ट; और भड़केगी जंग?. ईरान का बदला लेने का एलान: गालिबाफ बोले- अब होगा विनाशकारी प्रहार, आठ देशों में हमले का अलर्ट; और भड़केगी जं",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "ईरान का बदला लेने का एलान: गालिबाफ बोले- अब होगा विनाशकारी प्रहार, आठ देशों में हमले का अलर्ट; और भड़केगी जंग?",
+          "canonical_url": "https://www.amarujala.com/world/iran-warns-of-devastating-strikes-as-retaliatory-attacks-trigger-alerts-across-8-countries-2027-01-02",
+          "published_at": "2027-01-02T05:41:22Z",
+          "focus_summary": "ईरान का बदला लेने का एलान: गालिबाफ बोले- अब होगा विनाशकारी प्रहार, आठ देशों में हमले का अलर्ट; और भड़केगी जंग?--Iran Warns of Devastating Strikes as Retaliatory Attacks Trigger Alerts Across 8 Countries",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:45.513074Z"
+    },
+    {
+      "event_id": "evt_97b76ae59b",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "दुबई: ईरानी मिसाइल का मलबा गिरने से भारतीय की मौत, दो लोग घायल; बुर्ज खलीफा के पास हुआ हादसा",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "भारत",
+        "ईरान",
+        "भू-राजनीति",
+        "दुबई",
+        "ईरानी",
+        "मिसाइल"
+      ],
+      "consensus_brief": [
+        {
+          "text": "दुबई: ईरानी मिसाइल का मलबा गिरने से भारतीय की मौत, दो लोग घायल; बुर्ज खलीफा के पास हुआ हादसा",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "दुबई: ईरानी मिसाइल का मलबा गिरने से भारतीय की मौत, दो लोग घायल; बुर्ज खलीफा के पास हुआ हादसा. दुबई: ईरानी मिसाइल का मलबा गिरने से भारतीय की मौत, दो लोग घायल; बुर्ज खलीफा के पास हुआ हादसा",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "दुबई: ईरानी मिसाइल का मलबा गिरने से भारतीय की मौत, दो लोग घायल; बुर्ज खलीफा के पास हुआ हादसा",
+          "canonical_url": "https://www.amarujala.com/world/indian-national-killed-in-dubai-by-debris-from-intercepted-iranian-missile-2027-01-02",
+          "published_at": "2027-01-02T06:17:23Z",
+          "focus_summary": "दुबई: ईरानी मिसाइल का मलबा गिरने से भारतीय की मौत, दो लोग घायल; बुर्ज खलीफा के पास हुआ हादसा",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:45.457197Z"
+    },
+    {
+      "event_id": "evt_51bea92b05",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका ने चीनी कारों के आयात पर लगाया प्रतिबंध, दोनों दलों के नेताओं में दिखी एकमतता",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "चीनी कार",
+        "अमेरिकी बाज़ार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका द्वारा चीनी कारों पर प्रतिबंध लगाए जाने के बाद इसके संभावित प्रभावों पर चर्चा की जा रही है।",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "अमेरिका ने चीनी कारों पर क्यों लगाया बैन, इसका क्या होगा असर?.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अमेरिका ने चीनी कारों पर क्यों लगाया बैन, इसका क्या होगा असर?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cmy990jpyerqo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T02:06:31Z",
+          "focus_summary": "अमेरिका में चीनी कारों पर लगाए गए प्रतिबंध और राजनीतिक दलों की सहमति पर आधारित विश्लेषण।",
+          "unique_detail": "राजनीतिक मतभेदों के बावजूद अमेरिकी दलों के नेता चीनी कारों के खतरे के मुद्दे पर एकमत नजर आए हैं।",
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:44.573878Z"
+    },
+    {
+      "event_id": "evt_e9801c6b0c",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका ने ईरानी द्वीप पर 'मदर ऑफ़ ऑल बॉम्ब्स' गिराने की पुष्टि की, कितना ख़तरनाक है ये बम?",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "ईरान",
+        "भू-राजनीति",
+        "ईरानी",
+        "द्वीप",
+        "मदर"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिकी सेंट्रल कमांड (सेंटकॉम) ने पुष्टि की है कि उसने दो जनवरी को ईरान पर 'मदर ऑफ़ ऑल बॉम्ब्स' का इस्तेमाल किया है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "अमेरिका ने ईरानी द्वीप पर 'मदर ऑफ़ ऑल बॉम्ब्स' गिराने की पुष्टि की, कितना ख़तरनाक है ये बम?. अमेरिकी सेंट्रल कमांड (सेंटकॉम) ने पुष्टि की है कि उसने दो जनवरी को ईरान पर 'मदर ऑफ़ ऑल बॉम्ब्स' का इस्तेमाल किया है.",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अमेरिका ने ईरानी द्वीप पर 'मदर ऑफ़ ऑल बॉम्ब्स' गिराने की पुष्टि की, कितना ख़तरनाक है ये बम?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/c670p8j1pne0o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T04:38:33Z",
+          "focus_summary": "अमेरिकी सेंट्रल कमांड (सेंटकॉम) ने पुष्टि की है कि उसने दो जनवरी को ईरान पर 'मदर ऑफ़ ऑल बॉम्ब्स' का इस्तेमाल किया है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:42.959444Z"
+    },
+    {
+      "event_id": "evt_61d22249c2",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "सलमान खान: 'दो प्यारी आत्माएं एक लव स्टोरी', यूलिया वंतूर की दोस्त ने लगाई रिश्ते पर मुहर? पोस्ट कर कही ये बात",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "सलमान",
+        "खान",
+        "प्यारी",
+        "आत्माएं",
+        "स्टोरी",
+        "यूलिया"
+      ],
+      "consensus_brief": [
+        {
+          "text": "सलमान खान और यूलिया वंतूर की तस्वीर पर लिलियाना बोर्डिआनू ने रिएक्ट किया है। लिलियाना के पोस्ट को देख कर लग रहा है कि उन्होंने दोनों के रिश्ते पर मुहर लगा दी है। बता दें कि नए साल पर सलमान ने यूलिया संग फोटो शेयर की थी।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "सलमान खान: 'दो प्यारी आत्माएं एक लव स्टोरी', यूलिया वंतूर की दोस्त ने लगाई रिश्ते पर मुहर? पोस्ट कर कही ये बात. सलमान खान और यूलिया वंतूर की तस्वीर पर लिलियाना बोर्डिआनू ने रिएक्ट किया है। लिलियाना के पोस्ट को देख कर लग",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "सलमान खान: 'दो प्यारी आत्माएं एक लव स्टोरी', यूलिया वंतूर की दोस्त ने लगाई रिश्ते पर मुहर? पोस्ट कर कही ये बात",
+          "canonical_url": "https://www.amarujala.com/entertainment/iulia-vantur-sister-liliana-bordianu-share-salman-khan-post-and-hint-relationship-official-2027-01-02",
+          "published_at": "2027-01-02T03:43:14Z",
+          "focus_summary": "सलमान खान और यूलिया वंतूर की तस्वीर पर लिलियाना बोर्डिआनू ने रिएक्ट किया है। लिलियाना के पोस्ट को देख कर लग रहा है कि उन्होंने दोनों के रिश्ते पर मुहर लगा दी है। बता दें कि नए साल पर सलमान ने यूलिया संग फोटो शेयर की थी।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:42.875984Z"
+    },
+    {
+      "event_id": "evt_bf7ce8da13",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "यूपी: मझवार-तुरैहा आरक्षण पर सरकार ने बनाई कमेटी, निषाद पार्टी के प्रतिनिधि को भी मिली जगह",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "यूपी",
+        "मझवार",
+        "तुरैहा",
+        "आरक्षण",
+        "सरकार",
+        "बनाई"
+      ],
+      "consensus_brief": [
+        {
+          "text": "उत्तर प्रदेश सरकार ने मछुआ समुदाय की मझवार और तुरैहा जातियों को आरक्षण देने के मामले में उच्चस्तरीय समिति गठित की है। समिति की अध्यक्षता प्रमुख सचिव न्याय उदय प्रताप सिंह करेंगे।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "यूपी: मझवार-तुरैहा आरक्षण पर सरकार ने बनाई कमेटी, निषाद पार्टी के प्रतिनिधि को भी मिली जगह. उत्तर प्रदेश सरकार ने मछुआ समुदाय की मझवार और तुरैहा जातियों को आरक्षण देने के मामले में उच्चस्तरीय समिति गठित की है। समिति की अ",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "यूपी: मझवार-तुरैहा आरक्षण पर सरकार ने बनाई कमेटी, निषाद पार्टी के प्रतिनिधि को भी मिली जगह",
+          "canonical_url": "https://www.amarujala.com/lucknow/up-government-forms-committee-on-majhwar-turaiha-reservation-includes-a-representative-from-the-nishad-party-2027-01-02",
+          "published_at": "2027-01-02T06:08:34Z",
+          "focus_summary": "उत्तर प्रदेश सरकार ने मछुआ समुदाय की मझवार और तुरैहा जातियों को आरक्षण देने के मामले में उच्चस्तरीय समिति गठित की है। समिति की अध्यक्षता प्रमुख सचिव न्याय उदय प्रताप सिंह करेंगे।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:42.816892Z"
+    },
+    {
+      "event_id": "evt_af5e3e0e0d",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "रोजगार मेला: पीएम मोदी बोले- 71 हजार नियुक्ति पत्र में 20 हजार बेटियां भी शामिल, 3900 करोड़ रुपये भी किए जारी",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "हजार",
+        "रोजगार",
+        "मेला",
+        "पीएम",
+        "मोदी",
+        "बोले"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पीएम मोदी: प्रधानमंत्री बोले- 71 हजार नियुक्ति पत्र में 20 हजार बेटियां भी शामिल, 3900 करोड़ रुपये भी किए जारी---PM Modi Distributes Over 71000 Job Letters, Releases ₹3900 Crore Under Rozgar Mela Speech Update Hindi",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "रोजगार मेला: पीएम मोदी बोले- 71 हजार नियुक्ति पत्र में 20 हजार बेटियां भी शामिल, 3900 करोड़ रुपये भी किए जारी. पीएम मोदी: प्रधानमंत्री बोले- 71 हजार नियुक्ति पत्र में 20 हजार बेटियां भी शामिल, 3900 करोड़ रुपये भी किए जार",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "रोजगार मेला: पीएम मोदी बोले- 71 हजार नियुक्ति पत्र में 20 हजार बेटियां भी शामिल, 3900 करोड़ रुपये भी किए जारी",
+          "canonical_url": "https://www.amarujala.com/india-news/pm-modi-distributes-over-71000-job-letters-releases-3900-crore-under-rozgar-mela-speech-update-hindi-2027-01-02",
+          "published_at": "2027-01-02T05:59:27Z",
+          "focus_summary": "पीएम मोदी: प्रधानमंत्री बोले- 71 हजार नियुक्ति पत्र में 20 हजार बेटियां भी शामिल, 3900 करोड़ रुपये भी किए जारी---PM Modi Distributes Over 71000 Job Letters, Releases ₹3900 Crore Under Rozgar Mela Speech Update Hindi",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:42.734929Z"
+    },
+    {
+      "event_id": "evt_e45a97456a",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "ईरान",
+        "हमले",
+        "ख़िलाफ़",
+        "ट्रंप",
+        "महाभियोग",
+        "तैयारी"
+      ],
+      "consensus_brief": [
+        {
+          "text": "ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे मुझे महाभियोग के ज़रिए पद से हटाने का कोई न कोई बहाना ढूंढ लेंगे.\"",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल. ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cwy8lzg30mm9o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T03:26:58Z",
+          "focus_summary": "ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे मुझे महाभियोग के ज़रिए पद से हटाने का कोई न कोई बहाना ढूंढ लेंगे.\"",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:38.714077Z"
+    },
+    {
+      "event_id": "evt_d60126a2fa",
+      "language": "hi",
+      "section": "war_peace",
+      "sport_tag": null,
+      "headline": "पश्चिम एशिया तनाव: अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएंगे",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "ईरान",
+        "भू-राजनीति",
+        "युद्ध और शांति",
+        "पश्चिम",
+        "एशिया"
+      ],
+      "consensus_brief": [
+        {
+          "text": "पश्चिम एशिया तनाव: अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएंगे West Asia tension Iran incensed by US-Israel strikes Rezaei says We will teach enemy an unforgettable lesson",
+          "supporting_source_ids": [
+            "amar_ujala_world_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_world_hi",
+              "verbatim_quote": "पश्चिम एशिया तनाव: अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएंगे. पश्चिम एशिया तनाव: अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएं",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "amar_ujala_world_hi",
+          "source_name": "Amar Ujala World",
+          "language": "hi",
+          "article_title": "पश्चिम एशिया तनाव: अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएंगे",
+          "canonical_url": "https://www.amarujala.com/world/west-asia-tension-iran-incensed-by-us-israel-strikes-rezaei-says-we-will-teach-enemy-an-unforgettable-lesson-2027-01-02",
+          "published_at": "2027-01-02T06:19:14Z",
+          "focus_summary": "पश्चिम एशिया तनाव: अमेरिका-इस्राइल के हमलों से भड़का ईरान, रेजाई बोले- दुश्मन को कभी न भूलने वाला सबक सिखाएंगे West Asia tension Iran incensed by US-Israel strikes Rezaei says We will teach enemy an unforgettable lesson",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:36.027499Z"
+    },
+    {
+      "event_id": "evt_c4072096fc",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "कश्मीर के गुरेज़ इलाके के एक और गांव में हिमस्खलन की पुष्टि, मृतकों की संख्या 67 हुई",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "गुरेज़",
+        "हिमस्खलन",
+        "कश्मीर",
+        "इलाके",
+        "गांव",
+        "पुष्टि"
+      ],
+      "consensus_brief": [
+        {
+          "text": "कश्मीर के गुरेज़ इलाक़े के एक और गांव में एवलॉन्च की पुष्टि हुई है. अब्दुलाहन गांव में हिमस्खलन की चपेट में आने से 13 लोगों की मौत हुई है. इससे पहले गुरेज़ के गुंड गुल शेख़ गांव में भी भीषण हिमस्खलन की ख़बर सामने आई थी.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "कश्मीर के गुरेज़ इलाके के एक और गांव में हिमस्खलन की पुष्टि, मृतकों की संख्या 67 हुई. कश्मीर के गुरेज़ इलाक़े के एक और गांव में एवलॉन्च की पुष्टि हुई है. अब्दुलाहन गांव में हिमस्खलन की चपेट में आने से 13 लोगों की मौत हुई ह",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "कश्मीर के गुरेज़ इलाके के एक और गांव में हिमस्खलन की पुष्टि, मृतकों की संख्या 67 हुई",
+          "canonical_url": "https://www.bbc.com/hindi/articles/crz9950247edo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-01T12:53:03Z",
+          "focus_summary": "कश्मीर के गुरेज़ इलाक़े के एक और गांव में एवलॉन्च की पुष्टि हुई है. अब्दुलाहन गांव में हिमस्खलन की चपेट में आने से 13 लोगों की मौत हुई है. इससे पहले गुरेज़ के गुंड गुल शेख़ गांव में भी भीषण हिमस्खलन की ख़बर सामने आई थी.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:35.948395Z"
+    },
+    {
+      "event_id": "evt_d91638b194",
+      "language": "hi",
+      "section": "international",
+      "sport_tag": null,
+      "headline": "अमेरिका और इसराइल के हमलों में कई लोगों की मौत, मध्य-पूर्व के देशों में ईरानी जवाबी कार्रवाई- अब तक क्या पता है",
+      "status_flag": "DEVELOPING",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "अमेरिका",
+        "इसराइल",
+        "ईरान",
+        "भू-राजनीति",
+        "हमलों",
+        "देशों"
+      ],
+      "consensus_brief": [
+        {
+          "text": "अमेरिका और इसराइल के हमलों में ईरान में कई लोगों की मौत हुई है. इसके जवाब में ईरान ने भी मध्य-पूर्व के देशों में अमेरिकी ठिकानों पर हमले के दावे किए हैं. इसराइल से भी लोगों के घायल होने की ख़बर आई है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "अमेरिका और इसराइल के हमलों में कई लोगों की मौत, मध्य-पूर्व के देशों में ईरानी जवाबी कार्रवाई- अब तक क्या पता है. अमेरिका और इसराइल के हमलों में ईरान में कई लोगों की मौत हुई है. इसके जवाब में ईरान ने भी मध्य-पूर्व के देशो",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "अमेरिका और इसराइल के हमलों में कई लोगों की मौत, मध्य-पूर्व के देशों में ईरानी जवाबी कार्रवाई- अब तक क्या पता है",
+          "canonical_url": "https://www.bbc.com/hindi/articles/crz6639n9g33o?at_medium=RSS&at_campaign=rss",
+          "published_at": "2027-01-02T05:55:57Z",
+          "focus_summary": "अमेरिका और इसराइल के हमलों में ईरान में कई लोगों की मौत हुई है. इसके जवाब में ईरान ने भी मध्य-पूर्व के देशों में अमेरिकी ठिकानों पर हमले के दावे किए हैं. इसराइल से भी लोगों के घायल होने की ख़बर आई है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:35.875146Z"
+    },
+    {
+      "event_id": "evt_0f5f716fd4",
+      "language": "hi",
+      "section": "national",
+      "sport_tag": null,
+      "headline": "राहुल गांधी की 'ग़द्दार' टिप्पणी और सीट शेयरिंग पर विवाद से इंडिया गठबंधन में दरार पड़ गई है?",
+      "status_flag": "CONFIRMED",
+      "parent_topic": null,
+      "image_url": null,
+      "keywords": [
+        "राहुल",
+        "गांधी",
+        "सीट",
+        "गठबंधन",
+        "दरार",
+        "ग़द्दार"
+      ],
+      "consensus_brief": [
+        {
+          "text": "एक तरफ़ कांग्रेस नेता राहुल गांधी हैं के 'गद्दार' जैसी टिप्पणियां कर रहे हैं. दूसरी ओर समाजवादी पार्टी नेता अखिलेश यादव ने गुजरात में संकेतों में 'सबको साथ लेकर चलने' की नसीहत दी है.",
+          "supporting_source_ids": [
+            "bbc_hindi"
+          ],
+          "quotes": [
+            {
+              "source_id": "bbc_hindi",
+              "verbatim_quote": "राहुल गांधी की 'ग़द्दार' टिप्पणी और सीट शेयरिंग पर विवाद से इंडिया गठबंधन में दरार पड़ गई है?. एक तरफ़ कांग्रेस नेता राहुल गांधी हैं के 'गद्दार' जैसी टिप्पणियां कर रहे हैं. दूसरी ओर समाजवादी पार्टी नेता अखिलेश यादव ने गु",
+              "verified": true
+            }
+          ]
+        },
+        {
+          "text": "उत्तर प्रदेश में सपा और कांग्रेस के बीच गठबंधन का पेच फंसा है। कांग्रेस की यूपी स्क्रीनिंग कमेटी की बैठक आज होगी। इसमें सपा के 44 सीटों के ऑफर, उम्मीदवारों के नाम और गठबंधन या अकेले लड़ने पर फैसला होगा।",
+          "supporting_source_ids": [
+            "amar_ujala_hi"
+          ],
+          "quotes": [
+            {
+              "source_id": "amar_ujala_hi",
+              "verbatim_quote": "यूपी: सपा-कांग्रेस गठबंधन फंसा, विदेश दौरे पर गए राहुल गांधी; अब कैसे होगा सीट बंटवारा; विपक्ष में आएगी दरार!. उत्तर प्रदेश में सपा और कांग्रेस के बीच गठबंधन का पेच फंसा है। कांग्रेस की यूपी स्क्रीनिंग कमेटी की बैठक आज ह",
+              "verified": true
+            }
+          ]
+        }
+      ],
+      "divergences": [],
+      "timeline_updates": [],
+      "sources": [
+        {
+          "source_id": "bbc_hindi",
+          "source_name": "BBC News Hindi",
+          "language": "hi",
+          "article_title": "राहुल गांधी की 'ग़द्दार' टिप्पणी और सीट शेयरिंग पर विवाद से इंडिया गठबंधन में दरार पड़ गई है?",
+          "canonical_url": "https://www.bbc.com/hindi/articles/cqx22wnng4ryo?at_medium=RSS&at_campaign=rss",
+          "published_at": "2026-12-26T04:25:40Z",
+          "focus_summary": "एक तरफ़ कांग्रेस नेता राहुल गांधी हैं के 'गद्दार' जैसी टिप्पणियां कर रहे हैं. दूसरी ओर समाजवादी पार्टी नेता अखिलेश यादव ने गुजरात में संकेतों में 'सबको साथ लेकर चलने' की नसीहत दी है.",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        },
+        {
+          "source_id": "amar_ujala_hi",
+          "source_name": "Amar Ujala",
+          "language": "hi",
+          "article_title": "यूपी: सपा-कांग्रेस गठबंधन फंसा, विदेश दौरे पर गए राहुल गांधी; अब कैसे होगा सीट बंटवारा; विपक्ष में आएगी दरार!",
+          "canonical_url": "https://www.amarujala.com/uttar-pradesh/up-politics-sp-congress-alliance-in-trouble-as-rahul-gandhi-leaves-for-kazakhstan-seat-sharing-uncertain-2027-01-02",
+          "published_at": "2027-01-02T03:03:25Z",
+          "focus_summary": "उत्तर प्रदेश में सपा और कांग्रेस के बीच गठबंधन का पेच फंसा है। कांग्रेस की यूपी स्क्रीनिंग कमेटी की बैठक आज होगी। इसमें सपा के 44 सीटों के ऑफर, उम्मीदवारों के नाम और गठबंधन या अकेले लड़ने पर फैसला होगा।",
+          "unique_detail": null,
+          "is_translated_fallback": false,
+          "is_curated_default": true
+        }
+      ],
+      "social_pulse": [],
+      "synthesized_from_fallback": false,
+      "updated_at": "2027-01-02T06:47:35.815812Z"
     },
     {
       "event_id": "evt_061007d55d",
@@ -994,105 +2812,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2027-01-02T05:36:17.192445Z"
-    },
-    {
-      "event_id": "evt_be032c8da1",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "नेशनल गेम्स 2027 की तैयारियों को लेकर खेल मंत्री मांडविया और मेघालय मुख्यमंत्री कॉनराड संगमा ने की उच्चस्तरीय बैठक",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "नेशनल गेम्स",
-        "खेल मंत्रालय",
-        "मेघालय सरकार"
-      ],
-      "consensus_brief": [
-        {
-          "text": "खेल मंत्री मांडविया और मेघालय के मुख्यमंत्री कॉनराड संगमा ने नेशनल गेम्स 2027 की तैयारियों का जायजा लेने के लिए एक बैठक की है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "नेशनल गेम्स 2027: खेल मंत्री मांडविया और मेघालय सीएम कॉनराड संगमा ने की बैठक, तैयारियों का लिया जायजा",
-          "canonical_url": "https://www.amarujala.com/sports/meghalaya-cm-conrad-sangma-sports-minister-mandaviya-review-preparations-for-2027-national-games-2027-01-01",
-          "published_at": "2027-01-01T01:11:15Z",
-          "focus_summary": "खेल मंत्री मांडविया और मेघालय के सीएम कॉनराड संगमा ने नेशनल गेम्स 2027 की तैयारियों की समीक्षा के लिए बैठक की।",
-          "unique_detail": "बैठक में विशेष रूप से नेशनल गेम्स 2027 की तैयारियों का जायजा लिया गया।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:36:15.815174Z"
-    },
-    {
-      "event_id": "evt_3c2403808c",
-      "language": "hi",
-      "section": "sports",
-      "sport_tag": "general_sport",
-      "headline": "ऑस्ट्रेलियन ओपन से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे, मिश्रित टीम यूनाइटेड कप भी शामिल",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ऑस्ट्रेलियन ओपन",
-        "यूनाइटेड कप",
-        "ग्रैंडस्लैम",
-        "टेनिस टूर्नामेंट"
-      ],
-      "consensus_brief": [
-        {
-          "text": "साल के पहले ग्रैंडस्लैम ऑस्ट्रेलियन ओपन के शुरू होने से पहले कुल सात अभ्यास टूर्नामेंट खेले जाएंगे, जिसमें मिश्रित टीम यूनाइटेड कप भी शामिल है।",
-          "supporting_source_ids": [
-            "amar_ujala_sport_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_sport_hi",
-              "verbatim_quote": "इस टूर्नामेंट से पहले सात अभ्यास टूर्नामेंट खेले जाएंगे। इन टूर्नामेंट में मिश्रित टीम यूनाइटेड कप भी शामिल है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_sport_hi",
-          "source_name": "Amar Ujala Sports",
-          "language": "hi",
-          "article_title": "ऑस्ट्रेलियन ओपन: पहले ग्रैंडस्लैम से पूर्व खेले जाएंगे सात अभ्यास टूर्नामेंट, मिश्रित टीम यूनाइटेड कप भी शामिल",
-          "canonical_url": "https://www.amarujala.com/sports/tennis/seven-warmup-tournaments-ahead-of-the-year-first-grand-slam-australian-open-know-all-details-2027-01-01",
-          "published_at": "2027-01-01T02:38:58Z",
-          "focus_summary": "ऑस्ट्रेलियन ओपन से पूर्व आयोजित होने वाले सात अभ्यास टूर्नामेंट और यूनाइटेड कप की जानकारी।",
-          "unique_detail": "मिश्रित टीम यूनाइटेड कप को अभ्यास टूर्नामेंटों में शामिल किया गया है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:36:14.011551Z"
     },
     {
       "event_id": "evt_d68af4590d",
@@ -1353,214 +3072,6 @@
       "updated_at": "2027-01-02T05:36:10.541461Z"
     },
     {
-      "event_id": "evt_4fac6ea52c",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "फुटबॉल खेलने से लेकर घर के काम तक: एलन मस्क के ऑप्टिमस जेन 3 ने किया कमाल, क्या है टेस्ला के रोबोट की खासियत?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "फुटबॉल",
-        "खेलने",
-        "लेकर",
-        "काम",
-        "एलन",
-        "मस्क"
-      ],
-      "consensus_brief": [
-        {
-          "text": "टेस्ला ने अपने ऑप्टिमस जेन 3 ह्यूमनॉइड रोबोट का नया वीडियो जारी कर उसकी क्षमताएं दिखाई। रोबोट फुटबॉल खेलने के साथ सोफा उठाने और किराने का सामान संभालने जैसे काम करते नजर आया।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "फुटबॉल खेलने से लेकर घर के काम तक: एलन मस्क के ऑप्टिमस जेन 3 ने किया कमाल, क्या है टेस्ला के रोबोट की खासियत?. टेस्ला ने अपने ऑप्टिमस जेन 3 ह्यूमनॉइड रोबोट का नया वीडियो जारी कर उसकी क्षमताएं दिखाई। रोबोट फुटबॉल खेलने के",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "फुटबॉल खेलने से लेकर घर के काम तक: एलन मस्क के ऑप्टिमस जेन 3 ने किया कमाल, क्या है टेस्ला के रोबोट की खासियत?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/tesla-unveils-optimus-gen-3-humanoid-robot-plays-football-lifts-sofas-without-human-control-2027-01-01",
-          "published_at": "2026-12-31T22:40:06Z",
-          "focus_summary": "टेस्ला ने अपने ऑप्टिमस जेन 3 ह्यूमनॉइड रोबोट का नया वीडियो जारी कर उसकी क्षमताएं दिखाई। रोबोट फुटबॉल खेलने के साथ सोफा उठाने और किराने का सामान संभालने जैसे काम करते नजर आया।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:36:10.476314Z"
-    },
-    {
-      "event_id": "evt_0fe097d5b9",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "साइबर हमलों से हिला वर्जीनिया: गवर्नर ने लगाई इमरजेंसी, क्या एआई बना रहा है हैकर्स को और खतरनाक?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "साइबर",
-        "हमलों",
-        "हिला",
-        "वर्जीनिया",
-        "गवर्नर",
-        "लगाई"
-      ],
-      "consensus_brief": [
-        {
-          "text": "वर्जीनिया में बढ़ते साइबर हमलों के चलते आपातकाल घोषित किया गया है। साइबर सुरक्षा में मदद के लिए नेशनल गार्ड के जवान लगाए गए हैं। दिसंबर में ऐसा कदम उठाने वाला यह पांचवां अमेरिकी राज्य है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "साइबर हमलों से हिला वर्जीनिया: गवर्नर ने लगाई इमरजेंसी, क्या एआई बना रहा है हैकर्स को और खतरनाक?. वर्जीनिया में बढ़ते साइबर हमलों के चलते आपातकाल घोषित किया गया है। साइबर सुरक्षा में मदद के लिए नेशनल गार्ड के जवान लगाए ग",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "साइबर हमलों से हिला वर्जीनिया: गवर्नर ने लगाई इमरजेंसी, क्या एआई बना रहा है हैकर्स को और खतरनाक?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/virginia-declares-emergency-over-ai-assisted-cyber-threats-2027-01-01",
-          "published_at": "2026-12-31T23:03:06Z",
-          "focus_summary": "वर्जीनिया में बढ़ते साइबर हमलों के चलते आपातकाल घोषित किया गया है। साइबर सुरक्षा में मदद के लिए नेशनल गार्ड के जवान लगाए गए हैं। दिसंबर में ऐसा कदम उठाने वाला यह पांचवां अमेरिकी राज्य है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:36:10.403574Z"
-    },
-    {
-      "event_id": "evt_9c9e4d234e",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "आएगा",
-        "मोबाइल",
-        "फोन",
-        "ब्रांड",
-        "चिप"
-      ],
-      "consensus_brief": [
-        {
-          "text": "भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाटन होगा। चिप उद्योग से जुड़ी सामग्री और मशीनरी बनाने वाली कंपनियों ने निवेश का भरोसा दिया है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?. भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाट",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "2027 में आएगा भारत का अपना मोबाइल फोन ब्रांड: चिप निर्माण में भी बढ़ेगी ताकत, अश्विनी वैष्णव ने और क्या बताया?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/indias-own-mobile-phone-brand-in-2027-ashwini-vaishnaw-2027-01-01",
-          "published_at": "2027-01-01T00:58:28Z",
-          "focus_summary": "भारत का अपना मोबाइल फोन ब्रांड 2027 में आने वाला है। असम के जागीरोड में टाटा समूह की बड़ी चिप इकाई का उद्घाटन होगा। चिप उद्योग से जुड़ी सामग्री और मशीनरी बनाने वाली कंपनियों ने निवेश का भरोसा दिया है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:36:10.324987Z"
-    },
-    {
-      "event_id": "evt_1185e7f3c8",
-      "language": "hi",
-      "section": "sci_tech",
-      "sport_tag": null,
-      "headline": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "साइबर",
-        "खर्च",
-        "सुरक्षा",
-        "मजबूत",
-        "माइक्रोसॉफ्ट",
-        "लॉन्च"
-      ],
-      "consensus_brief": [
-        {
-          "text": "माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमजोरियों की पहचान और पेनेट्रेशन टेस्टिंग में इस्तेमाल किया जा सकता है।",
-          "supporting_source_ids": [
-            "amar_ujala_tech_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_tech_hi",
-              "verbatim_quote": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?. माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमज",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_tech_hi",
-          "source_name": "Amar Ujala Technology",
-          "language": "hi",
-          "article_title": "कम खर्च में साइबर सुरक्षा होगी मजबूत: माइक्रोसॉफ्ट ने लॉन्च किया MAI साइबर 2 फ्लैश, क्या है इस मॉडल में खास?",
-          "canonical_url": "https://www.amarujala.com/technology/tech-diary/microsoft-launches-mai-cyber-2-flash-ai-model-detect-software-vulnerabilities-up-to-lower-cost-2027-01-02",
-          "published_at": "2027-01-02T03:48:32Z",
-          "focus_summary": "माइक्रोसॉफ्ट का यह मॉडल GPT-6 साइबर के मुकाबले सिर्फ 11% लागत में 85.14% सटीकता देता है। MAI साइबर 2 फ्लैश कमजोरियों की पहचान और पेनेट्रेशन टेस्टिंग में इस्तेमाल किया जा सकता है।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:36:10.268426Z"
-    },
-    {
       "event_id": "evt_74a39f0625",
       "language": "hi",
       "section": "entertainment",
@@ -1611,316 +3122,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2027-01-02T05:36:05.964088Z"
-    },
-    {
-      "event_id": "evt_61d22249c2",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "सलमान खान: 'दो प्यारी आत्माएं एक लव स्टोरी', यूलिया वंतूर की दोस्त ने लगाई रिश्ते पर मुहर? पोस्ट कर कही ये बात",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "सलमान",
-        "खान",
-        "प्यारी",
-        "आत्माएं",
-        "स्टोरी",
-        "यूलिया"
-      ],
-      "consensus_brief": [
-        {
-          "text": "सलमान खान और यूलिया वंतूर की तस्वीर पर लिलियाना बोर्डिआनू ने रिएक्ट किया है। लिलियाना के पोस्ट को देख कर लग रहा है कि उन्होंने दोनों के रिश्ते पर मुहर लगा दी है। बता दें कि नए साल पर सलमान ने यूलिया संग फोटो शेयर की थी।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "सलमान खान: 'दो प्यारी आत्माएं एक लव स्टोरी', यूलिया वंतूर की दोस्त ने लगाई रिश्ते पर मुहर? पोस्ट कर कही ये बात. सलमान खान और यूलिया वंतूर की तस्वीर पर लिलियाना बोर्डिआनू ने रिएक्ट किया है। लिलियाना के पोस्ट को देख कर लग",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "सलमान खान: 'दो प्यारी आत्माएं एक लव स्टोरी', यूलिया वंतूर की दोस्त ने लगाई रिश्ते पर मुहर? पोस्ट कर कही ये बात",
-          "canonical_url": "https://www.amarujala.com/entertainment/iulia-vantur-sister-liliana-bordianu-share-salman-khan-post-and-hint-relationship-official-2027-01-02",
-          "published_at": "2027-01-02T03:43:14Z",
-          "focus_summary": "सलमान खान और यूलिया वंतूर की तस्वीर पर लिलियाना बोर्डिआनू ने रिएक्ट किया है। लिलियाना के पोस्ट को देख कर लग रहा है कि उन्होंने दोनों के रिश्ते पर मुहर लगा दी है। बता दें कि नए साल पर सलमान ने यूलिया संग फोटो शेयर की थी।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:36:00.812567Z"
-    },
-    {
-      "event_id": "evt_5e7af8367e",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "चित्रार्थ: नहीं रहे नेशनल अवॉर्ड विनिंग डायरेक्टर, राज बब्बर ने नम आंखों से दी निर्देशक को विदाई",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "चित्रार्थ",
-        "नेशनल",
-        "अवॉर्ड",
-        "विनिंग",
-        "डायरेक्टर",
-        "राज"
-      ],
-      "consensus_brief": [
-        {
-          "text": "नेशनल अवॉर्ड विजेता डायरेक्टर चित्रार्थ ने दुनिया को अलविदा कह दिया है। फिल्ममेकर के निधन पर राज बब्बर ने शोक जताया और श्रद्धांजलि दी। निर्देशक के अंतिम संस्कार में शामिल होने के लिए अनूप सोनी भी पहुंचे थे।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "चित्रार्थ: नहीं रहे नेशनल अवॉर्ड विनिंग डायरेक्टर, राज बब्बर ने नम आंखों से दी निर्देशक को विदाई. नेशनल अवॉर्ड विजेता डायरेक्टर चित्रार्थ ने दुनिया को अलविदा कह दिया है। फिल्ममेकर के निधन पर राज बब्बर ने शोक जताया और श्र",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "चित्रार्थ: नहीं रहे नेशनल अवॉर्ड विनिंग डायरेक्टर, राज बब्बर ने नम आंखों से दी निर्देशक को विदाई",
-          "canonical_url": "https://www.amarujala.com/entertainment/chitrarth-death-actor-raj-babbar-paid-tribute-his-first-director-and-national-award-winner-2027-01-02",
-          "published_at": "2027-01-02T04:17:54Z",
-          "focus_summary": "नेशनल अवॉर्ड विजेता डायरेक्टर चित्रार्थ ने दुनिया को अलविदा कह दिया है। फिल्ममेकर के निधन पर राज बब्बर ने शोक जताया और श्रद्धांजलि दी। निर्देशक के अंतिम संस्कार में शामिल होने के लिए अनूप सोनी भी पहुंचे थे।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:36:00.756297Z"
-    },
-    {
-      "event_id": "evt_aa8065f138",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "अनुपम खेर ने नागपुर में आयोजित एक कार्यक्रम के दौरान असफलता और सफलता के असली मायने समझाए",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अनुपम खेर",
-        "नागपुर",
-        "सफलता",
-        "महात्मा गांधी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अभिनेता अनुपम खेर ने नागपुर के एक कार्यक्रम में हिस्सा लिया और सफलता व असफलता के असली अर्थ पर विचार रखे।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "अनुपम खेर ने नागपुर में हुए कार्यक्रम में हिस्सा लिया। यहां उन्होंने सफलता का असली मतलब बताया है।",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "अनुपम खेर: 'असफलता एक घटना है', अभिनेता ने बताया सफलता का असली मतलब, गांधी और मंडेला के बारे में क्या कहा?",
-          "canonical_url": "https://www.amarujala.com/entertainment/bollywood/anupam-kher-explains-the-real-meaning-of-success-talk-about-gandhi-and-mandela-in-khasdar-sanskritik-mahotsav-2027-01-02",
-          "published_at": "2027-01-02T04:48:39Z",
-          "focus_summary": "नागपुर में आयोजित कार्यक्रम में अनुपम खेर द्वारा सफलता और असफलता पर दिए गए बयानों की जानकारी।",
-          "unique_detail": "उन्होंने गांधी और मंडेला के संदर्भ में भी बात की।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:35:59.875678Z"
-    },
-    {
-      "event_id": "evt_a5f16e0fe9",
-      "language": "hi",
-      "section": "entertainment",
-      "sport_tag": null,
-      "headline": "धुरंधर 2: कौन हैं प्रकाश बेलावड़ी? जिन्होंने रणवीर सिंह की एक्टिंग पर उठे सवाल, बताया किस सीन में हुई चूक",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "धुरंधर",
-        "कौन",
-        "प्रकाश",
-        "बेलावड़ी",
-        "जिन्होंने",
-        "रणवीर"
-      ],
-      "consensus_brief": [
-        {
-          "text": "प्रकाश बेलावड़ी ने 'धुरंधर' और 'धुरंधर 2' को लेकर अपनी राय रखी। उन्होंने रणवीर के अभिनय को लेकर कहा सवाल उठाए। बता दें कि प्रकाश बेलावड़ी अभिनेता होने के साथ-साथ निर्देशक और स्क्रीनराइटर भी हैं।",
-          "supporting_source_ids": [
-            "amar_ujala_ent_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_ent_hi",
-              "verbatim_quote": "धुरंधर 2: कौन हैं प्रकाश बेलावड़ी? जिन्होंने रणवीर सिंह की एक्टिंग पर उठे सवाल, बताया किस सीन में हुई चूक. प्रकाश बेलावड़ी ने 'धुरंधर' और 'धुरंधर 2' को लेकर अपनी राय रखी। उन्होंने रणवीर के अभिनय को लेकर कहा सवाल उठाए। बत",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_ent_hi",
-          "source_name": "Amar Ujala Entertainment",
-          "language": "hi",
-          "article_title": "धुरंधर 2: कौन हैं प्रकाश बेलावड़ी? जिन्होंने रणवीर सिंह की एक्टिंग पर उठे सवाल, बताया किस सीन में हुई चूक",
-          "canonical_url": "https://www.amarujala.com/entertainment/prakash-belawadi-opens-up-on-ranveer-singh-acting-in-dhurandhar-praised-aditya-dhar-2027-01-02",
-          "published_at": "2027-01-02T05:07:18Z",
-          "focus_summary": "प्रकाश बेलावड़ी ने 'धुरंधर' और 'धुरंधर 2' को लेकर अपनी राय रखी। उन्होंने रणवीर के अभिनय को लेकर कहा सवाल उठाए। बता दें कि प्रकाश बेलावड़ी अभिनेता होने के साथ-साथ निर्देशक और स्क्रीनराइटर भी हैं।",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:35:58.865667Z"
-    },
-    {
-      "event_id": "evt_7af8e91caf",
-      "language": "hi",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमेरिका",
-        "ईरान",
-        "भू-राजनीति",
-        "युद्ध और शांति",
-        "एक्सप्लेनर",
-        "महीनों"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेमाल हुआ? इस हमले के लिए दोनों देशों ने क्या तरकीब आजमाई? आइये जानते हैं...",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?. अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेम",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "एक्सप्लेनर: ईरान पर महीनों बाद अमेरिका-इस्राइल ने क्यों बोला हमला, किन हथियारों का हुआ इस्तेमाल, कितना नुकसान?",
-          "canonical_url": "https://www.amarujala.com/world/us-israel-attack-iran-mojtaba-khamenei-and-irgc-officials-leaders-targeted-b1-bombers-and-moab-used-explainer-2027-01-02",
-          "published_at": "2027-01-02T03:17:56Z",
-          "focus_summary": "अमेरिका और इस्राइल ने महीनों बाद अचानक ईरान को निशाना क्यों बनाया? इस हमले के लिए किन-किन हथियारों का इस्तेमाल हुआ? इस हमले के लिए दोनों देशों ने क्या तरकीब आजमाई? आइये जानते हैं...",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:35:58.796175Z"
-    },
-    {
-      "event_id": "evt_e725c3e4e4",
-      "language": "hi",
-      "section": "war_peace",
-      "sport_tag": null,
-      "headline": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "पाकिस्तान",
-        "चीन",
-        "अमेरिका",
-        "भू-राजनीति",
-        "युद्ध और शांति"
-      ],
-      "consensus_brief": [
-        {
-          "text": "पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नबस को दिए एक इंटरव्यू में भारत से तनाव से जुड़े सवालों का जवाब दिया है.",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा. पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नब",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "पाकिस्तान की चेतावनी, 'अगली बार भारत के साथ युद्ध हुआ तो अंजाम गंभीर होगा', चीन-अमेरिका के साथ दोस्ती पर क्या कहा",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cjvggvdvkpexo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-01T16:06:05Z",
-          "focus_summary": "पाकिस्तान के इंटर-सर्विसेज़ पब्लिक रिलेशंस के महानिदेशक अहमद शरीफ़ चौधरी ने अमेरिकी पत्रकार कैटलिन डॉर्नबस को दिए एक इंटरव्यू में भारत से तनाव से जुड़े सवालों का जवाब दिया है.",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:35:58.721610Z"
     },
     {
       "event_id": "evt_75ca4a3af4",
@@ -2075,58 +3276,6 @@
       "updated_at": "2027-01-02T05:35:54.749364Z"
     },
     {
-      "event_id": "evt_e45a97456a",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "ईरान",
-        "हमले",
-        "ख़िलाफ़",
-        "ट्रंप",
-        "महाभियोग",
-        "तैयारी"
-      ],
-      "consensus_brief": [
-        {
-          "text": "ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे मुझे महाभियोग के ज़रिए पद से हटाने का कोई न कोई बहाना ढूंढ लेंगे.\"",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल. ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "ईरान पर हमले के ख़िलाफ़ ट्रंप पर महाभियोग की तैयारी, बहुमत के बावजूद डेमेक्रोट्स के लिए कितना मुश्किल",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cwy8lzg30mm9o?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-02T03:26:58Z",
-          "focus_summary": "ट्रंप ने इस साल जनवरी में कहा था, \"आपको मिडटर्म इलेक्शन जीतने ही होंगे. अगर हम मिडटर्म इलेक्शन नहीं जीतते हैं, तो वे मुझे महाभियोग के ज़रिए पद से हटाने का कोई न कोई बहाना ढूंढ लेंगे.\"",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:35:50.240434Z"
-    },
-    {
       "event_id": "evt_c66cd2261f",
       "language": "hi",
       "section": "international",
@@ -2229,107 +3378,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2027-01-02T05:35:50.087093Z"
-    },
-    {
-      "event_id": "evt_7f32ed6bc7",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "भारत",
-        "ट्रंप",
-        "ट्रेड",
-        "डील",
-        "बड़ी",
-        "उपलब्धि"
-      ],
-      "consensus_brief": [
-        {
-          "text": "ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?--Trump Lists India-US Trade Deal Among Major Achievements of 2026",
-          "supporting_source_ids": [
-            "amar_ujala_world_hi"
-          ],
-          "quotes": [
-            {
-              "source_id": "amar_ujala_world_hi",
-              "verbatim_quote": "ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?. ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?--Tr",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "amar_ujala_world_hi",
-          "source_name": "Amar Ujala World",
-          "language": "hi",
-          "article_title": "ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?",
-          "canonical_url": "https://www.amarujala.com/world/trump-lists-india-us-trade-deal-among-major-achievements-of-2026-2027-01-02",
-          "published_at": "2027-01-02T03:03:03Z",
-          "focus_summary": "ट्रंप ने भारत के साथ ट्रेड डील को बताया बड़ी उपलब्धि: 2030 तक 500 अरब डॉलर का लक्ष्य; समझौते से किसे फायदा?--Trump Lists India-US Trade Deal Among Major Achievements of 2026",
-          "unique_detail": null,
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:35:50.013197Z"
-    },
-    {
-      "event_id": "evt_51bea92b05",
-      "language": "hi",
-      "section": "international",
-      "sport_tag": null,
-      "headline": "अमेरिका द्वारा चीनी कारों पर प्रतिबंध लगाने के कारणों और इसके संभावित प्रभावों का विश्लेषण",
-      "status_flag": "DEVELOPING",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "अमेरिका",
-        "चीनी कार",
-        "अमेरिकी बाज़ार"
-      ],
-      "consensus_brief": [
-        {
-          "text": "अमेरिका ने चीनी कारों पर प्रतिबंध लगा दिया है, जिसे लेकर दोनों दलों के नेता एकमत नजर आए हैं।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "अमेरिका ने चीनी कारों पर क्यों लगाया बैन, इसका क्या होगा असर?",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "अमेरिका ने चीनी कारों पर क्यों लगाया बैन, इसका क्या होगा असर?",
-          "canonical_url": "https://www.bbc.com/hindi/articles/cmy990jpyerqo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-02T02:06:31Z",
-          "focus_summary": "अमेरिका में चीनी कारों पर लगाए गए प्रतिबंध के कारणों और उसके प्रभावों पर चर्चा की गई है।",
-          "unique_detail": "राजनीतिक मतभेदों के बावजूद अमेरिका के दोनों दलों के नेता चीनी कारों के खतरे के मुद्दे पर एकमत रहे हैं।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:35:47.200603Z"
     },
     {
       "event_id": "evt_f45f24ccdd",
@@ -2480,56 +3528,6 @@
       "social_pulse": [],
       "synthesized_from_fallback": false,
       "updated_at": "2027-01-02T05:35:32.232440Z"
-    },
-    {
-      "event_id": "evt_c4072096fc",
-      "language": "hi",
-      "section": "national",
-      "sport_tag": null,
-      "headline": "कश्मीर के गुरेज़ इलाके में हिमस्खलन से मृतकों की संख्या बढ़कर 67 हुई, एक और गांव में तबाही",
-      "status_flag": "CONFIRMED",
-      "parent_topic": null,
-      "image_url": null,
-      "keywords": [
-        "गुरेज़ इलाका",
-        "अब्दुलाहन गांव",
-        "गुंड गुल शेख़ गांव",
-        "हिमस्खलन"
-      ],
-      "consensus_brief": [
-        {
-          "text": "कश्मीर के गुरेज़ इलाके के अब्दुलाहन गांव में हिमस्खलन की चपेट में आने से 13 लोगों की मौत हो गई है, जिससे कुल मृतकों की संख्या 67 तक पहुंच गई है।",
-          "supporting_source_ids": [
-            "bbc_hindi"
-          ],
-          "quotes": [
-            {
-              "source_id": "bbc_hindi",
-              "verbatim_quote": "अब्दुलाहन गांव में हिमस्खलन की चपेट में आने से 13 लोगों की मौत हुई है.",
-              "verified": true
-            }
-          ]
-        }
-      ],
-      "divergences": [],
-      "timeline_updates": [],
-      "sources": [
-        {
-          "source_id": "bbc_hindi",
-          "source_name": "BBC News Hindi",
-          "language": "hi",
-          "article_title": "कश्मीर के गुरेज़ इलाके के एक और गांव में हिमस्खलन की पुष्टि, मृतकों की संख्या 67 हुई",
-          "canonical_url": "https://www.bbc.com/hindi/articles/crz9950247edo?at_medium=RSS&at_campaign=rss",
-          "published_at": "2027-01-01T12:53:03Z",
-          "focus_summary": "गुरेज़ के एक और गांव में हिमस्खलन की पुष्टि और मृतकों की संख्या में वृद्धि।",
-          "unique_detail": "अब्दुलाहन गांव में 13 लोगों की मौत हुई है और कुल मृतकों की संख्या 67 हो गई है।",
-          "is_translated_fallback": false,
-          "is_curated_default": true
-        }
-      ],
-      "social_pulse": [],
-      "synthesized_from_fallback": false,
-      "updated_at": "2027-01-02T05:35:27.036332Z"
     },
     {
       "event_id": "evt_fc15ca4656",
